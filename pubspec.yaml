@@ -1,14 +1,15 @@
 name: antigem
-description: AntiGem chat app
+description: AntiGem chat app with on-device model
 publish_to: 'none'
 version: 1.0.0+1
 
 environment:
-  sdk: '>=3.0.0 <4.0.0'
+  sdk: '>=3.10.7 <4.0.0'
 
 dependencies:
   flutter:
     sdk: flutter
+  llamadart: ^0.19.11
 
 dev_dependencies:
   flutter_test:
@@ -16,4 +17,3 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-  
