@@ -75,23 +75,29 @@ class _ChatScreenState extends State<ChatScreen> {
       role: LlamaChatRole.user,
       text: text,
     ));
+    final idx = _messages.length + 1;
     setState(() {
       _messages.add(_Message(text, isUser: true));
+      _messages.add(_Message('…', isUser: false));
       _busy = true;
     });
 
+    final buffer = StringBuffer();
     try {
-      final reply = await _engine!
-          .create(_recentHistory(),
-              params: const GenerationParams(maxTokens: _maxTokens))
-          .text();
+      await for (final chunk in _engine!.create(
+        _recentHistory(),
+        params: const GenerationParams(maxTokens: _maxTokens),
+      )) {
+        buffer.write(chunk.choices.first.delta.content ?? '');
+        setState(() => _messages[idx] =
+            _Message(buffer.toString(), isUser: false));
+      }
       _history.add(LlamaChatMessage.fromText(
         role: LlamaChatRole.assistant,
-        text: reply,
+        text: buffer.toString(),
       ));
-      setState(() => _messages.add(_Message(reply.trim(), isUser: false)));
     } catch (e) {
-      setState(() => _messages.add(_Message('गड़बड़ी: $e', isUser: false)));
+      setState(() => _messages[idx] = _Message('गड़बड़ी: $e', isUser: false));
     } finally {
       setState(() => _busy = false);
     }
