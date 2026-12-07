@@ -26,7 +26,8 @@ class ChatScreen extends StatefulWidget {
 class _ChatScreenState extends State<ChatScreen> {
   // छोटा GGUF मॉडल; बदलना हो तो सिर्फ़ यह लाइन बदलें
   static const _modelUrl =
-      'hf://unsloth/Qwen2.5-0.5B-Instruct-GGUF/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf';
+    'hf://unsloth/SmolLM2-135M-Instruct-GGUF/SmolLM2-135M-Instruct-Q2_K.gguf';
+      
 
   final _controller = TextEditingController();
   final _messages = <_Message>[];
