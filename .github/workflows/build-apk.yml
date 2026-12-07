@@ -21,6 +21,10 @@ jobs:
             flutter create . --platforms=android --project-name antigem
           fi
 
+      - name: Allow internet (model download)
+        run: |
+          sed -i 's|<manifest xmlns:android="http://schemas.android.com/apk/res/android">|&\n    <uses-permission android:name="android.permission.INTERNET"/>|' android/app/src/main/AndroidManifest.xml
+
       - run: flutter pub get
 
       - run: flutter build apk --release
@@ -29,4 +33,3 @@ jobs:
         with:
           name: antigem-apk
           path: build/app/outputs/flutter-apk/app-release.apk
-
