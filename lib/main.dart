@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:llamadart/llamadart.dart';
 
 void main() => runApp(const AntiGemApp());
 
@@ -23,30 +24,89 @@ class ChatScreen extends StatefulWidget {
 }
 
 class _ChatScreenState extends State<ChatScreen> {
+  // छोटा GGUF मॉडल; बदलना हो तो सिर्फ़ यह लाइन बदलें
+  static const _modelUrl =
+      'hf://unsloth/Qwen2.5-0.5B-Instruct-GGUF/Qwen2.5-0.5B-Instruct-Q4_K_M.gguf';
+
   final _controller = TextEditingController();
   final _messages = <_Message>[];
+  final _history = <LlamaChatMessage>[];
+  LlamaEngine? _engine;
+  bool _busy = false;
+  String _status = 'मॉडल लोड हो रहा है…';
 
-  void _send() {
+  @override
+  void initState() {
+    super.initState();
+    _loadModel();
+  }
+
+  Future<void> _loadModel() async {
+    try {
+      final engine = await LlamaEngine.load(
+        LlamaModel(ModelSource.parse(_modelUrl)),
+      );
+      setState(() {
+        _engine = engine;
+        _status = 'तैयार';
+      });
+    } catch (e) {
+      setState(() => _status = 'मॉडल लोड नहीं हुआ: $e');
+    }
+  }
+
+  Future<void> _send() async {
     final text = _controller.text.trim();
-    if (text.isEmpty) return;
+    if (text.isEmpty || _busy || _engine == null) return;
+    _controller.clear();
+
+    _history.add(LlamaChatMessage.fromText(
+      role: LlamaChatRole.user,
+      text: text,
+    ));
     setState(() {
       _messages.add(_Message(text, isUser: true));
-      // TODO: यहाँ आपका मॉडल जवाब देगा (Termux / MLX)
-      _messages.add(_Message('जवाब यहाँ आएगा (placeholder)', isUser: false));
-      _controller.clear();
+      _busy = true;
     });
+
+    try {
+      final reply = await _engine!
+          .create(List.of(_history),
+              params: const GenerationParams(maxTokens: 256))
+          .text();
+      _history.add(LlamaChatMessage.fromText(
+        role: LlamaChatRole.assistant,
+        text: reply,
+      ));
+      setState(() => _messages.add(_Message(reply.trim(), isUser: false)));
+    } catch (e) {
+      setState(() => _messages.add(_Message('गड़बड़ी: $e', isUser: false)));
+    } finally {
+      setState(() => _busy = false);
+    }
   }
 
   @override
   void dispose() {
+    _engine?.dispose();
     _controller.dispose();
     super.dispose();
   }
 
   @override
   Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('AntiGem')),
+      appBar: AppBar(
+        title: const Text('AntiGem'),
+        bottom: PreferredSize(
+          preferredSize: const Size.fromHeight(20),
+          child: Padding(
+            padding: const EdgeInsets.only(bottom: 4),
+            child: Text(_status, style: const TextStyle(fontSize: 12)),
+          ),
+        ),
+      ),
       body: Column(
         children: [
           Expanded(
@@ -64,8 +124,8 @@ class _ChatScreenState extends State<ChatScreen> {
                         const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
                     decoration: BoxDecoration(
                       color: m.isUser
-                          ? Theme.of(context).colorScheme.primaryContainer
-                          : Theme.of(context).colorScheme.surfaceContainerHighest,
+                          ? scheme.primaryContainer
+                          : scheme.surfaceContainerHighest,
                       borderRadius: BorderRadius.circular(12),
                     ),
                     child: Text(m.text),
@@ -74,6 +134,7 @@ class _ChatScreenState extends State<ChatScreen> {
               },
             ),
           ),
+          if (_busy) const LinearProgressIndicator(),
           SafeArea(
             top: false,
             child: Padding(
