@@ -26,8 +26,13 @@ class ChatScreen extends StatefulWidget {
 class _ChatScreenState extends State<ChatScreen> {
   // छोटा GGUF मॉडल; बदलना हो तो सिर्फ़ यह लाइन बदलें
   static const _modelUrl =
-    'hf://unsloth/SmolLM2-135M-Instruct-GGUF/SmolLM2-135M-Instruct-Q2_K.gguf';
-      
+      'hf://unsloth/SmolLM2-135M-Instruct-GGUF/SmolLM2-135M-Instruct-Q2_K.gguf';
+
+  // जवाब की अधिकतम लंबाई (टोकन में)
+  static const _maxTokens = 40;
+
+  // मॉडल को भेजे जाने वाले आख़िरी मैसेज की संख्या
+  static const _historyLimit = 2;
 
   final _controller = TextEditingController();
   final _messages = <_Message>[];
@@ -56,6 +61,11 @@ class _ChatScreenState extends State<ChatScreen> {
     }
   }
 
+  List<LlamaChatMessage> _recentHistory() {
+    if (_history.length <= _historyLimit) return List.of(_history);
+    return _history.sublist(_history.length - _historyLimit);
+  }
+
   Future<void> _send() async {
     final text = _controller.text.trim();
     if (text.isEmpty || _busy || _engine == null) return;
@@ -72,8 +82,8 @@ class _ChatScreenState extends State<ChatScreen> {
 
     try {
       final reply = await _engine!
-          .create(List.of(_history),
-              params: const GenerationParams(maxTokens: 256))
+          .create(_recentHistory(),
+              params: const GenerationParams(maxTokens: _maxTokens))
           .text();
       _history.add(LlamaChatMessage.fromText(
         role: LlamaChatRole.assistant,
