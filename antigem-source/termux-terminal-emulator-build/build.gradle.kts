@@ -40,3 +40,8 @@ android {
         }
     }
 }
+
+dependencies {
+    // Terminal sources use AndroidX nullability annotations.
+    implementation("androidx.annotation:annotation:1.7.1")
+}
