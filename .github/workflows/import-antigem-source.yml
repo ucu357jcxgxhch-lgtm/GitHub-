@@ -1,0 +1,34 @@
+name: Import AntiGem source snapshot
+
+on:
+  push:
+    branches:
+      - antigem-import
+    paths:
+      - ".github/workflows/import-antigem-source.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  import-source:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout target branch
+        uses: actions/checkout@v4
+        with:
+          ref: antigem-import
+          fetch-depth: 1
+      - name: Download original AntiGem source
+        run: |
+          git clone --depth 1 https://github.com/antigem/antigem.git /tmp/antigem
+          mkdir -p antigem-source
+          cp -a /tmp/antigem/. antigem-source/
+          rm -rf antigem-source/.git
+      - name: Commit complete source snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add antigem-source
+          git commit -m "Add complete AntiGem source snapshot" || exit 0
+          git push origin HEAD:antigem-import
