@@ -227,7 +227,7 @@ class LocalPtySession(
                     this
                 )
                 try {
-                    terminalSession.updateSize(safeCols, safeRows)
+                    terminalSession.updateSize(safeCols, safeRows, maxOf(1, ptyWidthPx), maxOf(1, ptyHeightPx))
                 } catch (_: Exception) {}
             } else {
                 val paths = LocalEnvironmentManager.termuxShellPaths(context)
@@ -794,7 +794,7 @@ class LocalPtySession(
     private fun hookEmulatorForSsh(session: TerminalSession) {
         try {
             if (session.emulator == null) {
-                session.initializeEmulator(ptyCols, ptyRows)
+                session.initializeEmulator(ptyCols, ptyRows, maxOf(1, ptyWidthPx), maxOf(1, ptyHeightPx))
             }
             val emulator = session.emulator ?: return
             try {
@@ -1030,7 +1030,7 @@ class LocalPtySession(
         }
     }
 
-    override fun onPasteTextFromClipboard(session: TerminalSession) {
+    override fun onPasteTextFromClipboard(session: TerminalSession?) {
         try {
             val clipboard = context.getSystemService(Context.CLIPBOARD_SERVICE) as? android.content.ClipboardManager
             val clip = clipboard?.primaryClip
@@ -1051,6 +1051,14 @@ class LocalPtySession(
     override fun onBell(session: TerminalSession) {}
     override fun onColorsChanged(session: TerminalSession) {}
     override fun onTerminalCursorStateChange(state: Boolean) {}
+
+    override fun setTerminalShellPid(session: TerminalSession, pid: Int) {
+        Log.d(TAG, "[$id] Terminal shell PID: $pid")
+    }
+
+    override fun hasLogLevelDebug(): Boolean = BuildConfig.DEBUG
+
+    override fun hasLogLevelVerbose(): Boolean = false
     override fun getTerminalCursorStyle(): Int = LocalTerminalManager.currentCursorStyleInt
 
     override fun logError(tag: String, message: String) {
@@ -1143,7 +1151,7 @@ class LocalPtySession(
         LocalTerminalManager.lastKnownWidthPx = widthPx
         LocalTerminalManager.lastKnownHeightPx = heightPx
         try {
-            terminalSession.updateSize(cols, rows)
+            terminalSession.updateSize(cols, rows, maxOf(1, widthPx), maxOf(1, heightPx))
         } catch (_: Exception) {
         }
         if (isSsh) {
