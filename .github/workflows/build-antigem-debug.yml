@@ -38,9 +38,12 @@ jobs:
         run: |
           git clone --depth 1 https://github.com/termux/TermuxAm.git antigem-source/termux-am
           git clone --depth 1 https://github.com/termux/termux-app.git antigem-source/termux-terminal-emulator
-      - name: Build arm64 Debug APK
+      - name: Verify app unit tests
         run: |
           chmod +x antigem-source/gradlew antigem-source/scripts/build_all_apks.sh
+          ./antigem-source/gradlew -p antigem-source :app:testDebugUnitTest -Pabi=arm64
+      - name: Build arm64 Debug APK
+        run: |
           cd antigem-source
           ./scripts/build_all_apks.sh
       - name: Upload APK artifact
@@ -51,4 +54,4 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
-# Trigger build workflow on antigem-import.
+# Build runs only on antigem-import.
