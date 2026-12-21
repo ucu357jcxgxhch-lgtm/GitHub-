@@ -7,6 +7,7 @@ on:
     paths:
       - ".github/workflows/build-antigem-debug.yml"
       - "antigem-source/app/src/main/java/ai/antigem/data/local/LocalTerminalManager.kt"
+      - "antigem-source/app/src/main/java/com/termux/view/TerminalView.java"
   workflow_dispatch:
 
 permissions:
