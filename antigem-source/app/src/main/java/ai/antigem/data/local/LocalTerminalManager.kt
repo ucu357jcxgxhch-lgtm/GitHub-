@@ -316,7 +316,7 @@ class LocalPtySession(
                     this
                 )
                 try {
-                    terminalSession.updateSize(safeCols, safeRows)
+                    terminalSession.updateSize(safeCols, safeRows, maxOf(1, ptyWidthPx), maxOf(1, ptyHeightPx))
                 } catch (_: Exception) {
                 }
             }
