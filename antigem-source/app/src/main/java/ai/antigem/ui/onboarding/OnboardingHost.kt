@@ -59,7 +59,7 @@ private const val TOTAL_STEPS = 5
 /**
  * The first-launch setup, one full screen with one page at a time (never dialogs on top of each other):
  * Welcome (with the language button) → Agents → Make it yours (theme, Gemmy, Terminal icon) → You're all set.
- * The optional Linux/Termux installer, setup permission page, and safety quiz are skipped in this branded build.
+ * The Linux/Termux installer and required setup permission page are part of first-run setup.
  *
  * Pages slide in the direction of travel (back slides the other way); the bar on top fills as steps are done. Back
  * goes to the page before, except while installing (nothing can leave an install halfway) and in the security quiz.
@@ -187,11 +187,8 @@ fun OnboardingHost(
                                 onOpenUpdate = onOpenUpdate,
                                 onOpenLanguage = { languageOpen = true },
                                 onNext = {
-                                    // This build does not launch the bundled Termux/Linux installer or its setup prompts.
-                                    setLinux(FirstSetup.Linux.SKIPPED)
-                                    safety = FirstSetup.Safety.SKIPPED
-                                    FirstSetup.setSafety(FirstSetup.Safety.SKIPPED)
-                                    go(SetupStep.AGENTS)
+                                    // Do not silently skip the bundled Termux/Linux bootstrap.
+                                    go(SetupStep.PERMISSIONS)
                                 }
                             )
 
@@ -301,7 +298,9 @@ private fun resumeStep(context: android.content.Context): SetupStep {
         SetupStep.AGENTS -> SetupStep.AGENTS
         SetupStep.LOOK -> SetupStep.LOOK
         SetupStep.DONE -> SetupStep.DONE
-        SetupStep.PERMISSIONS, SetupStep.LINUX, SetupStep.SERVER -> SetupStep.AGENTS
+        SetupStep.PERMISSIONS -> SetupStep.PERMISSIONS
+        SetupStep.LINUX -> SetupStep.LINUX
+        SetupStep.SERVER -> SetupStep.SERVER
         SetupStep.SAFETY -> SetupStep.DONE
     }
 }
