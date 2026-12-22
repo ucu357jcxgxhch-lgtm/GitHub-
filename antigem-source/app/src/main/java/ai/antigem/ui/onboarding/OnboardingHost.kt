@@ -212,7 +212,7 @@ fun OnboardingHost(
                             )
 
                             SetupStep.SERVER -> ServerOrPcStep(
-                                unsupported = unsupported,
+                                unsupported = false,
                                 onChoose = { setLinux(it); go(SetupStep.AGENTS) },
                                 onSkip = { setLinux(FirstSetup.Linux.SKIPPED); go(SetupStep.AGENTS) }
                             )
