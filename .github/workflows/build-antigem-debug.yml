@@ -9,6 +9,7 @@ on:
       - "antigem-source/app/src/main/java/ai/antigem/data/local/LocalTerminalManager.kt"
       - "antigem-source/app/src/main/java/com/termux/view/TerminalView.java"
       - "antigem-source/app/src/main/java/ai/antigem/ui/onboarding/OnboardingHost.kt"
+      - "antigem-source/app/src/main/java/ai/antigem/ui/onboarding/LinuxSetupStep.kt"
   workflow_dispatch:
 
 permissions:
