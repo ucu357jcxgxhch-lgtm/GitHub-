@@ -10,8 +10,20 @@ import ai.antigem.ui.settings.components.SettingsGap
 import ai.antigem.ui.settings.components.SettingsList
 import ai.antigem.ui.settings.navigation.SettingsAvailability
 import ai.antigem.ui.settings.navigationGroup
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.ui.unit.dp
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -49,6 +61,19 @@ internal fun SettingsHome(access: SettingsAvailability, open: (SettingsSection) 
         if (access.allows(DEVELOPER)) add(row(DEVELOPER, icons.Developer, violet))
     }
     SettingsList {
+        item("nav:profile:TILAK", "profile") {
+            Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically,
+                modifier = Modifier.padding(bottom = SettingsGap)) {
+                Image(painter = painterResource(ai.antigem.R.drawable.tilak_profile),
+                    contentDescription = "Tilak profile photo", contentScale = ContentScale.Crop,
+                    modifier = Modifier.size(64.dp).clip(CircleShape))
+                Column(Modifier.padding(start = 14.dp)) {
+                    Text("Tilak", style = MaterialTheme.typography.titleLarge)
+                    Text("Personal profile", style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+            }
+        }
         item("nav:personal:THEMES", "theme") {
             ThemeCard(orange) { open(THEMES) }
             Spacer(Modifier.height(SettingsGap))

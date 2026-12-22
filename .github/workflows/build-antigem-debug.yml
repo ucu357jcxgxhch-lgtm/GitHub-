@@ -10,6 +10,8 @@ on:
       - "antigem-source/app/src/main/java/com/termux/view/TerminalView.java"
       - "antigem-source/app/src/main/java/ai/antigem/ui/onboarding/OnboardingHost.kt"
       - "antigem-source/app/src/main/java/ai/antigem/ui/onboarding/LinuxSetupStep.kt"
+      - "antigem-source/app/src/main/java/ai/antigem/ui/settings/home/SettingsHome.kt"
+      - "antigem-source/app/src/main/res/drawable-nodpi/tilak_profile.jpg"
   workflow_dispatch:
 
 permissions:
