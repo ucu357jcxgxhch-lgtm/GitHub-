@@ -1,6 +1,7 @@
 // Adapted from Mangi-11/Eta 0fbbd4b, screens/settings/SettingsScreen.kt, GPL-3.0.
 package ai.antigem.ui.settings.home
 
+import ai.antigem.R
 import ai.antigem.i18n.L
 import ai.antigem.theme.isAppInDarkTheme
 import ai.antigem.ui.settings.SettingsRowItem
@@ -64,7 +65,7 @@ internal fun SettingsHome(access: SettingsAvailability, open: (SettingsSection) 
         item("nav:profile:TILAK", "profile") {
             Row(verticalAlignment = androidx.compose.ui.Alignment.CenterVertically,
                 modifier = Modifier.padding(bottom = SettingsGap)) {
-                Image(painter = painterResource(ai.antigem.R.drawable.tilak_profile),
+                Image(painter = painterResource(R.drawable.tilak_profile),
                     contentDescription = "Tilak profile photo", contentScale = ContentScale.Crop,
                     modifier = Modifier.size(64.dp).clip(CircleShape))
                 Column(Modifier.padding(start = 14.dp)) {
