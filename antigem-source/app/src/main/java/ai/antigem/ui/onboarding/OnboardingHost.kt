@@ -1,6 +1,5 @@
 package ai.antigem.ui.onboarding
 
-import ai.antigem.data.local.LocalEnvironmentManager
 import ai.antigem.data.preferences.TerminalLauncherManager
 import ai.antigem.data.updater.AppUpdateInfo
 import ai.antigem.domain.model.AgentKind
@@ -12,7 +11,6 @@ import ai.antigem.ui.components.capturePage
 import ai.antigem.ui.components.hiddenWhileOffscreen
 import ai.antigem.ui.components.rememberPane
 import ai.antigem.ui.chat.ChatViewModel
-import ai.antigem.ui.components.PermissionUtils
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.AnimatedVisibility
@@ -60,8 +58,8 @@ private const val TOTAL_STEPS = 5
 
 /**
  * The first-launch setup, one full screen with one page at a time (never dialogs on top of each other):
- * Welcome (with the language button) → 1 Permissions → 2 Linux environment (or a server / PC) → 3 Agents →
- * 4 Make it yours (theme, Gemmy, Terminal icon) → 5 Stay safe (the security check) → You're all set.
+ * Welcome (with the language button) → Agents → Make it yours (theme, Gemmy, Terminal icon) → You're all set.
+ * The optional Linux/Termux installer, setup permission page, and safety quiz are skipped in this branded build.
  *
  * Pages slide in the direction of travel (back slides the other way); the bar on top fills as steps are done. Back
  * goes to the page before, except while installing (nothing can leave an install halfway) and in the security quiz.
@@ -97,7 +95,6 @@ fun OnboardingHost(
     var installing by remember { mutableStateOf(false) }
     var finishing by remember { mutableStateOf(false) }
     var languageOpen by rememberSaveable { mutableStateOf(false) }
-    val unsupported = remember { LocalEnvironmentManager.isUnsupported32BitDevice() }
 
     fun go(to: SetupStep) {
         forward = to.ordinal > step.ordinal
@@ -189,7 +186,13 @@ fun OnboardingHost(
                                 updateInfo = updateInfo,
                                 onOpenUpdate = onOpenUpdate,
                                 onOpenLanguage = { languageOpen = true },
-                                onNext = { go(SetupStep.PERMISSIONS) }
+                                onNext = {
+                                    // This build does not launch the bundled Termux/Linux installer or its setup prompts.
+                                    setLinux(FirstSetup.Linux.SKIPPED)
+                                    safety = FirstSetup.Safety.SKIPPED
+                                    FirstSetup.setSafety(FirstSetup.Safety.SKIPPED)
+                                    go(SetupStep.AGENTS)
+                                }
                             )
 
                             SetupStep.PERMISSIONS -> PermissionsStep {
@@ -232,7 +235,7 @@ fun OnboardingHost(
                                     terminalStyle = style
                                     FirstSetup.setTerminalIcon(on, style)
                                 },
-                                onNext = { go(SetupStep.SAFETY) }
+                                onNext = { go(SetupStep.DONE) }
                             )
 
                             SetupStep.SAFETY -> {
@@ -292,11 +295,13 @@ private fun titleOf(step: SetupStep): String = when (step) {
  */
 private fun resumeStep(context: android.content.Context): SetupStep {
     val saved = FirstSetup.savedStep()?.let { s -> SetupStep.entries.firstOrNull { it.name == s } } ?: return SetupStep.WELCOME
-    return when {
-        saved.ordinal > SetupStep.PERMISSIONS.ordinal && !PermissionUtils.hasNotificationPermission(context) -> SetupStep.PERMISSIONS
-        saved.ordinal > SetupStep.SERVER.ordinal && FirstSetup.linux == null -> SetupStep.LINUX
-        saved.ordinal > SetupStep.AGENTS.ordinal && FirstSetup.agents.isEmpty() -> SetupStep.AGENTS
-        saved == SetupStep.DONE && FirstSetup.safety == null -> SetupStep.SAFETY
-        else -> saved
+    // Migrate users who were part-way through the old installer/permissions/safety flow.
+    return when (saved) {
+        SetupStep.WELCOME -> SetupStep.WELCOME
+        SetupStep.AGENTS -> SetupStep.AGENTS
+        SetupStep.LOOK -> SetupStep.LOOK
+        SetupStep.DONE -> SetupStep.DONE
+        SetupStep.PERMISSIONS, SetupStep.LINUX, SetupStep.SERVER -> SetupStep.AGENTS
+        SetupStep.SAFETY -> SetupStep.DONE
     }
 }
