@@ -63,3 +63,15 @@ The same screen provides external API templates for OpenAI, Google Gemini (OpenA
 **PocketPal AI and ChatterUI note:** these are mobile chat apps/frontends rather than standalone OpenAI-compatible localhost server endpoints in this integration. They are not falsely presented as embedded AntiGem engines. If either app exposes a compatible server endpoint in a future version, it can be added as a connection preset after verifying its API contract.
 
 **Android networking:** `127.0.0.1` means the same Android device. For a server running on another device on the same Wi-Fi, replace it with that device's LAN IP and ensure the server listens on the LAN interface and the firewall allows the port. Do not expose unauthenticated model servers to the public internet.
+
+
+## Four separate reference-project profiles
+
+Open **Settings → OpenCode → Providers → Four Reference Projects**. The app now presents four separate profiles:
+
+- **MLC LLM Runtime** — `http://127.0.0.1:8000/v1`; start MLC LLM's REST/OpenAI-compatible server first.
+- **llama.cpp Runtime** — `http://127.0.0.1:8080/v1`; start `llama-server` first.
+- **ChatterUI Connector** — URL is intentionally blank. ChatterUI is a frontend and this integration requires a separately exposed compatible API endpoint; no default localhost port is assumed.
+- **PocketPal AI Connector** — URL is intentionally blank. PocketPal runs models inside its own app; no verified compatible localhost API server is assumed. Only configure this profile if the installed version/setup actually exposes one.
+
+These are separate connection profiles, not four bundled model weights or embedded runtime engines. For the two blank profiles, save a real compatible endpoint before using Fetch Models. This avoids displaying fake connectivity or silently routing requests to a made-up port.
