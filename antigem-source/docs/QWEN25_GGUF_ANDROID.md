@@ -42,3 +42,24 @@ The model is served locally on the phone; requests use loopback and do not need 
 - The exact model filename may differ, so the launcher accepts `MODEL_PATH`.
 - CPU inference may be slow on entry-level phones. A 0.5B Q3 model is small, but available RAM and storage still matter.
 - This is a text-only model; do not enable image input for it.
+
+
+## Local host presets and external APIs
+
+The OpenCode Providers screen also offers seven local OpenAI-compatible endpoint presets. These are connection profiles, not bundled inference engines; install/start the matching server separately and use **Fetch Models** in the provider editor.
+
+| Preset | Default base URL |
+|---|---|
+| llama.cpp | `http://127.0.0.1:8080/v1` |
+| MLC LLM | `http://127.0.0.1:8000/v1` |
+| Ollama (OpenAI compatibility) | `http://127.0.0.1:11434/v1` |
+| LM Studio | `http://127.0.0.1:1234/v1` |
+| LocalAI | `http://127.0.0.1:8081/v1` |
+| Jan | `http://127.0.0.1:1337/v1` |
+| KoboldCpp | `http://127.0.0.1:5001/v1` |
+
+The same screen provides external API templates for OpenAI, Google Gemini (OpenAI-compatible endpoint), Anthropic, OpenRouter, Groq, DeepSeek, Mistral, and Together AI. Enter your own provider API key and select/fetch the model. Provider usage may be billed by the provider.
+
+**PocketPal AI and ChatterUI note:** these are mobile chat apps/frontends rather than standalone OpenAI-compatible localhost server endpoints in this integration. They are not falsely presented as embedded AntiGem engines. If either app exposes a compatible server endpoint in a future version, it can be added as a connection preset after verifying its API contract.
+
+**Android networking:** `127.0.0.1` means the same Android device. For a server running on another device on the same Wi-Fi, replace it with that device's LAN IP and ensure the server listens on the LAN interface and the firewall allows the port. Do not expose unauthenticated model servers to the public internet.
