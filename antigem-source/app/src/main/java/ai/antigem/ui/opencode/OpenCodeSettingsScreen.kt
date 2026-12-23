@@ -420,6 +420,32 @@ fun OpenCodeSettingsScreen(
             }
             Text("Add a preset, then use Fetch Models in the provider editor. Start the selected server on this phone or LAN first; localhost refers to this Android device.", fontSize = 11.sp, lineHeight = 15.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f))
 
+            // Separate connection profiles for the four projects shown in the user's reference screenshots.
+            Text("FOUR REFERENCE PROJECTS", fontSize = 11.sp, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f))
+            val referenceProfiles = listOf(
+                Triple("MLC LLM Runtime", "http://127.0.0.1:8000/v1", "MLC LLM exposes an OpenAI-compatible REST server when started in server mode."),
+                Triple("llama.cpp Runtime", "http://127.0.0.1:8080/v1", "Runs GGUF models through llama-server. Start the server before fetching models."),
+                Triple("ChatterUI Connector", "", "ChatterUI is a mobile frontend, not a guaranteed localhost inference server. Enter a compatible server URL only if your ChatterUI setup exposes one."),
+                Triple("PocketPal AI Connector", "", "PocketPal AI runs models inside its own app. It does not provide a verified localhost OpenAI server endpoint here; enter a compatible endpoint only if your installed version exposes one.")
+            )
+            referenceProfiles.forEach { (profileName, endpoint, description) ->
+                OutlinedButton(
+                    onClick = {
+                        editing = customs.firstOrNull { it.name.equals(profileName, true) }
+                            ?: OpenCodeCustomProvider(name = profileName, kind = "openai", base_url = endpoint)
+                    },
+                    modifier = Modifier.fillMaxWidth(),
+                    shape = RoundedCornerShape(12.dp)
+                ) {
+                    Column(Modifier.fillMaxWidth()) {
+                        Text(profileName, fontWeight = FontWeight.SemiBold, fontSize = 13.sp)
+                        Text(if (endpoint.isBlank()) "Configure compatible API URL manually" else endpoint, fontSize = 10.5.sp, fontFamily = FontFamily.Monospace, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.62f))
+                        Text(description, fontSize = 10.5.sp, lineHeight = 14.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.62f))
+                    }
+                }
+            }
+            Text("Each profile is separate. MLC LLM and llama.cpp can connect when their REST servers are running. ChatterUI and PocketPal AI need an actual compatible API endpoint; the app will not invent one or claim to control their internal model runtimes.", fontSize = 11.sp, lineHeight = 15.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f))
+
             // External API templates. API keys are entered in the provider editor and stored by the existing bridge.
             Text("EXTERNAL API PROVIDERS", fontSize = 11.sp, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f))
             val apiPresets = listOf(
@@ -445,7 +471,7 @@ fun OpenCodeSettingsScreen(
                     ) { Text(presetName, fontSize = 12.sp) }
                 }
             }
-            Text("External providers need your own API key and may charge according to their pricing. PocketPal AI and ChatterUI are companion mobile apps/frontends, not compatible localhost inference servers by themselves; use their own apps separately or connect only if they expose an API endpoint.", fontSize = 11.sp, lineHeight = 15.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f))
+            Text("External providers need your own API key and may charge according to their pricing.", fontSize = 11.sp, lineHeight = 15.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f))
             OutlinedButton(
                 onClick = {
                     val existing = customs.firstOrNull { it.id == "qwen-local" || it.name.equals("Qwen Local (llama.cpp)", true) }
