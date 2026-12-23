@@ -6,6 +6,9 @@ on:
       - antigem-import
     paths:
       - ".github/workflows/build-antigem-debug.yml"
+      - "antigem-source/app/src/main/java/ai/antigem/ui/opencode/OpenCodeSettingsScreen.kt"
+      - "antigem-source/scripts/run-qwen25-0.5b-gguf.sh"
+      - "antigem-source/docs/QWEN25_GGUF_ANDROID.md"
       - "antigem-source/app/src/main/java/ai/antigem/data/local/LocalTerminalManager.kt"
       - "antigem-source/app/src/main/java/com/termux/view/TerminalView.java"
       - "antigem-source/app/src/main/java/ai/antigem/ui/onboarding/OnboardingHost.kt"
