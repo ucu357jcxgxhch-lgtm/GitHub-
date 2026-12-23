@@ -126,6 +126,7 @@ enum class OpenCodeSettingsPage(private val titleText: () -> String, private val
 }
 
 /** One page of Settings → OpenCode. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun OpenCodeSettingsScreen(
     backend: OpenCodeChatBackend,
