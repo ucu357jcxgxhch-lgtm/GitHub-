@@ -24,9 +24,10 @@ class ChatScreen extends StatefulWidget {
 }
 
 class _ChatScreenState extends State<ChatScreen> {
-  // छोटा GGUF मॉडल; बदलना हो तो सिर्फ़ यह लाइन बदलें
+  // User-requested local model: Qwen2.5 0.5B Instruct, GGUF Q3_K_M.
+  // The model is downloaded from Hugging Face on first launch.
   static const _modelUrl =
-      'hf://unsloth/SmolLM2-135M-Instruct-GGUF/SmolLM2-135M-Instruct-Q2_K.gguf';
+      'hf://Qwen/Qwen2.5-0.5B-Instruct-GGUF/Qwen2.5-0.5B-Instruct-Q3_K_M.gguf';
 
   // जवाब की अधिकतम लंबाई (टोकन में)
   static const _maxTokens = 40;
@@ -39,7 +40,7 @@ class _ChatScreenState extends State<ChatScreen> {
   final _history = <LlamaChatMessage>[];
   LlamaEngine? _engine;
   bool _busy = false;
-  String _status = 'मॉडल लोड हो रहा है…';
+  String _status = 'Qwen मॉडल डाउनलोड/लोड हो रहा है…';
 
   @override
   void initState() {
@@ -52,12 +53,17 @@ class _ChatScreenState extends State<ChatScreen> {
       final engine = await LlamaEngine.load(
         LlamaModel(ModelSource.parse(_modelUrl)),
       );
+      if (!mounted) {
+        engine.dispose();
+        return;
+      }
       setState(() {
         _engine = engine;
-        _status = 'तैयार';
+        _status = 'Qwen2.5-0.5B Q3_K_M तैयार';
       });
     } catch (e) {
-      setState(() => _status = 'मॉडल लोड नहीं हुआ: $e');
+      if (!mounted) return;
+      setState(() => _status = 'Qwen मॉडल लोड नहीं हुआ: $e');
     }
   }
 
@@ -89,6 +95,7 @@ class _ChatScreenState extends State<ChatScreen> {
         params: const GenerationParams(maxTokens: _maxTokens),
       )) {
         buffer.write(chunk.choices.first.delta.content ?? '');
+        if (!mounted) return;
         setState(() => _messages[idx] =
             _Message(buffer.toString(), isUser: false));
       }
@@ -97,9 +104,11 @@ class _ChatScreenState extends State<ChatScreen> {
         text: buffer.toString(),
       ));
     } catch (e) {
-      setState(() => _messages[idx] = _Message('गड़बड़ी: $e', isUser: false));
+      if (mounted) {
+        setState(() => _messages[idx] = _Message('गड़बड़ी: $e', isUser: false));
+      }
     } finally {
-      setState(() => _busy = false);
+      if (mounted) setState(() => _busy = false);
     }
   }
 
