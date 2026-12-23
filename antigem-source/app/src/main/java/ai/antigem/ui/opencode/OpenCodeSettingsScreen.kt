@@ -393,6 +393,36 @@ fun OpenCodeSettingsScreen(
                 }
             }
             Spacer(Modifier.height(8.dp))
+            OutlinedButton(
+                onClick = {
+                    val existing = customs.firstOrNull { it.id == "qwen-local" || it.name.equals("Qwen Local (llama.cpp)", true) }
+                    editing = existing ?: OpenCodeCustomProvider(
+                        name = "Qwen Local (llama.cpp)",
+                        kind = "openai",
+                        base_url = "http://127.0.0.1:8080/v1",
+                        models = listOf(
+                            OpenCodeCustomModel(
+                                id = "Qwen/Qwen2.5-0.5B-Instruct-GGUF:Q3_K_M",
+                                name = "Qwen2.5 0.5B Instruct Q3_K_M (Local)",
+                                context_length = 2048,
+                                max_output_tokens = 1024,
+                                no_tools = true,
+                                images = false
+                            )
+                        )
+                    )
+                },
+                shape = RoundedCornerShape(12.dp)
+            ) {
+                Icon(Icons.Outlined.Cloud, null, Modifier.size(16.dp)); Spacer(Modifier.width(6.dp))
+                Text(if (customs.any { it.id == "qwen-local" || it.name.equals("Qwen Local (llama.cpp)", true) }) "Edit Qwen Local" else "Add Qwen Local preset")
+            }
+            Spacer(Modifier.height(6.dp))
+            Text(
+                "Connects to the llama.cpp server on this Android device (127.0.0.1:8080). Start the Qwen GGUF server in Termux first; this preset does not download the model.",
+                fontSize = 11.sp, lineHeight = 15.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f)
+            )
+            Spacer(Modifier.height(8.dp))
             OutlinedButton(onClick = { editing = OpenCodeCustomProvider() }, shape = RoundedCornerShape(12.dp)) {
                 Icon(Icons.Outlined.Add, null, Modifier.size(16.dp)); Spacer(Modifier.width(6.dp)); Text(L.opencode.settings.addManually)
             }
