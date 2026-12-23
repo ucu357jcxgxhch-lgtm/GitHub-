@@ -393,6 +393,58 @@ fun OpenCodeSettingsScreen(
                 }
             }
             Spacer(Modifier.height(8.dp))
+            // Local OpenAI-compatible server presets. These configure endpoints; the user still runs the engine/model.
+            Text("LOCAL HOST ENGINES", fontSize = 11.sp, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f))
+            val localPresets = listOf(
+                Triple("llama.cpp", "http://127.0.0.1:8080/v1", "openai"),
+                Triple("MLC LLM", "http://127.0.0.1:8000/v1", "openai"),
+                Triple("Ollama", "http://127.0.0.1:11434/v1", "openai"),
+                Triple("LM Studio", "http://127.0.0.1:1234/v1", "openai"),
+                Triple("LocalAI", "http://127.0.0.1:8081/v1", "openai"),
+                Triple("Jan", "http://127.0.0.1:1337/v1", "openai"),
+                Triple("KoboldCpp", "http://127.0.0.1:5001/v1", "openai")
+            )
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                localPresets.forEach { (presetName, endpoint, apiKind) ->
+                    OutlinedButton(
+                        onClick = {
+                            val title = "$presetName (Local)"
+                            editing = customs.firstOrNull { it.name.equals(title, true) }
+                                ?: OpenCodeCustomProvider(name = title, kind = apiKind, base_url = endpoint)
+                        },
+                        shape = RoundedCornerShape(10.dp),
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 7.dp)
+                    ) { Text(presetName, fontSize = 12.sp) }
+                }
+            }
+            Text("Add a preset, then use Fetch Models in the provider editor. Start the selected server on this phone or LAN first; localhost refers to this Android device.", fontSize = 11.sp, lineHeight = 15.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f))
+
+            // External API templates. API keys are entered in the provider editor and stored by the existing bridge.
+            Text("EXTERNAL API PROVIDERS", fontSize = 11.sp, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f))
+            val apiPresets = listOf(
+                Triple("OpenAI", "https://api.openai.com/v1", "openai"),
+                Triple("Google Gemini", "https://generativelanguage.googleapis.com/v1beta/openai", "openai"),
+                Triple("Anthropic", "https://api.anthropic.com/v1", "anthropic"),
+                Triple("OpenRouter", "https://openrouter.ai/api/v1", "openai"),
+                Triple("Groq", "https://api.groq.com/openai/v1", "openai"),
+                Triple("DeepSeek", "https://api.deepseek.com/v1", "openai"),
+                Triple("Mistral", "https://api.mistral.ai/v1", "openai"),
+                Triple("Together AI", "https://api.together.xyz/v1", "openai")
+            )
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                apiPresets.forEach { (presetName, endpoint, apiKind) ->
+                    OutlinedButton(
+                        onClick = {
+                            val title = "$presetName API"
+                            editing = customs.firstOrNull { it.name.equals(title, true) }
+                                ?: OpenCodeCustomProvider(name = title, kind = apiKind, base_url = endpoint)
+                        },
+                        shape = RoundedCornerShape(10.dp),
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 7.dp)
+                    ) { Text(presetName, fontSize = 12.sp) }
+                }
+            }
+            Text("External providers need your own API key and may charge according to their pricing. PocketPal AI and ChatterUI are companion mobile apps/frontends, not compatible localhost inference servers by themselves; use their own apps separately or connect only if they expose an API endpoint.", fontSize = 11.sp, lineHeight = 15.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f))
             OutlinedButton(
                 onClick = {
                     val existing = customs.firstOrNull { it.id == "qwen-local" || it.name.equals("Qwen Local (llama.cpp)", true) }
