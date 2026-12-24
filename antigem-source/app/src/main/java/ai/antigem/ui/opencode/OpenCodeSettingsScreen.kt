@@ -293,6 +293,33 @@ fun OpenCodeSettingsScreen(
 
         // ---- defaults
         if (page == OpenCodeSettingsPage.DEFAULTS) {
+        val savedFallbacks by backend.prefs.fallbackModels.collectAsState()
+        var fallbackText by remember(savedFallbacks) { mutableStateOf(savedFallbacks.joinToString(", ")) }
+        SectionTitle("MODEL FAILOVER")
+        ClaudeCard(Modifier.searchableSetting(
+            SettingsSection.OPENCODE_PAGE, "Automatic model fallback",
+            hint = "Try backup models if the selected model is unavailable",
+            keywords = "model failover fallback backup retry switch", page = "DEFAULTS"
+        )) {
+            Text("If the selected model returns a temporary provider/server error, try these model IDs in order. Use OpenCode IDs in provider/model format; add them in Settings → OpenCode → Providers first.", fontSize = 12.sp, lineHeight = 16.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.68f))
+            OutlinedTextField(
+                value = fallbackText,
+                onValueChange = { fallbackText = it },
+                modifier = Modifier.fillMaxWidth(),
+                label = { Text("Backup model IDs (comma separated)") },
+                placeholder = { Text("provider/model, provider/another-model") },
+                minLines = 2,
+                maxLines = 4
+            )
+            Button(
+                onClick = {
+                    backend.prefs.setFallbackModels(fallbackText.split(","))
+                    toast("Fallback model order saved")
+                },
+                shape = RoundedCornerShape(12.dp)
+            ) { Text("Save fallback order") }
+            Text("Fallback is attempted only when OpenCode rejects the prompt with a temporary error. Authentication, invalid-model and bad-request errors do not trigger switching. A model that starts generating and then fails later may not be automatically retried.", fontSize = 11.sp, lineHeight = 15.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f))
+        }
         SectionTitle(L.common.approvals)
         ClaudeCard(Modifier.searchableSetting(
             SettingsSection.OPENCODE_PAGE, L.common.approvals, hint = L.opencode.settings.appliesToNewChatsAndTo,
