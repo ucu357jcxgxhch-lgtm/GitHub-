@@ -28,13 +28,13 @@ class OpenCodePreferences(context: Context) {
     /** Provider ids turned off: none of their models are in the picker (each model keeps its own on/off). */
     val hiddenProviders: StateFlow<Set<String>> = _hiddenProviders.asStateFlow()
 
-    private val _fallbackModels = MutableStateFlow(prefs.getStringSet(KEY_FALLBACK_MODELS, null)?.toList().orEmpty())
+    private val _fallbackModels = MutableStateFlow(prefs.getString(KEY_FALLBACK_MODELS, "").orEmpty().split("|").map { it.trim() }.filter { it.isNotBlank() })
     /** Ordered OpenCode model ids to try only when the primary model rejects a prompt with a transient/provider error. */
     val fallbackModels: StateFlow<List<String>> = _fallbackModels.asStateFlow()
 
     fun setFallbackModels(ids: List<String>) {
         val clean = ids.map { it.trim() }.filter { it.isNotBlank() }.distinct().take(5)
-        prefs.edit().putStringSet(KEY_FALLBACK_MODELS, clean.toSet()).apply()
+        prefs.edit().putString(KEY_FALLBACK_MODELS, clean.joinToString("|")).apply()
         _fallbackModels.value = clean
     }
 
