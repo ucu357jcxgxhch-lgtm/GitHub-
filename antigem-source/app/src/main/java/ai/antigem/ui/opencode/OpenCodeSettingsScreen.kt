@@ -297,7 +297,7 @@ fun OpenCodeSettingsScreen(
         var fallbackText by remember(savedFallbacks) { mutableStateOf(savedFallbacks.joinToString(", ")) }
         SectionTitle("MODEL FAILOVER")
         ClaudeCard(Modifier.searchableSetting(
-            SettingsSection.OPENCODE_PAGE, "Automatic model fallback",
+            SettingsSection.OPENCODE_PAGE, L.opencode.settings.automaticModelFallback,
             hint = "Try backup models if the selected model is unavailable",
             keywords = "model failover fallback backup retry switch", page = "DEFAULTS"
         )) {

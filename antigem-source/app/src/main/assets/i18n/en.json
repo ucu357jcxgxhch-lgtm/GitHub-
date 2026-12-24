@@ -750,7 +750,10 @@
     "settings.setup.container": "This phone · Managed Ubuntu container in Terminal",
     "settings.setup.phoneTerminal": "Setup terminal · This phone",
     "settings.setup.rootTerminal": "Setup terminal · Ubuntu chroot · Root",
-    "settings.setup.built": {"one": "{count} APK built", "other": "{count} APKs built"},
+    "settings.setup.built": {
+      "one": "{count} APK built",
+      "other": "{count} APKs built"
+    },
     "settings.setup.needs": "{size} · Requires {parts}",
     "settings.setup.apkBuilt": "{path} · APK built",
     "settings.setup.parts": "Parts and dependencies",
@@ -766,8 +769,14 @@
     "settings.setup.tools": "Available automation tools",
     "settings.setup.engineReady": "Engine installed · Stopped",
     "settings.setup.startEngine": "Start engine",
-    "settings.setup.selectedApps": {"one": "{count} app selected", "other": "{count} apps selected"},
-    "settings.setup.useApps": {"one": "Use {count} app", "other": "Use {count} apps"},
+    "settings.setup.selectedApps": {
+      "one": "{count} app selected",
+      "other": "{count} apps selected"
+    },
+    "settings.setup.useApps": {
+      "one": "Use {count} app",
+      "other": "Use {count} apps"
+    },
     "settings.setup.noApps": "No matching apps",
     "settings.setup.advanced": "Shortcuts and advanced settings",
     "settings.setup.serverExample": "192.168.1.10, dev.example.test",
@@ -7034,15 +7043,33 @@
     "settings.targets.zipConflict": "{folder} ({plugin}) is already installed. Update it with this ZIP or install a separate plugin?",
     "settings.targets.runtime": "{os} · {arch} · user {user}{uid}",
     "settings.targets.uid": " (uid {number})",
-    "settings.targets.tools": {"one": "{count} tool", "other": "{count} tools"},
-    "settings.targets.plugins": {"one": "{count} plugin", "other": "{count} plugins"},
-    "settings.targets.skillsTab": {"one": "Skills ({count})", "other": "Skills ({count})"},
-    "settings.targets.pluginsTab": {"one": "Plugins ({count})", "other": "Plugins ({count})"},
-    "settings.targets.bundled": {"one": "Bundled skill ({count})", "other": "Bundled skills ({count})"},
+    "settings.targets.tools": {
+      "one": "{count} tool",
+      "other": "{count} tools"
+    },
+    "settings.targets.plugins": {
+      "one": "{count} plugin",
+      "other": "{count} plugins"
+    },
+    "settings.targets.skillsTab": {
+      "one": "Skills ({count})",
+      "other": "Skills ({count})"
+    },
+    "settings.targets.pluginsTab": {
+      "one": "Plugins ({count})",
+      "other": "Plugins ({count})"
+    },
+    "settings.targets.bundled": {
+      "one": "Bundled skill ({count})",
+      "other": "Bundled skills ({count})"
+    },
     "settings.targets.source": "From {plugin}",
     "settings.targets.removePlugin": "Delete “{title}” ({name}) and its bundled skills from ~/.gemini/config/plugins/?",
     "settings.targets.reset": "Reset {name}?",
-    "settings.targets.ungrouped": {"one": "Ungrouped ({count})", "other": "Ungrouped ({count})"},
+    "settings.targets.ungrouped": {
+      "one": "Ungrouped ({count})",
+      "other": "Ungrouped ({count})"
+    },
     "settings.targets.toolInfo": "{tools} · ID {id}",
     "settings.targets.needs": "Needs {arguments}",
     "settings.targets.removed": "{name} removed",
@@ -7057,8 +7084,14 @@
     "settings.targets.openAi": "OpenAI-compatible",
     "settings.targets.voiceUrl": "Base URL (default https://api.openai.com/v1)",
     "settings.targets.wake": "Wake phrases",
-    "settings.targets.nudges": {"one": "{count} nudge", "other": "{count} nudges"},
-    "settings.targets.suggestions": {"one": "Add suggestion ({count})", "other": "Add suggestions ({count})"},
+    "settings.targets.nudges": {
+      "one": "{count} nudge",
+      "other": "{count} nudges"
+    },
+    "settings.targets.suggestions": {
+      "one": "Add suggestion ({count})",
+      "other": "Add suggestions ({count})"
+    },
     "settings.targets.phraseCount": "{title} · {size}",
     "settings.targets.requires": "Check {setting} to see this option.",
     "settings.targets.other": "other",
@@ -7102,7 +7135,10 @@
     "settings.shell.tokenRejected": "The server rejected the token. Check that it matches the server token and that the proxy passes headers with underscores (nginx needs underscores_in_headers on;).",
     "settings.shell.antigem": "AntiGem",
     "settings.shell.removeProfile": "“{name}” ({kind}) will be removed from this phone.",
-    "settings.shell.profiles": {"one": "Saved profile ({count})", "other": "Saved profiles ({count})"},
+    "settings.shell.profiles": {
+      "one": "Saved profile ({count})",
+      "other": "Saved profiles ({count})"
+    },
     "settings.shell.contacting": "Contacting {url}…",
     "settings.shell.reachable": "✓ {service} reachable ({message})",
     "settings.shell.probeError": "✗ {service}: {message}",
@@ -7123,15 +7159,24 @@
     "settings.shell.exitCode": "exit code {code}",
     "settings.shell.step": "{number}. {text}",
     "settings.shell.version": "v{number}",
-    "settings.shell.groups": {"one": "{count} group", "other": "{count} groups"},
+    "settings.shell.groups": {
+      "one": "{count} group",
+      "other": "{count} groups"
+    },
     "settings.shell.device": "adb connected to {serial}",
     "settings.shell.repoLabel": "Repository (owner/repo@branch)",
     "settings.shell.installedCount": "{installed} of {total}",
     "settings.shell.nodeVersion": "Node.js {version}",
     "settings.shell.reaVersion": "REA {version}",
-    "settings.shell.installSelected": {"one": "Install selected ({count})", "other": "Install selected ({count})"},
+    "settings.shell.installSelected": {
+      "one": "Install selected ({count})",
+      "other": "Install selected ({count})"
+    },
     "settings.shell.tokens": "≈{amount} tokens",
-    "settings.shell.allTools": {"one": "All REA tools ({count})", "other": "All REA tools ({count})"},
+    "settings.shell.allTools": {
+      "one": "All REA tools ({count})",
+      "other": "All REA tools ({count})"
+    },
     "settings.shell.toolsCost": "{name} · {size}{cost}",
     "settings.shell.groupCost": "{name}{cost}",
     "settings.shell.toolCost": " · {amount}",
@@ -7167,11 +7212,26 @@
     "settings.shell.apiCommands": "The app ({packageId}) handles all termux-* commands.",
     "settings.shell.apiPackage": "termux-api package",
     "settings.shell.apiPermissions": "Location, camera, sensors, SMS and the other commands ({packageId})",
-    "settings.shell.servers": {"one": "{count} server", "other": "{count} servers"},
-    "settings.shell.allowed": {"one": "{count} allowed", "other": "{count} allowed"},
-    "settings.shell.connected": {"one": "{count} connected", "other": "{count} connected"},
-    "settings.shell.configured": {"one": "{count} set up", "other": "{count} set up"},
-    "settings.shell.enabled": {"one": "{count} on", "other": "{count} on"},
+    "settings.shell.servers": {
+      "one": "{count} server",
+      "other": "{count} servers"
+    },
+    "settings.shell.allowed": {
+      "one": "{count} allowed",
+      "other": "{count} allowed"
+    },
+    "settings.shell.connected": {
+      "one": "{count} connected",
+      "other": "{count} connected"
+    },
+    "settings.shell.configured": {
+      "one": "{count} set up",
+      "other": "{count} set up"
+    },
+    "settings.shell.enabled": {
+      "one": "{count} on",
+      "other": "{count} on"
+    },
     "settings.shell.used": "{percent}% used",
     "settings.shell.plan": "{name} plan",
     "settings.shell.versionStatus": "{version} · {status}",
@@ -13428,7 +13488,8 @@
     "desktopNav.noPrompts": "No prompts in this conversation yet.",
     "desktopNav.resizeSidebar": "Resize sidebar",
     "desktopNav.resizeInspector": "Resize workspace panel",
-    "desktopNav.done": "Done"
+    "desktopNav.done": "Done",
+    "opencode.settings.automaticModelFallback": "Automatic model fallback"
   },
   "notes": {
     "settings.language.aiOff": "Segmented button: the agent picks its reply language",
