@@ -138,15 +138,80 @@ fun ChrootRuntimeCard(
 @Composable
 fun TermuxRuntimeCard(onInstall: () -> Unit) {
     val context = LocalContext.current
+    val authPreferences = remember(context) { AuthPreferences(context) }
+    val scope = rememberCoroutineScope()
     val state by LocalEnvironmentManager.installerState.collectAsState()
+    val serverStatus by LocalServerManager.status.collectAsState()
     val installed = remember(state) { LocalEnvironmentManager.isTermuxInstalled(context) }
     var alternate by rememberSaveable { mutableStateOf(false) }
+    var confirmRemove by rememberSaveable { mutableStateOf(false) }
+    var removing by remember { mutableStateOf(false) }
+    var removeFailed by remember { mutableStateOf(false) }
+    val serverBusy = serverStatus is ai.antigem.data.local.LocalServerStatus.Starting ||
+        serverStatus is ai.antigem.data.local.LocalServerStatus.Stopping
+    val serverRunning = serverStatus is ai.antigem.data.local.LocalServerStatus.Running
+
     if (alternate && LocalSettingsPresented.current) ChrootSetupDialog(onDismiss = { alternate = false }, activate = false) { alternate = false }
+    if (confirmRemove && LocalSettingsPresented.current) {
+        AlertDialog(
+            onDismissRequest = { if (!removing) confirmRemove = false },
+            title = { Text("Remove local Termux environment?") },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text("This removes the installed Termux runtime and packages so you can set it up again later.")
+                    Text("Your HOME folder, projects and chat data are kept. The app itself is not uninstalled.")
+                    if (removeFailed) Text("Could not remove the local environment. Please retry.", color = MaterialTheme.colorScheme.error)
+                    if (removing) CircularProgressIndicator()
+                }
+            },
+            confirmButton = {
+                TextButton(enabled = !removing, onClick = {
+                    removing = true
+                    removeFailed = false
+                    scope.launch {
+                        val ok = runCatching {
+                            LocalEnvironmentManager.uninstallTermuxEnvironment(context, authPreferences)
+                        }.getOrDefault(false)
+                        removing = false
+                        if (ok) confirmRemove = false else removeFailed = true
+                    }
+                }) { Text(if (removing) "Removing…" else "Remove runtime") }
+            },
+            dismissButton = {
+                TextButton(enabled = !removing, onClick = { confirmRemove = false }) { Text(L.common.cancel) }
+            }
+        )
+    }
     ChrootSection(L.settings.connections.appEnvironment, if (installed) L.settings.chrootSettingsScreens.antigemsBuiltInLinuxEnvironmentIn
         else L.settings.chrootSettingsScreens.notInstalledAntigemsBuiltInLinux,
         Icons.Outlined.Terminal, AppColors.accentIndigo) {
         Text(if (installed) L.settings.connections.ready else L.settings.troubleshoot.notInstalled)
         Text(LocalEnvironmentManager.getInstallPath(context), fontFamily = FontFamily.Monospace)
+        if (installed) {
+            Text(when {
+                serverRunning -> "Local host: running"
+                serverStatus is ai.antigem.data.local.LocalServerStatus.Starting -> "Local host: starting"
+                serverStatus is ai.antigem.data.local.LocalServerStatus.Stopping -> "Local host: stopping"
+                else -> "Local host: stopped"
+            })
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Button(
+                    onClick = { LocalServerManager.startServer(context) },
+                    enabled = !serverRunning && !serverBusy && !removing
+                ) { Text("Run local host") }
+                OutlinedButton(
+                    onClick = { LocalServerManager.stopServer(context) },
+                    enabled = (serverRunning || serverBusy) && !removing
+                ) { Text("Stop") }
+            }
+            TextButton(
+                onClick = { confirmRemove = true },
+                enabled = !removing && !serverBusy && state !is ai.antigem.data.local.LocalInstallerState.Downloading &&
+                    state !is ai.antigem.data.local.LocalInstallerState.Extracting &&
+                    state !is ai.antigem.data.local.LocalInstallerState.Configuring &&
+                    state !is ai.antigem.data.local.LocalInstallerState.Verifying
+            ) { Text("Remove local runtime", color = MaterialTheme.colorScheme.error) }
+        }
         if (!ai.antigem.BuildConfig.HAS_CHROOT) {
             ai.antigem.ui.settings.search.searchDependency(true, "settings.chrootSettingsScreens.getTheChrootBuild", L.settings.chrootSettingsScreens.getTheChrootBuild) {
                 it == "common.ubuntuChroot" || it == "settings.connections.installChoice" || it == "settings.chrootSettingsScreens.restoreABackup"
