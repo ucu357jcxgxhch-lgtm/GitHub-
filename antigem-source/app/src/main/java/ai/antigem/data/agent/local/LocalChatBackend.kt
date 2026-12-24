@@ -182,7 +182,7 @@ class LocalChatBackend(
                             supportsThinking = m.thinking, supportsImages = m.images, contextLimit = m.context
                         )
                     }
-                    if (installed.none { it.id == _selectedModelId.value }) {
+                    if (_selectedModelId.value != QWEN_MODEL_ID && installed.none { it.id == _selectedModelId.value }) {
                         (installed.firstOrNull { it.id == prefs.model.value } ?: installed.firstOrNull())?.let { _selectedModelId.value = it.id }
                     }
                     _state.value = when {
