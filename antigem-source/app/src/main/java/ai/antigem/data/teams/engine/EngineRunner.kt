@@ -144,6 +144,7 @@ class EngineRunner(private val app: Application, private val scope: CoroutineSco
             AgySession(vm, hub, id, enum).apply { appliedModel = chosen; appliedEffort = s.effort; appliedPersonaKey = s.personaKey }
         }
         AgentKind.LOCAL -> error("On-device chats can't be team members")
+        AgentKind.OPENHANDS -> error("OpenHands server is not connected yet")
     }
 
     /** Listens to an existing member chat again (after an app restart) with the current [s]. */
