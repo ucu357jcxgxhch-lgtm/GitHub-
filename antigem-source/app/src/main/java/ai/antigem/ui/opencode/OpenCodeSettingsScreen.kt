@@ -499,6 +499,28 @@ fun OpenCodeSettingsScreen(
                 }
             }
             Text("External providers need your own API key and may charge according to their pricing.", fontSize = 11.sp, lineHeight = 15.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f))
+
+            // OpenHands model gateway is a separate LLM endpoint; the Agent Server itself is configured later.
+            val openHandsProfileName = "OpenHands LLM Gateway"
+            val openHandsProfile = customs.firstOrNull { it.name.equals(openHandsProfileName, true) }
+            OutlinedButton(
+                onClick = {
+                    editing = openHandsProfile ?: OpenCodeCustomProvider(
+                        name = openHandsProfileName,
+                        kind = "openai",
+                        base_url = ""
+                    )
+                },
+                modifier = Modifier.fillMaxWidth(),
+                shape = RoundedCornerShape(12.dp)
+            ) {
+                Column(Modifier.fillMaxWidth()) {
+                    Text(if (openHandsProfile == null) "Add OpenHands LLM Gateway" else "Edit OpenHands LLM Gateway", fontWeight = FontWeight.SemiBold, fontSize = 13.sp)
+                    Text("Configure the OpenHands-compatible LiteLLM / OpenAI API endpoint later, then use Fetch Models to load its live model catalog.", fontSize = 10.5.sp, lineHeight = 14.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.65f))
+                }
+            }
+            Text("This adds a model-provider profile only. The OpenHands coding-agent server is a separate service and is not started by this preset. Once its compatible model gateway is connected, its returned models appear in the existing picker, provider ON/OFF controls and fallback list.", fontSize = 11.sp, lineHeight = 15.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.58f))
+
             OutlinedButton(
                 onClick = {
                     val existing = customs.firstOrNull { it.id == "qwen-local" || it.name.equals("Qwen Local (llama.cpp)", true) }
