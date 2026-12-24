@@ -125,15 +125,12 @@ private enum class LinuxPhase { UNSUPPORTED, PICK, PACKAGES, INSTALLING, DONE, E
 /** The way to install picked on the Linux page. */
 private enum class SourceKind { OFFICIAL, ZIP }
 
-private const val SKIP_LINUX_PHRASE = "iwillinstallmyselflater"
-
-/** Only a device that can install Linux asks for a deliberate opt-out. */
+/** The local Linux environment is optional: ask once, then let the user continue without it. */
 @Composable
 private fun linuxSkipAction(unsupported: Boolean, onSkip: () -> Unit): () -> Unit {
     if (unsupported) return onSkip
     var open by rememberSaveable { mutableStateOf(false) }
     if (open) {
-        var typed by rememberSaveable { mutableStateOf("") }
         val copy = L.onboarding.linuxSetup
         AlertDialog(
             onDismissRequest = { open = false },
@@ -142,28 +139,15 @@ private fun linuxSkipAction(unsupported: Boolean, onSkip: () -> Unit): () -> Uni
             text = {
                 Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
                     Text(copy.skipWarning)
-                    Text(copy.skipInstructions)
-                    Text(SKIP_LINUX_PHRASE, fontFamily = FontFamily.Monospace, fontWeight = FontWeight.SemiBold)
-                    OutlinedTextField(
-                        value = typed,
-                        onValueChange = { typed = it },
-                        label = { Text(copy.skipInput) },
-                        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Ascii, autoCorrectEnabled = false),
-                        singleLine = true,
-                        modifier = Modifier.fillMaxWidth()
-                    )
                 }
             },
             confirmButton = {
-                TextButton(
-                    enabled = typed == SKIP_LINUX_PHRASE,
-                    onClick = {
-                        if (open && typed == SKIP_LINUX_PHRASE) {
-                            open = false
-                            onSkip()
-                        }
+                TextButton(onClick = {
+                    if (open) {
+                        open = false
+                        onSkip()
                     }
-                ) { Text(copy.skipConfirm) }
+                }) { Text(copy.skipConfirm) }
             },
             dismissButton = { Button(onClick = { open = false }) { Text(copy.keepSetup) } }
         )
