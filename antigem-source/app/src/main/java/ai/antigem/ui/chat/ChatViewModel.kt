@@ -572,6 +572,10 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
                 dshBackend.detach()
                 agyBackend.selectConversation(id)
             }
+            AgentKind.OPENHANDS -> {
+                AppToastHelper.showToast("OpenHands server is not connected yet", ChatToastType.INFO)
+                return
+            }
         }
     }
 
@@ -677,7 +681,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
                 AgentKind.OPENCODE -> openCodeBackend.conversations
                 AgentKind.CODEX -> codexBackend.conversations
                 AgentKind.LOCAL -> localBackend.conversations
-                AgentKind.OPENHANDS -> emptyFlow()
+                AgentKind.OPENHANDS -> _conversations
                 AgentKind.DSH -> dshBackend.conversations
             }
             withTimeoutOrNull(if (agent == AgentKind.AGY) 20_000L else 8_000L) { list.first { it.isNotEmpty() } }
@@ -854,6 +858,14 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
     }
 
     private fun sendNow(content: String, delivery: QueueDelivery? = null): Boolean {
+        if (newChatAgent.value == AgentKind.OPENHANDS && currentConversation.value?.agent != AgentKind.OPENHANDS) {
+            AppToastHelper.showToast("OpenHands server is not connected yet. Connect the server to send messages.", ChatToastType.INFO)
+            return false
+        }
+        if (currentConversation.value?.agent == AgentKind.OPENHANDS) {
+            AppToastHelper.showToast("OpenHands server is not connected yet. Connect the server to send messages.", ChatToastType.INFO)
+            return false
+        }
         if (preparingTeamDm()) {
             delivery?.rejected()
             return false
