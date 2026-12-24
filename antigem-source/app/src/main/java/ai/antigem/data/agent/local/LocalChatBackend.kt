@@ -817,6 +817,8 @@ class LocalChatBackend(
     private fun now() = System.currentTimeMillis()
 
     companion object {
+        private const val QWEN_MODEL_ID = "qwen2.5-0.5b-gguf"
+        private const val QWEN_LLAMA_SERVER = "http://127.0.0.1:8080"
         private const val TAG = "LocalChatBackend"
         const val NEW_PREFIX = "local-new-"
         const val CHAT_PREFIX = "local-"
