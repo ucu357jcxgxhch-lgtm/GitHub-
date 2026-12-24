@@ -200,6 +200,21 @@ fun AgentSkillsPanel(agent: AgentKind, onEditing: (Boolean, Boolean) -> Unit = {
         PanelTitle(L.settings.agentSkills.addSkillsFromGithub)
         PanelHint(L.settings.agentSkills.aGithubRepositoryOwnerRepoOr)
         Spacer(Modifier.height(8.dp))
+        TextButton(
+            onClick = {
+                source = "https://github.com/sickn33/agentic-awesome-skills"
+                findError = null
+                found = null
+                picked.clear()
+            },
+            enabled = !installing && !inspecting
+        ) {
+            Text("Browse Agentic Awesome Skills (AAS)")
+        }
+        PanelHint(
+            "AAS is a skills library, not an AI model or internet connection. Find the skills in this repository, select only the ones you need, then add them to this agent. Skills apply at the agent level; models still need separate web search or browser tools for live internet access.",
+            Modifier.padding(bottom = 6.dp)
+        )
         Row(verticalAlignment = Alignment.CenterVertically) {
             OutlinedTextField(
                 source, { source = it; findError = null; found = null; picked.clear() }, singleLine = true,
