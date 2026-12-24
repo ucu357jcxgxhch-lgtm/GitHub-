@@ -1115,15 +1115,43 @@ class OpenCodeChatBackend(
                 }
                 return@launch
             }
-            val r = client.post("/session/${conv.id}/prompt", buildJsonObject {
+            val promptBody = buildJsonObject {
                 put("id", msgId)
                 put("text", promptText.ifBlank { "See the attached file." })
                 if (files.isNotEmpty()) put("files", JsonArray(files))
                 if (slashName != null && slashName in skillIds) put("skills", buildJsonArray { add(buildJsonObject { put("id", slashName) }) })
-            })
+            }
+            var r = client.post("/session/${conv.id}/prompt", promptBody)
+            // A failed HTTP prompt request was not accepted by OpenCode, so it is safe to retry once per
+            // configured fallback model. Never switch on auth/config/invalid-request errors.
+            if (r.isFailure && isRetryableModelFailure(r.exceptionOrNull())) {
+                val tried = linkedSetOf(updated.modelId)
+                for (fallbackId in prefs.fallbackModels.value) {
+                    if (fallbackId.isBlank() || !tried.add(fallbackId) || modelRefJson(fallbackId, null) == null) continue
+                    val switched = syncSessionModel(conv.id, fallbackId, null, ++modelChangeSeq)
+                    if (switched.isFailure) continue
+                    _selectedModelId.value = fallbackId
+                    _variant.value = null
+                    store.currentConversation.value?.takeIf { it.id == conv.id }?.let {
+                        store.currentConversation.value = it.copy(modelId = fallbackId)
+                    }
+                    _toasts.tryEmit("Primary model failed. Trying fallback: $fallbackId")
+                    r = client.post("/session/${conv.id}/prompt", promptBody)
+                    if (r.isSuccess) break
+                    if (!isRetryableModelFailure(r.exceptionOrNull())) break
+                }
+            }
             if (r.isSuccess) { delivery?.accepted(); onAccepted?.invoke() } else delivery?.rejected()
             if (r.isFailure) fail(conv.id, msgId, pendingTurn, L.agent.openCodeChatBackend.opencodeDidNotTakeTheMessage, r.exceptionOrNull())
         }
+    }
+
+    private fun isRetryableModelFailure(error: Throwable?): Boolean {
+        val message = error?.message.orEmpty().lowercase()
+        if (message.isBlank()) return false
+        val permanent = listOf("unauthorized", "forbidden", "invalid api key", "authentication", "bad request", "invalid model", "not found", "does not exist", "unsupported")
+        if (permanent.any(message::contains)) return false
+        return listOf("timeout", "timed out", "unavailable", "rate limit", "429", "500", "502", "503", "504", "connection", "refused", "overloaded", "capacity", "temporarily").any(message::contains)
     }
 
     private fun attachmentPart(a: ChatAttachment, files: MutableList<JsonObject>, notes: MutableList<String>) {
