@@ -84,7 +84,11 @@ class LocalChatBackend(
     private val _status = MutableStateFlow<LocalLlmStatus?>(null)
     /** The bridge's runtime and model list (downloaded or not). */
     val status: StateFlow<LocalLlmStatus?> = _status.asStateFlow()
-    private val _availableModels = MutableStateFlow<List<AiModel>>(emptyList())
+    private val _availableModels = MutableStateFlow<List<AiModel>>(listOf(
+        AiModel(id = QWEN_MODEL_ID, displayName = "Qwen2.5-0.5B (GGUF · llama.cpp)",
+            description = "Local Termux llama-server · 127.0.0.1:8080",
+            supportsThinking = false, supportsImages = false, contextLimit = 2048)
+    ))
     /** The downloaded models, for the model picker. */
     val availableModels: StateFlow<List<AiModel>> = _availableModels.asStateFlow()
     private val _selectedModelId = MutableStateFlow(prefs.model.value)
@@ -118,6 +122,10 @@ class LocalChatBackend(
     }
 
     fun selectedModel(): LocalLlmModel? = _status.value?.models?.firstOrNull { it.id == _selectedModelId.value && it.installed }
+        ?: if (_selectedModelId.value == QWEN_MODEL_ID) LocalLlmModel(
+            id = QWEN_MODEL_ID, name = "Qwen2.5-0.5B (GGUF · llama.cpp)",
+            description = "Termux llama-server", installed = true, context = 2048, max_context = 2048
+        ) else null
 
     // ------------------------------------------------------------------ lifecycle
 
@@ -164,7 +172,11 @@ class LocalChatBackend(
                 .onSuccess { s ->
                     _status.value = s
                     val installed = s.models.filter { it.installed }
-                    _availableModels.value = installed.map { m ->
+                    _availableModels.value = listOf(AiModel(
+                        id = QWEN_MODEL_ID, displayName = "Qwen2.5-0.5B (GGUF · llama.cpp)",
+                        description = "Termux llama-server · 127.0.0.1:8080",
+                        supportsThinking = false, supportsImages = false, contextLimit = 2048
+                    )) + installed.map { m ->
                         AiModel(
                             id = m.id, displayName = m.name, description = m.description.orEmpty(),
                             supportsThinking = m.thinking, supportsImages = m.images, contextLimit = m.context
@@ -484,6 +496,10 @@ class LocalChatBackend(
         if (_status.value == null) refreshStatusNow()
         val s = _status.value
         val model = selectedModel()
+        if (_selectedModelId.value == QWEN_MODEL_ID) {
+            generateWithLlamaServer(c, settings)
+            return
+        }
         if (s == null || model == null || s.runtime.path == null || !s.runtime.installed) {
             fail(c, when {
                 !LocalLlm.availableHere(application) -> L.agent.localChatBackend.onDeviceModelsNeedTheServer
@@ -518,6 +534,56 @@ class LocalChatBackend(
             }
             if (outcome is Outcome.Overflow) fail(c, outcome.message)
             return
+        }
+    }
+
+
+    /** Qwen GGUF runs in Termux; llama.cpp exposes the OpenAI-compatible chat endpoint. */
+    private suspend fun generateWithLlamaServer(c: LocalChat, settings: LocalChatSettings) {
+        val started = System.currentTimeMillis()
+        try {
+            val (summary, visible) = c.visible()
+            val messages = org.json.JSONArray()
+            messages.put(org.json.JSONObject().put("role", "system").put("content", systemPrompt(settings, summary)))
+            visible.forEach { m ->
+                if (m.role == "user" || m.role == "assistant") {
+                    messages.put(org.json.JSONObject().put("role", m.role).put("content", m.content))
+                }
+            }
+            val body = org.json.JSONObject()
+                .put("model", "Qwen2.5-0.5B-Instruct")
+                .put("messages", messages)
+                .put("temperature", settings.temperature ?: 0.7)
+                .put("max_tokens", settings.maxOutput.coerceIn(64, 2048))
+                .put("stream", false)
+            val connection = (java.net.URL(QWEN_LLAMA_SERVER + "/v1/chat/completions").openConnection() as java.net.HttpURLConnection)
+            connection.requestMethod = "POST"
+            connection.connectTimeout = 5000
+            connection.readTimeout = 120000
+            connection.doOutput = true
+            connection.setRequestProperty("Content-Type", "application/json")
+            connection.outputStream.use { it.write(body.toString().toByteArray(Charsets.UTF_8)) }
+            val code = connection.responseCode
+            val raw = (if (code in 200..299) connection.inputStream else connection.errorStream)
+                ?.bufferedReader()?.use { it.readText() }.orEmpty()
+            connection.disconnect()
+            if (code !in 200..299) throw java.io.IOException("llama-server HTTP $code: $raw")
+            val answer = org.json.JSONObject(raw).getJSONArray("choices")
+                .getJSONObject(0).getJSONObject("message").optString("content").trim()
+            if (answer.isBlank()) throw java.io.IOException("llama-server returned an empty answer")
+            val msg = LocalMessage(
+                id = live?.id ?: UUID.randomUUID().toString(), role = "assistant", content = answer,
+                totalTokens = 0, outputTokens = 0, durationMs = System.currentTimeMillis() - started,
+                modelId = QWEN_MODEL_ID
+            )
+            val done = c.copy(messages = c.messages + msg, updatedAt = now(), lastTokens = estimate(c.copy(messages = c.messages + msg)))
+            live = null
+            save(done)
+            store.onTurnEnded(kind, c.id, false, false)
+            _contextUsed.value = done.lastTokens
+        } catch (e: Exception) {
+            Log.w(TAG, "Qwen llama-server request failed", e)
+            fail(c, e.message ?: "Cannot reach Qwen. Start llama-server in Termux on 127.0.0.1:8080.")
         }
     }
 
