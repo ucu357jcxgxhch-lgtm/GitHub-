@@ -74,4 +74,4 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
-# Build runs only on antigem-import.
+# Build runs only on antigem-import. First-run Linux/package bootstrap is skipped; manual Settings install remains available.
