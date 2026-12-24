@@ -8,6 +8,8 @@ enum class AgentKind {
     CODEX,
     /** DeepSeek Harness (npm @deepseek-ai/dsh), run by the bridge: any provider, custom ones included (data/agent/dsh). */
     DSH,
+    /** OpenHands coding agent; its server is configured separately. */
+    OPENHANDS,
     /** On-device models run by the app itself (LiteRT-LM): plain chat, no tools (data/agent/local). Last in every list. */
     LOCAL
 }
