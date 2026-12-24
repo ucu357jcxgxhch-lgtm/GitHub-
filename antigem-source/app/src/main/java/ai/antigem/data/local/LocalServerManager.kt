@@ -799,6 +799,16 @@ object LocalServerManager {
         true
     }
 
+    /** Stop the local host and persist the manual stop choice for this device. */
+    @Synchronized
+    fun stopServer(context: Context) {
+        if (!AuthPreferences.currentRemoteMode) {
+            localContext = context.applicationContext
+            rememberStop(context.applicationContext, true)
+        }
+        stopServer()
+    }
+
     @Synchronized
     fun stopServer() {
         if (AuthPreferences.currentRemoteMode) {
