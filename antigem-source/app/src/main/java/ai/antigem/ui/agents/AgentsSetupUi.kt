@@ -164,7 +164,7 @@ fun AgentSelector(
                 AgentKind.CODEX -> Modifier.searchableSetting(SettingsSection.AGENT_SELECTION, L.common.codex, keywords = "enable disable")
                 AgentKind.DSH -> Modifier.searchableSetting(SettingsSection.AGENT_SELECTION, L.common.deepseekHarness, keywords = "enable disable")
                 AgentKind.LOCAL -> Modifier.searchableSetting(SettingsSection.AGENT_SELECTION, L.common.onDevice, keywords = "enable disable")
-                AgentKind.OPENHANDS -> Modifier.searchableSetting(SettingsSection.AGENT_SELECTION, "OpenHands", keywords = "coding agent enable disable")
+                AgentKind.OPENHANDS -> Modifier
             }
             val isOn = option.agent in selected
             val accent = option.agent.accent()
