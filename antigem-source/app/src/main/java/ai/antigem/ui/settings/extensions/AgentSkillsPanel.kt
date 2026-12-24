@@ -102,6 +102,7 @@ private fun pluginHint(agent: AgentKind, kinds: List<String>): String? {
  */
 @Composable
 fun AgentSkillsPanel(agent: AgentKind, onEditing: (Boolean, Boolean) -> Unit = { _, _ -> }) {
+    // Local Termux runtime setup and local-host controls live under Settings → Where agents run.
     val accent = MaterialTheme.colorScheme.primary
     var details by remember { mutableStateOf<AgentSkillDto?>(null) }
     var filter by rememberSaveable { mutableStateOf(0) }
