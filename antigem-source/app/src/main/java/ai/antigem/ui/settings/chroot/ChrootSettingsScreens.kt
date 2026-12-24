@@ -134,7 +134,7 @@ fun ChrootRuntimeCard(
     }
 }
 
-/** Where agents run → This phone · Termux: installed or not, install, and the full app wipe. */
+/** Where agents run → This phone · Termux: install, manually run/stop the local host, or remove its runtime while preserving HOME. */
 @Composable
 fun TermuxRuntimeCard(onInstall: () -> Unit) {
     val context = LocalContext.current
