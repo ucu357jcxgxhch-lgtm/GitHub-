@@ -7,6 +7,10 @@ on:
     paths:
       - ".github/workflows/build-antigem-debug.yml"
       - "antigem-source/app/src/main/java/ai/antigem/ui/opencode/OpenCodeSettingsScreen.kt"
+      - "antigem-source/chat-models/src/main/java/ai/antigem/domain/model/AgentKind.kt"
+      - "antigem-source/app/src/main/java/ai/antigem/ui/components/AgentBrand.kt"
+      - "antigem-source/app/src/main/java/ai/antigem/ui/components/AgentLogo.kt"
+      - "antigem-source/app/src/main/java/ai/antigem/ui/chat/ChatViewModel.kt"
       - "antigem-source/app/src/main/java/ai/antigem/data/agent/opencode/OpenCodeChatBackend.kt"
       - "antigem-source/app/src/main/java/ai/antigem/data/agent/opencode/OpenCodePreferences.kt"
       - "antigem-source/app/src/main/java/ai/antigem/data/agent/local/LocalChatBackend.kt"
