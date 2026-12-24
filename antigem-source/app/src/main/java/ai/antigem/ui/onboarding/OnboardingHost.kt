@@ -52,9 +52,9 @@ import kotlinx.coroutines.launch
  * The setup's pages in order. [number]: its place in "Step x of 5" (0: not counted). The server / PC page is part of
  * the Linux step (it is the other answer to "where do the agents run").
  */
-enum class SetupStep(val number: Int) { WELCOME(0), PERMISSIONS(1), LINUX(0), SERVER(0), AGENTS(2), LOOK(3), SAFETY(0), DONE(0) }
+enum class SetupStep(val number: Int) { WELCOME(0), PERMISSIONS(1), LINUX(0), SERVER(0), AGENTS(2), LOOK(3), SAFETY(4), DONE(0) }
 
-private const val TOTAL_STEPS = 3
+private const val TOTAL_STEPS = 4
 
 /**
  * The first-launch setup, one full screen with one page at a time (never dialogs on top of each other):
