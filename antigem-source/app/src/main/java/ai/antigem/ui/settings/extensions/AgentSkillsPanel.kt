@@ -187,7 +187,7 @@ fun AgentSkillsPanel(agent: AgentKind, onEditing: (Boolean, Boolean) -> Unit = {
         AgentKind.CODEX -> Modifier.searchableSetting(SettingsSection.CODEX_PAGE, L.settings.agentSkills.addSkillsFromGithub, keywords = "repository import", page = "SKILLS")
         AgentKind.OPENCODE -> Modifier.searchableSetting(SettingsSection.OPENCODE_PAGE, L.settings.agentSkills.addSkillsFromGithub, keywords = "repository import", page = "SKILLS")
         AgentKind.DSH -> Modifier.searchableSetting(SettingsSection.DSH_PAGE, L.settings.agentSkills.addSkillsFromGithub, keywords = "repository import", page = "SKILLS")
-        AgentKind.OPENHANDS -> Modifier.searchableSetting(SettingsSection.AGENT_SELECTION, "OpenHands", keywords = "skills")
+        AgentKind.OPENHANDS -> Modifier.searchableSetting(SettingsSection.AGENT_SELECTION, L.settings.agentSkills.addSkillsFromGithub, keywords = "OpenHands skills")
         else -> Modifier
     }
     val filterTag = when (agent) {
@@ -195,7 +195,7 @@ fun AgentSkillsPanel(agent: AgentKind, onEditing: (Boolean, Boolean) -> Unit = {
         AgentKind.CODEX -> Modifier.searchableSetting(SettingsSection.CODEX_PAGE, L.settings.extensions.filter, keywords = "enabled disabled skills", page = "SKILLS")
         AgentKind.OPENCODE -> Modifier.searchableSetting(SettingsSection.OPENCODE_PAGE, L.settings.extensions.filter, keywords = "enabled disabled skills", page = "SKILLS")
         AgentKind.DSH -> Modifier.searchableSetting(SettingsSection.DSH_PAGE, L.settings.extensions.filter, keywords = "enabled disabled skills", page = "SKILLS")
-        AgentKind.OPENHANDS -> Modifier.searchableSetting(SettingsSection.AGENT_SELECTION, "OpenHands", keywords = "skills filter")
+        AgentKind.OPENHANDS -> Modifier.searchableSetting(SettingsSection.AGENT_SELECTION, L.settings.extensions.filter, keywords = "OpenHands skills filter")
         else -> Modifier
     }
     ClaudeCard(importTag) {
