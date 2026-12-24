@@ -17,6 +17,10 @@ on:
       - "antigem-source/app/src/main/java/com/termux/view/TerminalView.java"
       - "antigem-source/app/src/main/java/ai/antigem/ui/onboarding/OnboardingHost.kt"
       - "antigem-source/app/src/main/java/ai/antigem/ui/onboarding/LinuxSetupStep.kt"
+      - "antigem-source/app/src/main/java/ai/antigem/ui/onboarding/LinuxSetup.kt"
+      - "antigem-source/app/src/main/java/ai/antigem/ui/settings/chroot/ChrootSettingsScreens.kt"
+      - "antigem-source/app/src/main/java/ai/antigem/data/local/LocalEnvironmentManager.kt"
+      - "antigem-source/app/src/main/java/ai/antigem/data/local/LocalServerManager.kt"
       - "antigem-source/app/src/main/java/ai/antigem/ui/settings/home/SettingsHome.kt"
       - "antigem-source/app/src/main/res/drawable-nodpi/tilak_profile.jpg"
   workflow_dispatch:
