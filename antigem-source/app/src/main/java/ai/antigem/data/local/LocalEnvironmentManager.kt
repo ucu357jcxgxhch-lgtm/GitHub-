@@ -2511,6 +2511,34 @@ All files created here persist inside the application.
         Log.d(TAG, "Local environment installer state cleared.")
     }
 
+    /**
+     * Remove only the bundled Termux rootfs (files/usr). The user's HOME, projects and chat data are kept.
+     * This is deliberately separate from the app-wide factory reset.
+     */
+    suspend fun uninstallTermuxEnvironment(context: Context, authPreferences: AuthPreferences): Boolean =
+        withContext(Dispatchers.IO) {
+            val app = context.applicationContext
+            if (authPreferences.isChrootModeSync() || AuthPreferences.currentRemoteMode) return@withContext false
+
+            // Persist the user's choice not to auto-start this local host again after a later reinstall.
+            LocalServerManager.stopServer(app)
+            resetEnvironment(app, installing = true)
+
+            val filesDir = app.filesDir.canonicalFile
+            val prefixDir = getPrefixDir(app).canonicalFile
+            if (prefixDir.name != "usr" || prefixDir.parentFile != filesDir) return@withContext false
+
+            val removed = !prefixDir.exists() || prefixDir.deleteRecursively()
+            if (removed) {
+                authPreferences.setLocalToolsInstalled(false)
+                authPreferences.setLocalToolsEnabled(false)
+                authPreferences.setTerminalToolEnabled(false)
+                authPreferences.setEnvironmentType(ai.antigem.data.local.chroot.ChrootManager.ENV_TERMUX)
+                _installerState.value = LocalInstallerState.Idle
+            }
+            removed
+        }
+
     suspend fun executeScriptLive(
         context: Context,
         scriptName: String,
