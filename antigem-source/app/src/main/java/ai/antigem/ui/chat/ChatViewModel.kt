@@ -497,6 +497,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
                 dshBackend.detach()
                 localBackend.startNewChat(draft)
             }
+            AgentKind.OPENHANDS -> { AppToastHelper.showToast("OpenHands server is not connected yet", ChatToastType.INFO); return }
             AgentKind.DSH -> {
                 agyBackend.detach()
                 claudeBackend.detach()
@@ -676,6 +677,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
                 AgentKind.OPENCODE -> openCodeBackend.conversations
                 AgentKind.CODEX -> codexBackend.conversations
                 AgentKind.LOCAL -> localBackend.conversations
+                AgentKind.OPENHANDS -> emptyFlow()
                 AgentKind.DSH -> dshBackend.conversations
             }
             withTimeoutOrNull(if (agent == AgentKind.AGY) 20_000L else 8_000L) { list.first { it.isNotEmpty() } }
@@ -773,6 +775,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             AgentKind.LOCAL -> localBackend.deleteConversation(id)
             AgentKind.DSH -> dshBackend.deleteConversation(id)
             AgentKind.AGY -> agyBackend.deleteConversation(id)
+            AgentKind.OPENHANDS -> Unit
         }
         // files the app copied for this chat go with it (never the user's own files picked in Files)
         val copies = ai.antigem.data.files.AttachedFiles.takeCopiesOf(getApplication(), id)
@@ -1264,7 +1267,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             AgentKind.OPENCODE -> openCodeBackend.memoryPages(c.id, tailOnly, consume)
             AgentKind.CODEX -> codexBackend.memoryPages(c.id, tailOnly, consume)
             AgentKind.DSH -> dshBackend.memoryPages(c.id, tailOnly, consume)
-            AgentKind.AGY, AgentKind.LOCAL -> Unit
+            AgentKind.AGY, AgentKind.LOCAL, AgentKind.OPENHANDS -> Unit
         }
     }
 
@@ -1291,6 +1294,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             AgentKind.LOCAL -> localBackend.renameConversation(id, title)
             AgentKind.DSH -> dshBackend.renameConversation(id, title)
             AgentKind.AGY -> agyBackend.renameConversation(id, title)
+            AgentKind.OPENHANDS -> Unit
         }
     }
 
@@ -1303,6 +1307,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             AgentKind.LOCAL -> localBackend.setArchived(id, archived)
             AgentKind.DSH -> dshBackend.setArchived(id, archived)
             AgentKind.AGY -> agyBackend.setArchived(id, archived)
+            AgentKind.OPENHANDS -> Unit
         }
     }
 
@@ -2383,6 +2388,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             AgentKind.DSH -> dshBackend.state.value == ai.antigem.data.agent.dsh.DshState.READY
             AgentKind.LOCAL -> localBackend.state.value == ai.antigem.data.agent.local.LocalState.READY &&
                 (!localBackend.engineBusy.value || turn != null)
+            AgentKind.OPENHANDS -> false
         }
         val waiting = when (c.agent) {
             AgentKind.AGY -> agyBackend.hasPendingSend(c.id) || agyBackend.isCurrentChatActivelyRunning.value || agyBackend.isCurrentChatBackgroundActive.value ||
@@ -2393,6 +2399,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             AgentKind.OPENCODE -> openCodeBackend.pendingPermissions.value.isNotEmpty()
             AgentKind.DSH -> dshBackend.pendingApprovals.value.isNotEmpty() || dshBackend.queuedMessages.value.isNotEmpty()
             AgentKind.LOCAL -> false
+            AgentKind.OPENHANDS -> false
         }
         val preparing = _contextSend.value?.key == queueKey(c.agent, c.id)
         val busy = waiting || backend.isStreaming.value || memoryWait != null || preparing || turn != null
@@ -2492,6 +2499,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
                     AgentKind.OPENCODE -> openCodeBackend.refreshSlashCommands()
                     AgentKind.LOCAL -> {}
                     AgentKind.DSH -> dshBackend.refreshSkills()
+                    AgentKind.OPENHANDS -> Unit
                 }
             }
         }
@@ -2587,6 +2595,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             val steps = agyHubClient.getCascadeTrajectorySteps(chat.id).getOrThrow()
             ai.antigem.domain.chat.TrajectoryEngine().ingestStepsDirect(steps, chat.id)
         }
+        AgentKind.OPENHANDS -> emptyList()
     }
 
     fun addAttachment(attachment: ChatAttachment) {
