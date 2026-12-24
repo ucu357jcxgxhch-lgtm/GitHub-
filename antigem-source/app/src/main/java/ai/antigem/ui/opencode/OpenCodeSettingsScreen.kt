@@ -298,7 +298,7 @@ fun OpenCodeSettingsScreen(
         SectionTitle("MODEL FAILOVER")
         ClaudeCard(Modifier.searchableSetting(
             SettingsSection.OPENCODE_PAGE, L.opencode.settings.automaticModelFallback,
-            hint = "Try backup models if the selected model is unavailable",
+            hint = null,
             keywords = "model failover fallback backup retry switch", page = "DEFAULTS"
         )) {
             Text("If the selected model returns a temporary provider/server error, try these model IDs in order. Use OpenCode IDs in provider/model format; add them in Settings → OpenCode → Providers first.", fontSize = 12.sp, lineHeight = 16.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.68f))
