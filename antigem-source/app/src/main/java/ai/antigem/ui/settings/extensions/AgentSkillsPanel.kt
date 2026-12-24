@@ -122,6 +122,7 @@ fun AgentSkillsPanel(agent: AgentKind, onEditing: (Boolean, Boolean) -> Unit = {
     var aiSetup by remember { mutableStateOf<Pair<String, String?>?>(null) }
     val picked = remember { mutableStateMapOf<String, Boolean>() } // repository path → add it
     var installing by remember { mutableStateOf(false) }
+    var showAwesomeSuggestion by rememberSaveable { mutableStateOf(true) }
 
     if (agent != AgentKind.AGY) {
         ai.antigem.ui.settings.agents.AgentEditGuard(source.isNotBlank() && !installing) {
@@ -199,6 +200,31 @@ fun AgentSkillsPanel(agent: AgentKind, onEditing: (Boolean, Boolean) -> Unit = {
         ToolTarget(agent, project = null)
         PanelTitle(L.settings.agentSkills.addSkillsFromGithub)
         PanelHint(L.settings.agentSkills.aGithubRepositoryOwnerRepoOr)
+        if (showAwesomeSuggestion) {
+            Spacer(Modifier.height(8.dp))
+            Surface(
+                shape = RoundedCornerShape(12.dp),
+                color = accent.copy(alpha = 0.07f),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(Modifier.padding(12.dp)) {
+                    Text("Agentic Awesome Skills · optional", fontWeight = FontWeight.SemiBold, fontSize = 13.sp)
+                    PanelHint("Browse and choose skills from sickn33/agentic-awesome-skills. Nothing is installed unless you start it.")
+                    Row(verticalAlignment = Alignment.CenterVertically) {
+                        Button(
+                            onClick = {
+                                source = "sickn33/agentic-awesome-skills"
+                                find()
+                            },
+                            enabled = !installing && !inspecting,
+                            colors = ButtonDefaults.buttonColors(containerColor = accent)
+                        ) { Text("Set up") }
+                        Spacer(Modifier.width(8.dp))
+                        TextButton(onClick = { showAwesomeSuggestion = false }) { Text("Skip") }
+                    }
+                }
+            }
+        }
         Spacer(Modifier.height(8.dp))
         TextButton(
             onClick = {
