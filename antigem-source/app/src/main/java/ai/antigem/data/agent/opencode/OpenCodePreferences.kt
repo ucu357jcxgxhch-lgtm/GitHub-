@@ -28,6 +28,16 @@ class OpenCodePreferences(context: Context) {
     /** Provider ids turned off: none of their models are in the picker (each model keeps its own on/off). */
     val hiddenProviders: StateFlow<Set<String>> = _hiddenProviders.asStateFlow()
 
+    private val _fallbackModels = MutableStateFlow(prefs.getStringSet(KEY_FALLBACK_MODELS, null)?.toList().orEmpty())
+    /** Ordered OpenCode model ids to try only when the primary model rejects a prompt with a transient/provider error. */
+    val fallbackModels: StateFlow<List<String>> = _fallbackModels.asStateFlow()
+
+    fun setFallbackModels(ids: List<String>) {
+        val clean = ids.map { it.trim() }.filter { it.isNotBlank() }.distinct().take(5)
+        prefs.edit().putStringSet(KEY_FALLBACK_MODELS, clean.toSet()).apply()
+        _fallbackModels.value = clean
+    }
+
     private val _responseTimeoutSec = MutableStateFlow(prefs.getInt(KEY_RESPONSE_TIMEOUT_SEC, DEFAULT_RESPONSE_TIMEOUT_SEC).coerceAtLeast(0))
     /** Watchdog silence limit while waiting for the model, in seconds; 0 = off (let OpenCode's own timeout decide). */
     val responseTimeoutSec: StateFlow<Int> = _responseTimeoutSec.asStateFlow()
@@ -89,6 +99,7 @@ class OpenCodePreferences(context: Context) {
         private const val KEY_HIDDEN_PROVIDERS = "hidden_providers"
         private const val KEY_PICKER_PROVIDER = "picker_provider"
         private const val KEY_RESPONSE_TIMEOUT_SEC = "response_timeout_sec"
+        private const val KEY_FALLBACK_MODELS = "fallback_models"
 
         const val DEFAULT_RESPONSE_TIMEOUT_SEC = 90
 
