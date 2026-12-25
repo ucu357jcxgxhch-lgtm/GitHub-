@@ -803,7 +803,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             AgentKind.LOCAL -> localBackend.deleteConversation(id)
             AgentKind.DSH -> dshBackend.deleteConversation(id)
             AgentKind.AGY -> agyBackend.deleteConversation(id)
-            AgentKind.OPENHANDS -> Unit
+            AgentKind.OPENHANDS -> openHandsBackend.deleteConversation(id)
         }
         // files the app copied for this chat go with it (never the user's own files picked in Files)
         val copies = ai.antigem.data.files.AttachedFiles.takeCopiesOf(getApplication(), id)
