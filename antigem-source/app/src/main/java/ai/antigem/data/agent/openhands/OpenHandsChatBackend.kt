@@ -58,6 +58,12 @@ class OpenHandsChatBackend(
     private val _modelsError = MutableStateFlow<String?>(null)
     val modelsError: StateFlow<String?> = _modelsError.asStateFlow()
 
+    val isConfigured: Boolean get() = connection.isConfigured()
+    fun configure(serverUrl: String, apiKey: String) {
+        connection.serverUrl = serverUrl
+        connection.apiKey = apiKey
+        refreshModels()
+    }
     fun start() { refreshModels() }
     fun stop() { _availableModels.value = emptyList() }
     fun selectModel(modelId: String) {
@@ -179,9 +185,7 @@ class OpenHandsChatBackend(
         if (store.currentConversation.value?.id == id) startNewChat()
     }
     override fun forkConversation(id: String) { _error.value = "Forking is not supported by this OpenHands connection." }
-    override fun retryConnections() {
-        scope.launch { connection.checkConnection().onFailure { _error.value = it.message } }
-    }
-    override fun onAppForegrounded() { }
+    override fun retryConnections() { refreshModels() }
+    override fun onAppForegrounded() { if (connection.isConfigured()) refreshModels() }
     override suspend fun interruptForQueue(turn: QueueTurn, message: PendingMessage): Boolean = false
 }
