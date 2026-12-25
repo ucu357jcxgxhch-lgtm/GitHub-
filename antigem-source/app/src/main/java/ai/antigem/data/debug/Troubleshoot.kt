@@ -696,6 +696,7 @@ object Troubleshoot {
                 AgentKind.DSH -> Kind.DSH
                 // (not a server agent: never in the list above)
                 AgentKind.LOCAL -> Kind.AGY
+                AgentKind.OPENHANDS -> Kind.AGY
             }
             Section(kindOf, agentName(kind), rows, if (logLines.isNotEmpty()) listOf(Lines(T.recentOutput, maskLines(logLines, 60))) else emptyList())
         }
