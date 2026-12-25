@@ -409,6 +409,7 @@ description: Use when a message comes from the AntiGem Jarvis voice mode (hands-
         AgentKind.DSH -> "~/.dsh/skills/$SKILL_NAME"
         // (the on-device chat has no skills; Jarvis never drives it)
         AgentKind.LOCAL -> ""
+        AgentKind.OPENHANDS -> ""
     }
 
     /** Writes the skill file for [agent]. Returns the path on success. */
