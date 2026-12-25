@@ -383,13 +383,23 @@ fun ChatScreen(
     val isLocalChat = currentConv?.agent == ai.antigem.domain.model.AgentKind.LOCAL
     /** A DeepSeek Harness chat (inside the content lambdas use ai.antigem.ui.dsh.isDshChatOnScreen(): capture limit). */
     val isDshChat = currentConv?.agent == ai.antigem.domain.model.AgentKind.DSH
+    val isOpenHandsChat = currentConv?.agent == ai.antigem.domain.model.AgentKind.OPENHANDS
     /** The chat on screen is Antigravity's (its hub, bridge banners and sign-in apply). */
-    val isAgyChat = !isClaudeChat && !isOpenCodeChat && !isCodexChat && !isLocalChat && !isDshChat
+    val isAgyChat = !isClaudeChat && !isOpenCodeChat && !isCodexChat && !isLocalChat && !isDshChat && !isOpenHandsChat
     val openCodeBackend = viewModel.openCodeBackend
     val openCodePending by openCodeBackend.pendingPermissions.collectAsState()
     val openCodeState by openCodeBackend.state.collectAsState()
     val openCodeStatus by openCodeBackend.status.collectAsState()
     val openCodeModelsError by openCodeBackend.modelsError.collectAsState()
+    val openHandsModelsError by viewModel.openHandsBackend.modelsError.collectAsState()
+    var showOpenHandsSetup by remember { mutableStateOf(false) }
+    var openHandsServerUrl by remember { mutableStateOf("") }
+    var openHandsApiKey by remember { mutableStateOf("") }
+    LaunchedEffect(isOpenHandsChat) {
+        if (isOpenHandsChat && !viewModel.openHandsBackend.isConfigured) {
+            showOpenHandsSetup = true
+        }
+    }
     LaunchedEffect(Unit) {
         openCodeBackend.toasts.collect {
             ai.antigem.ui.components.AppToastHelper.showToast(it, ai.antigem.ui.components.ChatToastType.INFO)
@@ -1527,6 +1537,16 @@ fun ChatScreen(
                 else -> L.chat.screen.chooseModel
             },
             family = ai.antigem.domain.model.ModelFamily.OTHER
+        )
+    } else if (isOpenHandsChat) {
+        enabledModels.find { it.id == selectedModelId } ?: AiModel(
+            id = selectedModelId.ifBlank { "" },
+            displayName = when {
+                isRefreshingModels -> L.chat.screen.loadingModels
+                openHandsModelsError != null -> "OpenHands models unavailable"
+                selectedModelId.isNotBlank() -> selectedModelId
+                else -> "Choose OpenHands model"
+            }
         )
     } else if (isDshChat) {
         enabledModels.find { it.id == selectedModelId } ?: AiModel(
@@ -3593,11 +3613,47 @@ fun ChatScreen(
                 quotaSummary = quotaSummary,
                 isRefreshing = isRefreshingModels,
                 isRunning = isActivelyRunning,
-                onRefresh = { viewModel.refreshQuotas(force = true, showToastFeedback = true) },
+                onRefresh = { if (isOpenHandsChat) viewModel.openHandsBackend.refreshModels() else viewModel.refreshQuotas(force = true, showToastFeedback = true) },
                 onSelectModel = { modelId -> viewModel.selectModel(modelId) },
                 onDismiss = dismiss
             )
         }
+    }
+
+
+    if (windowVisible && showOpenHandsSetup) {
+        AlertDialog(
+            onDismissRequest = { showOpenHandsSetup = false },
+            title = { Text("Connect OpenHands") },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Text("Enter the URL of your running OpenHands server. The app does not start an OpenHands server itself.")
+                    OutlinedTextField(
+                        value = openHandsServerUrl,
+                        onValueChange = { openHandsServerUrl = it },
+                        label = { Text("OpenHands server URL") },
+                        placeholder = { Text("https://your-openhands-server") },
+                        singleLine = true
+                    )
+                    OutlinedTextField(
+                        value = openHandsApiKey,
+                        onValueChange = { openHandsApiKey = it },
+                        label = { Text("API key / token (optional)") },
+                        singleLine = true
+                    )
+                    if (openHandsModelsError != null) Text(openHandsModelsError.orEmpty(), color = MaterialTheme.colorScheme.error)
+                }
+            },
+            confirmButton = {
+                TextButton(onClick = {
+                    viewModel.openHandsBackend.configure(openHandsServerUrl, openHandsApiKey)
+                    showOpenHandsSetup = false
+                }) { Text("Connect") }
+            },
+            dismissButton = {
+                TextButton(onClick = { showOpenHandsSetup = false }) { Text("Later") }
+            }
+        )
     }
 
     // Thinking Selector Bottom Sheet
