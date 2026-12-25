@@ -2563,9 +2563,11 @@ fun ChatScreen(
                 else if (ai.antigem.ui.local.isLocalChatOnScreen()) ai.antigem.ui.local.localStateOnScreen() == ai.antigem.data.agent.local.LocalState.READY
                 else if (ai.antigem.ui.dsh.isDshChatOnScreen()) !ai.antigem.ui.dsh.dshStateOnScreen().isBlocking
                 else if (isCodexChat) codexState != ai.antigem.data.agent.codex.CodexState.OFFLINE && codexState != ai.antigem.data.agent.codex.CodexState.NOT_INSTALLED && codexState != ai.antigem.data.agent.codex.CodexState.DISABLED && codexState != ai.antigem.data.agent.codex.CodexState.OUTDATED
-                else if (isOpenCodeChat) !openCodeState.isBlocking else if (isClaudeChat) !claudeState.isBlocking else systemConnectionState.canSend,
+                else if (isOpenCodeChat) !openCodeState.isBlocking
+                else if (isOpenHandsChat) viewModel.openHandsBackend.isConfigured
+                else if (isClaudeChat) !claudeState.isBlocking else systemConnectionState.canSend,
             isAuth = when {
-                needsApiModel || ai.antigem.ui.local.isLocalChatOnScreen() || ai.antigem.ui.dsh.isDshChatOnScreen() || isOpenCodeChat -> true
+                needsApiModel || ai.antigem.ui.local.isLocalChatOnScreen() || ai.antigem.ui.dsh.isDshChatOnScreen() || isOpenCodeChat || isOpenHandsChat -> true
                 isCodexChat -> codexState != CodexState.SIGNED_OUT
                 isClaudeChat -> !claudeChatState.needsSignIn
                 else -> customAgy || systemConnectionState.isAuth
@@ -3629,7 +3631,7 @@ fun ChatScreen(
             title = { Text("Connect OpenHands") },
             text = {
                 Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                    Text("Enter the URL of your running OpenHands server. The app does not start an OpenHands server itself.")
+                    Text("Enter your running OpenHands server URL. The app does not start the server; configure its LLM provider and API key on the OpenHands server.")
                     OutlinedTextField(
                         value = openHandsServerUrl,
                         onValueChange = { openHandsServerUrl = it },
@@ -3640,7 +3642,7 @@ fun ChatScreen(
                     OutlinedTextField(
                         value = openHandsApiKey,
                         onValueChange = { openHandsApiKey = it },
-                        label = { Text("API key / token (optional)") },
+                        label = { Text("Server access token (optional)") },
                         singleLine = true
                     )
                     if (openHandsModelsError != null) Text(openHandsModelsError.orEmpty(), color = MaterialTheme.colorScheme.error)
