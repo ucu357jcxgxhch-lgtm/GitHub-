@@ -7,6 +7,7 @@ import ai.antigem.data.agent.queue.PendingMessage
 import ai.antigem.data.agent.queue.QueueDelivery
 import ai.antigem.data.agent.queue.QueueTurn
 import ai.antigem.domain.model.AgentKind
+import ai.antigem.domain.model.AiModel
 import ai.antigem.domain.model.ChatMessage
 import ai.antigem.domain.model.Conversation
 import ai.antigem.domain.model.MessageRole
@@ -48,6 +49,35 @@ class OpenHandsChatBackend(
     override val isLoadingConversation: StateFlow<Boolean> = _loading.asStateFlow()
     private val _error = MutableStateFlow<String?>(null)
     override val conversationError: StateFlow<String?> = _error.asStateFlow()
+    private val _availableModels = MutableStateFlow<List<AiModel>>(emptyList())
+    val availableModels: StateFlow<List<AiModel>> = _availableModels.asStateFlow()
+    private val _selectedModelId = MutableStateFlow(connection.selectedModel)
+    val selectedModelId: StateFlow<String> = _selectedModelId.asStateFlow()
+    private val _isRefreshingModels = MutableStateFlow(false)
+    val isRefreshingModels: StateFlow<Boolean> = _isRefreshingModels.asStateFlow()
+    private val _modelsError = MutableStateFlow<String?>(null)
+    val modelsError: StateFlow<String?> = _modelsError.asStateFlow()
+
+    fun start() { refreshModels() }
+    fun stop() { _availableModels.value = emptyList() }
+    fun selectModel(modelId: String) {
+        connection.selectedModel = modelId
+        _selectedModelId.value = modelId
+        store.currentConversation.value?.takeIf { it.agent == AgentKind.OPENHANDS }?.let {
+            store.currentConversation.value = it.copy(modelId = modelId)
+        }
+    }
+    fun refreshModels() {
+        scope.launch {
+            _isRefreshingModels.value = true
+            _modelsError.value = null
+            connection.loadModels().onSuccess { models ->
+                _availableModels.value = models.map { AiModel(it.id, it.label) }
+                if (_selectedModelId.value.isBlank() && models.isNotEmpty()) selectModel(models.first().id)
+            }.onFailure { _modelsError.value = it.message ?: "Could not load OpenHands models" }
+            _isRefreshingModels.value = false
+        }
+    }
 
     private fun request(path: String, body: String? = null): Request {
         check(connection.isConfigured()) { "Open Settings and enter the OpenHands server URL." }
