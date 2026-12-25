@@ -186,6 +186,7 @@ class EngineRunner(private val app: Application, private val scope: CoroutineSco
             }
         }
         AgentKind.LOCAL -> error("On-device chats can't be team members")
+        AgentKind.OPENHANDS -> error("OpenHands server is not connected yet")
     }
 
     /**
@@ -259,6 +260,7 @@ class EngineRunner(private val app: Application, private val scope: CoroutineSco
         AgentKind.AGY -> vm.agyBackend.selectedModelId.value.ifBlank { localFallback }
         AgentKind.CLAUDE -> "default"
         AgentKind.LOCAL -> localFallback
+        AgentKind.OPENHANDS -> localFallback
     }
 
     /** Agents that only get the persona as a hidden block in the message (no system prompt of their own). */
