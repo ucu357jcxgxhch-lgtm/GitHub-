@@ -14,6 +14,7 @@ import ai.antigem.domain.model.MessageRole
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -149,11 +150,14 @@ class OpenHandsChatBackend(
         scope.launch {
             try {
                 var sessionId = conv.sessionId.takeIf { it.isNotBlank() && !it.startsWith("openhands-") }
+                var previousEventCount = 0
                 if (sessionId == null) {
                     val created = call("/api/conversations", JSONObject().put("initial_user_msg", text).toString())
                     sessionId = created.optString("conversation_id").ifBlank { created.optString("id") }
                     check(sessionId.isNotBlank()) { "OpenHands did not return a conversation ID." }
                 } else {
+                    previousEventCount = call("/api/conversations/$sessionId/events")
+                        .optJSONArray("events")?.length() ?: 0
                     call("/api/conversations/$sessionId/events", JSONObject()
                         .put("action", "message").put("args", JSONObject().put("content", text))
                         .put("source", "user").toString())
@@ -163,22 +167,25 @@ class OpenHandsChatBackend(
                     updatedAt = System.currentTimeMillis())
                 store.currentConversation.value = updated
                 _conversations.value = (_conversations.value.filterNot { it.id == updated.id } + updated)
-                // OpenHands executes asynchronously. Fetch the latest conversation events for its response.
-                val history = call("/api/conversations/$sessionId/events")
-                val events = history.optJSONArray("events")
-                val answer = buildString {
-                    if (events != null) for (i in 0 until events.length()) {
-                        val event = events.optJSONObject(i) ?: continue
-                        val source = event.optString("source")
-                        val action = event.optString("action")
-                        if (source == "agent" || action.contains("message", true)) {
-                            val msg = event.optString("message").ifBlank {
-                                event.optJSONObject("args")?.optString("content").orEmpty()
+                // OpenHands runs asynchronously. Poll only events added by this turn, until its reply arrives.
+                var answer = ""
+                repeat(40) {
+                    delay(1_500)
+                    val events = call("/api/conversations/$sessionId/events").optJSONArray("events")
+                    if (events != null && events.length() > previousEventCount) {
+                        answer = buildString {
+                            for (i in previousEventCount until events.length()) {
+                                val event = events.optJSONObject(i) ?: continue
+                                if (event.optString("source") != "agent") continue
+                                val msg = event.optString("message").ifBlank {
+                                    event.optJSONObject("args")?.optString("content").orEmpty()
+                                }
+                                if (msg.isNotBlank()) append(msg).append("\n")
                             }
-                            if (msg.isNotBlank()) append(msg).append("\n")
-                        }
+                        }.trim()
                     }
-                }.trim()
+                    if (answer.isNotBlank()) return@repeat
+                }
                 if (answer.isNotBlank()) {
                     _messages.value = _messages.value + ChatMessage(
                         id = UUID.randomUUID().toString(), conversationId = conv.id,
