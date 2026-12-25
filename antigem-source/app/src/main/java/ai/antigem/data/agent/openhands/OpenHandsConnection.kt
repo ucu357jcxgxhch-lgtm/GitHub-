@@ -69,6 +69,28 @@ class OpenHandsConnection(context: Context) {
         }
     }
 
+
+    /** Saves the selected model on the OpenHands server for subsequent agent turns/conversations. */
+    suspend fun updateModel(modelId: String): Result<Unit> = withContext(Dispatchers.IO) {
+        runCatching {
+            check(isConfigured()) { "Enter an OpenHands server URL in Settings." }
+            val body = JSONObject().put(
+                "agent_settings_diff",
+                JSONObject().put("llm", JSONObject().put("model", modelId))
+            ).toString()
+            val builder = Request.Builder().url(serverUrl + "/api/settings")
+                .patch(body.toRequestBody("application/json".toMediaType()))
+                .header("Accept", "application/json")
+            if (apiKey.isNotBlank()) builder.header("Authorization", "Bearer $apiKey")
+            OkHttpClient.Builder().connectTimeout(12, TimeUnit.SECONDS).readTimeout(20, TimeUnit.SECONDS).build()
+                .newCall(builder.build()).execute().use { response ->
+                    val text = response.body?.string().orEmpty()
+                    check(response.isSuccessful) { "OpenHands settings returned HTTP ${response.code}: ${text.take(240)}" }
+                }
+            selectedModel = modelId
+        }
+    }
+
     /** A lightweight reachability check; it does not start a local server or create a conversation. */
     suspend fun checkConnection(): Result<Unit> = withContext(Dispatchers.IO) {
         runCatching {
