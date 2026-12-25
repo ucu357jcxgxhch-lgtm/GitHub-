@@ -1455,7 +1455,11 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
     private val historyScope = viewModelScope + Dispatchers.Default
     /** Every conversation of the enabled agents, Jarvis' own chats included. */
     val allConversations: StateFlow<List<Conversation>> = combine(_conversations, claudeBackend.conversations, openCodeBackend.conversations, combine(combine(codexBackend.conversations, localBackend.conversations, dshBackend.conversations) { x, l, d -> Triple(x, l, d) }, openHandsBackend.conversations) { old, h -> old to h }, enabledAgents) { agy, claude, openCode, allOther, enabled ->
-        val ((codex, local, dsh), openHands) = allOther
+        val previousAgents = allOther.first
+        val codex = previousAgents.first
+        val local = previousAgents.second
+        val dsh = previousAgents.third
+        val openHands = allOther.second
         // a disabled agent's chats stay on disk but are not listed
         mergeAgentConversations(buildList {
             if (AgentKind.AGY in enabled) add(agy)
