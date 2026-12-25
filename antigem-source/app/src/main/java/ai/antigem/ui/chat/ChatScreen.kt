@@ -396,6 +396,8 @@ fun ChatScreen(
     var openHandsServerUrl by remember { mutableStateOf("") }
     var openHandsApiKey by remember { mutableStateOf("") }
     LaunchedEffect(isOpenHandsChat) {
+        openHandsServerUrl = viewModel.openHandsBackend.serverUrl
+        openHandsApiKey = viewModel.openHandsBackend.apiKey
         if (isOpenHandsChat && !viewModel.openHandsBackend.isConfigured) {
             showOpenHandsSetup = true
         }
