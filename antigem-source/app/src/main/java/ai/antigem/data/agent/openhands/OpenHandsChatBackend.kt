@@ -87,7 +87,12 @@ class OpenHandsChatBackend(
             _modelsError.value = null
             connection.loadModels().onSuccess { models ->
                 _availableModels.value = models.map { AiModel(it.id, it.label) }
-                if (_selectedModelId.value.isBlank() && models.isNotEmpty()) selectModel(models.first().id)
+                if (_selectedModelId.value.isBlank()) {
+                    connection.loadSelectedModel().getOrNull()?.takeIf { it.isNotBlank() }?.let {
+                        connection.selectedModel = it
+                        _selectedModelId.value = it
+                    }
+                }
             }.onFailure { _modelsError.value = it.message ?: "Could not load OpenHands models" }
             _isRefreshingModels.value = false
         }
