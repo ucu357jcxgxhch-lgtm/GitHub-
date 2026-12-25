@@ -72,6 +72,19 @@ class OpenHandsConnection(context: Context) {
     }
 
 
+    /** Reads the server's currently configured LLM model without changing its settings. */
+    suspend fun loadSelectedModel(): Result<String?> = withContext(Dispatchers.IO) {
+        runCatching {
+            val client = OkHttpClient.Builder().connectTimeout(10, TimeUnit.SECONDS).readTimeout(15, TimeUnit.SECONDS).build()
+            client.newCall(request("/api/settings")).execute().use { response ->
+                val body = response.body?.string().orEmpty()
+                check(response.isSuccessful) { "OpenHands settings returned HTTP ${response.code}" }
+                val llm = JSONObject(body).optJSONObject("agent_settings")?.optJSONObject("llm")
+                llm?.optString("model")?.takeIf { it.isNotBlank() }
+            }
+        }
+    }
+
     /** Saves the selected model on the OpenHands server for subsequent agent turns/conversations. */
     suspend fun updateModel(modelId: String): Result<Unit> = withContext(Dispatchers.IO) {
         runCatching {
