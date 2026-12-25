@@ -705,7 +705,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
                 AgentKind.OPENCODE -> openCodeBackend.conversations
                 AgentKind.CODEX -> codexBackend.conversations
                 AgentKind.LOCAL -> localBackend.conversations
-                AgentKind.OPENHANDS -> _conversations
+                AgentKind.OPENHANDS -> openHandsBackend.conversations
                 AgentKind.DSH -> dshBackend.conversations
             }
             withTimeoutOrNull(if (agent == AgentKind.AGY) 20_000L else 8_000L) { list.first { it.isNotEmpty() } }
