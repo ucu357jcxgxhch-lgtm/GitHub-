@@ -69,10 +69,16 @@ class OpenHandsChatBackend(
     fun start() { refreshModels() }
     fun stop() { _availableModels.value = emptyList() }
     fun selectModel(modelId: String) {
-        connection.selectedModel = modelId
         _selectedModelId.value = modelId
         store.currentConversation.value?.takeIf { it.agent == AgentKind.OPENHANDS }?.let {
             store.currentConversation.value = it.copy(modelId = modelId)
+        }
+        scope.launch {
+            connection.updateModel(modelId).onFailure {
+                _error.value = it.message ?: "Could not switch the OpenHands model"
+            }.onSuccess {
+                connection.selectedModel = modelId
+            }
         }
     }
     fun refreshModels() {
