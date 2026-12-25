@@ -169,7 +169,7 @@ class OpenHandsChatBackend(
                 _conversations.value = (_conversations.value.filterNot { it.id == updated.id } + updated)
                 // OpenHands runs asynchronously. Poll only events added by this turn, until its reply arrives.
                 var answer = ""
-                repeat(40) {
+                for (attempt in 0 until 40) {
                     delay(1_500)
                     val events = call("/api/conversations/$sessionId/events").optJSONArray("events")
                     if (events != null && events.length() > previousEventCount) {
@@ -184,7 +184,7 @@ class OpenHandsChatBackend(
                             }
                         }.trim()
                     }
-                    if (answer.isNotBlank()) return@repeat
+                    if (answer.isNotBlank()) break
                 }
                 if (answer.isNotBlank()) {
                     _messages.value = _messages.value + ChatMessage(
