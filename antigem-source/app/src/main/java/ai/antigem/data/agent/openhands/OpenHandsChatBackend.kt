@@ -59,6 +59,8 @@ class OpenHandsChatBackend(
     val modelsError: StateFlow<String?> = _modelsError.asStateFlow()
 
     val isConfigured: Boolean get() = connection.isConfigured()
+    val serverUrl: String get() = connection.serverUrl
+    val apiKey: String get() = connection.apiKey
     fun configure(serverUrl: String, apiKey: String) {
         connection.serverUrl = serverUrl
         connection.apiKey = apiKey
