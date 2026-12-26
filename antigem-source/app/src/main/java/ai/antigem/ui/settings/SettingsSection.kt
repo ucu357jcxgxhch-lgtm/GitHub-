@@ -10,6 +10,7 @@ import ai.antigem.i18n.L
  */
 enum class SettingsSection(private val titleText: () -> String, private val subtitleText: () -> String) {
     MAIN({ L.common.settings }, { L.settings.dialog.configureYourAntigemExperience }),
+    VIDEO_GPU({ "Video GPU Model" }, { "Connect a KaggleUI GPU server to generate and download MP4 videos." }),
     CHAT_NAVIGATION({ L.settings.home.chat }, { L.settings.home.chatHint }),
     READ_ALOUD({ L.components.readAloud.readAloud }, { L.speech.chatHint }),
     MESSAGE_DETAILS({ L.settings.personal.messageDetails }, { L.settings.personal.messageDetailsHint }),
