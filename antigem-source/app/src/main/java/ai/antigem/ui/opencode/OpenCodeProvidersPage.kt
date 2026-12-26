@@ -271,11 +271,11 @@ fun OpenCodeProvidersPage(backend: OpenCodeChatBackend) {
     }
 
     ClaudeCard(Modifier.searchableSetting(
-        SettingsSection.OPENCODE_PAGE, "Qwen local models", keywords = "qwen 1.5b 3b coder local gguf llama cpp", page = "PROVIDERS"
+        SettingsSection.OPENCODE_PAGE, L.common.connect, keywords = "qwen 2.5 coder 3b javascript python coding local gguf llama cpp", page = "PROVIDERS"
     )) {
-        Text("Qwen local models", fontWeight = FontWeight.Bold, fontSize = 14.sp)
+        Text("Qwen2.5 Coder 3B (Local)", fontWeight = FontWeight.Bold, fontSize = 14.sp)
         Text(
-            "Add Qwen2.5 1.5B Instruct and Qwen2.5-Coder-3B to the same OpenCode chat model picker. Start one matching GGUF model in Termux on port 8080 before chatting.",
+            "Add Qwen2.5 Coder 3B to the same OpenCode chat model picker. Start its GGUF model in Termux on port 8080 before chatting.",
             fontSize = 11.5.sp, lineHeight = 15.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.65f)
         )
         Spacer(Modifier.height(8.dp))
@@ -285,20 +285,14 @@ fun OpenCodeProvidersPage(backend: OpenCodeChatBackend) {
                 qwenPresetBusy = true
                 scope.launch {
                     val existing = backend.client.customProviders().getOrNull().orEmpty()
-                        .firstOrNull { it.id == "qwen-local-llama" }
+                        .firstOrNull { it.base_url.trimEnd('/') == "http://127.0.0.1:8080/v1" }
                     val preset = OpenCodeCustomProvider(
                         id = existing?.id.orEmpty(),
-                        name = "Qwen Local (llama.cpp)",
+                        name = "Qwen2.5 Coder 3B (llama.cpp)",
                         kind = "openai",
                         base_url = "http://127.0.0.1:8080/v1",
                         api_key = "-",
                         models = listOf(
-                            OpenCodeCustomModel(
-                                id = "Qwen2.5-1.5B-Instruct",
-                                name = "Qwen2.5 1.5B Instruct (Local)",
-                                context_length = 1024,
-                                max_output_tokens = 512
-                            ),
                             OpenCodeCustomModel(
                                 id = "Qwen2.5-Coder-3B-Instruct",
                                 name = "Qwen2.5 Coder 3B (Local)",
@@ -310,9 +304,9 @@ fun OpenCodeProvidersPage(backend: OpenCodeChatBackend) {
                     backend.client.saveCustomProvider(preset)
                         .onSuccess {
                             backend.refreshModels()
-                            toast("Qwen models added to the chat model list")
+                            toast("Qwen2.5 Coder 3B added to the chat model list")
                         }
-                        .onFailure { toast("Could not add Qwen models: ${it.message}", ok = false) }
+                        .onFailure { toast("Could not add Qwen2.5 Coder 3B: ${it.message}", ok = false) }
                     qwenPresetBusy = false
                 }
             },
@@ -320,7 +314,7 @@ fun OpenCodeProvidersPage(backend: OpenCodeChatBackend) {
             modifier = Modifier.fillMaxWidth()
         ) {
             if (qwenPresetBusy) CircularProgressIndicator(Modifier.size(16.dp), strokeWidth = 2.dp)
-            else Text("Add both Qwen models to chat")
+            else Text("Add Qwen2.5 Coder 3B to chat")
         }
     }
 
