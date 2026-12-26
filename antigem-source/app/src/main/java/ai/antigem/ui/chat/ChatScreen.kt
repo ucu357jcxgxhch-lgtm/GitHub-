@@ -482,9 +482,9 @@ fun ChatScreen(
     val enabledModels by viewModel.enabledModels.collectAsState()
     // Expose the Termux-hosted Qwen model in the same main model selector as cloud models.
     val localModelsForMainPicker by viewModel.localBackend.availableModels.collectAsState()
-    val mainPickerModels = remember(enabledModels, localModelsForMainPicker, isAgyChat) {
-        if (isAgyChat) enabledModels + localModelsForMainPicker.filter { it.id == "qwen2.5-0.5b-gguf" && enabledModels.none { existing -> existing.id == it.id } }
-        else enabledModels
+    // Keep the Termux Qwen entry in the shared all-models picker regardless of the active AGY chat subtype.
+    val mainPickerModels = remember(enabledModels, localModelsForMainPicker) {
+        enabledModels + localModelsForMainPicker.filter { it.id == "qwen2.5-0.5b-gguf" && enabledModels.none { existing -> existing.id == it.id } }
     }
     val isRefreshingModels by viewModel.isRefreshingModels.collectAsState()
     val quotas by viewModel.quotas.collectAsState()
