@@ -27,7 +27,15 @@ os.environ["VIDEO_API_KEY"] = getpass.getpass("Create a long random API key: ")
 ```bash
 !uvicorn server:app --host 0.0.0.0 --port 8000
 ```
-6. In a second cell, expose port 8000 using a trusted tunnel provider you control. Use its HTTPS URL as the app's Server URL. Keep the notebook and tunnel running. Never share the URL or key publicly.
+6. In a second cell, create a temporary Cloudflare quick tunnel (no Cloudflare account required):
+
+```bash
+!wget -q https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64 -O /kaggle/working/cloudflared
+!chmod +x /kaggle/working/cloudflared
+!/kaggle/working/cloudflared tunnel --url http://127.0.0.1:8000 --no-autoupdate
+```
+
+Copy the generated HTTPS trycloudflare.com address into the app's Server URL. Keep this cell and the API cell running. The quick-tunnel address changes when restarted. The endpoint is internet-reachable, so protect it with the long random Bearer key and never share the URL or key publicly.
 
 ## Android app settings
 
