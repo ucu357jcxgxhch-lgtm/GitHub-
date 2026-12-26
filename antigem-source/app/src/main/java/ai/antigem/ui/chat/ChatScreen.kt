@@ -484,7 +484,15 @@ fun ChatScreen(
     val localModelsForMainPicker by viewModel.localBackend.availableModels.collectAsState()
     // Keep the Termux Qwen entry in the shared all-models picker regardless of the active AGY chat subtype.
     val mainPickerModels = remember(enabledModels, localModelsForMainPicker) {
-        enabledModels + localModelsForMainPicker.filter { it.id == "qwen2.5-0.5b-gguf" && enabledModels.none { existing -> existing.id == it.id } }
+        enabledModels +
+            localModelsForMainPicker.filter { it.id == "qwen2.5-0.5b-gguf" && enabledModels.none { existing -> existing.id == it.id } } +
+            AiModel(
+                id = ai.antigem.data.web.SearxngSearch.MODEL_ID,
+                displayName = "SearXNG Search",
+                family = ai.antigem.domain.model.ModelFamily.OTHER,
+                supportsThinking = false,
+                description = "Search the web with your configured SearXNG instance; the active chat agent summarizes the results."
+            )
     }
     val isRefreshingModels by viewModel.isRefreshingModels.collectAsState()
     val quotas by viewModel.quotas.collectAsState()
@@ -3630,6 +3638,8 @@ fun ChatScreen(
                         // Route this choice to the existing local llama-server backend in the same chat UI.
                         viewModel.localBackend.selectModel(modelId)
                         viewModel.startNewChat(AgentKind.LOCAL)
+                    } else if (modelId == ai.antigem.data.web.SearxngSearch.MODEL_ID) {
+                        viewModel.selectModel(modelId)
                     } else viewModel.selectModel(modelId)
                 },
                 onDismiss = dismiss

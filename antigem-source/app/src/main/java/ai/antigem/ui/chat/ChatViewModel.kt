@@ -882,7 +882,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
         return true
     }
 
-    private fun sendNow(content: String, delivery: QueueDelivery? = null): Boolean {
+    private fun sendNow(content: String, delivery: QueueDelivery? = null, skipSearxng: Boolean = false): Boolean {
         if (preparingTeamDm()) {
             delivery?.rejected()
             return false
@@ -898,6 +898,35 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             return false
         }
         val destination = currentConversation.value?.let { queueKey(it.agent, it.id) }
+        // SearXNG is a search provider, not an LLM: retrieve real search results, then pass them
+        // into the currently selected chat agent so its normal response pipeline can summarize them.
+        if (!skipSearxng && selectedModelId.value == ai.antigem.data.web.SearxngSearch.MODEL_ID) {
+            viewModelScope.launch {
+                val searched = ai.antigem.data.web.SearxngSearch.search(content)
+                searched.fold(
+                    onSuccess = { results ->
+                        if (results.isEmpty()) {
+                            AppToastHelper.showToast("SearXNG returned no results. Check the server URL.", ChatToastType.ERROR)
+                            delivery?.rejected()
+                        } else {
+                            val evidence = results.joinToString("\n\n") { r ->
+                                "Title: ${r.title}\nURL: ${r.url}\nSnippet: ${r.snippet}"
+                            }
+                            sendNow(
+                                "Use these live SearXNG web search results to answer the user's question. Cite the supplied URLs in your answer.\n\nQuestion: $content\n\nSearch results:\n$evidence",
+                                delivery,
+                                skipSearxng = true
+                            )
+                        }
+                    },
+                    onFailure = { error ->
+                        AppToastHelper.showToast("SearXNG search failed: ${error.message ?: "server unavailable"}", ChatToastType.ERROR)
+                        delivery?.rejected()
+                    }
+                )
+            }
+            return true
+        }
         // An explicit cancellation must always reach the running turn.
         if (delivery == null && isCodexActive && content.trim().equals("/stop", true) && attachments.isEmpty()) {
             stopStreaming()
