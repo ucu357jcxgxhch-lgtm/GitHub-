@@ -6,6 +6,7 @@ on:
       - antigem-import
     paths:
       - ".github/workflows/build-antigem-debug.yml"
+      - "antigem-source/.opencode/skills/comfyui-video/SKILL.md"
       - "antigem-source/agy_ide_bridge/pkg/plugins/agentskills.go"
       - "antigem-source/app/src/main/java/ai/antigem/ui/opencode/OpenCodeSettingsScreen.kt"
       - "antigem-source/chat-models/src/main/java/ai/antigem/domain/model/AgentKind.kt"
