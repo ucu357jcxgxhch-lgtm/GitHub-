@@ -242,6 +242,7 @@ internal fun ChatSettingsContent(
                 ABOUT_HELP -> AboutHelp(access.allows(DONATE), nav::open)
                 ABOUT -> AppInformation()
                 CHANGELOG -> ChangelogScreen()
+                VIDEO_GPU -> ai.antigem.ui.settings.video.KaggleVideoScreen()
                 UPDATES -> UpdateSettingsScreen()
                 DEVELOPER -> DeveloperOptionsScreen(
                     onNavigate = nav::open,
