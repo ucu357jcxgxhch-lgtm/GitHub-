@@ -122,7 +122,20 @@ class LocalChatBackend(
     fun start() {
         reloadList()
         refreshModels()
-        backendScope.launch(Dispatchers.IO) { refreshLocalSkills() }
+        backendScope.launch(Dispatchers.IO) {
+            ensureVideoDirectorSkill()
+            refreshLocalSkills()
+        }
+    }
+
+    /** Install the first requested skill into Local's own bridge-managed folder, once. */
+    private suspend fun ensureVideoDirectorSkill() {
+        val source = "https://github.com/mojomast/open-higgsfield-skills/tree/main/skills/video-director"
+        val installed = AgentSkillsClient.list(AgentKind.LOCAL).getOrNull()
+            ?.skills?.any { it.id == "video-director" } == true
+        if (installed) return
+        AgentSkillsClient.install(AgentKind.LOCAL, source, emptyList(), replace = false)
+            .onFailure { Log.w(TAG, "Could not install Local Video Director skill: ${it.message}") }
     }
 
     fun stop() {
