@@ -1637,8 +1637,8 @@ fun ChatScreen(
             localModelChoices = localAgentModelChoices,
             selectedLocalModelId = selectedLocalModelId,
             onSelectLocalModel = { modelId ->
-                pickAgent(ai.antigem.domain.model.AgentKind.LOCAL)
                 viewModel.localBackend.selectModel(modelId)
+                pickAgent(ai.antigem.domain.model.AgentKind.LOCAL)
             }
         )
     }
