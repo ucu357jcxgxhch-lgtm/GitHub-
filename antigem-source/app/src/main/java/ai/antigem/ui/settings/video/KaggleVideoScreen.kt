@@ -76,12 +76,12 @@ internal fun KaggleVideoScreen() {
     val scope = rememberCoroutineScope()
     var server by remember { mutableStateOf(KaggleVideoPrefs.read(context, "server")) }
     var apiKey by remember { mutableStateOf(KaggleVideoPrefs.read(context, "api_key")) }
-    var model by remember { mutableStateOf(KaggleVideoPrefs.read(context, "model")) }
+    var model by remember { mutableStateOf(KaggleVideoPrefs.read(context, "model").ifBlank { "THUDM/CogVideoX-2b" }) }
     var prompt by remember { mutableStateOf("") }
     var seconds by remember { mutableStateOf("5") }
     var busy by remember { mutableStateOf(false) }
     var progress by remember { mutableIntStateOf(0) }
-    var status by remember { mutableStateOf("Enter the KaggleUI server URL, API key and deployed video model.") }
+    var status by remember { mutableStateOf("Enter the Kaggle GPU worker HTTPS URL, API key and model name.") }
     var savedFile by remember { mutableStateOf<String?>(null) }
     val client = remember { OkHttpClient.Builder().callTimeout(java.time.Duration.ofMinutes(12)).build() }
 
@@ -171,17 +171,17 @@ internal fun KaggleVideoScreen() {
 
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        Text("KaggleUI Video GPU", style = MaterialTheme.typography.titleLarge)
-        Text("Connect a running KaggleUI server with a deployed video model. The GPU runs on Kaggle, not on this phone.",
+        Text("Kaggle GPU Video", style = MaterialTheme.typography.titleLarge)
+        Text("Connect the Kaggle GPU video worker. The model runs on Kaggle, not on this phone.",
             style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
         OutlinedTextField(server, { server = it }, Modifier.fillMaxWidth(),
             label = { Text("Server URL") }, placeholder = { Text("https://your-kaggle-tunnel") },
             singleLine = true, enabled = !busy)
         OutlinedTextField(apiKey, { apiKey = it }, Modifier.fillMaxWidth(),
-            label = { Text("KaggleUI API Key") }, visualTransformation = PasswordVisualTransformation(),
+            label = { Text("GPU Worker API Key") }, visualTransformation = PasswordVisualTransformation(),
             singleLine = true, enabled = !busy)
         OutlinedTextField(model, { model = it }, Modifier.fillMaxWidth(),
-            label = { Text("Video GPU Model (exact deployed name)") }, singleLine = true, enabled = !busy)
+            label = { Text("Video Model (THUDM/CogVideoX-2b)") }, singleLine = true, enabled = !busy)
         OutlinedTextField(prompt, { prompt = it }, Modifier.fillMaxWidth(),
             label = { Text("Video prompt") }, minLines = 3, enabled = !busy)
         OutlinedTextField(seconds, { seconds = it.filter(Char::isDigit).take(2) }, Modifier.fillMaxWidth(),
