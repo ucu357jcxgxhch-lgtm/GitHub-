@@ -82,6 +82,7 @@ type agentSkill struct {
 	Kind        string       `json:"kind"` // skill | plugin (a Claude Code plugin folder, loaded as <name>@skills-dir)
 	Source      *SkillSource `json:"source,omitempty"`
 	Enabled     bool         `json:"enabled"` // false: turned off, the agent does not load it
+	Instructions string       `json:"instructions,omitempty"` // Local agent reads enabled skill instructions into its system context
 }
 
 type repoSkill struct {
@@ -106,6 +107,8 @@ func (a *AgentSkills) skillsDir(agent string) (string, error) {
 			return filepath.Join(d, "skills"), nil
 		}
 		return filepath.Join(a.home, ".codex", "skills"), nil
+	case "local":
+		return filepath.Join(a.home, ".antigem", "local", "skills"), nil
 	case "agy":
 		return filepath.Join(a.home, ".gemini", "antigravity", "skills"), nil
 	case "opencode":
@@ -238,6 +241,12 @@ func (a *AgentSkills) list(agent, dir string) []agentSkill {
 		s := agentSkill{ID: e.Name(), Name: e.Name(), Path: p, Kind: "skill", Source: readSkillSource(p), Enabled: true}
 		if text, err := readSmall(filepath.Join(p, skillFile), 64<<10); err == nil {
 			name, desc := parseFrontmatter(text)
+			if agent == "local" {
+				s.Instructions = text
+				if len(s.Instructions) > 16<<10 {
+					s.Instructions = s.Instructions[:16<<10]
+				}
+			}
 			if name != "" {
 				s.Name = name
 			}
@@ -407,7 +416,7 @@ func (a *AgentSkills) withState(ctx context.Context, agent string, skills []agen
 				}
 			}
 		}
-	case "agy", "dsh":
+	case "agy", "dsh", "local":
 		for _, s := range a.list(agent, a.offDir(agent)) {
 			s.Enabled = false
 			skills = append(skills, s)
@@ -462,7 +471,7 @@ func (a *AgentSkills) setEnabled(ctx context.Context, agent, id string, enabled 
 			return fmt.Errorf("%s is not installed", id)
 		}
 		return a.Toggles.OpenCodeSet(ctx, id, enabled)
-	case "agy", "dsh":
+	case "agy", "dsh", "local":
 		return a.moveSkillAside(agent, id, enabled)
 	}
 	return fmt.Errorf("Unknown agent %q", agent)
@@ -622,7 +631,7 @@ func (a *AgentSkills) offDir(agent string) string {
 }
 
 // movesSkillsAside: the agent has no skill switch of its own (a turned-off skill is moved out of its folder).
-func movesSkillsAside(agent string) bool { return agent == "agy" || agent == "dsh" }
+func movesSkillsAside(agent string) bool { return agent == "agy" || agent == "dsh" || agent == "local" }
 
 func (a *AgentSkills) skillOff(agent, id string) bool {
 	_, err := os.Lstat(filepath.Join(a.offDir(agent), id))
