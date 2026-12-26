@@ -35,7 +35,8 @@ internal fun SettingsHome(access: SettingsAvailability, open: (SettingsSection) 
     val ai = listOf(
         row(AGENTS, icons.Agents, blue),
         row(JARVIS, icons.Voice, violet),
-        row(TEAMS, icons.Teams, green)
+        row(TEAMS, icons.Teams, green),
+        row(VIDEO_GPU, icons.Agents, blue)
     )
     val workspace = listOf(
         row(TERMINAL, icons.Terminal, green),
