@@ -13,6 +13,8 @@ on:
       - "antigem-source/app/src/main/java/ai/antigem/ui/components/AgentLogo.kt"
       - "antigem-source/app/src/main/java/ai/antigem/ui/chat/ChatViewModel.kt"
       - "antigem-source/app/src/main/java/ai/antigem/ui/chat/ChatScreen.kt"
+      - "antigem-source/app/src/main/java/ai/antigem/ui/components/AgentPicker.kt"
+      - "antigem-source/app/src/main/java/ai/antigem/ui/components/CompactAgentPicker.kt"
       - "antigem-source/app/src/main/java/ai/antigem/data/web/SearxngSearch.kt"
       - "antigem-source/app/src/main/java/ai/antigem/ui/models/ModelSelectorBottomSheet.kt"
       - "antigem-source/app/src/main/java/ai/antigem/data/agent/openhands/OpenHandsChatBackend.kt"
