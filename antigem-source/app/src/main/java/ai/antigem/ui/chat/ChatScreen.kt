@@ -480,6 +480,12 @@ fun ChatScreen(
     val selectedModelId by viewModel.selectedModelId.collectAsState()
     val availableModels by viewModel.availableModels.collectAsState()
     val enabledModels by viewModel.enabledModels.collectAsState()
+    // Expose the Termux-hosted Qwen model in the same main model selector as cloud models.
+    val localModelsForMainPicker by viewModel.localBackend.availableModels.collectAsState()
+    val mainPickerModels = remember(enabledModels, localModelsForMainPicker, isAgyChat) {
+        if (isAgyChat) enabledModels + localModelsForMainPicker.filter { it.id == "qwen2.5-0.5b-gguf" && enabledModels.none { existing -> existing.id == it.id } }
+        else enabledModels
+    }
     val isRefreshingModels by viewModel.isRefreshingModels.collectAsState()
     val quotas by viewModel.quotas.collectAsState()
     val summarizingModelName by viewModel.summarizingModelName.collectAsState()
@@ -3613,13 +3619,19 @@ fun ChatScreen(
         } else {
             AgyModelPicker(
                 selectedModelId = selectedModelId,
-                availableModels = enabledModels,
+                availableModels = mainPickerModels,
                 quotas = quotas,
                 quotaSummary = quotaSummary,
                 isRefreshing = isRefreshingModels,
                 isRunning = isActivelyRunning,
                 onRefresh = { if (isOpenHandsChat) viewModel.openHandsBackend.refreshModels() else viewModel.refreshQuotas(force = true, showToastFeedback = true) },
-                onSelectModel = { modelId -> viewModel.selectModel(modelId) },
+                onSelectModel = { modelId ->
+                    if (modelId == "qwen2.5-0.5b-gguf") {
+                        // Route this choice to the existing local llama-server backend in the same chat UI.
+                        viewModel.localBackend.selectModel(modelId)
+                        viewModel.startNewChat(AgentKind.LOCAL)
+                    } else viewModel.selectModel(modelId)
+                },
                 onDismiss = dismiss
             )
         }
