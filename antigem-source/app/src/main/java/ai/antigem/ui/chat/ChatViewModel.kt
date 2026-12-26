@@ -890,8 +890,8 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             "latest", "current", "today", "recent", "documentation", "docs", "api", "version", "release",
             "benchmark", "compare", "price", "gpu", "model", "install", "error", "stack trace", "source code",
             "open source", "flutter", "kotlin", "gradle", "android", "python", "termux", "llama.cpp", "mcp",
-            "searxng", "कोड", "रिपॉजिटरी", "गिटहब", "खोज", "रिसर्च", "ताज़ा", "अभी का",
-            "डॉक्यूमेंटेशन", "मॉडल", "जीपीयू", "एरर", "इंस्टॉल"
+            "searxng", "web", "website", "webpage", "browse", "open url", "open website", "वेबसाइट", "वेब", "खोलो", "खोलना", "देखो", "जानकारी", "खोज", "रिसर्च", "ताज़ा", "अभी का",
+            "डॉक्यूमेंटेशन", "मॉडल", "जीपीयू", "एरर", "इंस्टॉल", "लिंक", "ऑनलाइन"
         )
         return triggers.any(text::contains)
     }
@@ -917,7 +917,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
         // Results are passed to the active agent's normal response pipeline (SearXNG is not an LLM).
         if (!skipSearxng && (selectedModelId.value == ai.antigem.data.web.SearxngSearch.MODEL_ID || shouldAutoResearch(content))) {
             viewModelScope.launch {
-                val searched = ai.antigem.data.web.SearxngSearch.searchForAgents(content)
+                val searched = ai.antigem.data.web.SearxngSearch.researchForAgents(content)
                 searched.fold(
                     onSuccess = { results ->
                         if (results.isEmpty()) {
@@ -925,7 +925,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
                             delivery?.rejected()
                         } else {
                             val evidence = results.joinToString("\n\n") { r ->
-                                "Title: ${r.title}\nURL: ${r.url}\nSnippet: ${r.snippet}"
+                                "Title: ${r.title}\nURL: ${r.url}\nSnippet: ${r.snippet}\nPage content: ${r.pageText.take(7000)}"
                             }
                             sendNow(
                                 "Use these live SearXNG web search results to answer the user's question. Cite the supplied URLs in your answer.\n\nQuestion: $content\n\nSearch results:\n$evidence",
