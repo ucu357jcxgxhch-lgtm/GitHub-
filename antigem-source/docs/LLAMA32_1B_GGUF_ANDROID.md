@@ -46,3 +46,8 @@ To return to Qwen, stop Llama and run `bash scripts/run-qwen25-0.5b-gguf.sh`, th
 ## Important device limitation
 
 Both model entries remain visible in the same picker, but a single llama.cpp server loads one GGUF at a time. Do not run both models simultaneously on a 4 GB phone; switch the Termux server when switching models. The app does not bundle or automatically download either GGUF. Keep at least 1 GB of free storage for the Llama file plus temporary download space. CPU speed depends on the phone and context length.
+
+
+## Main agent switcher
+
+The main chat agent switcher also exposes both `Qwen2.5-0.5B` and `Llama 3.2 1B` as separate choices under the On-device agent. Selecting either choice opens an On-device chat with that model selected. Only one llama.cpp GGUF server/model can be active on port 8080 at a time.
