@@ -482,6 +482,11 @@ fun ChatScreen(
     val enabledModels by viewModel.enabledModels.collectAsState()
     // Expose the Termux-hosted Qwen model in the same main model selector as cloud models.
     val localModelsForMainPicker by viewModel.localBackend.availableModels.collectAsState()
+    val selectedLocalModelId by viewModel.localBackend.selectedModelId.collectAsState()
+    val localAgentModelChoices = remember(localModelsForMainPicker) {
+        localModelsForMainPicker.filter { it.id in setOf("qwen2.5-0.5b-gguf", "llama-3.2-1b-gguf") }
+            .map { it.id to it.displayName.substringBefore(" (GGUF") }
+    }
     // Keep the Termux Qwen entry in the shared all-models picker regardless of the active AGY chat subtype.
     val mainPickerModels = remember(enabledModels, localModelsForMainPicker) {
         enabledModels +
@@ -1628,7 +1633,13 @@ fun ChatScreen(
             onNewJarvisChat = if (showJarvisShortcut) { { showJarvisModeConfirmation = true } } else null,
             teamsSelected = linkedTeamMember != null,
             onOpenTeams = if (teamsAvailable) { { ai.antigem.ui.teams.TeamsOverlayState.showNewChatPicker.value = true } } else null,
-            onOpenVideo = { navigation.settings(SettingsLaunch(SettingsRoute.of(SettingsSection.VIDEO_GPU))) }
+            onOpenVideo = { navigation.settings(SettingsLaunch(SettingsRoute.of(SettingsSection.VIDEO_GPU))) },
+            localModelChoices = localAgentModelChoices,
+            selectedLocalModelId = selectedLocalModelId,
+            onSelectLocalModel = { modelId ->
+                pickAgent(ai.antigem.domain.model.AgentKind.LOCAL)
+                viewModel.localBackend.selectModel(modelId)
+            }
         )
     }
 
