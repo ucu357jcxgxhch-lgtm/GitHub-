@@ -91,6 +91,8 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import ai.antigem.data.agent.opencode.OpenCodeAuth
+import ai.antigem.data.agent.opencode.OpenCodeCustomModel
+import ai.antigem.data.agent.opencode.OpenCodeCustomProvider
 import ai.antigem.data.agent.opencode.OpenCodeChatBackend
 import ai.antigem.data.preferences.AuthPreferences
 import ai.antigem.ui.claude.ClaudeCard
@@ -158,6 +160,7 @@ fun OpenCodeProvidersPage(backend: OpenCodeChatBackend) {
     var disconnecting by remember { mutableStateOf<AccountTarget?>(null) }
     var busyCredentialId by remember { mutableStateOf<String?>(null) }
     var showAll by remember { mutableStateOf(false) }
+    var qwenPresetBusy by remember { mutableStateOf(false) }
 
     suspend fun reload() {
         loading = true
@@ -264,6 +267,60 @@ fun OpenCodeProvidersPage(backend: OpenCodeChatBackend) {
                     }
                 }
             }
+        }
+    }
+
+    ClaudeCard(Modifier.searchableSetting(
+        SettingsSection.OPENCODE_PAGE, "Qwen local models", keywords = "qwen 1.5b 3b coder local gguf llama cpp", page = "PROVIDERS"
+    )) {
+        Text("Qwen local models", fontWeight = FontWeight.Bold, fontSize = 14.sp)
+        Text(
+            "Add Qwen2.5 1.5B Instruct and Qwen2.5-Coder-3B to the same OpenCode chat model picker. Start one matching GGUF model in Termux on port 8080 before chatting.",
+            fontSize = 11.5.sp, lineHeight = 15.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.65f)
+        )
+        Spacer(Modifier.height(8.dp))
+        Button(
+            enabled = !qwenPresetBusy,
+            onClick = {
+                qwenPresetBusy = true
+                scope.launch {
+                    val existing = backend.client.customProviders().getOrNull().orEmpty()
+                        .firstOrNull { it.id == "qwen-local-llama" }
+                    val preset = OpenCodeCustomProvider(
+                        id = existing?.id.orEmpty(),
+                        name = "Qwen Local (llama.cpp)",
+                        kind = "openai",
+                        base_url = "http://127.0.0.1:8080/v1",
+                        api_key = "-",
+                        models = listOf(
+                            OpenCodeCustomModel(
+                                id = "Qwen2.5-1.5B-Instruct",
+                                name = "Qwen2.5 1.5B Instruct (Local)",
+                                context_length = 1024,
+                                max_output_tokens = 512
+                            ),
+                            OpenCodeCustomModel(
+                                id = "Qwen2.5-Coder-3B-Instruct",
+                                name = "Qwen2.5 Coder 3B (Local)",
+                                context_length = 1024,
+                                max_output_tokens = 512
+                            )
+                        )
+                    )
+                    backend.client.saveCustomProvider(preset)
+                        .onSuccess {
+                            backend.refreshModels()
+                            toast("Qwen models added to the chat model list")
+                        }
+                        .onFailure { toast("Could not add Qwen models: ${it.message}", ok = false) }
+                    qwenPresetBusy = false
+                }
+            },
+            shape = RoundedCornerShape(12.dp),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            if (qwenPresetBusy) CircularProgressIndicator(Modifier.size(16.dp), strokeWidth = 2.dp)
+            else Text("Add both Qwen models to chat")
         }
     }
 
