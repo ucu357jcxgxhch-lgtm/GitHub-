@@ -33,6 +33,8 @@ on:
       - "antigem-source/app/src/main/java/ai/antigem/data/agent/local/LocalChatBackend.kt"
       - "antigem-source/scripts/run-qwen25-0.5b-gguf.sh"
       - "antigem-source/docs/QWEN25_GGUF_ANDROID.md"
+      - "antigem-source/scripts/run-llama32-1b-gguf.sh"
+      - "antigem-source/docs/LLAMA32_1B_GGUF_ANDROID.md"
       - "antigem-source/app/src/main/java/ai/antigem/data/local/LocalTerminalManager.kt"
       - "antigem-source/app/src/main/java/com/termux/view/TerminalView.java"
       - "antigem-source/app/src/main/java/ai/antigem/ui/onboarding/OnboardingHost.kt"
