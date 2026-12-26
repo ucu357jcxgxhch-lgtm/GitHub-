@@ -1,6 +1,9 @@
 package ai.antigem.data.web
 
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.async
+import kotlinx.coroutines.awaitAll
+import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.withContext
 import okhttp3.OkHttpClient
 import okhttp3.Request
@@ -16,7 +19,7 @@ object SearxngSearch {
     const val MODEL_ID = "searxng-search"
     private const val BASE_URL = "http://127.0.0.1:8080"
 
-    data class ResultItem(val title: String, val url: String, val snippet: String)
+    data class ResultItem(val title: String, val url: String, val snippet: String, val pageText: String = "")
 
     private val client = OkHttpClient.Builder()
         .connectTimeout(8, TimeUnit.SECONDS)
@@ -75,6 +78,40 @@ object SearxngSearch {
                 Result.failure(error)
             }
         )
+    }
+
+    /**
+     * Research entry point shared by every chat agent/model.
+     * Reads a directly supplied URL, or searches and extracts readable text from top pages.
+     */
+    suspend fun researchForAgents(query: String, limit: Int = 5): Result<List<ResultItem>> {
+        val directUrls = Regex("""https?://[^\\s<>\\"']+""")
+            .findAll(query)
+            .map { it.value.trimEnd('.', ',', ')', ']', '}', '!', '?') }
+            .distinct()
+            .take(3)
+            .toList()
+
+        val base = if (directUrls.isNotEmpty()) {
+            Result.success(directUrls.map { ResultItem(it, it, "User supplied URL") })
+        } else {
+            searchForAgents(query, limit)
+        }
+        if (base.isFailure) return base
+
+        return runCatching {
+            coroutineScope {
+                base.getOrThrow().take(3).map { item ->
+                    async {
+                        val page = WebSearchManager.readUrl(item.url, maxLength = 7000).getOrNull()
+                        if (page != null) item.copy(
+                            title = page.title.ifBlank { item.title },
+                            pageText = page.text
+                        ) else item
+                    }
+                }.awaitAll()
+            }
+        }
     }
 
 }
