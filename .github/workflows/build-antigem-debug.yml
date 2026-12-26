@@ -42,6 +42,8 @@ on:
       - "antigem-source/app/src/main/java/ai/antigem/ui/settings/home/SettingsHome.kt"
       - "antigem-source/app/src/main/res/drawable-nodpi/tilak_profile.jpg"
       - "antigem-source/docs/KAGGLE_GPU_VIDEO_SETUP.md"
+      - "antigem-source/kaggle-video-worker/server.py"
+      - "antigem-source/kaggle-video-worker/requirements.txt"
   workflow_dispatch:
 
 permissions:
