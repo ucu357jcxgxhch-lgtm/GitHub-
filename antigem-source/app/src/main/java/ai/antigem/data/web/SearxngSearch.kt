@@ -85,7 +85,7 @@ object SearxngSearch {
      * Reads a directly supplied URL, or searches and extracts readable text from top pages.
      */
     suspend fun researchForAgents(query: String, limit: Int = 5): Result<List<ResultItem>> {
-        val directUrls = Regex("""https?://[^\\s<>\\"']+""")
+        val directUrls = Regex("""https?://[^\s<>"']+""")
             .findAll(query)
             .map { it.value.trimEnd('.', ',', ')', ']', '}', '!', '?') }
             .distinct()
