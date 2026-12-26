@@ -882,6 +882,20 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
         return true
     }
 
+    private fun shouldAutoResearch(query: String): Boolean {
+        val text = query.trim().lowercase()
+        if (text.length < 12) return false
+        val triggers = listOf(
+            "search", "research", "look up", "find online", "check github", "github", "repo", "repository",
+            "latest", "current", "today", "recent", "documentation", "docs", "api", "version", "release",
+            "benchmark", "compare", "price", "gpu", "model", "install", "error", "stack trace", "source code",
+            "open source", "flutter", "kotlin", "gradle", "android", "python", "termux", "llama.cpp", "mcp",
+            "searxng", "कोड", "रिपॉजिटरी", "गिटहब", "खोज", "रिसर्च", "ताज़ा", "अभी का",
+            "डॉक्यूमेंटेशन", "मॉडल", "जीपीयू", "एरर", "इंस्टॉल"
+        )
+        return triggers.any(text::contains)
+    }
+
     private fun sendNow(content: String, delivery: QueueDelivery? = null, skipSearxng: Boolean = false): Boolean {
         if (preparingTeamDm()) {
             delivery?.rejected()
@@ -898,11 +912,12 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
             return false
         }
         val destination = currentConversation.value?.let { queueKey(it.agent, it.id) }
-        // SearXNG is a search provider, not an LLM: retrieve real search results, then pass them
-        // into the currently selected chat agent so its normal response pipeline can summarize them.
-        if (!skipSearxng && selectedModelId.value == ai.antigem.data.web.SearxngSearch.MODEL_ID) {
+        // Shared Web Research runs before backend dispatch, so every enabled chat agent can use it.
+        // Explicit SearXNG model selection always searches; otherwise research-triggered requests search automatically.
+        // Results are passed to the active agent's normal response pipeline (SearXNG is not an LLM).
+        if (!skipSearxng && (selectedModelId.value == ai.antigem.data.web.SearxngSearch.MODEL_ID || shouldAutoResearch(content))) {
             viewModelScope.launch {
-                val searched = ai.antigem.data.web.SearxngSearch.search(content)
+                val searched = ai.antigem.data.web.SearxngSearch.searchForAgents(content)
                 searched.fold(
                     onSuccess = { results ->
                         if (results.isEmpty()) {
