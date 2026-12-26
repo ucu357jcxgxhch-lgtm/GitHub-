@@ -17,7 +17,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.KeyboardArrowDown
-import androidx.compose.material.icons.filled.PhoneAndroid
+import androidx.compose.material.icons.outlined.PhoneAndroid
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -78,7 +78,7 @@ internal fun CompactAgentPicker(
                 add(AgentChoice(
                     "local_model:$modelId", modelName,
                     selected == AgentKind.LOCAL && selectedLocalModelId == modelId,
-                    { Icon(Icons.Default.PhoneAndroid, null, Modifier.size(it.dp), tint = MaterialTheme.colorScheme.primary) },
+                    { Icon(Icons.Outlined.PhoneAndroid, null, Modifier.size(it.dp), tint = MaterialTheme.colorScheme.primary) },
                     "On-device model", MaterialTheme.colorScheme.primary
                 ) { onSelectLocalModel(modelId) })
             }
