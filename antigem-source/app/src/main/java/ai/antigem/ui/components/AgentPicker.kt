@@ -75,15 +75,18 @@ fun AgentPicker(
     onNewJarvisChat: (() -> Unit)? = null,
     teamsSelected: Boolean = false,
     onOpenTeams: (() -> Unit)? = null,
-    onOpenVideo: (() -> Unit)? = null
+    onOpenVideo: (() -> Unit)? = null,
+    localModelChoices: List<Pair<String, String>> = emptyList(),
+    selectedLocalModelId: String = "",
+    onSelectLocalModel: ((String) -> Unit)? = null
 ) {
     val visibleAgents = AgentKind.entries.filter { it in agents }
     if (ai.antigem.theme.ModernUi.compact) {
-        CompactAgentPicker(selected, visibleAgents, statusColors, statusLabels, teamsSelected, onSelect, onNewJarvisChat, onOpenTeams, onOpenVideo, modifier)
+        CompactAgentPicker(selected, visibleAgents, statusColors, statusLabels, teamsSelected, onSelect, onNewJarvisChat, onOpenTeams, onOpenVideo, modifier, localModelChoices, selectedLocalModelId, onSelectLocalModel)
         return
     }
     if (agents.size < 2 && onNewJarvisChat == null && onOpenTeams == null) return
-    val itemCount = visibleAgents.size + (if (onNewJarvisChat != null) 1 else 0) + (if (onOpenTeams != null) 1 else 0) + (if (onOpenVideo != null) 1 else 0)
+    val itemCount = visibleAgents.size + localModelChoices.size + (if (onNewJarvisChat != null) 1 else 0) + (if (onOpenTeams != null) 1 else 0) + (if (onOpenVideo != null) 1 else 0)
     Row(
         modifier = modifier
             .fillMaxWidth()
@@ -101,6 +104,17 @@ fun AgentPicker(
                 statusLabel = statusLabels[agent],
                 onClick = { onSelect(agent) }
             )
+        }
+        if (AgentKind.LOCAL in visibleAgents && onSelectLocalModel != null) {
+            localModelChoices.forEach { (modelId, modelName) ->
+                val active = selected == AgentKind.LOCAL && selectedLocalModelId == modelId
+                ChatPickerBadge(
+                    label = modelName,
+                    background = Cyan.copy(alpha = if (active) 0.22f else 0.14f).compositeOver(MaterialTheme.colorScheme.surface),
+                    selectionColor = Cyan.takeIf { active },
+                    modifier = Modifier.clickable(role = Role.Tab) { onSelectLocalModel(modelId) }
+                ) { Icon(Icons.Outlined.PhoneAndroid, null, tint = Cyan, modifier = Modifier.size(20.dp)) }
+            }
         }
         if (onOpenVideo != null) {
             ChatPickerBadge(
