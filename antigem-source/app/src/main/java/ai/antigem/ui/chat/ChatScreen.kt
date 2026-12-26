@@ -482,18 +482,21 @@ fun ChatScreen(
     val enabledModels by viewModel.enabledModels.collectAsState()
     // Expose the Termux-hosted Qwen model in the same main model selector as cloud models.
     val localModelsForMainPicker by viewModel.localBackend.availableModels.collectAsState()
+    val openCodeModelsForMainPicker by viewModel.openCodeBackend.availableModels.collectAsState()
     val selectedLocalModelId by viewModel.localBackend.selectedModelId.collectAsState()
     val localAgentModelChoices = remember(localModelsForMainPicker) {
         localModelsForMainPicker.filter { it.id in setOf("qwen2.5-0.5b-gguf", "llama-3.2-1b-gguf") }
             .map { it.id to it.displayName.substringBefore(" (GGUF") }
     }
     // Keep the Termux Qwen entry in the shared all-models picker regardless of the active AGY chat subtype.
-    val mainPickerModels = remember(enabledModels, localModelsForMainPicker) {
-        enabledModels +
+    val mainPickerModels = remember(enabledModels, localModelsForMainPicker, openCodeModelsForMainPicker) {
+        val baseModels = enabledModels +
             localModelsForMainPicker.filter {
                 it.id in setOf("qwen2.5-0.5b-gguf", "llama-3.2-1b-gguf") &&
                     enabledModels.none { existing -> existing.id == it.id }
-            } +
+            }
+        baseModels +
+            openCodeModelsForMainPicker.filter { model -> baseModels.none { it.id == model.id } } +
             AiModel(
                 id = ai.antigem.data.web.SearxngSearch.MODEL_ID,
                 displayName = "SearXNG Search",
@@ -3615,7 +3618,7 @@ fun ChatScreen(
     ai.antigem.ui.models.ModelPickerDropdown(
         expanded = windowVisible && showModelSelector,
         name = composerModel.displayName,
-        modelCount = enabledModels.size,
+        modelCount = mainPickerModels.size,
         onDismiss = { showModelSelector = false }
     ) { dismiss ->
         if (isClaudeChat) {
@@ -3652,6 +3655,10 @@ fun ChatScreen(
                         // Route either GGUF choice to the existing local llama-server backend in the same chat UI.
                         viewModel.localBackend.selectModel(modelId)
                         viewModel.startNewChat(AgentKind.LOCAL)
+                    } else if (openCodeModelsForMainPicker.any { it.id == modelId }) {
+                        // OpenCode provider models (including Qwen2.5 Coder 3B) appear in this same chat model menu.
+                        viewModel.openCodeBackend.selectModel(modelId)
+                        viewModel.startNewChat(AgentKind.OPENCODE)
                     } else if (modelId == ai.antigem.data.web.SearxngSearch.MODEL_ID) {
                         viewModel.selectModel(modelId)
                     } else viewModel.selectModel(modelId)
