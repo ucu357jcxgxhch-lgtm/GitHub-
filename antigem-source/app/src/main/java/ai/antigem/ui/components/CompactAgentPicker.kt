@@ -59,7 +59,10 @@ internal fun CompactAgentPicker(
     onNewJarvisChat: (() -> Unit)?,
     onOpenTeams: (() -> Unit)?,
     onOpenVideo: (() -> Unit)?,
-    modifier: Modifier
+    modifier: Modifier,
+    localModelChoices: List<Pair<String, String>> = emptyList(),
+    selectedLocalModelId: String = "",
+    onSelectLocalModel: ((String) -> Unit)? = null
 ) {
     val choices = buildList {
         agents.forEach { agent ->
@@ -68,6 +71,16 @@ internal fun CompactAgentPicker(
                 { AgentLogo(agent, Modifier.size(it.dp)) },
                 statusLabels[agent], statusColors[agent]
             ) { onSelect(agent) })
+        }
+        if (AgentKind.LOCAL in agents && onSelectLocalModel != null) {
+            localModelChoices.forEach { (modelId, modelName) ->
+                add(AgentChoice(
+                    "local_model:$modelId", modelName,
+                    selected == AgentKind.LOCAL && selectedLocalModelId == modelId,
+                    { Icon(Icons.Default.PhoneAndroid, null, Modifier.size(it.dp), tint = MaterialTheme.colorScheme.primary) },
+                    "On-device model", MaterialTheme.colorScheme.primary
+                ) { onSelectLocalModel(modelId) })
+            }
         }
         if (onOpenVideo != null) {
             add(AgentChoice("video_generation", "Video Generation", false, { Text("🎬", fontSize = (it * 0.9f).sp) }, "Server offline", Color.Gray, onOpenVideo))
