@@ -119,7 +119,8 @@ enum class OpenCodeSettingsPage(private val titleText: () -> String, private val
     DEFAULTS({ L.common.permissions }, { L.opencode.settings.whatOpencodeAsksBeforeActingAnd }),
     PROVIDERS({ L.settings.agents.provider }, { L.opencode.settings.signInOrAddAnApi }),
     MCP({ L.common.mcpServers }, { L.opencode.settings.toolsOpencodeCanCallPresetsAnd }),
-    SKILLS({ L.common.skills }, { L.opencode.settings.addSkillsFromGithubUpdateOr })
+    SKILLS({ L.common.skills }, { L.opencode.settings.addSkillsFromGithubUpdateOr }),
+    COMFYUI({ "ComfyUI Video" }, { "Connect and inspect a ComfyUI server" })
 ;
     val title: String get() = titleText()
     val subtitle: String get() = subtitleText()
@@ -134,6 +135,12 @@ fun OpenCodeSettingsScreen(
     onOpenRea: () -> Unit = {},
     onOpenReaGroups: () -> Unit = {}
 ) {
+    if (page == OpenCodeSettingsPage.COMFYUI) {
+        Column(Modifier.fillMaxSize().settingsScroll(rememberScrollState()).padding(16.dp)) {
+            ComfyUiSettingsScreen()
+        }
+        return
+    }
     if (page == OpenCodeSettingsPage.SKILLS) {
         Column(
             Modifier.fillMaxSize().settingsScroll(rememberScrollState()).padding(16.dp),
