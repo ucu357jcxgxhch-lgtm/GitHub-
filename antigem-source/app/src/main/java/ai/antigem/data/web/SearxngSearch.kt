@@ -56,4 +56,25 @@ object SearxngSearch {
                 }
             }
         }
+    /**
+     * Shared agent research: prefer the configured local SearXNG instance, then fall back
+     * to the app's existing free DuckDuckGo search if SearXNG is offline or JSON is disabled.
+     */
+    suspend fun searchForAgents(query: String, limit: Int = 6): Result<List<ResultItem>> {
+        val primary = search(query, limit)
+        if (primary.isSuccess && !primary.getOrNull().isNullOrEmpty()) return primary
+
+        val fallback = WebSearchManager.search(query, limit)
+        return fallback.fold(
+            onSuccess = { rows ->
+                val mapped = rows.map { ResultItem(it.title, it.url, it.snippet) }
+                if (mapped.isNotEmpty()) Result.success(mapped)
+                else primary
+            },
+            onFailure = { error ->
+                Result.failure(error)
+            }
+        )
+    }
+
 }
