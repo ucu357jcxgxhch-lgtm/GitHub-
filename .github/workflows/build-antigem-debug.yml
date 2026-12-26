@@ -6,6 +6,7 @@ on:
       - antigem-import
     paths:
       - ".github/workflows/build-antigem-debug.yml"
+      - "antigem-source/agy_ide_bridge/pkg/plugins/agentskills.go"
       - "antigem-source/app/src/main/java/ai/antigem/ui/opencode/OpenCodeSettingsScreen.kt"
       - "antigem-source/chat-models/src/main/java/ai/antigem/domain/model/AgentKind.kt"
       - "antigem-source/app/src/main/java/ai/antigem/ui/components/AgentBrand.kt"
@@ -28,7 +29,6 @@ on:
       - "antigem-source/app/src/main/java/ai/antigem/data/agent/opencode/OpenCodeChatBackend.kt"
       - "antigem-source/app/src/main/java/ai/antigem/data/agent/opencode/OpenCodePreferences.kt"
       - "antigem-source/app/src/main/java/ai/antigem/data/agent/local/LocalChatBackend.kt"
-      - "antigem-source/app/src/main/java/ai/antigem/ui/settings/extensions/AgentSkillsPanel.kt"
       - "antigem-source/scripts/run-qwen25-0.5b-gguf.sh"
       - "antigem-source/docs/QWEN25_GGUF_ANDROID.md"
       - "antigem-source/app/src/main/java/ai/antigem/data/local/LocalTerminalManager.kt"
