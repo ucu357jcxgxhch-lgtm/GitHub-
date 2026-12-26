@@ -58,6 +58,7 @@ internal fun CompactAgentPicker(
     onSelect: (AgentKind) -> Unit,
     onNewJarvisChat: (() -> Unit)?,
     onOpenTeams: (() -> Unit)?,
+    onOpenVideo: (() -> Unit)?,
     modifier: Modifier
 ) {
     val choices = buildList {
@@ -67,6 +68,9 @@ internal fun CompactAgentPicker(
                 { AgentLogo(agent, Modifier.size(it.dp)) },
                 statusLabels[agent], statusColors[agent]
             ) { onSelect(agent) })
+        }
+        if (onOpenVideo != null) {
+            add(AgentChoice("video_generation", "Video Generation", false, { Text("🎬", fontSize = (it * 0.9f).sp) }, "Server offline", Color.Gray, onOpenVideo))
         }
         if (onNewJarvisChat != null) {
             add(AgentChoice("jarvis", L.common.jarvis, false, { JarvisBotIcon(it.dp, Cyan) }, pick = onNewJarvisChat))
@@ -170,7 +174,7 @@ internal fun CompactAgentPicker(
         // One column lets the glass popup measure all agents and optional shortcuts.
         Column(Modifier.fillMaxWidth().padding(horizontal = 6.dp)) {
             choices.forEachIndexed { index, choice ->
-                if (index == agents.size && index > 0) ChatMenuDivider()
+                if ((index == agents.size || index == agents.size + (if (onOpenVideo != null) 1 else 0)) && index > 0) ChatMenuDivider()
                 AgentPickerOption(choice, checked = pending?.let { it.id == choice.id } ?: choice.active) {
                     if (open && (entry == null || (entry.shown && !entry.accepted))) {
                         entry?.accepted = true
