@@ -86,7 +86,10 @@ class LocalChatBackend(
     val status: StateFlow<LocalLlmStatus?> = _status.asStateFlow()
     private val _availableModels = MutableStateFlow<List<AiModel>>(listOf(
         AiModel(id = QWEN_MODEL_ID, displayName = "Qwen2.5-0.5B (GGUF · llama.cpp)",
-            description = "Local Termux llama-server · 127.0.0.1:8080",
+            description = "Termux llama-server · start Qwen launcher on port 8080",
+            supportsThinking = false, supportsImages = false, contextLimit = 2048),
+        AiModel(id = LLAMA32_MODEL_ID, displayName = "Llama 3.2 1B Instruct (GGUF · llama.cpp)",
+            description = "Meta · Termux llama-server · start Llama launcher on port 8080",
             supportsThinking = false, supportsImages = false, contextLimit = 2048)
     ))
     /** The downloaded models, for the model picker. */
@@ -122,10 +125,13 @@ class LocalChatBackend(
     }
 
     fun selectedModel(): LocalLlmModel? = _status.value?.models?.firstOrNull { it.id == _selectedModelId.value && it.installed }
-        ?: if (_selectedModelId.value == QWEN_MODEL_ID) LocalLlmModel(
-            id = QWEN_MODEL_ID, name = "Qwen2.5-0.5B (GGUF · llama.cpp)",
-            description = "Termux llama-server", installed = true, context = 2048, max_context = 2048
-        ) else null
+        ?: when (_selectedModelId.value) {
+            QWEN_MODEL_ID -> LocalLlmModel(id = QWEN_MODEL_ID, name = "Qwen2.5-0.5B (GGUF · llama.cpp)",
+                description = "Termux llama-server", installed = true, context = 2048, max_context = 2048)
+            LLAMA32_MODEL_ID -> LocalLlmModel(id = LLAMA32_MODEL_ID, name = "Llama 3.2 1B Instruct (GGUF · llama.cpp)",
+                description = "Termux llama-server", installed = true, context = 2048, max_context = 2048)
+            else -> null
+        }
 
     // ------------------------------------------------------------------ lifecycle
 
@@ -172,17 +178,20 @@ class LocalChatBackend(
                 .onSuccess { s ->
                     _status.value = s
                     val installed = s.models.filter { it.installed }
-                    _availableModels.value = listOf(AiModel(
-                        id = QWEN_MODEL_ID, displayName = "Qwen2.5-0.5B (GGUF · llama.cpp)",
-                        description = "Termux llama-server · 127.0.0.1:8080",
-                        supportsThinking = false, supportsImages = false, contextLimit = 2048
-                    )) + installed.map { m ->
+                    _availableModels.value = listOf(
+                        AiModel(id = QWEN_MODEL_ID, displayName = "Qwen2.5-0.5B (GGUF · llama.cpp)",
+                            description = "Termux llama-server · start Qwen launcher on port 8080",
+                            supportsThinking = false, supportsImages = false, contextLimit = 2048),
+                        AiModel(id = LLAMA32_MODEL_ID, displayName = "Llama 3.2 1B Instruct (GGUF · llama.cpp)",
+                            description = "Meta · Termux llama-server · start Llama launcher on port 8080",
+                            supportsThinking = false, supportsImages = false, contextLimit = 2048)
+                    ) + installed.map { m ->
                         AiModel(
                             id = m.id, displayName = m.name, description = m.description.orEmpty(),
                             supportsThinking = m.thinking, supportsImages = m.images, contextLimit = m.context
                         )
                     }
-                    if (_selectedModelId.value != QWEN_MODEL_ID && installed.none { it.id == _selectedModelId.value }) {
+                    if (_selectedModelId.value !in setOf(QWEN_MODEL_ID, LLAMA32_MODEL_ID) && installed.none { it.id == _selectedModelId.value }) {
                         (installed.firstOrNull { it.id == prefs.model.value } ?: installed.firstOrNull())?.let { _selectedModelId.value = it.id }
                     }
                     _state.value = when {
@@ -496,7 +505,7 @@ class LocalChatBackend(
         if (_status.value == null) refreshStatusNow()
         val s = _status.value
         val model = selectedModel()
-        if (_selectedModelId.value == QWEN_MODEL_ID) {
+        if (_selectedModelId.value == QWEN_MODEL_ID || _selectedModelId.value == LLAMA32_MODEL_ID) {
             generateWithLlamaServer(c, settings)
             return
         }
@@ -538,7 +547,7 @@ class LocalChatBackend(
     }
 
 
-    /** Qwen GGUF runs in Termux; llama.cpp exposes the OpenAI-compatible chat endpoint. */
+    /** Qwen and Llama GGUF models run one-at-a-time in Termux; llama.cpp exposes the OpenAI-compatible endpoint. */
     private suspend fun generateWithLlamaServer(c: LocalChat, settings: LocalChatSettings) {
         val started = System.currentTimeMillis()
         try {
@@ -550,8 +559,10 @@ class LocalChatBackend(
                     messages.put(org.json.JSONObject().put("role", m.role).put("content", m.content))
                 }
             }
+            val selectedId = _selectedModelId.value
+            val modelAlias = if (selectedId == LLAMA32_MODEL_ID) LLAMA32_MODEL_ALIAS else QWEN_MODEL_ALIAS
             val body = org.json.JSONObject()
-                .put("model", "Qwen2.5-0.5B-Instruct")
+                .put("model", modelAlias)
                 .put("messages", messages)
                 .put("temperature", settings.temperature ?: 0.7)
                 .put("max_tokens", settings.maxOutput.coerceIn(64, 2048))
@@ -574,7 +585,7 @@ class LocalChatBackend(
             val msg = LocalMessage(
                 id = live?.id ?: UUID.randomUUID().toString(), role = "assistant", content = answer,
                 totalTokens = 0, outputTokens = 0, durationMs = System.currentTimeMillis() - started,
-                modelId = QWEN_MODEL_ID
+                modelId = selectedId
             )
             val done = c.copy(messages = c.messages + msg, updatedAt = now(), lastTokens = estimate(c.copy(messages = c.messages + msg)))
             live = null
@@ -582,8 +593,9 @@ class LocalChatBackend(
             store.onTurnEnded(kind, c.id, false, false)
             _contextUsed.value = done.lastTokens
         } catch (e: Exception) {
-            Log.w(TAG, "Qwen llama-server request failed", e)
-            fail(c, e.message ?: "Cannot reach Qwen. Start llama-server in Termux on 127.0.0.1:8080.")
+            Log.w(TAG, "GGUF llama-server request failed", e)
+            val modelName = if (_selectedModelId.value == LLAMA32_MODEL_ID) "Llama 3.2 1B" else "Qwen2.5-0.5B"
+            fail(c, e.message ?: "Cannot reach $modelName. Start its Termux launcher on 127.0.0.1:8080.")
         }
     }
 
@@ -818,6 +830,9 @@ class LocalChatBackend(
 
     companion object {
         private const val QWEN_MODEL_ID = "qwen2.5-0.5b-gguf"
+        private const val LLAMA32_MODEL_ID = "llama-3.2-1b-gguf"
+        private const val QWEN_MODEL_ALIAS = "Qwen2.5-0.5B-Instruct"
+        private const val LLAMA32_MODEL_ALIAS = "Llama-3.2-1B-Instruct"
         private const val QWEN_LLAMA_SERVER = "http://127.0.0.1:8080"
         private const val TAG = "LocalChatBackend"
         const val NEW_PREFIX = "local-new-"
