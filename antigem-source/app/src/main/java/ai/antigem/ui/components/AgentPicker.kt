@@ -74,15 +74,16 @@ fun AgentPicker(
     statusLabels: Map<AgentKind, String> = emptyMap(),
     onNewJarvisChat: (() -> Unit)? = null,
     teamsSelected: Boolean = false,
-    onOpenTeams: (() -> Unit)? = null
+    onOpenTeams: (() -> Unit)? = null,
+    onOpenVideo: (() -> Unit)? = null
 ) {
     val visibleAgents = AgentKind.entries.filter { it in agents }
     if (ai.antigem.theme.ModernUi.compact) {
-        CompactAgentPicker(selected, visibleAgents, statusColors, statusLabels, teamsSelected, onSelect, onNewJarvisChat, onOpenTeams, modifier)
+        CompactAgentPicker(selected, visibleAgents, statusColors, statusLabels, teamsSelected, onSelect, onNewJarvisChat, onOpenTeams, onOpenVideo, modifier)
         return
     }
     if (agents.size < 2 && onNewJarvisChat == null && onOpenTeams == null) return
-    val itemCount = visibleAgents.size + (if (onNewJarvisChat != null) 1 else 0) + (if (onOpenTeams != null) 1 else 0)
+    val itemCount = visibleAgents.size + (if (onNewJarvisChat != null) 1 else 0) + (if (onOpenTeams != null) 1 else 0) + (if (onOpenVideo != null) 1 else 0)
     Row(
         modifier = modifier
             .fillMaxWidth()
@@ -100,6 +101,14 @@ fun AgentPicker(
                 statusLabel = statusLabels[agent],
                 onClick = { onSelect(agent) }
             )
+        }
+        if (onOpenVideo != null) {
+            ChatPickerBadge(
+                label = "Video Generation",
+                background = Color(0xFF7C4DFF).copy(alpha = 0.14f).compositeOver(MaterialTheme.colorScheme.surface),
+                statusColor = Color.Gray,
+                modifier = Modifier.clickable(role = Role.Button, onClick = onOpenVideo)
+            ) { Text("🎬", fontSize = 23.sp) }
         }
         if (onNewJarvisChat != null) {
             val description = L.drawer.chatHistoryDrawer.newJarvisChat
