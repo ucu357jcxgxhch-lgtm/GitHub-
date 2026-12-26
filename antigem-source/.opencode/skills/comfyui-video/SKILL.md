@@ -1,36 +1,66 @@
 ---
 name: comfyui-video
-description: Generate videos through a connected ComfyUI server. Use when the user asks OpenCode to create, animate, render, or export a video. This is a tool skill, not a model or provider.
+description: Connect to a real ComfyUI server, inspect installed video models and nodes, validate an API workflow, render a video, and verify the output. Use for video creation requests.
 ---
 
 # ComfyUI Video Generation (OpenCode)
 
-Use ComfyUI as the video-rendering engine for this OpenCode session. Do not claim that OpenCode itself is a video model.
+ComfyUI is the rendering backend. OpenCode is the orchestrator; neither this skill nor an LLM model is itself a video generator.
 
-## Connection and preflight
+## 1. Configure COMFYUI_URL (required)
 
-1. Read the configured ComfyUI base URL from `COMFYUI_URL`. If it is not set, use `http://127.0.0.1:8188` only when OpenCode and ComfyUI run in the same host/network namespace. On Android, a PC/server or Colab runtime needs its reachable LAN/tunnel URL; do not assume the phone's localhost reaches another device.
-2. Check `GET {COMFYUI_URL}/system_stats` and `GET {COMFYUI_URL}/object_info`. If either fails, stop and report that ComfyUI is offline or unreachable. Never fabricate a successful render.
-3. Inspect installed node types and available checkpoints/LoRAs from `/object_info` and the ComfyUI model-list endpoints. Select only a workflow whose required nodes and model files are actually present.
-4. If no compatible video workflow is installed, ask the user to import a compatible ComfyUI API-format workflow (for example an image-to-video workflow using an installed Wan, LTX-Video, or other compatible video model). Do not invent workflow node IDs or assume a model is downloaded.
+Read `COMFYUI_URL` from the OpenCode process environment. It must be the base HTTP(S) URL of the machine running ComfyUI, without a trailing slash, for example:
 
-## Render procedure
+```sh
+export COMFYUI_URL="http://192.168.1.25:8188"
+```
 
-1. Clarify only essential video details; otherwise use sensible defaults: 5 seconds, 24 fps, 16:9, one shot, no audio unless requested.
-2. Load an API-format workflow JSON from the configured workflow directory or a user-provided file. Replace only documented prompt, image, seed, frame, width, height and model inputs. Preserve the workflow's node IDs and class types.
-3. Submit with `POST {COMFYUI_URL}/prompt` using JSON `{"prompt": <workflow>, "client_id": <stable-session-id>}`. Capture the returned `prompt_id`; a successful HTTP response means queued, not completed.
-4. Poll `GET {COMFYUI_URL}/history/{prompt_id}` until the prompt has completed or failed. For live progress, use `/ws?clientId=...` when available. Respect server errors and do not loop indefinitely.
-5. On completion, read the output image/video metadata from history. Retrieve each output using `GET {COMFYUI_URL}/view?filename=...&subfolder=...&type=...`. Save the actual returned file to the requested output location.
-6. Verify the file exists, has non-zero size, and is a playable video before telling the user it is ready. Report the exact output path and any warnings.
+For a persistent shell setup, add that export to the shell profile used to launch OpenCode, then restart OpenCode. For a managed/remote ComfyUI server, use its reachable HTTPS URL. Never put API keys or private tokens in a committed skill file, workflow JSON, chat transcript, or source code; use the server's approved secret/environment mechanism.
 
-## Safety, cost and honesty
+If `COMFYUI_URL` is unset, use `http://127.0.0.1:8188` only when OpenCode and ComfyUI share the same host and network namespace. On Android, phone localhost is the phone itself: use the PC's reachable LAN address or a secure tunnel URL. Do not guess an address. Validate that the URL uses HTTP or HTTPS and reject embedded credentials.
 
-- Prefer local ComfyUI and open-weight models. ComfyUI software is open source; model weights, hosting, GPU time and cloud services may have separate costs and licenses.
-- Never start a paid cloud GPU, spend credits, or upload private media to a remote service without explicit user approval.
-- A phone with limited RAM is generally a controller, not a suitable host for heavyweight video diffusion. Use a reachable PC/GPU server or a user-approved hosted runtime when needed.
-- Do not download multi-gigabyte checkpoints automatically without asking. Explain required disk space, VRAM, model license and estimated compute before installation or remote execution.
-- If connection, workflow, model, GPU or output verification fails, report the exact blocker. Never present a prompt, queue ID, preview image or mock output as a finished video.
+## 2. Test connection and discover real models
 
-## User-facing behavior
+Make bounded-time requests (connect timeout 5 seconds, total timeout 15 seconds):
 
-When the user says “make a video”, route the task here. If ComfyUI is reachable and a compatible workflow is ready, execute it end to end. Otherwise give the one concrete setup step needed to unblock generation. Keep this skill scoped to OpenCode; do not silently install or enable it for Claude Code, Codex, Antigravity, OpenHands or other agents.
+- `GET {COMFYUI_URL}/system_stats` — confirm server and device information.
+- `GET {COMFYUI_URL}/object_info` — discover actual installed node classes and input schemas.
+- Query model-list endpoints when supported: `/models/checkpoints`, `/models/loras`, `/models/unet`, `/models/diffusion_models`, `/models/vae`, `/models/text_encoders`, and `/models/clip_vision`. A 404 on an optional endpoint is not proof that ComfyUI is offline.
+
+Report the exact connection result, device/VRAM information if returned, and actual model filenames. Never label a model as installed based only on a repository README, a model name in a prompt, or an example workflow. Do not download multi-gigabyte weights automatically.
+
+## 3. Select and validate a video workflow
+
+Use a ComfyUI **API-format workflow JSON** whose node IDs, class types, required inputs and model filenames match the live `/object_info` response and installed files. Prefer a workflow already supplied by the user or present in the configured workflow directory.
+
+Before submission:
+- Parse the workflow JSON and verify every node class exists in `/object_info`.
+- Verify all referenced checkpoint, diffusion model, text encoder, VAE, LoRA and custom-node dependencies are present.
+- Check required input values against each node's live schema.
+- Confirm the graph has a valid output/save node and video container/codec settings.
+- If anything is missing, report the exact missing node/model and stop. Do not invent node IDs, model filenames, or a pretend compatible workflow.
+
+For video generation, inspect installed nodes and workflow templates for supported families such as Wan, LTX-Video, HunyuanVideo or other models. These are examples only, not a claim that any is installed or supported by the current server.
+
+## 4. Render through the ComfyUI API
+
+1. Use sensible defaults only when the user has not specified them: 5 seconds, 24 fps, 16:9, one shot, no audio.
+2. Change only workflow inputs that have been verified: prompt, image, seed, frame count, dimensions, FPS and model selection.
+3. Submit with `POST {COMFYUI_URL}/prompt` and JSON body `{"prompt": <workflow>, "client_id": <session-id>}`. Record the returned `prompt_id`. A queued prompt is not a completed render.
+4. Track progress with `GET {COMFYUI_URL}/history/{prompt_id}`; use `/ws?clientId=...` when available. Apply a finite timeout and stop on execution errors.
+5. Read output metadata from history. Download the actual output using `GET {COMFYUI_URL}/view?filename=...&subfolder=...&type=...`.
+6. Verify the downloaded file exists, is non-empty, has a video container/codec, and can be probed/played (for example with ffprobe when available). Report the real output path, duration, dimensions and any warnings.
+
+## 5. Cost, network and privacy safeguards
+
+- Prefer local ComfyUI and open-weight models. ComfyUI software is open source; model weights, hosting, GPU time and model licenses may have separate costs and restrictions.
+- Never start a paid cloud GPU, spend credits, or upload private media to a remote service without explicit approval.
+- A phone with limited RAM is generally a controller, not a suitable host for heavyweight video diffusion. Use a reachable PC/GPU server or a user-approved hosted runtime.
+- Do not download large checkpoints or custom nodes without approval. Explain disk space, VRAM, model license and compute needs first.
+- Do not expose ComfyUI's unauthenticated API to the public internet. Prefer a private LAN or authenticated secure tunnel.
+
+## 6. Honest failure handling
+
+If the URL is missing, ask for the reachable ComfyUI base URL and explain where to set `COMFYUI_URL`. If connection fails, report the HTTP/network error. If no compatible video model/workflow is installed, report the actual missing dependency and the next setup step. Never claim video success based on a prompt, queue ID, preview image, mock output, or successful HTTP enqueue alone.
+
+When the user says “make a video”, route the task here. If the server is reachable and a compatible workflow is ready, execute end to end. Otherwise state the single concrete blocker. Keep this skill scoped to OpenCode; do not silently install or enable it for other agents.
