@@ -490,7 +490,10 @@ fun ChatScreen(
     // Keep the Termux Qwen entry in the shared all-models picker regardless of the active AGY chat subtype.
     val mainPickerModels = remember(enabledModels, localModelsForMainPicker) {
         enabledModels +
-            localModelsForMainPicker.filter { it.id == "qwen2.5-0.5b-gguf" && enabledModels.none { existing -> existing.id == it.id } } +
+            localModelsForMainPicker.filter {
+                it.id in setOf("qwen2.5-0.5b-gguf", "llama-3.2-1b-gguf") &&
+                    enabledModels.none { existing -> existing.id == it.id }
+            } +
             AiModel(
                 id = ai.antigem.data.web.SearxngSearch.MODEL_ID,
                 displayName = "SearXNG Search",
@@ -3645,8 +3648,8 @@ fun ChatScreen(
                 isRunning = isActivelyRunning,
                 onRefresh = { if (isOpenHandsChat) viewModel.openHandsBackend.refreshModels() else viewModel.refreshQuotas(force = true, showToastFeedback = true) },
                 onSelectModel = { modelId ->
-                    if (modelId == "qwen2.5-0.5b-gguf") {
-                        // Route this choice to the existing local llama-server backend in the same chat UI.
+                    if (modelId in setOf("qwen2.5-0.5b-gguf", "llama-3.2-1b-gguf")) {
+                        // Route either GGUF choice to the existing local llama-server backend in the same chat UI.
                         viewModel.localBackend.selectModel(modelId)
                         viewModel.startNewChat(AgentKind.LOCAL)
                     } else if (modelId == ai.antigem.data.web.SearxngSearch.MODEL_ID) {
