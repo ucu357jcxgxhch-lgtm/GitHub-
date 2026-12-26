@@ -82,7 +82,7 @@ object SearxngSearch {
 
     /**
      * Research entry point shared by every chat agent/model.
-     * Reads a directly supplied URL, or searches and extracts readable text from top pages.
+     * Reads directly supplied HTTP(S) URLs, or searches and extracts readable text from top result pages.
      */
     suspend fun researchForAgents(query: String, limit: Int = 5): Result<List<ResultItem>> {
         val directUrls = Regex("""https?://[^\s<>"']+""")
