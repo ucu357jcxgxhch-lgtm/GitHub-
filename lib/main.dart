@@ -74,7 +74,7 @@ class _ChatScreenState extends State<ChatScreen> {
 
     _history.add(LlamaChatMessage.fromText(
       role: LlamaChatRole.user,
-      text: '${text}4{LocalSkillRegistry.instructionsFor(text)}',
+      text: '$text${LocalSkillRegistry.instructionsFor(text)}',
     ));
     final idx = _messages.length + 1;
     setState(() {
