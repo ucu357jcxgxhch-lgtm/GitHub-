@@ -1,6 +1,6 @@
 # AntiGem skills - runtime source of truth
 
-The installable, runtime skill library is maintained in **`antigem-source/AGENT_SKILLS/skills/`**. It contains 19 AgentSkills folders, each with a `SKILL.md`.
+The installable, runtime skill library is maintained in **`antigem-source/AGENT_SKILLS/skills/`**. It contains 20 AgentSkills folders, each with a `SKILL.md`.
 
 The Android app's `SharedAgentSkillsInstaller` installs that pack into every chat agent's native skills directory when the bridge comes online:
 - Antigravity
