@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import '../lib/skills/local_skill_registry.dart';
+import 'package:antigem/skills/local_skill_registry.dart';
 
 void main() {
   group('LocalSkillRegistry', () {
