@@ -18,6 +18,15 @@ This directory is the model-neutral skill library for AntiGem. It is designed to
 - `skills/flutter-android.md` — Flutter/Android implementation and build checks.
 - `skills/testing-and-review.md` — tests, review, regression and evidence.
 - `skills/web-research-and-mcp.md` — web research and external tool discipline.
+- `skills/game-development.md` and `skills/game-data-and-mechanics.md` — game development and sourced mechanics/data.
+- `skills/legal-research.md` — jurisdiction-aware legal research.
+- `skills/research-and-source-verification.md` — evidence and source verification.
+- `skills/browser-and-search-tools.md` — real browser/search capability checks.
+- `skills/dataset-preparation.md` and `skills/fine-tuning-and-evaluation.md` — dataset preparation and honest model evaluation.
+- `skills/android-local-model.md` and `skills/voice-and-chat-routing.md` — local model operation and task routing.
+
+## Runtime status
+`lib/skills/local_skill_registry.dart` routes selected task instructions into the Local Llama chat path. The registry is currently wired only into `lib/main.dart`; it does not change other providers. This is inference-time prompt conditioning, not weight fine-tuning.
 - `skills/security-and-privacy.md` — secrets, permissions, untrusted content and safe actions.
 - `MODEL_ROUTER_INTEGRATION.md` — how all model providers share the same skills.
 
