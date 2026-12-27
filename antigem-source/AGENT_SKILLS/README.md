@@ -6,7 +6,7 @@ This portable AgentSkills library is installed into every chat agent's native us
 
 Core engineering: agent-contract, planning-and-orchestration, repository-research, coding-and-debugging, android-kotlin-build, testing-and-review, web-research-and-mcp, security-and-privacy, agent-coordination.
 
-Imported and adapted from [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) (MIT): agent-browser, presentation-structure, presentation-styling, vibe-to-agentic-framework, time-skill, weather-fetcher and weather-svg-creator. Time and weather examples are adapted for general use and India.
+Imported and adapted from [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) (MIT): agent-browser, presentation-structure, presentation-styling, vibe-to-agentic-framework, time-skill, time-fetcher, time-svg-creator, weather-fetcher and weather-svg-creator. Time and time/weather examples are adapted for general use and India.
 
 ## Runtime behavior
 

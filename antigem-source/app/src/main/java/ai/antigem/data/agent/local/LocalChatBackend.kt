@@ -781,7 +781,8 @@ class LocalChatBackend(
                 "security-and-privacy" -> matches("security", "secret", "token", "permission", "privacy", "सुरक्षा", "पासवर्ड")
                 "agent-coordination" -> matches("agent", "team", "delegate", "orchestration", "एजेंट", "टीम")
                 "agent-browser" -> matches("browser", "website", "webpage", "click", "form", "scrape", "ब्राउज़र", "वेबसाइट")
-                "time-skill" -> matches("time", "date", "clock", "ist", "समय", "तारीख")
+                "time-skill", "time-fetcher" -> matches("time", "date", "clock", "ist", "समय", "तारीख")
+                "time-svg-creator" -> matches("time", "svg", "time card", "समय", "कार्ड")
                 "weather-fetcher" -> matches("weather", "temperature", "forecast", "मौसम", "तापमान")
                 "weather-svg-creator" -> matches("weather", "svg", "temperature card", "मौसम", "कार्ड")
                 "presentation-structure", "presentation-styling", "vibe-to-agentic-framework" ->

@@ -29,5 +29,6 @@ Adaptations:
 - `time-skill` uses Asia/Kolkata (IST).
 - `weather-fetcher` accepts the location requested by the user instead of hard-coding Dubai.
 - `weather-svg-creator` writes under `artifacts/weather/` instead of the upstream demo directory.
+- `time-fetcher` and `time-svg-creator` use Asia/Kolkata (IST) and write under `artifacts/time/`.
 
 The nine core engineering skills in this library were authored for AntiGem and are not copied from the upstream repository.
