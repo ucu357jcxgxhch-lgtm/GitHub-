@@ -496,7 +496,16 @@ fun ChatScreen(
                     enabledModels.none { existing -> existing.id == it.id }
             }
         baseModels +
-            openCodeModelsForMainPicker.filter { model -> baseModels.none { it.id == model.id } } +
+            openCodeModelsForMainPicker.filter { model -> model.id !in baseModels.map { it.id } } +
+            listOf(
+                AiModel(
+                    id = "qwen2.5-coder-3b-gguf",
+                    displayName = "Qwen2.5 Coder 3B",
+                    family = ai.antigem.domain.model.ModelFamily.OTHER,
+                    supportsThinking = false,
+                    description = "Chat model entry · local server connection will be added in a later update."
+                )
+            ).filter { model -> (baseModels + openCodeModelsForMainPicker).none { it.id == model.id } } +
             AiModel(
                 id = ai.antigem.data.web.SearxngSearch.MODEL_ID,
                 displayName = "SearXNG Search",
@@ -3659,6 +3668,11 @@ fun ChatScreen(
                         // OpenCode provider models (including Qwen2.5 Coder 3B) appear in this same chat model menu.
                         viewModel.openCodeBackend.selectModel(modelId)
                         viewModel.startNewChat(AgentKind.OPENCODE)
+                    } else if (modelId == "qwen2.5-coder-3b-gguf") {
+                        showToast(
+                            "Qwen2.5 Coder 3B is listed in Chat. Its local server connection will be added in a later update.",
+                            ChatToastType.INFO
+                        )
                     } else if (modelId == ai.antigem.data.web.SearxngSearch.MODEL_ID) {
                         viewModel.selectModel(modelId)
                     } else viewModel.selectModel(modelId)
