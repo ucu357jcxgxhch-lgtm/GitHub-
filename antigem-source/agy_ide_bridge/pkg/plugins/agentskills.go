@@ -82,6 +82,7 @@ type agentSkill struct {
 	Kind        string       `json:"kind"` // skill | plugin (a Claude Code plugin folder, loaded as <name>@skills-dir)
 	Source      *SkillSource `json:"source,omitempty"`
 	Enabled     bool         `json:"enabled"` // false: turned off, the agent does not load it
+	Instructions string      `json:"instructions,omitempty"` // Local skill body for task-aware on-device prompt injection
 }
 
 type repoSkill struct {
@@ -113,6 +114,12 @@ func (a *AgentSkills) skillsDir(agent string) (string, error) {
 			return filepath.Join(d, "opencode", "skills"), nil
 		}
 		return filepath.Join(a.home, ".config", "opencode", "skills"), nil
+	case "openhands":
+		// OpenHands SDK global user skills, shared across conversations.
+		return filepath.Join(a.home, ".agents", "skills"), nil
+	case "local":
+		// Local is an on-device model; the app reads SKILL.md bodies from this bridge-managed directory.
+		return filepath.Join(a.home, ".antigem", "local", "skills"), nil
 	case "dsh":
 		// dsh-skill-filesystem's user root (<dshHome>/skills); it watches the folder, so no restart is needed
 		if d := os.Getenv("DSH_HOME"); d != "" {
@@ -237,6 +244,9 @@ func (a *AgentSkills) list(agent, dir string) []agentSkill {
 		}
 		s := agentSkill{ID: e.Name(), Name: e.Name(), Path: p, Kind: "skill", Source: readSkillSource(p), Enabled: true}
 		if text, err := readSmall(filepath.Join(p, skillFile), 64<<10); err == nil {
+			if agent == "local" {
+				s.Instructions = text
+			}
 			name, desc := parseFrontmatter(text)
 			if name != "" {
 				s.Name = name
@@ -407,7 +417,7 @@ func (a *AgentSkills) withState(ctx context.Context, agent string, skills []agen
 				}
 			}
 		}
-	case "agy", "dsh":
+	case "agy", "dsh", "local", "openhands":
 		for _, s := range a.list(agent, a.offDir(agent)) {
 			s.Enabled = false
 			skills = append(skills, s)
@@ -462,7 +472,7 @@ func (a *AgentSkills) setEnabled(ctx context.Context, agent, id string, enabled 
 			return fmt.Errorf("%s is not installed", id)
 		}
 		return a.Toggles.OpenCodeSet(ctx, id, enabled)
-	case "agy", "dsh":
+	case "agy", "dsh", "local", "openhands":
 		return a.moveSkillAside(agent, id, enabled)
 	}
 	return fmt.Errorf("Unknown agent %q", agent)
@@ -622,7 +632,7 @@ func (a *AgentSkills) offDir(agent string) string {
 }
 
 // movesSkillsAside: the agent has no skill switch of its own (a turned-off skill is moved out of its folder).
-func movesSkillsAside(agent string) bool { return agent == "agy" || agent == "dsh" }
+func movesSkillsAside(agent string) bool { return agent == "agy" || agent == "dsh" || agent == "local" || agent == "openhands" }
 
 func (a *AgentSkills) skillOff(agent, id string) bool {
 	_, err := os.Lstat(filepath.Join(a.offDir(agent), id))
