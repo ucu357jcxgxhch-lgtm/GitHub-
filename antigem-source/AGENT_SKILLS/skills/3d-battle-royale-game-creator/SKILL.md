@@ -32,3 +32,7 @@ Give: (1) goal and assumptions, (2) files/assets to change, (3) implementation s
 
 ## Important limits
 This skill is guidance, not model training. Do not pretend to generate a finished 3D mesh, texture, animation, APK, online server or playable game unless an available tool actually creates it and the result is verified. The on-device model may have no filesystem, browser, Blender or engine tools; in that case provide design/code/instructions only and clearly say what must be done in the game engine. Prefer a playable small prototype over promising a complete AAA game in one step.
+
+
+## Research-backed source workflow
+Use the companion `references/official-sources.md` catalogue to find authoritative engine and asset documentation. Treat it as a starting index, not a pre-downloaded corpus. For every third-party model, texture, animation or code sample, verify its individual licence before reuse.
