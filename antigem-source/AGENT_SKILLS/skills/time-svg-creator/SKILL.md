@@ -6,7 +6,7 @@ allowed-tools: Write, Read
 
 # Time SVG Creator Skill
 
-Creates a visual SVG time card for India, UAE and writes the output files.
+Creates a visual SVG time card for India and writes the output files.
 
 ## Task
 

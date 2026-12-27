@@ -14,7 +14,7 @@
   <text x="200" y="50" text-anchor="middle" fill="#8892b0" font-family="sans-serif" font-size="16" font-weight="600">India Time</text>
   <text x="200" y="120" text-anchor="middle" fill="#ffffff" font-family="sans-serif" font-size="52" font-weight="bold">{{TIME}}</text>
   <text x="200" y="160" text-anchor="middle" fill="#64ffda" font-family="sans-serif" font-size="16">{{TIMEZONE}}</text>
-  <text x="200" y="195" text-anchor="middle" fill="#ccd6f6" font-family="sans-serif" font-size="14">India, UAE</text>
+  <text x="200" y="195" text-anchor="middle" fill="#ccd6f6" font-family="sans-serif" font-size="14">India</text>
   <text x="200" y="225" text-anchor="middle" fill="#8892b0" font-family="sans-serif" font-size="12">{{DATE}}</text>
 </svg>
 ```
@@ -26,7 +26,7 @@
 | `{{TIME}}` | The `time` value from input | `14:30:45` |
 | `{{TIMEZONE}}` | The `timezone` value from input | `IST (UTC+5:30)` |
 | `{{DATE}}` | Date extracted from `formatted` (first 10 chars) | `2026-03-12` |
-| `{{FORMATTED}}` | The full `formatted` string (used in markdown only) | `2026-03-12 14:30:45 +04` |
+| `{{FORMATTED}}` | The full `formatted` string (used in markdown only) | `2026-03-12 14:30:45 IST` |
 
 ### Design Specs
 

@@ -1,11 +1,11 @@
 ---
 name: weather-svg-creator
-description: Creates an SVG weather card showing the current temperature for Dubai. Writes the SVG to artifacts/weather/weather.svg and updates artifacts/weather/output.md.
+description: Creates an SVG weather card showing the current temperature for the requested location. Writes the SVG to artifacts/weather/weather.svg and updates artifacts/weather/output.md.
 ---
 
 # Weather SVG Creator Skill
 
-Creates a visual SVG weather card for Dubai, UAE and writes the output files.
+Creates a visual SVG weather card for the requested location, UAE and writes the output files.
 
 ## Task
 
