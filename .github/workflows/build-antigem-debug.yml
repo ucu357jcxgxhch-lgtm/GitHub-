@@ -110,3 +110,5 @@ jobs:
           retention-days: 30
 
 # Build runs only on antigem-import. First-run Linux/package bootstrap is skipped; manual Settings install remains available.
+
+# Rebuild after shared audio/video understanding skills update.
