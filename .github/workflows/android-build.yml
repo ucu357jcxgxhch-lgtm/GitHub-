@@ -29,6 +29,9 @@ jobs:
             flutter create --platforms=android --org com.antigem .
           fi
 
+      - name: Remove generated placeholder test
+        run: rm -f test/widget_test.dart
+
       - name: Install dependencies
         run: flutter pub get
 
