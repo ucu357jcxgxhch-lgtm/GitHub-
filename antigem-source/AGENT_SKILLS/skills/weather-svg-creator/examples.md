@@ -16,7 +16,7 @@ Unit: Celsius
   <rect width="300" height="160" rx="12" fill="#1a1a2e"/>
   <text x="150" y="45" text-anchor="middle" fill="#8892b0" font-family="system-ui" font-size="14">Unit: Celsius</text>
   <text x="150" y="100" text-anchor="middle" fill="#ccd6f6" font-family="system-ui" font-size="42" font-weight="bold">26.2°C</text>
-  <text x="150" y="140" text-anchor="middle" fill="#64ffda" font-family="system-ui" font-size="16">Dubai, UAE</text>
+  <text x="150" y="140" text-anchor="middle" fill="#64ffda" font-family="system-ui" font-size="16">New Delhi, India</text>
 </svg>
 ```
 
@@ -29,7 +29,7 @@ Unit: Celsius
 26.2°C
 
 ## Location
-Dubai, UAE
+New Delhi, India
 
 ## Unit
 Celsius
@@ -56,7 +56,7 @@ Unit: Fahrenheit
   <rect width="300" height="160" rx="12" fill="#1a1a2e"/>
   <text x="150" y="45" text-anchor="middle" fill="#8892b0" font-family="system-ui" font-size="14">Unit: Fahrenheit</text>
   <text x="150" y="100" text-anchor="middle" fill="#ccd6f6" font-family="system-ui" font-size="42" font-weight="bold">79.2°F</text>
-  <text x="150" y="140" text-anchor="middle" fill="#64ffda" font-family="system-ui" font-size="16">Dubai, UAE</text>
+  <text x="150" y="140" text-anchor="middle" fill="#64ffda" font-family="system-ui" font-size="16">New Delhi, India</text>
 </svg>
 ```
 
@@ -69,7 +69,7 @@ Unit: Fahrenheit
 79.2°F
 
 ## Location
-Dubai, UAE
+New Delhi, India
 
 ## Unit
 Fahrenheit

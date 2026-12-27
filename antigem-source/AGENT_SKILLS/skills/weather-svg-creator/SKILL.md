@@ -9,7 +9,7 @@ Creates a visual SVG weather card for the requested location, UAE and writes the
 
 ## Task
 
-You will receive a temperature value and unit (Celsius or Fahrenheit) from the calling context. Create an SVG weather card and write both the SVG and a markdown summary.
+You will receive a location, temperature value and unit (Celsius or Fahrenheit) from the calling context. Create an SVG weather card and write both the SVG and a markdown summary.
 
 ## Instructions
 

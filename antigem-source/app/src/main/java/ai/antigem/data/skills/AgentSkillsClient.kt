@@ -110,7 +110,7 @@ object AgentSkillsClient {
         AgentKind.CODEX -> "codex"
         AgentKind.AGY -> "agy"
         AgentKind.OPENCODE -> "opencode"
-        // (has no skills; never asked)
+        // On-device model; skill bodies are returned for task-matched prompt injection.
         AgentKind.LOCAL -> "local"
         AgentKind.DSH -> "dsh"
         AgentKind.OPENHANDS -> "openhands"
