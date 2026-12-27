@@ -1204,6 +1204,11 @@ func (a *AgentSkills) inspect(source, agent string) (map[string]interface{}, err
 	if dir, err := a.skillsDir(agent); err == nil {
 		for i := range skills {
 			target := filepath.Join(dir, skills[i].ID)
+			if _, err := os.Lstat(target); err != nil && movesSkillsAside(agent) {
+				// A disabled skill lives outside the active skills directory; count it as present
+				// so reconnect sync never silently turns it back on.
+				target = filepath.Join(a.offDir(agent), skills[i].ID)
+			}
 			if _, err := os.Lstat(target); err == nil {
 				skills[i].Exists = true
 				if s := readSkillSource(target); s != nil && strings.EqualFold(s.Repo, src.Repo.slug()) && s.Path == skills[i].Path {

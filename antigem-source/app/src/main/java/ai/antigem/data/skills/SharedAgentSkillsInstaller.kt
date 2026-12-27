@@ -22,11 +22,20 @@ object SharedAgentSkillsInstaller {
             if (inspected.skills.isEmpty()) {
                 return@map "${agent.name}: no compatible SKILL.md folders found"
             }
-            if (inspected.skills.all { it.exists && it.sameSource }) {
-                "${agent.name}: ${inspected.skills.size} skills already current"
+            // Never overwrite a user's unrelated skill with the same folder name. Install only missing folders.
+            val missing = inspected.skills.filter { !it.exists }.map { it.path }
+            val conflicts = inspected.skills.filter { it.exists && !it.sameSource }.map { it.id }
+            if (missing.isEmpty()) {
+                if (conflicts.isEmpty()) {
+                    "${agent.name}: ${inspected.skills.size} shared skills already present (disabled states preserved)"
+                } else {
+                    "${agent.name}: shared pack present; preserved user skills with name conflicts: ${conflicts.joinToString()}"
+                }
             } else {
-                AgentSkillsClient.install(agent, SOURCE, emptyList(), replace = false).fold(
-                    onSuccess = { result -> "${agent.name}: installed ${result.installed.size}, refreshed ${result.replaced.size}" },
+                AgentSkillsClient.install(agent, SOURCE, missing, replace = false).fold(
+                    onSuccess = { result ->
+                        "${agent.name}: installed ${result.installed.size} missing skills; preserved ${conflicts.size} name conflicts"
+                    },
                     onFailure = { error -> "${agent.name}: install failed - ${error.message ?: "unknown error"}" }
                 )
             }
