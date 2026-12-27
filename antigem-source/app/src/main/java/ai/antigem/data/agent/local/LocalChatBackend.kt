@@ -806,6 +806,7 @@ class LocalChatBackend(
             if (!skill.enabled || skill.kind != "skill" || skill.instructions.isBlank()) return@filter false
             when (skill.id) {
                 "agent-contract" -> true
+                "video-understanding" -> matches("video", "watch", "clip", "movie", "footage", "frame", "scene", "वीडियो", "विडियो", "फिल्म", "क्लिप", "दृश्य", "सीन", "फ्रेम")
                 "3d-battle-royale-game-creator" -> matches("game", "3d", "3d game", "battle royale", "battle-royale", "free fire", "hero", "character", "weapon", "map", "animation", "multiplayer", "गेम", "खेल", "हीरो", "हथियार", "मैप", "नक्शा", "एनिमेशन", "मल्टीप्लेयर", "फ्री फायर")
                 "local-ai-web-research-and-legal-helper" -> matches("internet", "web", "search", "website", "browser", "github", "research", "legal", "law", "court", "government", "document", "form", "internet", "वेबसाइट", "इंटरनेट", "खोज", "सर्च", "ब्राउज़र", "कानून", "कानूनी", "कोर्ट", "सरकारी", "दस्तावेज", "आवेदन")
                 "planning-and-orchestration" -> matches("plan", "workflow", "योजना", "कार्य")
