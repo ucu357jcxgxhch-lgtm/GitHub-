@@ -2556,6 +2556,14 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
         if (isCodexEnabled) codexBackend.start()
         if (isLocalEnabled) localBackend.start()
         if (isDshEnabled) dshBackend.start()
+        // Sync the portable pack into every agent native skills folder when the bridge is ready or reconnects.
+        viewModelScope.launch {
+            systemConnectionState.map { it.isBridgeOnline }.distinctUntilChanged().filter { it }.collect {
+                ai.antigem.data.skills.SharedAgentSkillsInstaller.installAll().forEach { line ->
+                    android.util.Log.i("SharedAgentSkills", line)
+                }
+            }
+        }
         // the first chat follows the new-chat agent (Antigravity's own start-up chat only fills in when it is AGY)
         if ((isClaudeEnabled || isOpenCodeEnabled || isCodexEnabled || isLocalEnabled || isDshEnabled) && (newChatAgent.value != AgentKind.AGY || AgentKind.AGY !in enabledAgents.value)) startNewChat()
         claudeAccount.onAccountChanged = {
@@ -2581,7 +2589,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
                     AgentKind.CODEX -> codexBackend.refreshSkills()
                     AgentKind.AGY -> ai.antigem.data.remote.SlashCommandsCache.refresh()
                     AgentKind.OPENCODE -> openCodeBackend.refreshSlashCommands()
-                    AgentKind.LOCAL -> {}
+                    AgentKind.LOCAL -> localBackend.refreshSkills()
                     AgentKind.DSH -> dshBackend.refreshSkills()
                     AgentKind.OPENHANDS -> Unit
                 }
