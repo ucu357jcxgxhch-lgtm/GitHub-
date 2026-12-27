@@ -12,6 +12,8 @@ import ai.antigem.data.localllm.LocalLlmEngine
 import ai.antigem.data.localllm.LocalLlmModel
 import ai.antigem.data.localllm.LocalLlm
 import ai.antigem.data.localllm.LocalLlmStatus
+import ai.antigem.data.skills.AgentSkillDto
+import ai.antigem.data.skills.AgentSkillsClient
 import ai.antigem.domain.model.AgentKind
 import ai.antigem.domain.model.AiModel
 import ai.antigem.domain.model.ChatMessage
@@ -103,6 +105,7 @@ class LocalChatBackend(
     /** Tokens the open chat takes in the model's context (after the last answer, or an estimate). */
     val contextUsed: StateFlow<Int> = _contextUsed.asStateFlow()
     private val _notice = MutableStateFlow<String?>(null)
+    private val localSkills = MutableStateFlow<List<AgentSkillDto>>(emptyList())
     /** What the agent is doing besides answering ("Compacting the chat…"). */
     val notice: StateFlow<String?> = _notice.asStateFlow()
 
@@ -138,6 +141,15 @@ class LocalChatBackend(
     fun start() {
         reloadList()
         refreshModels()
+        refreshSkills()
+    }
+
+    fun refreshSkills() {
+        backendScope.launch(Dispatchers.IO) {
+            AgentSkillsClient.list(AgentKind.LOCAL)
+                .onSuccess { response -> localSkills.value = response.skills }
+                .onFailure { Log.w(TAG, "Could not refresh Local skills: ${it.message}") }
+        }
     }
 
     fun stop() {
