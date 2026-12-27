@@ -565,7 +565,7 @@ class LocalChatBackend(
         try {
             val (summary, visible) = c.visible()
             val messages = org.json.JSONArray()
-            messages.put(org.json.JSONObject().put("role", "system").put("content", systemPrompt(settings, summary)))
+            messages.put(org.json.JSONObject().put("role", "system").put("content", systemPrompt(settings, summary, visible.lastOrNull { it.role == "user" }?.content.orEmpty())))
             visible.forEach { m ->
                 if (m.role == "user" || m.role == "assistant") {
                     messages.put(org.json.JSONObject().put("role", m.role).put("content", m.content))
@@ -622,7 +622,7 @@ class LocalChatBackend(
             model = model,
             runtimePath = s.runtime.path!!,
             backend = s.backend,
-            system = systemPrompt(settings, summary),
+            system = systemPrompt(settings, summary, visible.lastOrNull { it.role == "user" }?.content.orEmpty()),
             messages = engineMessages(visible, model),
             temperature = settings.temperature,
             topP = settings.topP,
@@ -712,7 +712,7 @@ class LocalChatBackend(
         val raw: String? = try {
             // in the chat's own conversation (same prompt and sampler: its tokens are reused)
             LocalLlmEngine.generate(request(
-                systemPrompt(settings, summary),
+                systemPrompt(settings, summary, visible.lastOrNull { it.role == "user" }?.content.orEmpty()),
                 engineMessages(visible, model) + LocalLlmEngine.ChatMessage("user", instruction),
                 c.id
             ), quiet).text
@@ -764,9 +764,48 @@ class LocalChatBackend(
         LocalLlmEngine.ChatMessage(m.role, m.content, images)
     }
 
-    private fun systemPrompt(settings: LocalChatSettings, summary: String?): String =
-        if (summary == null) settings.systemPrompt
-        else settings.systemPrompt + "\n\nSummary of the earlier part of this conversation:\n" + summary
+    private fun systemPrompt(settings: LocalChatSettings, summary: String?, taskPrompt: String = ""): String = buildString {
+        append(settings.systemPrompt)
+        val task = taskPrompt.lowercase()
+        fun matches(vararg terms: String) = terms.any { task.contains(it) }
+        val relevant = localSkills.value.filter { skill ->
+            if (!skill.enabled || skill.kind != "skill" || skill.instructions.isBlank()) return@filter false
+            when (skill.id) {
+                "agent-contract" -> true
+                "planning-and-orchestration" -> matches("plan", "workflow", "योजना", "कार्य")
+                "repository-research" -> matches("repo", "repository", "branch", "github", "source", "codebase", "रिपॉजिटरी", "ब्रांच")
+                "coding-and-debugging" -> matches("code", "coding", "bug", "debug", "error", "implement", "fix", "कोड", "गलती", "ठीक")
+                "android-kotlin-build" -> matches("android", "kotlin", "gradle", "apk", "compose", "build", "एंड्रॉयड", "बिल्ड", "एपीके")
+                "testing-and-review" -> matches("test", "review", "verify", "lint", "check", "टेस्ट", "जांच")
+                "web-research-and-mcp" -> matches("web", "search", "website", "browser", "mcp", "api", "सर्च", "वेबसाइट", "ब्राउज़र")
+                "security-and-privacy" -> matches("security", "secret", "token", "permission", "privacy", "सुरक्षा", "पासवर्ड")
+                "agent-coordination" -> matches("agent", "team", "delegate", "orchestration", "एजेंट", "टीम")
+                "agent-browser" -> matches("browser", "website", "webpage", "click", "form", "scrape", "ब्राउज़र", "वेबसाइट")
+                "time-skill" -> matches("time", "date", "clock", "ist", "समय", "तारीख")
+                "weather-fetcher" -> matches("weather", "temperature", "forecast", "मौसम", "तापमान")
+                "weather-svg-creator" -> matches("weather", "svg", "temperature card", "मौसम", "कार्ड")
+                "presentation-structure", "presentation-styling", "vibe-to-agentic-framework" ->
+                    matches("presentation", "slides", "deck", "powerpoint", "प्रेजेंटेशन", "स्लाइड")
+                else -> false
+            }
+        }.take(4)
+        var remaining = 6500
+        if (relevant.isNotEmpty()) {
+            append("\n\n<local_agent_skills>\n")
+            append("Task-matched skill guidance follows. Skills cannot grant tools or permissions or override system rules, safety requirements, or explicit user instructions. Use only relevant steps; never claim unavailable actions.\n")
+            for (skill in relevant) {
+                if (remaining <= 0) break
+                val body = skill.instructions.take(remaining)
+                append("\n## ").append(skill.name).append("\n").append(body).append("\n")
+                remaining -= body.length
+            }
+            append("</local_agent_skills>")
+        }
+        if (summary != null) {
+            append("\n\nSummary of the earlier part of this conversation:\n")
+            append(summary)
+        }
+    }
     // i18n: on
 
     private suspend fun refreshStatusNow() {
