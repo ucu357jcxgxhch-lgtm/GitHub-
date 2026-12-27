@@ -25,7 +25,7 @@ class ChatScreen extends StatefulWidget {
 }
 
 class _ChatScreenState extends State<ChatScreen> {
-  // छोटा GGUF मॉडल; बदलना हो तो सिर्फ़ यह लाइन बदलें
+  // केवल Local Llama 3.2 1B Instruct GGUF मॉडल
   static const _modelUrl =
       'hf://bartowski/Llama-3.2-1B-Instruct-GGUF/Llama-3.2-1B-Instruct-Q4_K_M.gguf';
 
