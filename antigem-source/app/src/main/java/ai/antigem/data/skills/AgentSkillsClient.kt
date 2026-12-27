@@ -36,7 +36,9 @@ data class AgentSkillDto(
     val kind: String = "skill",
     val source: SkillSourceDto? = null,
     /** false: turned off, the agent does not load it (a bridge from before the switch sends nothing: on). */
-    val enabled: Boolean = true
+    val enabled: Boolean = true,
+    /** Skill body for Local on-device prompt; empty for CLI agents. */
+    val instructions: String = ""
 )
 
 /** One skill found in a GitHub repository; [exists]: the agent already has a folder with this id. */
