@@ -6,7 +6,7 @@ This portable AgentSkills library is installed into every chat agent's native us
 
 Core engineering: agent-contract, planning-and-orchestration, repository-research, coding-and-debugging, android-kotlin-build, testing-and-review, web-research-and-mcp, security-and-privacy, agent-coordination.
 
-Game development: **3d-battle-royale-game-creator** — original third-person battle-royale design, human-like heroes, 3D asset pipeline, animation, weapons/combat, abilities, maps, gameplay, mobile HUD, multiplayer architecture, audio, Android optimization and testing.
+Game development: **3d-battle-royale-game-creator** — original third-person battle-royale design, human-like heroes, 3D asset pipeline, animation, weapons/combat, abilities, maps, gameplay, mobile HUD, multiplayer architecture, audio, Android optimization and testing.\n\nLocal assistant: **local-ai-web-research-and-legal-helper** — web research/tool-use guidance, GitHub workflows, source-backed knowledge catalogues, safe India-aware legal information and privacy/security checks. See its official source catalogue; links are not downloaded training data.
 
 Imported and adapted from [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) (MIT): agent-browser, presentation-structure, presentation-styling, vibe-to-agentic-framework, time-skill, time-fetcher, time-svg-creator, weather-fetcher and weather-svg-creator. Time and time/weather examples are adapted for general use and India.
 
