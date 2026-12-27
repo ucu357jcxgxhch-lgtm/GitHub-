@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:llamadart/llamadart.dart';
+import 'skills/local_skill_registry.dart';
 
 void main() => runApp(const AntiGemApp());
 
@@ -26,7 +27,7 @@ class ChatScreen extends StatefulWidget {
 class _ChatScreenState extends State<ChatScreen> {
   // छोटा GGUF मॉडल; बदलना हो तो सिर्फ़ यह लाइन बदलें
   static const _modelUrl =
-      'hf://unsloth/SmolLM2-135M-Instruct-GGUF/SmolLM2-135M-Instruct-Q2_K.gguf';
+      'hf://bartowski/Llama-3.2-1B-Instruct-GGUF/Llama-3.2-1B-Instruct-Q4_K_M.gguf';
 
   // जवाब की अधिकतम लंबाई (टोकन में)
   static const _maxTokens = 40;
@@ -73,7 +74,7 @@ class _ChatScreenState extends State<ChatScreen> {
 
     _history.add(LlamaChatMessage.fromText(
       role: LlamaChatRole.user,
-      text: text,
+      text: '${text}4{LocalSkillRegistry.instructionsFor(text)}',
     ));
     final idx = _messages.length + 1;
     setState(() {
