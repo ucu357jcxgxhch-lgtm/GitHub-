@@ -32,6 +32,22 @@ jobs:
         with:
           submodules: recursive
 
+      # The imported branch has .gitmodules metadata but does not contain gitlink entries.
+      # Check out the upstream source repositories explicitly so Gradle sees their files.
+      - name: Checkout Termux terminal sources
+        uses: actions/checkout@v4
+        with:
+          repository: termux/termux-app
+          ref: master
+          path: termux-terminal-emulator
+
+      - name: Checkout Termux:API sources
+        uses: actions/checkout@v4
+        with:
+          repository: termux/TermuxAm
+          ref: master
+          path: termux-am
+
       - name: Set up JDK 17
         uses: actions/setup-java@v4
         with:
