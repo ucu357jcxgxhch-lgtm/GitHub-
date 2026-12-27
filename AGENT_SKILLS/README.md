@@ -1,24 +1,16 @@
-# AntiGem shared agent skills
+# AntiGem skills - runtime source of truth
 
-This directory is the model-neutral skill library for every agent/model that AntiGem can run. These are runtime instructions and reusable procedures, not model-weight training.
+The installable, runtime skill library is maintained in **`antigem-source/AGENT_SKILLS/skills/`**. It contains 18 AgentSkills folders, each with a `SKILL.md`.
 
-## Required runtime contract
-Every model adapter (Claude Code, OpenCode, Codex, DeepSeek Harness, Antigravity and any later provider) must receive the same core safety, repository, verification and tool-use contract. Before each task, the host should classify intent, load the core skill plus the relevant task skills, assemble them within the model's context budget, then pass the result to the selected agent/model. Tool permissions remain host-enforced; prompt text never grants a tool permission.
+The Android app's `SharedAgentSkillsInstaller` installs that pack into every chat agent's native skills directory when the bridge comes online:
+- Antigravity
+- Claude Code
+- OpenCode (all configured providers/models)
+- Codex
+- DeepSeek Harness
+- OpenHands
+- Local on-device models (task-matched skill bodies are injected into the Local system prompt)
 
-Recommended pipeline: TaskClassifier -> SkillRegistry -> PromptAssembler -> Agent/Model Adapter -> Tool Executor -> Result Verifier.
+This top-level folder contains earlier integration notes and design drafts only. It is **not** the install source. Do not point the app installer at this folder.
 
-## Skill selection
-- Always load `core/agent-contract.md`.
-- Repository changes: `skills/repository-research.md`, `skills/planning-and-orchestration.md`.
-- Code changes: `skills/coding-and-debugging.md`.
-- Android/Kotlin/Gradle: `skills/android-kotlin-build.md`.
-- Tests/release: `skills/testing-and-review.md`.
-- Web/MCP/browser: `skills/web-research-and-mcp.md`.
-- Security/secrets: `skills/security-and-privacy.md`.
-- Long tasks and multi-agent work: `skills/agent-coordination.md`.
-
-## Integration requirement
-A checked-in skill pack alone does not connect skills to models. The AntiGem runtime must load these files and inject selected skill text into every supported agent's system/developer instruction path. Keep this library model-neutral; provider-specific adapters should only translate messages and tool schemas. Verify actual prompt assembly for each adapter before claiming a model is covered.
-
-## Quality rules
-Never claim a feature, test, build, upload, or deployment succeeded without evidence. Preserve existing user features. Make minimal scoped changes. Run the relevant checks when the user authorizes them. Report exact branch, commit, test/build status, and known limitations.
+Skills are runtime instructions, not model-weight training. They do not grant tools, permissions, network access or capabilities absent from the host.
