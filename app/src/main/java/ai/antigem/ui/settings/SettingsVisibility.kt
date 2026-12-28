@@ -1,14 +1,14 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5ydW50aW1lLioKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5l
-cy5mbG93LlN0YXRlRmxvdwoKLy8gQSBwcmVwYXJlZCBwYWdlIGhhcyBubyBp
-bnB1dCBvciBCYWNrIG93bmVyc2hpcC4gV2hpbGUgc2xpZGluZyBpdCBvd25z
-IEJhY2ssCi8vIGJ1dCBpdHMgc3RhdHVzIGNoZWNrcyBzdGlsbCB3YWl0IGZv
-ciB0aGUgZmluYWwgZnJhbWUuCmludGVybmFsIHZhbCBMb2NhbFNldHRpbmdz
-UHJlc2VudGVkID0gY29tcG9zaXRpb25Mb2NhbE9mIHsgdHJ1ZSB9CmludGVy
-bmFsIHZhbCBMb2NhbFNldHRpbmdzUmVhZHkgPSBjb21wb3NpdGlvbkxvY2Fs
-T2YgeyB0cnVlIH0KCi8qKiBVc2UgdGhlIGluLW1lbW9yeSB2YWx1ZSBkdXJp
-bmcgcHJlcGFyYXRpb24gYW5kIHNsaWRlLCB0aGVuIHN1YnNjcmliZSBvbiB0
-aGUgYWN0aXZlIHBhZ2UuICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biA8
-VD4gU3RhdGVGbG93PFQ+LmhvbWVWYWx1ZSgpOiBUID0KICAgIGlmIChMb2Nh
-bFNldHRpbmdzUmVhZHkuY3VycmVudCkgY29sbGVjdEFzU3RhdGUoKS52YWx1
-ZSBlbHNlIHZhbHVlCg==
+package ai.antigem.ui.settings
+
+import androidx.compose.runtime.*
+import kotlinx.coroutines.flow.StateFlow
+
+// A prepared page has no input or Back ownership. While sliding it owns Back,
+// but its status checks still wait for the final frame.
+internal val LocalSettingsPresented = compositionLocalOf { true }
+internal val LocalSettingsReady = compositionLocalOf { true }
+
+/** Use the in-memory value during preparation and slide, then subscribe on the active page. */
+@Composable
+internal fun <T> StateFlow<T>.homeValue(): T =
+    if (LocalSettingsReady.current) collectAsState().value else value
