@@ -1,66 +1,56 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYWkuYW50
-aWdlbS5pMThuLkwKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlv
-bi5sYXlvdXQuKgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9u
-LnNlbGVjdGlvbi50b2dnbGVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3Nl
-Lm1hdGVyaWFsLmljb25zLkljb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3Nl
-Lm1hdGVyaWFsLmljb25zLm91dGxpbmVkLkNoZWNrQ2lyY2xlCmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy4qCmltcG9ydCBhbmRyb2lkeC5j
-b21wb3NlLnJ1bnRpbWUuKgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50
-aW1lLnNhdmVhYmxlLnJlbWVtYmVyU2F2ZWFibGUKaW1wb3J0IGFuZHJvaWR4
-LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3Nl
-LnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFu
-dGljcy5Sb2xlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9u
-dC5Gb250V2VpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQu
-ZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAoKLyoqIE1l
-bWJlcnNoaXAsIGRlc2NyaXB0aW9uIGFuZCBzaW5nbGUtcGFydCByZXBhaXIg
-YXJlIHNlcGFyYXRlIGFjdGlvbnMsIGluY2x1ZGluZyBmb3Iga2V5Ym9hcmQg
-dXNlcnMuICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBTZXR1cFBhcnQo
-CiAgICBsYWJlbDogU3RyaW5nLCBkZXNjcmlwdGlvbjogU3RyaW5nLCBzaXpl
-OiBTdHJpbmcsIGluc3RhbGxlZDogQm9vbGVhbiwgcnVubmluZzogQm9vbGVh
-biwKICAgIGVuYWJsZWQ6IEJvb2xlYW4sIGNoZWNrZWQ6IEJvb2xlYW4sIG9u
-Q2hlY2s6ICgoQm9vbGVhbikgLT4gVW5pdCk/LAogICAgYWN0aW9uOiBTdHJp
-bmcsIHBsYW46IExpc3Q8U3RyaW5nPiwgc291cmNlOiBTdHJpbmcsIGNocm9v
-dDogQm9vbGVhbiwgZmlsZXNSZWFkeTogQm9vbGVhbiwKICAgIGluc3RhbGw6
-ICgoKSAtPiBVbml0KT8KKSB7CiAgICB2YXIgZGV0YWlscyBieSByZW1lbWJl
-clNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIHZhciBy
-ZXZpZXcgYnkgcmVtZW1iZXIobGFiZWwsIHNvdXJjZSwgY2hyb290LCBwbGFu
-LCBlbmFibGVkLCBmaWxlc1JlYWR5KSB7IG11dGFibGVTdGF0ZU9mKGZhbHNl
-KSB9CiAgICB2YWwgdG9nZ2xlID0gaWYgKGluc3RhbGxlZCB8fCBvbkNoZWNr
-ID09IG51bGwpIE1vZGlmaWVyIGVsc2UKICAgICAgICBNb2RpZmllci50b2dn
-bGVhYmxlKGNoZWNrZWQsIGVuYWJsZWQgPSBlbmFibGVkLCByb2xlID0gUm9s
-ZS5DaGVja2JveCwgb25WYWx1ZUNoYW5nZSA9IG9uQ2hlY2spCiAgICBSb3co
-TW9kaWZpZXIuZmlsbE1heFdpZHRoKCksIHZlcnRpY2FsQWxpZ25tZW50ID0g
-QWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkpIHsKICAgICAgICBSb3coTW9k
-aWZpZXIud2VpZ2h0KDFmKS50aGVuKHRvZ2dsZSkuaGVpZ2h0SW4obWluID0g
-NTIuZHApLnBhZGRpbmcodmVydGljYWwgPSA4LmRwKSwKICAgICAgICAgICAg
-aG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnko
-MTIuZHApLCB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJW
-ZXJ0aWNhbGx5KSB7CiAgICAgICAgICAgIHdoZW4gewogICAgICAgICAgICAg
-ICAgcnVubmluZyAtPiBDaXJjdWxhclByb2dyZXNzSW5kaWNhdG9yKE1vZGlm
-aWVyLnNpemUoMjQuZHApLCBzdHJva2VXaWR0aCA9IDIuZHApCiAgICAgICAg
-ICAgICAgICBpbnN0YWxsZWQgLT4gSWNvbihJY29ucy5PdXRsaW5lZC5DaGVj
-a0NpcmNsZSwgTC5jb21tb24uaW5zdGFsbGVkLCB0aW50ID0gTWF0ZXJpYWxU
-aGVtZS5jb2xvclNjaGVtZS5wcmltYXJ5KQogICAgICAgICAgICAgICAgb25D
-aGVjayAhPSBudWxsIC0+IENoZWNrYm94KGNoZWNrZWQsIG9uQ2hlY2tlZENo
-YW5nZSA9IG51bGwsIGVuYWJsZWQgPSBlbmFibGVkKQogICAgICAgICAgICB9
-CiAgICAgICAgICAgIENvbHVtbihNb2RpZmllci53ZWlnaHQoMWYpKSB7CiAg
-ICAgICAgICAgICAgICBUZXh0KGxhYmVsLCBmb250U2l6ZSA9IDE2LnNwLCBs
-aW5lSGVpZ2h0ID0gMjEuc3AsIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0Lk1l
-ZGl1bSkKICAgICAgICAgICAgICAgIEhpbnQoc2l6ZSkKICAgICAgICAgICAg
-fQogICAgICAgIH0KICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7IGRl
-dGFpbHMgPSAhZGV0YWlscyB9KSB7IFRleHQoaWYgKGRldGFpbHMpIEwuY29t
-bW9uLmhpZGUgZWxzZSBMLmNvbW1vbi5tb3JlKSB9CiAgICB9CiAgICBpZiAo
-ZGV0YWlscyB8fCBydW5uaW5nKSB7CiAgICAgICAgSGludChkZXNjcmlwdGlv
-bikKICAgICAgICBpZiAocGxhbi5zaXplID4gMSkgSGludChMLnNldHRpbmdz
-LnJlYS5hbHNvSW5zdGFsbHNWYWx1ZShwbGFuLmZpbHRlciB7IGl0ICE9IGxh
-YmVsIH0uam9pblRvU3RyaW5nKCkpKQogICAgICAgIGlmIChpbnN0YWxsICE9
-IG51bGwpIHsKICAgICAgICAgICAgT3V0bGluZWRCdXR0b24oZW5hYmxlZCA9
-IGVuYWJsZWQsIG9uQ2xpY2sgPSB7IHJldmlldyA9IHRydWUgfSkgeyBUZXh0
-KGFjdGlvbikgfQogICAgICAgIH0KICAgIH0KICAgIGlmIChyZXZpZXcgJiYg
-aW5zdGFsbCAhPSBudWxsICYmIExvY2FsU2V0dGluZ3NQcmVzZW50ZWQuY3Vy
-cmVudCkgewogICAgICAgIEluc3RhbGxSZXZpZXcoc291cmNlLCBpZiAoY2hy
-b290KSBMLnNldHRpbmdzLnNldHVwLmNocm9vdCBlbHNlIEwuc2V0dGluZ3Mu
-c2V0dXAuY29udGFpbmVyLCBwbGFuLCAhZmlsZXNSZWFkeSwKICAgICAgICAg
-ICAgb25DYW5jZWwgPSB7IHJldmlldyA9IGZhbHNlIH0sIG9uSW5zdGFsbCA9
-IHsgcmV2aWV3ID0gZmFsc2U7IGluc3RhbGwoKSB9LCBhY3Rpb24gPSBhY3Rp
-b24pCiAgICB9Cn0K
+package ai.antigem.ui.settings
+
+import ai.antigem.i18n.L
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.selection.toggleable
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.CheckCircle
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+/** Membership, description and single-part repair are separate actions, including for keyboard users. */
+@Composable
+internal fun SetupPart(
+    label: String, description: String, size: String, installed: Boolean, running: Boolean,
+    enabled: Boolean, checked: Boolean, onCheck: ((Boolean) -> Unit)?,
+    action: String, plan: List<String>, source: String, chroot: Boolean, filesReady: Boolean,
+    install: (() -> Unit)?
+) {
+    var details by rememberSaveable { mutableStateOf(false) }
+    var review by remember(label, source, chroot, plan, enabled, filesReady) { mutableStateOf(false) }
+    val toggle = if (installed || onCheck == null) Modifier else
+        Modifier.toggleable(checked, enabled = enabled, role = Role.Checkbox, onValueChange = onCheck)
+    Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.weight(1f).then(toggle).heightIn(min = 52.dp).padding(vertical = 8.dp),
+            horizontalArrangement = Arrangement.spacedBy(12.dp), verticalAlignment = Alignment.CenterVertically) {
+            when {
+                running -> CircularProgressIndicator(Modifier.size(24.dp), strokeWidth = 2.dp)
+                installed -> Icon(Icons.Outlined.CheckCircle, L.common.installed, tint = MaterialTheme.colorScheme.primary)
+                onCheck != null -> Checkbox(checked, onCheckedChange = null, enabled = enabled)
+            }
+            Column(Modifier.weight(1f)) {
+                Text(label, fontSize = 16.sp, lineHeight = 21.sp, fontWeight = FontWeight.Medium)
+                Hint(size)
+            }
+        }
+        TextButton(onClick = { details = !details }) { Text(if (details) L.common.hide else L.common.more) }
+    }
+    if (details || running) {
+        Hint(description)
+        if (plan.size > 1) Hint(L.settings.rea.alsoInstallsValue(plan.filter { it != label }.joinToString()))
+        if (install != null) {
+            OutlinedButton(enabled = enabled, onClick = { review = true }) { Text(action) }
+        }
+    }
+    if (review && install != null && LocalSettingsPresented.current) {
+        InstallReview(source, if (chroot) L.settings.setup.chroot else L.settings.setup.container, plan, !filesReady,
+            onCancel = { review = false }, onInstall = { review = false; install() }, action = action)
+    }
+}
