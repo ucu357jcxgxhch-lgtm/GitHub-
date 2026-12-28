@@ -1,110 +1,94 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYWkuYW50
-aWdlbS5kYXRhLnByZWZlcmVuY2VzLkF1dGhQcmVmZXJlbmNlcwppbXBvcnQg
-YWkuYW50aWdlbS5kYXRhLnByZWZlcmVuY2VzLlRlcm1pbmFsTGF1bmNoZXJN
-YW5hZ2VyCmltcG9ydCBhaS5hbnRpZ2VtLmkxOG4uTAppbXBvcnQgYWkuYW50
-aWdlbS51aS5zZXR0aW5ncy5jb21wb25lbnRzLioKaW1wb3J0IGFpLmFudGln
-ZW0udWkuc2V0dGluZ3Muc2VhcmNoLlNlYXJjaGFibGVTZXR0aW5nCmltcG9y
-dCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLnNlYXJjaC5zZWFyY2hEZXBlbmRl
-bmN5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uSW1hZ2UK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5iYWNrZ3JvdW5k
-CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LioK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zZWxlY3Rpb24u
-c2VsZWN0YWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9u
-LnNlbGVjdGlvbi5zZWxlY3RhYmxlR3JvdXAKaW1wb3J0IGFuZHJvaWR4LmNv
-bXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVyU2hhcGUKaW1w
-b3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLioKaW1wb3J0IGFuZHJv
-aWR4LmNvbXBvc2UucnVudGltZS4qCmltcG9ydCBhbmRyb2lkeC5jb21wb3Nl
-LnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2Rp
-ZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmNsaXAKaW1w
-b3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0
-IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0Cmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnJlcy5wYWludGVyUmVzb3VyY2UK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc2VtYW50aWNzLlJvbGUKaW1w
-b3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQga290bGlu
-eC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91
-dGluZXMuZmxvdy5maXJzdAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxh
-dW5jaAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0Cgov
-KiogQW5kcm9pZCBhbGlhc2VzIGFyZSBhdXRob3JpdGF0aXZlLCBpbmNsdWRp
-bmcgYWZ0ZXIgYW4gZXh0ZXJuYWwgbGF1bmNoZXIgY2hhbmdlLiAqLwpAQ29t
-cG9zYWJsZQppbnRlcm5hbCBmdW4gTGF1bmNoZXJTZXR0aW5ncygpIHsKICAg
-IHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQKICAgIHZhbCBt
-YW5hZ2VyID0gVGVybWluYWxMYXVuY2hlck1hbmFnZXIKICAgIHZhbCBwcmVm
-cyA9IHJlbWVtYmVyKGNvbnRleHQpIHsgQXV0aFByZWZlcmVuY2VzKGNvbnRl
-eHQpIH0KICAgIHZhbCBzY29wZSA9IHJlbWVtYmVyQ29yb3V0aW5lU2NvcGUo
-KQogICAgdmFyIGxhdW5jaGVyIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRl
-T2Y8UGFpcjxCb29sZWFuLCBTdHJpbmc+Pz4obnVsbCkgfQogICAgaWYgKExv
-Y2FsU2V0dGluZ3NSZWFkeS5jdXJyZW50KSBMYXVuY2hlZEVmZmVjdChjb250
-ZXh0KSB7CiAgICAgICAgbGF1bmNoZXIgPSB3aXRoQ29udGV4dChEaXNwYXRj
-aGVycy5JTykgewogICAgICAgICAgICB2YWwgc2F2ZWRTdHlsZSA9IHByZWZz
-LnRlcm1pbmFsTGF1bmNoZXJTdHlsZS5maXJzdCgpCiAgICAgICAgICAgIG1h
-bmFnZXIuaXNMYXVuY2hlckVuYWJsZWQoY29udGV4dCkgdG8gbWFuYWdlci5n
-ZXRMYXVuY2hlclN0eWxlKGNvbnRleHQsIHNhdmVkU3R5bGUpCiAgICAgICAg
-fQogICAgfQogICAgdmFsIChlbmFibGVkLCBzdHlsZSkgPSBsYXVuY2hlciA/
-OiBydW4gewogICAgICAgIFNldHRpbmdzU3RhdHVzKFNldHRpbmdzU3RhdGUu
-QnVzeSwgTC5zZXR0aW5ncy5kaWFsb2cuc2VwYXJhdGVUZXJtaW5hbEFwcElj
-b24pCiAgICAgICAgcmV0dXJuCiAgICB9CiAgICBzZWFyY2hEZXBlbmRlbmN5
-KCFlbmFibGVkLCAic2V0dGluZ3MuZGlhbG9nLnNlcGFyYXRlVGVybWluYWxB
-cHBJY29uIiwgTC5zZXR0aW5ncy5kaWFsb2cuc2VwYXJhdGVUZXJtaW5hbEFw
-cEljb24pIHsKICAgICAgICBpdCA9PSAic2V0dGluZ3MuZGlhbG9nLmxhdW5j
-aGVySWNvbk5hbWVTdHlsZSIKICAgIH0KICAgIFNldHRpbmdzQ2FyZFJvdyB7
-CiAgICAgICAgU2VhcmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLkhP
-TUVfVEVSTUlOQUwsIEwuc2V0dGluZ3MuZGlhbG9nLnNlcGFyYXRlVGVybWlu
-YWxBcHBJY29uLAogICAgICAgICAgICBoaW50ID0gTC5zZXR0aW5ncy5kaWFs
-b2cuc2hvd0FEZWRpY2F0ZWRUZXJtaW5hbEljb25Pbiwga2V5d29yZHMgPSAi
-bGF1bmNoZXIgaG9tZSBzaG9ydGN1dCBhbnRpdGVybSIpIHsKICAgICAgICAg
-ICAgU2V0dGluZ3NTd2l0Y2goTC5zZXR0aW5ncy5kaWFsb2cuc2VwYXJhdGVU
-ZXJtaW5hbEFwcEljb24sIGVuYWJsZWQsIHsgb24gLT4KICAgICAgICAgICAg
-ICAgIG1hbmFnZXIuYXBwbHlMYXVuY2hlclNldHRpbmcoY29udGV4dCwgb24s
-IHN0eWxlKQogICAgICAgICAgICAgICAgbGF1bmNoZXIgPSBvbiB0byBzdHls
-ZQogICAgICAgICAgICAgICAgc2NvcGUubGF1bmNoIHsKICAgICAgICAgICAg
-ICAgICAgICBwcmVmcy5zZXRUZXJtaW5hbExhdW5jaGVyU3R5bGUoc3R5bGUp
-CiAgICAgICAgICAgICAgICAgICAgcHJlZnMuc2V0VGVybWluYWxMYXVuY2hl
-ckVuYWJsZWQob24pCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0s
-IGhpbnQgPSBMLnNldHRpbmdzLmRpYWxvZy5zaG93QURlZGljYXRlZFRlcm1p
-bmFsSWNvbk9uKQogICAgICAgIH0KICAgICAgICBpZiAoZW5hYmxlZCkgU2Vh
-cmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLkhPTUVfVEVSTUlOQUws
-IEwuc2V0dGluZ3MuZGlhbG9nLmxhdW5jaGVySWNvbk5hbWVTdHlsZSwKICAg
-ICAgICAgICAga2V5d29yZHMgPSAiYW50aXRlcm0gdGVybXV4IHRlcm1pbmFs
-IGNsYXNzaWMiKSB7CiAgICAgICAgICAgIENvbHVtbihNb2RpZmllci5zZWxl
-Y3RhYmxlR3JvdXAoKSkgewogICAgICAgICAgICAgICAgU2V0dGluZ3NHcm91
-cExhYmVsKEwuc2V0dGluZ3MuZGlhbG9nLmxhdW5jaGVySWNvbk5hbWVTdHls
-ZSkKICAgICAgICAgICAgICAgIGxpc3RPZihtYW5hZ2VyLlNUWUxFX0FOVElU
-RVJNLCBtYW5hZ2VyLlNUWUxFX1RFUk1VWCkuZm9yRWFjaCB7IG9wdGlvbiAt
-PgogICAgICAgICAgICAgICAgICAgIHZhbCBjbGFzc2ljID0gb3B0aW9uID09
-IG1hbmFnZXIuU1RZTEVfVEVSTVVYCiAgICAgICAgICAgICAgICAgICAgUm93
-KE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnNlbGVjdGFibGUoc3R5bGUgPT0g
-b3B0aW9uLCByb2xlID0gUm9sZS5SYWRpb0J1dHRvbikgewogICAgICAgICAg
-ICAgICAgICAgICAgICBpZiAoc3R5bGUgIT0gb3B0aW9uKSB7CiAgICAgICAg
-ICAgICAgICAgICAgICAgICAgICBtYW5hZ2VyLmFwcGx5TGF1bmNoZXJTZXR0
-aW5nKGNvbnRleHQsIHRydWUsIG9wdGlvbikKICAgICAgICAgICAgICAgICAg
-ICAgICAgICAgIGxhdW5jaGVyID0gdHJ1ZSB0byBvcHRpb24KICAgICAgICAg
-ICAgICAgICAgICAgICAgICAgIHNjb3BlLmxhdW5jaCB7IHByZWZzLnNldFRl
-cm1pbmFsTGF1bmNoZXJTdHlsZShvcHRpb24pIH0KICAgICAgICAgICAgICAg
-ICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0ucGFkZGluZyhob3Jp
-em9udGFsID0gMTYuZHAsIHZlcnRpY2FsID0gMTIuZHApLAogICAgICAgICAg
-ICAgICAgICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5D
-ZW50ZXJWZXJ0aWNhbGx5LCBob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJh
-bmdlbWVudC5zcGFjZWRCeSgxMi5kcCkpIHsKICAgICAgICAgICAgICAgICAg
-ICAgICAgQm94KE1vZGlmaWVyLnNpemUoMzIuZHApLmNsaXAoUm91bmRlZENv
-cm5lclNoYXBlKDguZHApKSkgewogICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgaWYgKGNsYXNzaWMpIEltYWdlKHBhaW50ZXJSZXNvdXJjZShhaS5hbnRp
-Z2VtLlIuZHJhd2FibGUuaWNfdGVybXV4X2ZvcmVncm91bmQpLCBudWxsLAog
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIE1vZGlmaWVyLm1hdGNo
-UGFyZW50U2l6ZSgpLmJhY2tncm91bmQoQ29sb3IuQmxhY2spLnBhZGRpbmco
-My5kcCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbHNlIGFpLmFu
-dGlnZW0udWkuY29tcG9uZW50cy5BcHBJY29uSW1hZ2UoY29udGVudERlc2Ny
-aXB0aW9uID0gTC5zZXR0aW5ncy5zaGVsbC5hbnRpVGVybSwKICAgICAgICAg
-ICAgICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLm1h
-dGNoUGFyZW50U2l6ZSgpKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAg
-ICAgICAgICAgICAgICAgICAgICAgIENvbHVtbihNb2RpZmllci53ZWlnaHQo
-MWYpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0KGlmIChj
-bGFzc2ljKSBMLmNvbW1vbi50ZXJtdXggZWxzZSBMLnNldHRpbmdzLnNoZWxs
-LmFudGlUZXJtKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgVGV4dChp
-ZiAoY2xhc3NpYykgTC5zZXR0aW5ncy5kaWFsb2cuY2xhc3NpY1Byb21wdElj
-b25OYW1lIGVsc2UgTC5zZXR0aW5ncy5kaWFsb2cubW9kZXJuQW50aWdlbVN0
-eWxlZEljb25OYW1lLAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
-IHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCkK
-ICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAg
-ICAgICBSYWRpb0J1dHRvbihzdHlsZSA9PSBvcHRpb24sIG9uQ2xpY2sgPSBu
-dWxsKQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0K
-ICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQo=
+package ai.antigem.ui.settings
+
+import ai.antigem.data.preferences.AuthPreferences
+import ai.antigem.data.preferences.TerminalLauncherManager
+import ai.antigem.i18n.L
+import ai.antigem.ui.settings.components.*
+import ai.antigem.ui.settings.search.SearchableSetting
+import ai.antigem.ui.settings.search.searchDependency
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+/** Android aliases are authoritative, including after an external launcher change. */
+@Composable
+internal fun LauncherSettings() {
+    val context = LocalContext.current
+    val manager = TerminalLauncherManager
+    val prefs = remember(context) { AuthPreferences(context) }
+    val scope = rememberCoroutineScope()
+    var launcher by remember { mutableStateOf<Pair<Boolean, String>?>(null) }
+    if (LocalSettingsReady.current) LaunchedEffect(context) {
+        launcher = withContext(Dispatchers.IO) {
+            val savedStyle = prefs.terminalLauncherStyle.first()
+            manager.isLauncherEnabled(context) to manager.getLauncherStyle(context, savedStyle)
+        }
+    }
+    val (enabled, style) = launcher ?: run {
+        SettingsStatus(SettingsState.Busy, L.settings.dialog.separateTerminalAppIcon)
+        return
+    }
+    searchDependency(!enabled, "settings.dialog.separateTerminalAppIcon", L.settings.dialog.separateTerminalAppIcon) {
+        it == "settings.dialog.launcherIconNameStyle"
+    }
+    SettingsCardRow {
+        SearchableSetting(SettingsSection.HOME_TERMINAL, L.settings.dialog.separateTerminalAppIcon,
+            hint = L.settings.dialog.showADedicatedTerminalIconOn, keywords = "launcher home shortcut antiterm") {
+            SettingsSwitch(L.settings.dialog.separateTerminalAppIcon, enabled, { on ->
+                manager.applyLauncherSetting(context, on, style)
+                launcher = on to style
+                scope.launch {
+                    prefs.setTerminalLauncherStyle(style)
+                    prefs.setTerminalLauncherEnabled(on)
+                }
+            }, hint = L.settings.dialog.showADedicatedTerminalIconOn)
+        }
+        if (enabled) SearchableSetting(SettingsSection.HOME_TERMINAL, L.settings.dialog.launcherIconNameStyle,
+            keywords = "antiterm termux terminal classic") {
+            Column(Modifier.selectableGroup()) {
+                SettingsGroupLabel(L.settings.dialog.launcherIconNameStyle)
+                listOf(manager.STYLE_ANTITERM, manager.STYLE_TERMUX).forEach { option ->
+                    val classic = option == manager.STYLE_TERMUX
+                    Row(Modifier.fillMaxWidth().selectable(style == option, role = Role.RadioButton) {
+                        if (style != option) {
+                            manager.applyLauncherSetting(context, true, option)
+                            launcher = true to option
+                            scope.launch { prefs.setTerminalLauncherStyle(option) }
+                        }
+                    }.padding(horizontal = 16.dp, vertical = 12.dp),
+                        verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                        Box(Modifier.size(32.dp).clip(RoundedCornerShape(8.dp))) {
+                            if (classic) Image(painterResource(ai.antigem.R.drawable.ic_termux_foreground), null,
+                                Modifier.matchParentSize().background(Color.Black).padding(3.dp))
+                            else ai.antigem.ui.components.AppIconImage(contentDescription = L.settings.shell.antiTerm,
+                                modifier = Modifier.matchParentSize())
+                        }
+                        Column(Modifier.weight(1f)) {
+                            Text(if (classic) L.common.termux else L.settings.shell.antiTerm)
+                            Text(if (classic) L.settings.dialog.classicPromptIconName else L.settings.dialog.modernAntigemStyledIconName,
+                                style = MaterialTheme.typography.bodySmall)
+                        }
+                        RadioButton(style == option, onClick = null)
+                    }
+                }
+            }
+        }
+    }
+}
