@@ -40,3 +40,8 @@ android {
         }
     }
 }
+
+dependencies {
+    // Terminal sources import androidx.annotation.NonNull and Nullable.
+    implementation("androidx.annotation:annotation:1.9.0")
+}
