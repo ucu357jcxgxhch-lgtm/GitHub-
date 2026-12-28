@@ -1,275 +1,251 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYWkuYW50
-aWdlbS5CdWlsZENvbmZpZwppbXBvcnQgYWkuYW50aWdlbS5kYXRhLmRlYnVn
-LkRldmVsb3Blck9wdGlvbnMKaW1wb3J0IGFpLmFudGlnZW0uaTE4bi5MCmlt
-cG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmNvbXBvbmVudHMuKgppbXBv
-cnQgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5jb25uZWN0aW9ucy5Db25uZWN0
-aW9uQ29sdW1uCmltcG9ydCBhaS5hbnRpZ2VtLmkxOG4uTGFuZ3VhZ2VNYW5h
-Z2VyCmltcG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLnNlYXJjaC5TZWFy
-Y2hhYmxlU2V0dGluZwppbXBvcnQgYW5kcm9pZC5jb250ZW50LkNvbnRleHQK
-aW1wb3J0IGFuZHJvaWQuY29udGVudC5JbnRlbnQKaW1wb3J0IGFuZHJvaWQu
-d2lkZ2V0LlRvYXN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRp
-b24uY2xpY2thYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRp
-b24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3Nl
-LmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW5TY29wZQppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmls
-bE1heFdpZHRoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24u
-bGF5b3V0LmhlaWdodEluCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5k
-YXRpb24ubGF5b3V0LnBhZGRpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2Uu
-Zm91bmRhdGlvbi5sYXlvdXQuc2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9z
-ZS5mb3VuZGF0aW9uLnJlbWVtYmVyU2Nyb2xsU3RhdGUKaW1wb3J0IGFuZHJv
-aWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVyU2hh
-cGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuSWNv
-bnMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMub3V0
-bGluZWQuTWVtb3J5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFs
-Lmljb25zLm91dGxpbmVkLk5ld1JlbGVhc2VzCmltcG9ydCBhbmRyb2lkeC5j
-b21wb3NlLm1hdGVyaWFsLmljb25zLm91dGxpbmVkLlNwZWVkCmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLmF1dG9taXJyb3JlZC5v
-dXRsaW5lZC5TdWJqZWN0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVy
-aWFsLmljb25zLm91dGxpbmVkLkJ1aWxkCmltcG9ydCBhbmRyb2lkeC5jb21w
-b3NlLm1hdGVyaWFsMy5BbGVydERpYWxvZwppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS5tYXRlcmlhbDMuQnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3Nl
-Lm1hdGVyaWFsMy5CdXR0b25EZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5t
-YXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9z
-ZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRl
-cmlhbDMuVGV4dEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50
-aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGlt
-ZS5nZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11
-dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUu
-cmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1l
-bWJlckNvcm91dGluZVNjb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1
-bnRpbWUuc2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxp
-Z25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLnZlY3Rvci5JbWFn
-ZVZlY3RvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5M
-b2NhbENvbnRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc2VtYW50
-aWNzLlJvbGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250
-LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5k
-cAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LnNwCmltcG9ydCBr
-b3RsaW54LmNvcm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbngu
-Y29yb3V0aW5lcy5mbG93LmZpcnN0CmltcG9ydCBrb3RsaW54LmNvcm91dGlu
-ZXMubGF1bmNoCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRl
-eHQKCi8qKgogKiBTZXR0aW5ncyDihpIgRGV2ZWxvcGVyIG9wdGlvbnMgKHVu
-bG9ja2VkIGluIEFib3V0OiB0aGUgdmVyc2lvbiwgNyB0YXBzKS4gVGhlIG1h
-c3RlciBzd2l0Y2ggb24gdG9wOyBiZXRhIHVwZGF0ZXMgdGhhdAogKiBzdGF5
-IG9uOyBEaWFnbm9zdGljcyAmIFBlcmZvcm1hbmNlLCB0aGUgYXBwIGxvZyBh
-bmQgcnVudGltZSBpbmZvIChwYWdlcyBvZiB0aGVpciBvd24pOyBhIGZldyB0
-ZXN0aW5nIHRvb2xzLgogKiBbb25UdXJuZWRPZmZdOiB0aGUgbWFzdGVyIHN3
-aXRjaCB3ZW50IG9mZiAodGhlIHBhZ2UgaXMgZ29uZSk7IFtvbkNsb3NlU2V0
-dGluZ3NdIGNsb3NlcyBTZXR0aW5ncyAocmVwbGF5aW5nIHRoZSBzZXR1cCku
-CiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gRGV2ZWxvcGVyT3B0aW9u
-c1NjcmVlbigKICAgIG9uTmF2aWdhdGU6IChTZXR0aW5nc1NlY3Rpb24pIC0+
-IFVuaXQsCiAgICBvblR1cm5lZE9mZjogKCkgLT4gVW5pdCwKICAgIG9uQ2xv
-c2VTZXR0aW5nczogKCkgLT4gVW5pdCwKKSB7CiAgICB2YWwgY29udGV4dCA9
-IExvY2FsQ29udGV4dC5jdXJyZW50CiAgICB2YWwgc2NvcGUgPSByZW1lbWJl
-ckNvcm91dGluZVNjb3BlKCkKICAgIHZhciBjb25maXJtUmVwbGF5IGJ5IHJl
-bWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIHZhciBjb25m
-aXJtUmVzdGFydCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGZhbHNl
-KSB9CgogICAgaWYgKGNvbmZpcm1SZXBsYXkpIHsKICAgICAgICBBbGVydERp
-YWxvZygKICAgICAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IHsgY29uZmly
-bVJlcGxheSA9IGZhbHNlIH0sCiAgICAgICAgICAgIHRpdGxlID0geyBUZXh0
-KEwuc2V0dGluZ3MuZGV2ZWxvcGVyLnJlcGxheVNldHVwKSB9LAogICAgICAg
-ICAgICB0ZXh0ID0geyBUZXh0KEwuc2V0dGluZ3MuZGV2ZWxvcGVyLnJlcGxh
-eVNldHVwQ29uZmlybSkgfSwKICAgICAgICAgICAgY29uZmlybUJ1dHRvbiA9
-IHsKICAgICAgICAgICAgICAgIEJ1dHRvbigKICAgICAgICAgICAgICAgICAg
-ICBvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICBjb25maXJt
-UmVwbGF5ID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgc2NvcGUu
-bGF1bmNoIHsgcmVwbGF5U2V0dXAoY29udGV4dCk7IG9uQ2xvc2VTZXR0aW5n
-cygpIH0KICAgICAgICAgICAgICAgICAgICB9LAogICAgICAgICAgICAgICAg
-ICAgIGNvbG9ycyA9IEJ1dHRvbkRlZmF1bHRzLmJ1dHRvbkNvbG9ycyhjb250
-YWluZXJDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFy
-eSkKICAgICAgICAgICAgICAgICkgeyBUZXh0KEwuc2V0dGluZ3MuZGV2ZWxv
-cGVyLnJlcGxheSwgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuQm9sZCkgfQog
-ICAgICAgICAgICB9LAogICAgICAgICAgICBkaXNtaXNzQnV0dG9uID0geyBU
-ZXh0QnV0dG9uKG9uQ2xpY2sgPSB7IGNvbmZpcm1SZXBsYXkgPSBmYWxzZSB9
-KSB7IFRleHQoTC5jb21tb24uY2FuY2VsKSB9IH0KICAgICAgICApCiAgICB9
-CiAgICBpZiAoY29uZmlybVJlc3RhcnQpIHsKICAgICAgICBBbGVydERpYWxv
-ZygKICAgICAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IHsgY29uZmlybVJl
-c3RhcnQgPSBmYWxzZSB9LAogICAgICAgICAgICB0aXRsZSA9IHsgVGV4dChM
-LnNldHRpbmdzLmRldmVsb3Blci5yZXN0YXJ0QXBwKSB9LAogICAgICAgICAg
-ICB0ZXh0ID0geyBUZXh0KEwuc2V0dGluZ3MuZGV2ZWxvcGVyLnJlc3RhcnRD
-b25maXJtKSB9LAogICAgICAgICAgICBjb25maXJtQnV0dG9uID0gewogICAg
-ICAgICAgICAgICAgQnV0dG9uKAogICAgICAgICAgICAgICAgICAgIG9uQ2xp
-Y2sgPSB7IGNvbmZpcm1SZXN0YXJ0ID0gZmFsc2U7IHJlc3RhcnRBcHAoY29u
-dGV4dCkgfSwKICAgICAgICAgICAgICAgICAgICBjb2xvcnMgPSBCdXR0b25E
-ZWZhdWx0cy5idXR0b25Db2xvcnMoY29udGFpbmVyQ29sb3IgPSBNYXRlcmlh
-bFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnkpCiAgICAgICAgICAgICAgICAp
-IHsgVGV4dChMLmNvbW1vbi5yZXN0YXJ0LCBmb250V2VpZ2h0ID0gRm9udFdl
-aWdodC5Cb2xkKSB9CiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIGRpc21p
-c3NCdXR0b24gPSB7IFRleHRCdXR0b24ob25DbGljayA9IHsgY29uZmlybVJl
-c3RhcnQgPSBmYWxzZSB9KSB7IFRleHQoTC5jb21tb24uY2FuY2VsKSB9IH0K
-ICAgICAgICApCiAgICB9CgogICAgQ29ubmVjdGlvbkNvbHVtbiB7CiAgICAg
-ICAgLy8gdGhlIG1hc3RlciBzd2l0Y2gKICAgICAgICBTZXR0aW5nc0NhcmRS
-b3cgewogICAgICAgICAgICBTZWFyY2hhYmxlU2V0dGluZygKICAgICAgICAg
-ICAgICAgIFNldHRpbmdzU2VjdGlvbi5ERVZFTE9QRVIsIEwuc2V0dGluZ3Mu
-ZGV2ZWxvcGVyLm1hc3RlciwgaGludCA9IEwuc2V0dGluZ3MuZGV2ZWxvcGVy
-Lm1hc3RlckhpbnQsCiAgICAgICAgICAgICAgICBrZXl3b3JkcyA9ICJkZXZl
-bG9wZXIgbW9kZSBkZWJ1ZyBoaWRlIgogICAgICAgICAgICApIHsKICAgICAg
-ICAgICAgICAgIERldlN3aXRjaFJvdyhMLnNldHRpbmdzLmRldmVsb3Blci5t
-YXN0ZXIsIEwuc2V0dGluZ3MuZGV2ZWxvcGVyLm1hc3RlckhpbnQsIERldmVs
-b3Blck9wdGlvbnMuZW5hYmxlZCkgeyBvbiAtPgogICAgICAgICAgICAgICAg
-ICAgIHNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICAgICAgICAgIERl
-dmVsb3Blck9wdGlvbnMuc2V0RW5hYmxlZChjb250ZXh0LCBvbikKICAgICAg
-ICAgICAgICAgICAgICAgICAgaWYgKCFvbikgewogICAgICAgICAgICAgICAg
-ICAgICAgICAgICAgaWYgKExhbmd1YWdlTWFuYWdlci5wc2V1ZG8pIExhbmd1
-YWdlTWFuYWdlci5zaG93UHNldWRvKGZhbHNlKQogICAgICAgICAgICAgICAg
-ICAgICAgICAgICAgYWkuYW50aWdlbS5kYXRhLmRlYnVnLlBlcmZNZXRlci5z
-d2l0Y2hUbyhmYWxzZSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIG9u
-VHVybmVkT2ZmKCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAg
-ICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAg
-fQogICAgICAgIH0KCiAgICAgICAgU2V0dGluZ3NDYXJkUm93IHsKICAgICAg
-ICAgICAgU2VhcmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLkRFVkVM
-T1BFUiwgTC5zZXR0aW5ncy5zeXN0ZW1QYWdlcy51cGRhdGVzRGlzcGxheSkg
-ewogICAgICAgICAgICAgICAgU2V0dGluZ3NHcm91cExhYmVsKEwuc2V0dGlu
-Z3Muc3lzdGVtUGFnZXMudXBkYXRlc0Rpc3BsYXkpCiAgICAgICAgICAgIH0K
-ICAgICAgICAgICAgaWYgKCFCdWlsZENvbmZpZy5JU19BTFBIQSkgU2VhcmNo
-YWJsZVNldHRpbmcoCiAgICAgICAgICAgICAgICBTZXR0aW5nc1NlY3Rpb24u
-REVWRUxPUEVSLCBMLnNldHRpbmdzLmRldmVsb3Blci5hbHdheXNCZXRhLCBo
-aW50ID0gTC5zZXR0aW5ncy5kZXZlbG9wZXIuYWx3YXlzQmV0YUhpbnQsCiAg
-ICAgICAgICAgICAgICBrZXl3b3JkcyA9ICJiZXRhIHByZXZpZXcgdGVzdGlu
-ZyBzdGFibGUgY2hhbm5lbCIKICAgICAgICAgICAgKSB7CiAgICAgICAgICAg
-ICAgICBEZXZTd2l0Y2hSb3coTC5zZXR0aW5ncy5kZXZlbG9wZXIuYWx3YXlz
-QmV0YSwgTC5zZXR0aW5ncy5kZXZlbG9wZXIuYWx3YXlzQmV0YUhpbnQsIERl
-dmVsb3Blck9wdGlvbnMuYWx3YXlzQmV0YVNhdmVkKSB7IG9uIC0+CiAgICAg
-ICAgICAgICAgICAgICAgRGV2ZWxvcGVyT3B0aW9ucy5zZXRBbHdheXNCZXRh
-KGNvbnRleHQsIG9uKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9
-CiAgICAgICAgICAgIGlmICghQnVpbGRDb25maWcuSVNfQUxQSEEpIFNldHRp
-bmdzUnVsZSgpCiAgICAgICAgICAgIFNlYXJjaGFibGVTZXR0aW5nKAogICAg
-ICAgICAgICAgICAgU2V0dGluZ3NTZWN0aW9uLkRFVkVMT1BFUiwgTC5zZXR0
-aW5ncy5kZXZlbG9wZXIucGVyZk1ldGVyLCBoaW50ID0gTC5zZXR0aW5ncy5k
-ZXZlbG9wZXIucGVyZk1ldGVySGludCwKICAgICAgICAgICAgICAgIGtleXdv
-cmRzID0gImNwdSBwcm9jZXNzIG1hbmFnZXIgbWVtb3J5IHJhbSBwZXJmb3Jt
-YW5jZSB0YXNrIG92ZXJsYXkiCiAgICAgICAgICAgICkgewogICAgICAgICAg
-ICAgICAgRGV2U3dpdGNoUm93KEwuc2V0dGluZ3MuZGV2ZWxvcGVyLnBlcmZN
-ZXRlciwgTC5zZXR0aW5ncy5kZXZlbG9wZXIucGVyZk1ldGVySGludCwgYWku
-YW50aWdlbS5kYXRhLmRlYnVnLlBlcmZNZXRlci5lbmFibGVkKSB7IG9uIC0+
-CiAgICAgICAgICAgICAgICAgICAgYWkuYW50aWdlbS5kYXRhLmRlYnVnLlBl
-cmZNZXRlci5zd2l0Y2hUbyhvbikKICAgICAgICAgICAgICAgIH0KICAgICAg
-ICAgICAgfQogICAgICAgICAgICBTZXR0aW5nc1J1bGUoKQogICAgICAgICAg
-ICBTZWFyY2hhYmxlU2V0dGluZygKICAgICAgICAgICAgICAgIFNldHRpbmdz
-U2VjdGlvbi5ERVZFTE9QRVIsIEwuc2V0dGluZ3MuZGV2ZWxvcGVyLnBzZXVk
-bywgaGludCA9IEwuc2V0dGluZ3MuZGV2ZWxvcGVyLnBzZXVkb0hpbnQsCiAg
-ICAgICAgICAgICAgICBrZXl3b3JkcyA9ICJ0cmFuc2xhdGlvbiBsYW5ndWFn
-ZSB1bnRyYW5zbGF0ZWQgbGF5b3V0IGkxOG4iCiAgICAgICAgICAgICkgewog
-ICAgICAgICAgICAgICAgRGV2U3dpdGNoUm93KEwuc2V0dGluZ3MuZGV2ZWxv
-cGVyLnBzZXVkbywgTC5zZXR0aW5ncy5kZXZlbG9wZXIucHNldWRvSGludCwg
-TGFuZ3VhZ2VNYW5hZ2VyLnBzZXVkbykgeyBvbiAtPgogICAgICAgICAgICAg
-ICAgICAgIHNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAgICAgICAgICAgICAg
-IC8vIGVuLmpzb24gaXMgcmVhZCBvbmNlIChvZmYgdGhlIG1haW4gdGhyZWFk
-KSwgdGhlbiB0aGUgdGFibGUgaXMgYnVpbHQgZnJvbSBpdAogICAgICAgICAg
-ICAgICAgICAgICAgICB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5EZWZhdWx0
-KSB7IExhbmd1YWdlTWFuYWdlci5zb3VyY2UoKSB9CiAgICAgICAgICAgICAg
-ICAgICAgICAgIExhbmd1YWdlTWFuYWdlci5zaG93UHNldWRvKG9uKQogICAg
-ICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAg
-ICAgfQogICAgICAgIH0KICAgICAgICBhaS5hbnRpZ2VtLnVpLnNldHRpbmdz
-LmhvbWUuRGlyZWN0b3J5TGlua3MoCiAgICAgICAgICAgIFNldHRpbmdzU2Vj
-dGlvbi5ESUFHTk9TVElDUyB0byBJY29ucy5PdXRsaW5lZC5TcGVlZCwKICAg
-ICAgICAgICAgU2V0dGluZ3NTZWN0aW9uLkRFVl9MT0dTIHRvIEljb25zLkF1
-dG9NaXJyb3JlZC5PdXRsaW5lZC5TdWJqZWN0LAogICAgICAgICAgICBTZXR0
-aW5nc1NlY3Rpb24uREVWX1JVTlRJTUUgdG8gSWNvbnMuT3V0bGluZWQuTWVt
-b3J5LCBvcGVuID0gb25OYXZpZ2F0ZQogICAgICAgICkKICAgICAgICBTZXR0
-aW5nc0NhcmRSb3cgewogICAgICAgICAgICBTZWFyY2hhYmxlU2V0dGluZyhT
-ZXR0aW5nc1NlY3Rpb24uREVWRUxPUEVSLCBMLnNldHRpbmdzLnN5c3RlbVBh
-Z2VzLmFjdGlvbnMpIHsKICAgICAgICAgICAgICAgIFNldHRpbmdzR3JvdXBM
-YWJlbChMLnNldHRpbmdzLnN5c3RlbVBhZ2VzLmFjdGlvbnMpCiAgICAgICAg
-ICAgIH0KICAgICAgICAgICAgU2VhcmNoYWJsZVNldHRpbmcoCiAgICAgICAg
-ICAgICAgICBTZXR0aW5nc1NlY3Rpb24uREVWRUxPUEVSLCBMLnNldHRpbmdz
-LmRldmVsb3Blci5yZXBsYXlTZXR1cCwgaGludCA9IEwuc2V0dGluZ3MuZGV2
-ZWxvcGVyLnJlcGxheVNldHVwSGludCwKICAgICAgICAgICAgICAgIGtleXdv
-cmRzID0gIm9uYm9hcmRpbmcgd2VsY29tZSBmaXJzdCBsYXVuY2giCiAgICAg
-ICAgICAgICkgewogICAgICAgICAgICAgICAgRGV2QWN0aW9uUm93KEwuc2V0
-dGluZ3MuZGV2ZWxvcGVyLnJlcGxheVNldHVwLCBMLnNldHRpbmdzLmRldmVs
-b3Blci5yZXBsYXlTZXR1cEhpbnQsIEwuc2V0dGluZ3MuZGV2ZWxvcGVyLnJl
-cGxheSkgewogICAgICAgICAgICAgICAgICAgIGNvbmZpcm1SZXBsYXkgPSB0
-cnVlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAg
-ICAgU2V0dGluZ3NSdWxlKCkKICAgICAgICAgICAgU2VhcmNoYWJsZVNldHRp
-bmcoCiAgICAgICAgICAgICAgICBTZXR0aW5nc1NlY3Rpb24uREVWRUxPUEVS
-LCBMLnNldHRpbmdzLmRldmVsb3Blci5yZXNldE5vdGljZXMsIGhpbnQgPSBM
-LnNldHRpbmdzLmRldmVsb3Blci5yZXNldE5vdGljZXNIaW50LAogICAgICAg
-ICAgICAgICAga2V5d29yZHMgPSAidGlwcyBkaWFsb2dzIG9uY2UgcmVzZXQi
-CiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgRGV2QWN0aW9uUm93
-KEwuc2V0dGluZ3MuZGV2ZWxvcGVyLnJlc2V0Tm90aWNlcywgTC5zZXR0aW5n
-cy5kZXZlbG9wZXIucmVzZXROb3RpY2VzSGludCwgTC5zZXR0aW5ncy5kZXZl
-bG9wZXIuc2hvd0FnYWluKSB7CiAgICAgICAgICAgICAgICAgICAgc2NvcGUu
-bGF1bmNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHByZWZzID0g
-YWkuYW50aWdlbS5kYXRhLnByZWZlcmVuY2VzLkF1dGhQcmVmZXJlbmNlcyhj
-b250ZXh0LmFwcGxpY2F0aW9uQ29udGV4dCkKICAgICAgICAgICAgICAgICAg
-ICAgICAgcHJlZnMuc2V0SGFzQ29tcGxldGVkU2VjdXJpdHlSZXZpZXcoZmFs
-c2UpCiAgICAgICAgICAgICAgICAgICAgICAgIHByZWZzLnNldEhhc1NlZW5U
-ZXJtaW5hbExhdW5jaGVyT25ib2FyZGluZyhmYWxzZSkKICAgICAgICAgICAg
-ICAgICAgICAgICAgYWkuYW50aWdlbS51aS5vbmJvYXJkaW5nLkZpcnN0U2V0
-dXAuc2hvd01lbnVUaXBBZ2FpbigpCiAgICAgICAgICAgICAgICAgICAgICAg
-IFRvYXN0Lm1ha2VUZXh0KGNvbnRleHQsIEwuc2V0dGluZ3MuZGV2ZWxvcGVy
-LnJlc2V0Tm90aWNlc0RvbmUsIFRvYXN0LkxFTkdUSF9TSE9SVCkuc2hvdygp
-CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAg
-ICAgICAgICB9CiAgICAgICAgICAgIFNldHRpbmdzUnVsZSgpCiAgICAgICAg
-ICAgIFNlYXJjaGFibGVTZXR0aW5nKAogICAgICAgICAgICAgICAgU2V0dGlu
-Z3NTZWN0aW9uLkRFVkVMT1BFUiwgTC5zZXR0aW5ncy5kZXZlbG9wZXIucmVz
-dGFydEFwcCwgaGludCA9IEwuc2V0dGluZ3MuZGV2ZWxvcGVyLnJlc3RhcnRI
-aW50LAogICAgICAgICAgICAgICAga2V5d29yZHMgPSAicmVsb2FkIHJlbGF1
-bmNoIGtpbGwiCiAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgRGV2
-QWN0aW9uUm93KEwuc2V0dGluZ3MuZGV2ZWxvcGVyLnJlc3RhcnRBcHAsIEwu
-c2V0dGluZ3MuZGV2ZWxvcGVyLnJlc3RhcnRIaW50LCBMLmNvbW1vbi5yZXN0
-YXJ0KSB7CiAgICAgICAgICAgICAgICAgICAgY29uZmlybVJlc3RhcnQgPSB0
-cnVlCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9
-CiAgICB9Cn0KCi8qKiBUaGUgc2V0dXAgYWdhaW4sIGl0cyBhbnN3ZXJzIGZp
-bGxlZCBpbiBmcm9tIGhvdyB0aGUgYXBwIGlzIG5vdyAoc28gZmluaXNoaW5n
-IGl0IHVuY2hhbmdlZCBrZWVwcyBldmVyeXRoaW5nKS4gKi8KcHJpdmF0ZSBz
-dXNwZW5kIGZ1biByZXBsYXlTZXR1cChjb250ZXh0OiBDb250ZXh0KSB7CiAg
-ICB2YWwgYXBwID0gY29udGV4dC5hcHBsaWNhdGlvbkNvbnRleHQKICAgIHZh
-bCBwcmVmcyA9IGFpLmFudGlnZW0uZGF0YS5wcmVmZXJlbmNlcy5BdXRoUHJl
-ZmVyZW5jZXMoYXBwKQogICAgdmFsIGFnZW50cyA9IGFpLmFudGlnZW0uZGF0
-YS5hZ2VudC5BZ2VudFByZWZlcmVuY2VzLmVuYWJsZWRTeW5jKGFwcCkKICAg
-IHZhbCBnZW1teSA9IHByZWZzLmlzR2VtbXlFbmFibGVkLmZpcnN0KCkKICAg
-IHZhbCBzYXZlZFN0eWxlID0gcHJlZnMudGVybWluYWxMYXVuY2hlclN0eWxl
-LmZpcnN0KCkKICAgIHZhbCBsYXVuY2hlciA9IGFpLmFudGlnZW0uZGF0YS5w
-cmVmZXJlbmNlcy5UZXJtaW5hbExhdW5jaGVyTWFuYWdlcgogICAgYWkuYW50
-aWdlbS51aS5vbmJvYXJkaW5nLkZpcnN0U2V0dXAucmVwbGF5KGFnZW50cywg
-Z2VtbXksIGxhdW5jaGVyLmlzTGF1bmNoZXJFbmFibGVkKGFwcCksIGxhdW5j
-aGVyLmdldExhdW5jaGVyU3R5bGUoYXBwLCBzYXZlZFN0eWxlKSkKfQoKLyoq
-IENsb3NlcyB0aGUgYXBwIGFuZCBvcGVucyBpdCBhZ2FpbiAoYXMgdGhlIG5l
-dHdvcmsgaW5zcGVjdG9yJ3MgcmVzdGFydCBkb2VzKS4gKi8KcHJpdmF0ZSBm
-dW4gcmVzdGFydEFwcChjb250ZXh0OiBDb250ZXh0KSB7CiAgICB2YWwgaW50
-ZW50ID0gY29udGV4dC5wYWNrYWdlTWFuYWdlci5nZXRMYXVuY2hJbnRlbnRG
-b3JQYWNrYWdlKGNvbnRleHQucGFja2FnZU5hbWUpID86IHJldHVybgogICAg
-Y29udGV4dC5zdGFydEFjdGl2aXR5KEludGVudC5tYWtlUmVzdGFydEFjdGl2
-aXR5VGFzayhpbnRlbnQuY29tcG9uZW50KSkKICAgIFJ1bnRpbWUuZ2V0UnVu
-dGltZSgpLmV4aXQoMCkKfQoKQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIERl
-dkNhcmRUaXRsZShpY29uOiBJbWFnZVZlY3RvciwgdGl0bGU6IFN0cmluZykg
-ewogICAgUm93KHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRl
-clZlcnRpY2FsbHksIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFuZ2Vt
-ZW50LnNwYWNlZEJ5KDE2LmRwKSkgewogICAgICAgIEljb24oaWNvbiwgbnVs
-bCwgdGludCA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSwg
-bW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDI0LmRwKSkKICAgICAgICBUZXh0
-KHRpdGxlLCBmb250U2l6ZSA9IDE0LnNwLCBsaW5lSGVpZ2h0ID0gMTkuc3As
-IGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0LlNlbWlCb2xkKQogICAgfQp9CgpA
-Q29tcG9zYWJsZQpwcml2YXRlIGZ1biBEZXZTd2l0Y2hSb3codGl0bGU6IFN0
-cmluZywgc3VidGl0bGU6IFN0cmluZywgY2hlY2tlZDogQm9vbGVhbiwgb25D
-aGFuZ2U6IChCb29sZWFuKSAtPiBVbml0KSA9CiAgICBTZXR0aW5nc1N3aXRj
-aCh0aXRsZSwgY2hlY2tlZCwgb25DaGFuZ2UsIGhpbnQgPSBzdWJ0aXRsZSwg
-Y29tcGFjdCA9IHRydWUpCgovKiogQSB0b29sOiB0aXRsZSBhbmQgd2hhdCBp
-dCBkb2VzLCB0aGUgd2hvbGUgcm93IGlzIHRoZSBidXR0b24gKFthY3Rpb25d
-IG5hbWVzIGl0LCBvbiB0aGUgcmlnaHQgYW5kIGZvciBUYWxrQmFjaykuICov
-CkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIERldkFjdGlvblJvdyh0aXRsZTog
-U3RyaW5nLCBzdWJ0aXRsZTogU3RyaW5nLCBhY3Rpb246IFN0cmluZywgb25D
-bGljazogKCkgLT4gVW5pdCkgewogICAgUm93KAogICAgICAgIE1vZGlmaWVy
-CiAgICAgICAgICAgIC5maWxsTWF4V2lkdGgoKQogICAgICAgICAgICAuaGVp
-Z2h0SW4obWluID0gNDguZHApCiAgICAgICAgICAgIC5jbGlja2FibGUocm9s
-ZSA9IFJvbGUuQnV0dG9uLCBvbkNsaWNrTGFiZWwgPSBhY3Rpb24sIG9uQ2xp
-Y2sgPSBvbkNsaWNrKS5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCwgdmVy
-dGljYWwgPSA4LmRwKSwKICAgICAgICB2ZXJ0aWNhbEFsaWdubWVudCA9IEFs
-aWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5CiAgICApIHsKICAgICAgICBDb2x1
-bW4oTW9kaWZpZXIud2VpZ2h0KDFmKS5wYWRkaW5nKGVuZCA9IDEyLmRwKSkg
-ewogICAgICAgICAgICBUZXh0KHRpdGxlLCBmb250U2l6ZSA9IDE0LnNwLCBs
-aW5lSGVpZ2h0ID0gMTkuc3AsIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0Lk1l
-ZGl1bSwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3Vy
-ZmFjZSkKICAgICAgICAgICAgVGV4dChzdWJ0aXRsZSwgZm9udFNpemUgPSAx
-MS41LnNwLCBsaW5lSGVpZ2h0ID0gMTUuc3AsIGNvbG9yID0gTWF0ZXJpYWxU
-aGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2UuY29weShhbHBoYSA9IDAuNmYp
-KQogICAgICAgIH0KICAgICAgICBUZXh0KGFjdGlvbiwgZm9udFNpemUgPSAx
-My5zcCwgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuU2VtaUJvbGQsIGNvbG9y
-ID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5wcmltYXJ5KQogICAgfQp9
-Cg==
+package ai.antigem.ui.settings
+
+import ai.antigem.BuildConfig
+import ai.antigem.data.debug.DeveloperOptions
+import ai.antigem.i18n.L
+import ai.antigem.ui.settings.components.*
+import ai.antigem.ui.settings.connections.ConnectionColumn
+import ai.antigem.i18n.LanguageManager
+import ai.antigem.ui.settings.search.SearchableSetting
+import android.content.Context
+import android.content.Intent
+import android.widget.Toast
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Memory
+import androidx.compose.material.icons.outlined.NewReleases
+import androidx.compose.material.icons.outlined.Speed
+import androidx.compose.material.icons.automirrored.outlined.Subject
+import androidx.compose.material.icons.outlined.Build
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+/**
+ * Settings → Developer options (unlocked in About: the version, 7 taps). The master switch on top; beta updates that
+ * stay on; Diagnostics & Performance, the app log and runtime info (pages of their own); a few testing tools.
+ * [onTurnedOff]: the master switch went off (the page is gone); [onCloseSettings] closes Settings (replaying the setup).
+ */
+@Composable
+internal fun DeveloperOptionsScreen(
+    onNavigate: (SettingsSection) -> Unit,
+    onTurnedOff: () -> Unit,
+    onCloseSettings: () -> Unit,
+) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var confirmReplay by remember { mutableStateOf(false) }
+    var confirmRestart by remember { mutableStateOf(false) }
+
+    if (confirmReplay) {
+        AlertDialog(
+            onDismissRequest = { confirmReplay = false },
+            title = { Text(L.settings.developer.replaySetup) },
+            text = { Text(L.settings.developer.replaySetupConfirm) },
+            confirmButton = {
+                Button(
+                    onClick = {
+                        confirmReplay = false
+                        scope.launch { replaySetup(context); onCloseSettings() }
+                    },
+                    colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.primary)
+                ) { Text(L.settings.developer.replay, fontWeight = FontWeight.Bold) }
+            },
+            dismissButton = { TextButton(onClick = { confirmReplay = false }) { Text(L.common.cancel) } }
+        )
+    }
+    if (confirmRestart) {
+        AlertDialog(
+            onDismissRequest = { confirmRestart = false },
+            title = { Text(L.settings.developer.restartApp) },
+            text = { Text(L.settings.developer.restartConfirm) },
+            confirmButton = {
+                Button(
+                    onClick = { confirmRestart = false; restartApp(context) },
+                    colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.primary)
+                ) { Text(L.common.restart, fontWeight = FontWeight.Bold) }
+            },
+            dismissButton = { TextButton(onClick = { confirmRestart = false }) { Text(L.common.cancel) } }
+        )
+    }
+
+    ConnectionColumn {
+        // the master switch
+        SettingsCardRow {
+            SearchableSetting(
+                SettingsSection.DEVELOPER, L.settings.developer.master, hint = L.settings.developer.masterHint,
+                keywords = "developer mode debug hide"
+            ) {
+                DevSwitchRow(L.settings.developer.master, L.settings.developer.masterHint, DeveloperOptions.enabled) { on ->
+                    scope.launch {
+                        DeveloperOptions.setEnabled(context, on)
+                        if (!on) {
+                            if (LanguageManager.pseudo) LanguageManager.showPseudo(false)
+                            ai.antigem.data.debug.PerfMeter.switchTo(false)
+                            onTurnedOff()
+                        }
+                    }
+                }
+            }
+        }
+
+        SettingsCardRow {
+            SearchableSetting(SettingsSection.DEVELOPER, L.settings.systemPages.updatesDisplay) {
+                SettingsGroupLabel(L.settings.systemPages.updatesDisplay)
+            }
+            if (!BuildConfig.IS_ALPHA) SearchableSetting(
+                SettingsSection.DEVELOPER, L.settings.developer.alwaysBeta, hint = L.settings.developer.alwaysBetaHint,
+                keywords = "beta preview testing stable channel"
+            ) {
+                DevSwitchRow(L.settings.developer.alwaysBeta, L.settings.developer.alwaysBetaHint, DeveloperOptions.alwaysBetaSaved) { on ->
+                    DeveloperOptions.setAlwaysBeta(context, on)
+                }
+            }
+            if (!BuildConfig.IS_ALPHA) SettingsRule()
+            SearchableSetting(
+                SettingsSection.DEVELOPER, L.settings.developer.perfMeter, hint = L.settings.developer.perfMeterHint,
+                keywords = "cpu process manager memory ram performance task overlay"
+            ) {
+                DevSwitchRow(L.settings.developer.perfMeter, L.settings.developer.perfMeterHint, ai.antigem.data.debug.PerfMeter.enabled) { on ->
+                    ai.antigem.data.debug.PerfMeter.switchTo(on)
+                }
+            }
+            SettingsRule()
+            SearchableSetting(
+                SettingsSection.DEVELOPER, L.settings.developer.pseudo, hint = L.settings.developer.pseudoHint,
+                keywords = "translation language untranslated layout i18n"
+            ) {
+                DevSwitchRow(L.settings.developer.pseudo, L.settings.developer.pseudoHint, LanguageManager.pseudo) { on ->
+                    scope.launch {
+                        // en.json is read once (off the main thread), then the table is built from it
+                        withContext(Dispatchers.Default) { LanguageManager.source() }
+                        LanguageManager.showPseudo(on)
+                    }
+                }
+            }
+        }
+        ai.antigem.ui.settings.home.DirectoryLinks(
+            SettingsSection.DIAGNOSTICS to Icons.Outlined.Speed,
+            SettingsSection.DEV_LOGS to Icons.AutoMirrored.Outlined.Subject,
+            SettingsSection.DEV_RUNTIME to Icons.Outlined.Memory, open = onNavigate
+        )
+        SettingsCardRow {
+            SearchableSetting(SettingsSection.DEVELOPER, L.settings.systemPages.actions) {
+                SettingsGroupLabel(L.settings.systemPages.actions)
+            }
+            SearchableSetting(
+                SettingsSection.DEVELOPER, L.settings.developer.replaySetup, hint = L.settings.developer.replaySetupHint,
+                keywords = "onboarding welcome first launch"
+            ) {
+                DevActionRow(L.settings.developer.replaySetup, L.settings.developer.replaySetupHint, L.settings.developer.replay) {
+                    confirmReplay = true
+                }
+            }
+            SettingsRule()
+            SearchableSetting(
+                SettingsSection.DEVELOPER, L.settings.developer.resetNotices, hint = L.settings.developer.resetNoticesHint,
+                keywords = "tips dialogs once reset"
+            ) {
+                DevActionRow(L.settings.developer.resetNotices, L.settings.developer.resetNoticesHint, L.settings.developer.showAgain) {
+                    scope.launch {
+                        val prefs = ai.antigem.data.preferences.AuthPreferences(context.applicationContext)
+                        prefs.setHasCompletedSecurityReview(false)
+                        prefs.setHasSeenTerminalLauncherOnboarding(false)
+                        ai.antigem.ui.onboarding.FirstSetup.showMenuTipAgain()
+                        Toast.makeText(context, L.settings.developer.resetNoticesDone, Toast.LENGTH_SHORT).show()
+                    }
+                }
+            }
+            SettingsRule()
+            SearchableSetting(
+                SettingsSection.DEVELOPER, L.settings.developer.restartApp, hint = L.settings.developer.restartHint,
+                keywords = "reload relaunch kill"
+            ) {
+                DevActionRow(L.settings.developer.restartApp, L.settings.developer.restartHint, L.common.restart) {
+                    confirmRestart = true
+                }
+            }
+        }
+    }
+}
+
+/** The setup again, its answers filled in from how the app is now (so finishing it unchanged keeps everything). */
+private suspend fun replaySetup(context: Context) {
+    val app = context.applicationContext
+    val prefs = ai.antigem.data.preferences.AuthPreferences(app)
+    val agents = ai.antigem.data.agent.AgentPreferences.enabledSync(app)
+    val gemmy = prefs.isGemmyEnabled.first()
+    val savedStyle = prefs.terminalLauncherStyle.first()
+    val launcher = ai.antigem.data.preferences.TerminalLauncherManager
+    ai.antigem.ui.onboarding.FirstSetup.replay(agents, gemmy, launcher.isLauncherEnabled(app), launcher.getLauncherStyle(app, savedStyle))
+}
+
+/** Closes the app and opens it again (as the network inspector's restart does). */
+private fun restartApp(context: Context) {
+    val intent = context.packageManager.getLaunchIntentForPackage(context.packageName) ?: return
+    context.startActivity(Intent.makeRestartActivityTask(intent.component))
+    Runtime.getRuntime().exit(0)
+}
+
+@Composable
+internal fun DevCardTitle(icon: ImageVector, title: String) {
+    Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+        Icon(icon, null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(24.dp))
+        Text(title, fontSize = 14.sp, lineHeight = 19.sp, fontWeight = FontWeight.SemiBold)
+    }
+}
+
+@Composable
+private fun DevSwitchRow(title: String, subtitle: String, checked: Boolean, onChange: (Boolean) -> Unit) =
+    SettingsSwitch(title, checked, onChange, hint = subtitle, compact = true)
+
+/** A tool: title and what it does, the whole row is the button ([action] names it, on the right and for TalkBack). */
+@Composable
+private fun DevActionRow(title: String, subtitle: String, action: String, onClick: () -> Unit) {
+    Row(
+        Modifier
+            .fillMaxWidth()
+            .heightIn(min = 48.dp)
+            .clickable(role = Role.Button, onClickLabel = action, onClick = onClick).padding(horizontal = 16.dp, vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Column(Modifier.weight(1f).padding(end = 12.dp)) {
+            Text(title, fontSize = 14.sp, lineHeight = 19.sp, fontWeight = FontWeight.Medium, color = MaterialTheme.colorScheme.onSurface)
+            Text(subtitle, fontSize = 11.5.sp, lineHeight = 15.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f))
+        }
+        Text(action, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.primary)
+    }
+}
