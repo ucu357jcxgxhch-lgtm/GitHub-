@@ -60,6 +60,12 @@ type HubManager struct {
 	// BlockTelemetry (--no-telemetry) blocks Clearcut uploads from hubs launched by this manager.
 	BlockTelemetry bool
 
+	// Headless suppresses interactive bridge integrations.
+	Headless bool
+	// Provider credentials are supplied only over the app's private local socket.
+	geminiKey string
+	providerPending bool
+
 	HubPort        string
 	WorkspaceDir   string
 	AppDataDir     string
