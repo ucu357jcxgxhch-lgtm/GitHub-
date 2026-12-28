@@ -39,7 +39,7 @@ jobs:
 
       - name: Overlay upstream source files
         run: |
-          rsync -a --exclude='.git/' --exclude='.github/' --exclude='upstream-source/' --exclude='termux-terminal-emulator-build/build.gradle.kts' --exclude='app/src/main/java/ai/antigem/data/local/LocalTerminalManager.kt' upstream-source/ ./
+          rsync -a --exclude='.git/' --exclude='.github/' --exclude='upstream-source/' --exclude='termux-terminal-emulator-build/build.gradle.kts' upstream-source/ ./
           rm -rf upstream-source
           # Keep this branch's terminal Android Gradle config; upstream overlay otherwise replaces its annotation dependency.
           # Upstream handlers.go already defines stageEditorFile; avoid compiling the branch-only duplicate.
