@@ -1,97 +1,83 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmNvbm5lY3Rpb25zCgpp
-bXBvcnQgYWkuYW50aWdlbS5kYXRhLnByZWZlcmVuY2VzLkF1dGhQcmVmZXJl
-bmNlcwppbXBvcnQgYWkuYW50aWdlbS5pMThuLkwKaW1wb3J0IGtvdGxpbngu
-Y29yb3V0aW5lcy5mbG93LmZpcnN0CmltcG9ydCBrb3RsaW54LmNvcm91dGlu
-ZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy53aXRo
-Q29udGV4dAppbXBvcnQgb2todHRwMy5Pa0h0dHBDbGllbnQKaW1wb3J0IG9r
-aHR0cDMuUmVxdWVzdAppbXBvcnQgb3JnLmpzb24uSlNPTk9iamVjdAppbXBv
-cnQgamF2YS5uZXQuSHR0cFVSTENvbm5lY3Rpb24KaW1wb3J0IGphdmEubmV0
-LlVSTAppbXBvcnQgamF2YS51dGlsLmNvbmN1cnJlbnQuVGltZVVuaXQKCnBy
-aXZhdGUgZnVuIGRlc2NyaWJlTmV0d29ya0Vycm9yKGU6IFRocm93YWJsZSk6
-IFN0cmluZyA9IHdoZW4gKGUpIHsKICAgIGlzIGphdmEubmV0LlVua25vd25I
-b3N0RXhjZXB0aW9uIC0+IEwuc2V0dGluZ3Muc2VydmVyc1NldHRpbmdzLnVu
-a25vd25Ib3N0TmFtZQogICAgaXMgamF2YS5uZXQuU29ja2V0VGltZW91dEV4
-Y2VwdGlvbiAtPiBMLnNldHRpbmdzLnNlcnZlcnNTZXR0aW5ncy50aW1lZE91
-dEZpcmV3YWxsT3JXcm9uZ1BvcnQKICAgIGlzIGphdmEubmV0LkNvbm5lY3RF
-eGNlcHRpb24gLT4gTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3MuY29ubmVj
-dGlvblJlZnVzZWRJc1RoZVNlcnZpY2VSdW5uaW5nCiAgICBpcyBqYXZheC5u
-ZXQuc3NsLlNTTEV4Y2VwdGlvbiAtPiBMLnNldHRpbmdzLnNlcnZlcnNTZXR0
-aW5ncy50bHNQcm9ibGVtVmFsdWUoZS5tZXNzYWdlPy50YWtlKDgwKSkKICAg
-IGlzIGphdmEubmV0LlNvY2tldEV4Y2VwdGlvbiwgaXMgamF2YS5pby5FT0ZF
-eGNlcHRpb24gLT4KICAgICAgICBMLnNldHRpbmdzLnNlcnZlcnNTZXR0aW5n
-cy50aGVDb25uZWN0aW9uV2FzQ2xvc2VkQVByb3h5CiAgICBlbHNlIC0+IHsK
-ICAgICAgICB2YWwgbSA9IGUubWVzc2FnZS5vckVtcHR5KCkKICAgICAgICBp
-ZiAobS5jb250YWlucygidW5leHBlY3RlZCBlbmQgb2Ygc3RyZWFtIiwgdHJ1
-ZSkgfHwgbS5jb250YWlucygiY29ubmVjdGlvbiByZXNldCIsIHRydWUpKQog
-ICAgICAgICAgICBMLnNldHRpbmdzLnNlcnZlcnNTZXR0aW5ncy50aGVDb25u
-ZWN0aW9uV2FzQ2xvc2VkV2l0aE5vCiAgICAgICAgZWxzZSBtLnRha2UoMTAw
-KS5pZkJsYW5rIHsgZS5qYXZhQ2xhc3Muc2ltcGxlTmFtZSB9CiAgICB9Cn0K
-Ci8qKiBIVFRQIHJlYWNoYWJpbGl0eSBvZiB0aGUgaHViIGFkZHJlc3MgKGFu
-eSBhbnN3ZXIgYmVsb3cgNTAwIG1lYW5zIHNvbWV0aGluZyBhbnN3ZXJzOyA1
-MDItNTA0IGlzIGEgcHJveHkgdGhhdCBjYW5ub3QgcmVhY2ggdGhlIGh1Yiku
-ICovCmludGVybmFsIHN1c3BlbmQgZnVuIHByb2JlSHViKHVybDogU3RyaW5n
-LCBlZGdlOiBQYWlyPFN0cmluZywgU3RyaW5nPj8gPSBudWxsKTogUGFpcjxC
-b29sZWFuLCBTdHJpbmc+ID0gd2l0aENvbnRleHQoRGlzcGF0Y2hlcnMuSU8p
-IHsKICAgIHRyeSB7CiAgICAgICAgdmFsIGNvbm4gPSBVUkwodXJsKS5vcGVu
-Q29ubmVjdGlvbigpIGFzIEh0dHBVUkxDb25uZWN0aW9uCiAgICAgICAgaWYg
-KGVkZ2UgIT0gbnVsbCkgY29ubi5pbnN0YW5jZUZvbGxvd1JlZGlyZWN0cyA9
-IGZhbHNlCiAgICAgICAgZWRnZT8ubGV0IHsgY29ubi5zZXRSZXF1ZXN0UHJv
-cGVydHkoaXQuZmlyc3QsIGl0LnNlY29uZCkgfQogICAgICAgIGNvbm4uY29u
-bmVjdFRpbWVvdXQgPSAxMF8wMDAKICAgICAgICBjb25uLnJlYWRUaW1lb3V0
-ID0gMTBfMDAwCiAgICAgICAgdmFsIGNvZGUgPSB0cnkgeyBjb25uLnJlc3Bv
-bnNlQ29kZSB9IGZpbmFsbHkgeyBjb25uLmRpc2Nvbm5lY3QoKSB9CiAgICAg
-ICAgd2hlbiB7CiAgICAgICAgICAgIGNvZGUgaW4gNTAyLi41MDQgLT4gZmFs
-c2UgdG8gTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3MudGhlUHJveHlBbnN3
-ZXJlZENvZGVJdENhbm5vdChjb2RlKQogICAgICAgICAgICBjb2RlIGluIDIw
-MC4uNDk5IC0+IHRydWUgdG8gTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3Mu
-YW5zd2VyZWRIdHRwQ29kZShjb2RlKQogICAgICAgICAgICBlbHNlIC0+IGZh
-bHNlIHRvIEwuc2V0dGluZ3Muc2VydmVyc1NldHRpbmdzLmFuc3dlcmVkSHR0
-cENvZGUoY29kZSkKICAgICAgICB9CiAgICB9IGNhdGNoIChlOiBFeGNlcHRp
-b24pIHsKICAgICAgICBmYWxzZSB0byBkZXNjcmliZU5ldHdvcmtFcnJvcihl
-KQogICAgfQp9CgovKiogSGVhbHRoICsgdG9rZW4gY2hlY2sgb2YgdGhlIGJy
-aWRnZSwgdXNpbmcgdGhlIHRva2VuIHR5cGVkIGluIHRoZSBmaWVsZCAoZXZl
-biBiZWZvcmUgaXQgaXMgc2F2ZWQpLiAqLwppbnRlcm5hbCBzdXNwZW5kIGZ1
-biBwcm9iZUJyaWRnZShiYXNlOiBTdHJpbmcsIHRva2VuOiBTdHJpbmcsIGVk
-Z2U6IFBhaXI8U3RyaW5nLCBTdHJpbmc+PyA9IG51bGwpOiBQYWlyPEJvb2xl
-YW4sIFN0cmluZz4gPSB3aXRoQ29udGV4dChEaXNwYXRjaGVycy5JTykgewog
-ICAgdmFsIGNsaWVudCA9IE9rSHR0cENsaWVudC5CdWlsZGVyKCkucHJveHlT
-ZWxlY3RvcihhaS5hbnRpZ2VtLmRhdGEucmVtb3RlLmNvcmUuTG9jYWxEaXJl
-Y3RQcm94eVNlbGVjdG9yKQogICAgICAgIC5mb2xsb3dSZWRpcmVjdHMoZmFs
-c2UpCiAgICAgICAgLmNvbm5lY3RUaW1lb3V0KDEwLCBUaW1lVW5pdC5TRUNP
-TkRTKS5yZWFkVGltZW91dCgxMCwgVGltZVVuaXQuU0VDT05EUykuY2FsbFRp
-bWVvdXQoMTUsIFRpbWVVbml0LlNFQ09ORFMpCiAgICAgICAgLmJ1aWxkKCkK
-ICAgIHRyeSB7CiAgICAgICAgdmFsIGhlYWx0aCA9IGNsaWVudC5uZXdDYWxs
-KFJlcXVlc3QuQnVpbGRlcigpLnVybCgiJHtiYXNlLnRyaW1FbmQoJy8nKX0v
-YXBpL2hlYWx0aCIpLmFwcGx5IHsgZWRnZT8ubGV0IHsgaGVhZGVyKGl0LmZp
-cnN0LCBpdC5zZWNvbmQpIH0gfS5idWlsZCgpKS5leGVjdXRlKCkKICAgICAg
-ICBoZWFsdGgudXNlIHsKICAgICAgICAgICAgaWYgKCFpdC5pc1N1Y2Nlc3Nm
-dWwpIHJldHVybkB3aXRoQ29udGV4dCBmYWxzZSB0byBMLnNldHRpbmdzLnNl
-cnZlcnNTZXR0aW5ncy5oZWFsdGhDaGVja0Fuc3dlcmVkSHR0cENvZGUoaXQu
-Y29kZSkKICAgICAgICB9CiAgICAgICAgdmFsIGhlYWRlciA9IEF1dGhQcmVm
-ZXJlbmNlcy5idWlsZEZyYW1lZEhlYWRlcih0b2tlbikKICAgICAgICB2YWwg
-aW5mbyA9IGNsaWVudC5uZXdDYWxsKAogICAgICAgICAgICBSZXF1ZXN0LkJ1
-aWxkZXIoKS51cmwoIiR7YmFzZS50cmltRW5kKCcvJyl9L2FwaS9zZXJ2ZXIv
-aW5mbyIpLmhlYWRlcihoZWFkZXIsICJ0cnVlIikuYXBwbHkgeyBlZGdlPy5s
-ZXQgeyBoZWFkZXIoaXQuZmlyc3QsIGl0LnNlY29uZCkgfSB9LmJ1aWxkKCkK
-ICAgICAgICApLmV4ZWN1dGUoKQogICAgICAgIGluZm8udXNlIHsKICAgICAg
-ICAgICAgd2hlbiAoaXQuY29kZSkgewogICAgICAgICAgICAgICAgMjAwIC0+
-IHsKICAgICAgICAgICAgICAgICAgICB2YWwganNvbiA9IHJ1bkNhdGNoaW5n
-IHsgSlNPTk9iamVjdChpdC5ib2R5Py5zdHJpbmcoKS5vckVtcHR5KCkpIH0u
-Z2V0T3JOdWxsKCkKICAgICAgICAgICAgICAgICAgICB2YWwgb3MgPSBqc29u
-Py5vcHRTdHJpbmcoIm9zIikub3JFbXB0eSgpCiAgICAgICAgICAgICAgICAg
-ICAgdmFsIGFyY2ggPSBqc29uPy5vcHRTdHJpbmcoImFyY2giKS5vckVtcHR5
-KCkKICAgICAgICAgICAgICAgICAgICB2YWwgaG9tZSA9IGpzb24/Lm9wdFN0
-cmluZygiaG9tZSIpLm9yRW1wdHkoKQogICAgICAgICAgICAgICAgICAgIHRy
-dWUgdG8gaWYgKGhvbWUuaXNOb3RCbGFuaygpKSBMLnNldHRpbmdzLnNoZWxs
-LnNlcnZlckhvbWUoIiRvcy8kYXJjaCIsIGhvbWUpIGVsc2UgIiRvcy8kYXJj
-aCIKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIDQwMSAtPiBm
-YWxzZSB0byBMLnNldHRpbmdzLnNoZWxsLnRva2VuUmVqZWN0ZWQKICAgICAg
-ICAgICAgICAgIDQwNCAtPiB0cnVlIHRvIEwuc2V0dGluZ3Muc2VydmVyc1Nl
-dHRpbmdzLnJlYWNoYWJsZU9sZGVyQnJpZGdlV2l0aG91dFNlcnZlckluZm8K
-ICAgICAgICAgICAgICAgIDQyOSAtPiBmYWxzZSB0byBMLnNldHRpbmdzLnNl
-cnZlcnNTZXR0aW5ncy5ibG9ja2VkRm9yQVdoaWxlQWZ0ZXJUb28KICAgICAg
-ICAgICAgICAgIGVsc2UgLT4gZmFsc2UgdG8gTC5zZXR0aW5ncy5zZXJ2ZXJz
-U2V0dGluZ3MuaW5mb0Fuc3dlcmVkSHR0cENvZGUoaXQuY29kZSkKICAgICAg
-ICAgICAgfQogICAgICAgIH0KICAgIH0gY2F0Y2ggKGU6IEV4Y2VwdGlvbikg
-ewogICAgICAgIGZhbHNlIHRvIGRlc2NyaWJlTmV0d29ya0Vycm9yKGUpCiAg
-ICB9Cn0KCg==
+package ai.antigem.ui.settings.connections
+
+import ai.antigem.data.preferences.AuthPreferences
+import ai.antigem.i18n.L
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import okhttp3.OkHttpClient
+import okhttp3.Request
+import org.json.JSONObject
+import java.net.HttpURLConnection
+import java.net.URL
+import java.util.concurrent.TimeUnit
+
+private fun describeNetworkError(e: Throwable): String = when (e) {
+    is java.net.UnknownHostException -> L.settings.serversSettings.unknownHostName
+    is java.net.SocketTimeoutException -> L.settings.serversSettings.timedOutFirewallOrWrongPort
+    is java.net.ConnectException -> L.settings.serversSettings.connectionRefusedIsTheServiceRunning
+    is javax.net.ssl.SSLException -> L.settings.serversSettings.tlsProblemValue(e.message?.take(80))
+    is java.net.SocketException, is java.io.EOFException ->
+        L.settings.serversSettings.theConnectionWasClosedAProxy
+    else -> {
+        val m = e.message.orEmpty()
+        if (m.contains("unexpected end of stream", true) || m.contains("connection reset", true))
+            L.settings.serversSettings.theConnectionWasClosedWithNo
+        else m.take(100).ifBlank { e.javaClass.simpleName }
+    }
+}
+
+/** HTTP reachability of the hub address (any answer below 500 means something answers; 502-504 is a proxy that cannot reach the hub). */
+internal suspend fun probeHub(url: String, edge: Pair<String, String>? = null): Pair<Boolean, String> = withContext(Dispatchers.IO) {
+    try {
+        val conn = URL(url).openConnection() as HttpURLConnection
+        if (edge != null) conn.instanceFollowRedirects = false
+        edge?.let { conn.setRequestProperty(it.first, it.second) }
+        conn.connectTimeout = 10_000
+        conn.readTimeout = 10_000
+        val code = try { conn.responseCode } finally { conn.disconnect() }
+        when {
+            code in 502..504 -> false to L.settings.serversSettings.theProxyAnsweredCodeItCannot(code)
+            code in 200..499 -> true to L.settings.serversSettings.answeredHttpCode(code)
+            else -> false to L.settings.serversSettings.answeredHttpCode(code)
+        }
+    } catch (e: Exception) {
+        false to describeNetworkError(e)
+    }
+}
+
+/** Health + token check of the bridge, using the token typed in the field (even before it is saved). */
+internal suspend fun probeBridge(base: String, token: String, edge: Pair<String, String>? = null): Pair<Boolean, String> = withContext(Dispatchers.IO) {
+    val client = OkHttpClient.Builder().proxySelector(ai.antigem.data.remote.core.LocalDirectProxySelector)
+        .followRedirects(false)
+        .connectTimeout(10, TimeUnit.SECONDS).readTimeout(10, TimeUnit.SECONDS).callTimeout(15, TimeUnit.SECONDS)
+        .build()
+    try {
+        val health = client.newCall(Request.Builder().url("${base.trimEnd('/')}/api/health").apply { edge?.let { header(it.first, it.second) } }.build()).execute()
+        health.use {
+            if (!it.isSuccessful) return@withContext false to L.settings.serversSettings.healthCheckAnsweredHttpCode(it.code)
+        }
+        val header = AuthPreferences.buildFramedHeader(token)
+        val info = client.newCall(
+            Request.Builder().url("${base.trimEnd('/')}/api/server/info").header(header, "true").apply { edge?.let { header(it.first, it.second) } }.build()
+        ).execute()
+        info.use {
+            when (it.code) {
+                200 -> {
+                    val json = runCatching { JSONObject(it.body?.string().orEmpty()) }.getOrNull()
+                    val os = json?.optString("os").orEmpty()
+                    val arch = json?.optString("arch").orEmpty()
+                    val home = json?.optString("home").orEmpty()
+                    true to if (home.isNotBlank()) L.settings.shell.serverHome("$os/$arch", home) else "$os/$arch"
+                }
+                401 -> false to L.settings.shell.tokenRejected
+                404 -> true to L.settings.serversSettings.reachableOlderBridgeWithoutServerInfo
+                429 -> false to L.settings.serversSettings.blockedForAWhileAfterToo
+                else -> false to L.settings.serversSettings.infoAnsweredHttpCode(it.code)
+            }
+        }
+    } catch (e: Exception) {
+        false to describeNetworkError(e)
+    }
+}
+
