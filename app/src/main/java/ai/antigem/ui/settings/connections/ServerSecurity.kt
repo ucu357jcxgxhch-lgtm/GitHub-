@@ -1,341 +1,233 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmNvbm5lY3Rpb25zCgpp
-bXBvcnQgYWkuYW50aWdlbS51aS5zZXR0aW5ncy4qCmltcG9ydCBhaS5hbnRp
-Z2VtLnVpLnNldHRpbmdzLnNlYXJjaC5zZWFyY2hhYmxlU2V0dGluZwppbXBv
-cnQgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5TZXR0aW5nc1NlY3Rpb24uKgpp
-bXBvcnQgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5uYXZpZ2F0aW9uLioKaW1w
-b3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMub3V0bGluZWQu
-KgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLioKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UudWkudGV4dC5pbnB1dC5WaXN1YWxUcmFuc2Zvcm1h
-dGlvbgppbXBvcnQgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5jb21wb25lbnRz
-LioKaW1wb3J0IGFuZHJvaWQud2lkZ2V0LlRvYXN0CmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkFycmFuZ2VtZW50CmltcG9y
-dCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNvbHVtbgpp
-bXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Sb3cK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuU3Bh
-Y2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0
-LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0
-aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91
-bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9z
-ZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lkeC5jb21w
-b3NlLmZvdW5kYXRpb24ubGF5b3V0LndpZHRoCmltcG9ydCBhbmRyb2lkeC5j
-b21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLkljb25zCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLm91dGxpbmVk
-LkNvbnRlbnRDb3B5CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFs
-Lmljb25zLm91dGxpbmVkLktleQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5t
-YXRlcmlhbC5pY29ucy5vdXRsaW5lZC5TZWN1cml0eQppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5vdXRsaW5lZC5TaHVmZmxlCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5BbGVydERpYWxvZwpp
-bXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uCmltcG9y
-dCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DYXJkCmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DYXJkRGVmYXVsdHMKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkljb24KaW1wb3J0IGFuZHJvaWR4
-LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFsVGhlbWUKaW1wb3J0IGFuZHJv
-aWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxpbmVkQnV0dG9uCmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZFRleHRGaWVsZApp
-bXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dEJ1dHRvbgppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UucnVudGltZS5jb2xsZWN0QXNTdGF0ZQppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9y
-dCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlckNvcm91dGluZVNjb3Bl
-CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQKaW1wb3J0IGFuZHJv
-aWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRGYW1pbHkKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0
-IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5pbnB1dC5QYXNzd29yZFZpc3Vh
-bFRyYW5zZm9ybWF0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVu
-aXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAppbXBv
-cnQgYWkuYW50aWdlbS5kYXRhLnByZWZlcmVuY2VzLkF1dGhQcmVmZXJlbmNl
-cwppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRpc3BhdGNoZXJzCmltcG9y
-dCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmltcG9ydCBhaS5hbnRpZ2Vt
-LmkxOG4uTAoKQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIFNlcnZlckRyYWZ0
-LlNlY3VyaXR5KCkgewogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQu
-Y3VycmVudAogICAgdmFsIGNvcm91dGluZVNjb3BlID0gcmVtZW1iZXJDb3Jv
-dXRpbmVTY29wZSgpCiAgICB2YWwgc3VidGxlID0gTWF0ZXJpYWxUaGVtZS5j
-b2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50CiAgICB2YXIgcmV2ZWFsIGJ5
-IHJlbWVtYmVyKExvY2FsU2V0dGluZ3NQcmVzZW50ZWQuY3VycmVudCkgeyBt
-dXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgdmFsIG1hc2sgPSBpZiAocmV2
-ZWFsKSBWaXN1YWxUcmFuc2Zvcm1hdGlvbi5Ob25lIGVsc2UgUGFzc3dvcmRW
-aXN1YWxUcmFuc2Zvcm1hdGlvbigpCiAgICBDb25uZWN0aW9uQ2FyZCB7CiAg
-ICAgICAgVGV4dEJ1dHRvbihvbkNsaWNrID0geyByZXZlYWwgPSAhcmV2ZWFs
-IH0sIG1vZGlmaWVyID0gTW9kaWZpZXIuc2VhcmNoYWJsZVNldHRpbmcoU2V0
-dGluZ3NTZWN0aW9uLlNFUlZFUl9TRUNVUklUWSwgTC5zZXR0aW5ncy5jb25u
-ZWN0aW9ucy5zZWNyZXRzKSkgewogICAgICAgICAgICBUZXh0KEwuc2V0dGlu
-Z3MuY29ubmVjdGlvbnMuc2VjcmV0cykKICAgICAgICAgICAgVGV4dChpZiAo
-cmV2ZWFsKSBMLmNvbW1vbi5oaWRlIGVsc2UgTC5jb21tb24uc2hvdywgTW9k
-aWZpZXIucGFkZGluZyhzdGFydCA9IDguZHApKQogICAgICAgIH0KICAgIH0K
-ICAgIGlmIChjb25maXJtTmV3UGhvbmVLZXkgJiYgTG9jYWxTZXR0aW5nc1By
-ZXNlbnRlZC5jdXJyZW50KSB7CiAgICAgICAgQWxlcnREaWFsb2coCiAgICAg
-ICAgICAgIG9uRGlzbWlzc1JlcXVlc3QgPSB7IGNvbmZpcm1OZXdQaG9uZUtl
-eSA9IGZhbHNlIH0sCiAgICAgICAgICAgIHRpdGxlID0geyBUZXh0KEwuc2V0
-dGluZ3Muc2VydmVyc1NldHRpbmdzLm1ha2VBTmV3S2V5LCBmb250V2VpZ2h0
-ID0gRm9udFdlaWdodC5Cb2xkLCBmb250U2l6ZSA9IDE3LnNwKSB9LAogICAg
-ICAgICAgICB0ZXh0ID0geyBUZXh0KEwuc2V0dGluZ3Muc2VydmVyc1NldHRp
-bmdzLm5ld0tleU1jcFdhcm5pbmcsIGZvbnRTaXplID0gMTMuNS5zcCkgfSwK
-ICAgICAgICAgICAgY29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgICAg
-IEJ1dHRvbigKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAg
-ICAgICAgICAgICAgICAgICAgICBjb25maXJtTmV3UGhvbmVLZXkgPSBmYWxz
-ZQogICAgICAgICAgICAgICAgICAgICAgICBhaS5hbnRpZ2VtLmRhdGEucmVt
-b3RlLkxvY2FsU2VydmVyQXV0aC5yb3RhdGUoY29udGV4dCkKICAgICAgICAg
-ICAgICAgICAgICAgICAgY29yb3V0aW5lU2NvcGUubGF1bmNoKERpc3BhdGNo
-ZXJzLklPKSB7IHJ1bkNhdGNoaW5nIHsgYWkuYW50aWdlbS5kYXRhLmFkYi5E
-ZXZpY2VBY2Nlc3MuZW5zdXJlVGVybWluYWxDb21tYW5kcyhjb250ZXh0KSB9
-IH0KICAgICAgICAgICAgICAgICAgICAgICAgYWkuYW50aWdlbS51aS5icm93
-c2VyLkJyb3dzZXJFeHRlbnNpb25NYW5hZ2VyLmluc3RhbmNlLnJlc3RhcnRI
-b3N0KCkKICAgICAgICAgICAgICAgICAgICAgICAgVG9hc3QubWFrZVRleHQo
-Y29udGV4dCwgTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3MubmV3S2V5TWNw
-UmVwYWlyLCBUb2FzdC5MRU5HVEhfTE9ORykuc2hvdygpCiAgICAgICAgICAg
-ICAgICAgICAgfSwKICAgICAgICAgICAgICAgICAgICBzaGFwZSA9IFJvdW5k
-ZWRDb3JuZXJTaGFwZSg4LmRwKQogICAgICAgICAgICAgICAgKSB7IFRleHQo
-TC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3MubWFrZU5ld0tleSwgZm9udFdl
-aWdodCA9IEZvbnRXZWlnaHQuQm9sZCkgfQogICAgICAgICAgICB9LAogICAg
-ICAgICAgICBkaXNtaXNzQnV0dG9uID0geyBUZXh0QnV0dG9uKG9uQ2xpY2sg
-PSB7IGNvbmZpcm1OZXdQaG9uZUtleSA9IGZhbHNlIH0pIHsgVGV4dChMLmNv
-bW1vbi5jYW5jZWwpIH0gfSwKICAgICAgICAgICAgc2hhcGUgPSBSb3VuZGVk
-Q29ybmVyU2hhcGUoMTYuZHApLCBjb250YWluZXJDb2xvciA9IE1hdGVyaWFs
-VGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZQogICAgICAgICkKICAgIH0KCiAg
-ICAvLyAtLS0tLSBQcm94eSBhY2Nlc3MgaGVhZGVyOiBhIHNlY29uZCBsb2Nr
-IGluIGZyb250IG9mIHRoZSBicmlkZ2UgYW5kIHRoZSBodWIgKG5vIHByb3h5
-IGluIHR1bm5lbCBtb2RlKSAtLS0tLQogICAgaWYgKHJlbW90ZSAmJiAhdHVu
-bmVsKSBDYXJkKE1vZGlmaWVyLnNlYXJjaGFibGVTZXR0aW5nKAogICAgICAg
-IFNldHRpbmdzU2VjdGlvbi5TRVJWRVJfU0VDVVJJVFksIEwuc2V0dGluZ3Mu
-c2VydmVyc1NldHRpbmdzLnByb3h5QWNjZXNzSGVhZGVyU2Vjb25kTGF5ZXIs
-IGhpbnQgPSBMLnNldHRpbmdzLnNlcnZlcnNTZXR0aW5ncy5vcHRpb25hbFRo
-ZUFwcEFkZHNUaGlzSGVhZGVyLAogICAgICAgIGtleXdvcmRzID0gIm5naW54
-IHJldmVyc2Ugc2VjcmV0IGNhZGR5IgogICAgKS5maWxsTWF4V2lkdGgoKSwg
-Um91bmRlZENvcm5lclNoYXBlKDE2LmRwKSwgQ2FyZERlZmF1bHRzLmNhcmRD
-b2xvcnMoY29udGFpbmVyQ29sb3IgPSBzZXR0aW5nc0NhcmRDb2xvcigpKSwg
-Ym9yZGVyID0gbnVsbCkgewogICAgICAgIENvbHVtbihNb2RpZmllci5wYWRk
-aW5nKDE2LmRwKSkgewogICAgICAgICAgICBSb3codmVydGljYWxBbGlnbm1l
-bnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSkgewogICAgICAgICAg
-ICAgICAgSWNvbihJY29ucy5PdXRsaW5lZC5TZWN1cml0eSwgbnVsbCwgdGlu
-dCA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSwgbW9kaWZp
-ZXIgPSBNb2RpZmllci5zaXplKDI0LmRwKSkKICAgICAgICAgICAgICAgIFNw
-YWNlcihNb2RpZmllci53aWR0aCgxNi5kcCkpCiAgICAgICAgICAgICAgICBD
-b2x1bW4oTW9kaWZpZXIud2VpZ2h0KDFmKSkgewogICAgICAgICAgICAgICAg
-ICAgIFRleHQoTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3MucHJveHlBY2Nl
-c3NIZWFkZXJTZWNvbmRMYXllciwgZm9udFNpemUgPSAxNi5zcCwgbGluZUhl
-aWdodCA9IDIxLnNwLCBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5NZWRpdW0s
-IGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2Up
-CiAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAg
-ICAgICAgTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3Mub3B0aW9uYWxUaGVB
-cHBBZGRzVGhpc0hlYWRlciwKICAgICAgICAgICAgICAgICAgICAgICAgZm9u
-dFNpemUgPSAxMy5zcCwgY29sb3IgPSBzdWJ0bGUKICAgICAgICAgICAgICAg
-ICAgICApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAg
-ICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCgxMi5kcCkpCiAgICAgICAg
-ICAgIE91dGxpbmVkVGV4dEZpZWxkKAogICAgICAgICAgICAgICAgdmFsdWUg
-PSBlZGdlTmFtZSwgb25WYWx1ZUNoYW5nZSA9IHsgZWRnZU5hbWUgPSBpdC50
-cmltKCk7IGh1YlRlc3RTdGF0dXMgPSBudWxsOyBicmlkZ2VUZXN0U3RhdHVz
-ID0gbnVsbDsgc2F2ZUZlZWRiYWNrID0gbnVsbCB9LAogICAgICAgICAgICAg
-ICAgbGFiZWwgPSB7IFRleHQoTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3Mu
-aGVhZGVyTmFtZSkgfSwgc2luZ2xlTGluZSA9IHRydWUsIHNoYXBlID0gUm91
-bmRlZENvcm5lclNoYXBlKDEwLmRwKSwKICAgICAgICAgICAgICAgIG1vZGlm
-aWVyID0gTW9kaWZpZXIuc2VhcmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0
-aW9uLlNFUlZFUl9TRUNVUklUWSwgTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGlu
-Z3MuaGVhZGVyTmFtZSkuaW52YWxpZEZpZWxkKCJlZGdlTmFtZSIpLmZpbGxN
-YXhXaWR0aCgpCiAgICAgICAgICAgICkKICAgICAgICAgICAgU3BhY2VyKE1v
-ZGlmaWVyLmhlaWdodCg4LmRwKSkKICAgICAgICAgICAgT3V0bGluZWRUZXh0
-RmllbGQoCiAgICAgICAgICAgICAgICB2YWx1ZSA9IGVkZ2VWYWx1ZSwgdmlz
-dWFsVHJhbnNmb3JtYXRpb24gPSBtYXNrLCBvblZhbHVlQ2hhbmdlID0geyBl
-ZGdlVmFsdWUgPSBpdC50cmltKCk7IGh1YlRlc3RTdGF0dXMgPSBudWxsOyBi
-cmlkZ2VUZXN0U3RhdHVzID0gbnVsbDsgc2F2ZUZlZWRiYWNrID0gbnVsbCB9
-LAogICAgICAgICAgICAgICAgbGFiZWwgPSB7IFRleHQoTC5zZXR0aW5ncy5z
-ZXJ2ZXJzU2V0dGluZ3MuaGVhZGVyVmFsdWVTZWNyZXQpIH0sIHNpbmdsZUxp
-bmUgPSB0cnVlLCBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgxMC5kcCks
-CiAgICAgICAgICAgICAgICBwbGFjZWhvbGRlciA9IHsgVGV4dChMLnNldHRp
-bmdzLnNlcnZlcnNTZXR0aW5ncy5lbXB0eU9mZikgfSwKICAgICAgICAgICAg
-ICAgIHRleHRTdHlsZSA9IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5UZXh0
-U3R5bGUoZm9udEZhbWlseSA9IEZvbnRGYW1pbHkuTW9ub3NwYWNlLCBmb250
-U2l6ZSA9IDEzLnNwKSwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9k
-aWZpZXIuc2VhcmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLlNFUlZF
-Ul9TRUNVUklUWSwgTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3MuaGVhZGVy
-VmFsdWVTZWNyZXQpLmludmFsaWRGaWVsZCgiZWRnZVZhbHVlIikuZmlsbE1h
-eFdpZHRoKCkKICAgICAgICAgICAgKQogICAgICAgICAgICBTcGFjZXIoTW9k
-aWZpZXIuaGVpZ2h0KDguZHApKQogICAgICAgICAgICBSb3coTW9kaWZpZXIu
-ZmlsbE1heFdpZHRoKCksIGhvcml6b250YWxBcnJhbmdlbWVudCA9IEFycmFu
-Z2VtZW50LnNwYWNlZEJ5KDguZHApKSB7CiAgICAgICAgICAgICAgICBPdXRs
-aW5lZEJ1dHRvbigKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBl
-ZGdlVmFsdWUgPSBBdXRoUHJlZmVyZW5jZXMuZ2VuZXJhdGVFZGdlSGVhZGVy
-VmFsdWUoKTsgaHViVGVzdFN0YXR1cyA9IG51bGw7IGJyaWRnZVRlc3RTdGF0
-dXMgPSBudWxsOyBzYXZlRmVlZGJhY2sgPSBudWxsIH0sCiAgICAgICAgICAg
-ICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpLCBzaGFw
-ZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSg4LmRwKQogICAgICAgICAgICAgICAg
-KSB7IEljb24oSWNvbnMuT3V0bGluZWQuU2h1ZmZsZSwgbnVsbCwgbW9kaWZp
-ZXIgPSBNb2RpZmllci5zaXplKDE1LmRwKSk7IFNwYWNlcihNb2RpZmllci53
-aWR0aCg2LmRwKSk7IFRleHQoTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3Mu
-Z2VuZXJhdGUsIE1vZGlmaWVyLnNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdz
-U2VjdGlvbi5TRVJWRVJfU0VDVVJJVFksIEwuc2V0dGluZ3Muc2VydmVyc1Nl
-dHRpbmdzLmdlbmVyYXRlKSwgZm9udFNpemUgPSAxNC5zcCkgfQogICAgICAg
-ICAgICAgICAgT3V0bGluZWRCdXR0b24oCiAgICAgICAgICAgICAgICAgICAg
-ZW5hYmxlZCA9IGVkZ2VWYWx1ZS5pc05vdEJsYW5rKCksCiAgICAgICAgICAg
-ICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAg
-dmFsIG5naW54VmFyID0gImh0dHBfIiArIGVkZ2VOYW1lLnRyaW0oKS5sb3dl
-cmNhc2UoKS5yZXBsYWNlKCctJywgJ18nKQogICAgICAgICAgICAgICAgICAg
-ICAgICB2YWwgc25pcHBldCA9IEwuc2V0dGluZ3Muc2VydmVyc1NldHRpbmdz
-Lm1hcE5naW54dmFyQW50aWdlbUtleU9rRGVmYXVsdChuZ2lueFZhciwgZWRn
-ZVZhbHVlLnRyaW0oKSkKICAgICAgICAgICAgICAgICAgICAgICAgYWkuYW50
-aWdlbS5kYXRhLnNlY3VyaXR5LlNlY3JldENsaXBib2FyZC5jb3B5KGNvbnRl
-eHQsIEwuc2V0dGluZ3Muc2hlbGwubmdpbnhSdWxlLCBzbmlwcGV0KQogICAg
-ICAgICAgICAgICAgICAgICAgICBUb2FzdC5tYWtlVGV4dChjb250ZXh0LCBM
-LnNldHRpbmdzLnNlcnZlcnNTZXR0aW5ncy5uZ2lueFJ1bGVDb3BpZWQsIFRv
-YXN0LkxFTkdUSF9TSE9SVCkuc2hvdygpCiAgICAgICAgICAgICAgICAgICAg
-fSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndl
-aWdodCgxZiksIHNoYXBlID0gUm91bmRlZENvcm5lclNoYXBlKDguZHApCiAg
-ICAgICAgICAgICAgICApIHsgSWNvbihJY29ucy5PdXRsaW5lZC5Db250ZW50
-Q29weSwgbnVsbCwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE1LmRwKSk7
-IFNwYWNlcihNb2RpZmllci53aWR0aCg2LmRwKSk7IFRleHQoTC5zZXR0aW5n
-cy5zZXJ2ZXJzU2V0dGluZ3MuY29weU5naW54UnVsZSwgTW9kaWZpZXIuc2Vh
-cmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLlNFUlZFUl9TRUNVUklU
-WSwgTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3MuY29weU5naW54UnVsZSks
-IGZvbnRTaXplID0gMTQuc3ApIH0KICAgICAgICAgICAgfQogICAgICAgICAg
-ICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDYuZHApKQogICAgICAgICAgICBU
-ZXh0KAogICAgICAgICAgICAgICAgTC5zZXR0aW5ncy5zaGVsbC5wcm94eVZh
-bHVlLAogICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMy5zcCwgY29sb3Ig
-PSBzdWJ0bGUKICAgICAgICAgICAgKQogICAgICAgIH0KICAgIH0KCiAgICAv
-LyAtLS0tLSBTZWN1cml0eSB0b2tlbiAtLS0tLQogICAgQ2FyZChNb2RpZmll
-ci5zZWFyY2hhYmxlU2V0dGluZygKICAgICAgICBTZXR0aW5nc1NlY3Rpb24u
-U0VSVkVSX1NFQ1VSSVRZLCBMLnNldHRpbmdzLnNlcnZlcnNTZXR0aW5ncy5z
-ZWN1cml0eVRva2VuSGVhZGVyT2JmdXNjYXRpb24sIGtleXdvcmRzID0gInNl
-Y3JldCBhdXRoIHBhc3N3b3JkIHJhbmRvbWl6ZSIKICAgICkuZmlsbE1heFdp
-ZHRoKCksIFJvdW5kZWRDb3JuZXJTaGFwZSgxNi5kcCksIENhcmREZWZhdWx0
-cy5jYXJkQ29sb3JzKGNvbnRhaW5lckNvbG9yID0gc2V0dGluZ3NDYXJkQ29s
-b3IoKSksIGJvcmRlciA9IG51bGwpIHsKICAgICAgICBDb2x1bW4oTW9kaWZp
-ZXIucGFkZGluZygxNi5kcCkpIHsKICAgICAgICAgICAgUm93KHZlcnRpY2Fs
-QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkpIHsKICAg
-ICAgICAgICAgICAgIEljb24oSWNvbnMuT3V0bGluZWQuU2VjdXJpdHksIG51
-bGwsIHRpbnQgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLnByaW1hcnks
-IG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgyNC5kcCkpCiAgICAgICAgICAg
-ICAgICBTcGFjZXIoTW9kaWZpZXIud2lkdGgoMTYuZHApKQogICAgICAgICAg
-ICAgICAgQ29sdW1uKE1vZGlmaWVyLndlaWdodCgxZikpIHsKICAgICAgICAg
-ICAgICAgICAgICBUZXh0KEwuc2V0dGluZ3Muc2VydmVyc1NldHRpbmdzLnNl
-Y3VyaXR5VG9rZW5IZWFkZXJPYmZ1c2NhdGlvbiwgZm9udFNpemUgPSAxNi5z
-cCwgbGluZUhlaWdodCA9IDIxLnNwLCBmb250V2VpZ2h0ID0gRm9udFdlaWdo
-dC5NZWRpdW0sIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5v
-blN1cmZhY2UpCiAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAg
-ICAgICAgICAgICAgICAgaWYgKHJlbW90ZSAmJiB0dW5uZWwpIEwuc2V0dGlu
-Z3Muc2VydmVyc1NldHRpbmdzLnRoZVNlY3JldFRoYXRQcm90ZWN0c1RoZUJy
-aWRnZQogICAgICAgICAgICAgICAgICAgICAgICBlbHNlIGlmIChyZW1vdGUp
-IEwuc2V0dGluZ3MuY29ubmVjdGlvbnMuaHR0cAogICAgICAgICAgICAgICAg
-ICAgICAgICBlbHNlIEwuc2V0dGluZ3Muc2VydmVyc1NldHRpbmdzLnByb3Rl
-Y3RzVGhlSWRlQnJpZGdlQW5kVGhlLAogICAgICAgICAgICAgICAgICAgICAg
-ICBmb250U2l6ZSA9IDEzLnNwLCBjb2xvciA9IHN1YnRsZQogICAgICAgICAg
-ICAgICAgICAgICkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQog
-ICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDE0LmRwKSkKICAg
-ICAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAgICAgICAgICAgICB2
-YWx1ZSA9IHNlY3VyaXR5VG9rZW4sIHZpc3VhbFRyYW5zZm9ybWF0aW9uID0g
-bWFzaywKICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7CiAgICAg
-ICAgICAgICAgICAgICAgYnJpZGdlVGVzdFN0YXR1cyA9IG51bGwKICAgICAg
-ICAgICAgICAgICAgICBzZWN1cml0eVRva2VuID0gaXQudGFrZShBdXRoUHJl
-ZmVyZW5jZXMuVE9LRU5fTEVOR1RIKS5maWx0ZXIgeyBjIC0+IGMuaXNMZXR0
-ZXJPckRpZ2l0KCkgfQogICAgICAgICAgICAgICAgICAgIHNhdmVGZWVkYmFj
-ayA9IG51bGwKICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICBs
-YWJlbCA9IHsgVGV4dChMLnNldHRpbmdzLnNlcnZlcnNTZXR0aW5ncy5uMTJD
-aGFyYWN0ZXJTZWNyZXRUb2tlbikgfSwKICAgICAgICAgICAgICAgIG1vZGlm
-aWVyID0gTW9kaWZpZXIuc2VhcmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0
-aW9uLlNFUlZFUl9TRUNVUklUWSwgTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGlu
-Z3MubjEyQ2hhcmFjdGVyU2VjcmV0VG9rZW4pLmludmFsaWRGaWVsZCgic2Vj
-dXJpdHlUb2tlbiIpLmZpbGxNYXhXaWR0aCgpLCBzaW5nbGVMaW5lID0gdHJ1
-ZSwgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMTAuZHApLAogICAgICAg
-ICAgICAgICAgdHJhaWxpbmdJY29uID0gewogICAgICAgICAgICAgICAgICAg
-IFRleHQoCiAgICAgICAgICAgICAgICAgICAgICAgICIke3NlY3VyaXR5VG9r
-ZW4ubGVuZ3RofS8xMiIsIGZvbnRTaXplID0gMTMuc3AsCiAgICAgICAgICAg
-ICAgICAgICAgICAgIGNvbG9yID0gaWYgKHNlY3VyaXR5VG9rZW4ubGVuZ3Ro
-ID09IEF1dGhQcmVmZXJlbmNlcy5UT0tFTl9MRU5HVEgpIE1hdGVyaWFsVGhl
-bWUuY29sb3JTY2hlbWUucHJpbWFyeSBlbHNlIE1hdGVyaWFsVGhlbWUuY29s
-b3JTY2hlbWUub25TdXJmYWNlLmNvcHkoYWxwaGEgPSAwLjVmKSwKICAgICAg
-ICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5n
-KGVuZCA9IDEyLmRwKQogICAgICAgICAgICAgICAgICAgICkKICAgICAgICAg
-ICAgICAgIH0KICAgICAgICAgICAgKQogICAgICAgICAgICBTcGFjZXIoTW9k
-aWZpZXIuaGVpZ2h0KDguZHApKQogICAgICAgICAgICB2YWwgZnJhbWVkSGVh
-ZGVyID0gQXV0aFByZWZlcmVuY2VzLmJ1aWxkRnJhbWVkSGVhZGVyKHNlY3Vy
-aXR5VG9rZW4pCiAgICAgICAgICAgIGlmIChyZXZlYWwpIFRleHQoTC5zZXR0
-aW5ncy5zZXJ2ZXJzU2V0dGluZ3MuaHR0cEZyYW1lZEhlYWRlckZyYW1lZGhl
-YWRlcihmcmFtZWRIZWFkZXIpLCBmb250U2l6ZSA9IDEzLnNwLCBmb250RmFt
-aWx5ID0gRm9udEZhbWlseS5Nb25vc3BhY2UsIGNvbG9yID0gTWF0ZXJpYWxU
-aGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2UuY29weShhbHBoYSA9IDAuN2Yp
-KQogICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KDEwLmRwKSkK
-ICAgICAgICAgICAgUm93KE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLCBob3Jp
-em9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRw
-KSkgewogICAgICAgICAgICAgICAgT3V0bGluZWRCdXR0b24oCiAgICAgICAg
-ICAgICAgICAgICAgb25DbGljayA9IHsgc2VjdXJpdHlUb2tlbiA9IEF1dGhQ
-cmVmZXJlbmNlcy5nZW5lcmF0ZVJhbmRvbVRva2VuKCk7IGJyaWRnZVRlc3RT
-dGF0dXMgPSBudWxsOyBzYXZlRmVlZGJhY2sgPSBudWxsIH0sCiAgICAgICAg
-ICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci53ZWlnaHQoMWYpLCBz
-aGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSg4LmRwKQogICAgICAgICAgICAg
-ICAgKSB7CiAgICAgICAgICAgICAgICAgICAgSWNvbihJY29ucy5PdXRsaW5l
-ZC5TaHVmZmxlLCBudWxsLCBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUoMTUu
-ZHApKTsgU3BhY2VyKE1vZGlmaWVyLndpZHRoKDYuZHApKTsgVGV4dChMLnNl
-dHRpbmdzLnNlcnZlcnNTZXR0aW5ncy5yYW5kb21pemUsIE1vZGlmaWVyLnNl
-YXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5TRVJWRVJfU0VDVVJJ
-VFksIEwuc2V0dGluZ3Muc2VydmVyc1NldHRpbmdzLnJhbmRvbWl6ZSksIGZv
-bnRTaXplID0gMTQuc3ApCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAg
-ICAgICBPdXRsaW5lZEJ1dHRvbigKICAgICAgICAgICAgICAgICAgICBvbkNs
-aWNrID0gewogICAgICAgICAgICAgICAgICAgICAgICBhaS5hbnRpZ2VtLmRh
-dGEuc2VjdXJpdHkuU2VjcmV0Q2xpcGJvYXJkLmNvcHkoY29udGV4dCwgTC5z
-ZXR0aW5ncy5zaGVsbC5mcmFtZWRIZWFkZXIsIGZyYW1lZEhlYWRlcikKICAg
-ICAgICAgICAgICAgICAgICAgICAgVG9hc3QubWFrZVRleHQoY29udGV4dCwg
-TC5zZXR0aW5ncy5jb25uZWN0aW9ucy5jb3BpZWQsIFRvYXN0LkxFTkdUSF9T
-SE9SVCkuc2hvdygpCiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAgICAg
-ICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLndlaWdodCgxZiksIHNo
-YXBlID0gUm91bmRlZENvcm5lclNoYXBlKDguZHApCiAgICAgICAgICAgICAg
-ICApIHsKICAgICAgICAgICAgICAgICAgICBJY29uKEljb25zLk91dGxpbmVk
-LkNvbnRlbnRDb3B5LCBudWxsLCBtb2RpZmllciA9IE1vZGlmaWVyLnNpemUo
-MTUuZHApKTsgU3BhY2VyKE1vZGlmaWVyLndpZHRoKDYuZHApKTsgVGV4dChM
-LnNldHRpbmdzLnNlcnZlcnNTZXR0aW5ncy5jb3B5SGVhZGVyLCBNb2RpZmll
-ci5zZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uU0VSVkVSX1NF
-Q1VSSVRZLCBMLnNldHRpbmdzLnNlcnZlcnNTZXR0aW5ncy5jb3B5SGVhZGVy
-KSwgZm9udFNpemUgPSAxNC5zcCkKICAgICAgICAgICAgICAgIH0KICAgICAg
-ICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAvLyAtLS0tLSBQaG9uZSB0
-b29scyBrZXkgKExvY2FsU2VydmVyQXV0aCk6IHRoZSBvdGhlciBkaXJlY3Rp
-b24sIGFnZW50cyAtPiB0aGlzIHBob25lJ3MgTUNQIC8gUkVTVCBzZXJ2ZXIg
-LS0tLS0KICAgIENhcmQoTW9kaWZpZXIuc2VhcmNoYWJsZVNldHRpbmcoCiAg
-ICAgICAgU2V0dGluZ3NTZWN0aW9uLlNFUlZFUl9TRUNVUklUWSwgTC5zZXR0
-aW5ncy5zZXJ2ZXJzU2V0dGluZ3MucGhvbmVUb29sc0tleSwgaGludCA9IEwu
-c2V0dGluZ3Muc2VydmVyc1NldHRpbmdzLnByb3RlY3RzVGhpc1Bob25lc1Rv
-b2xzQWdlbnRzU2VuZCwKICAgICAgICBrZXl3b3JkcyA9ICJtY3AgZGV2aWNl
-IGlkIHJvdGF0ZSBuZXciCiAgICApLmZpbGxNYXhXaWR0aCgpLCBSb3VuZGVk
-Q29ybmVyU2hhcGUoMTYuZHApLCBDYXJkRGVmYXVsdHMuY2FyZENvbG9ycyhj
-b250YWluZXJDb2xvciA9IHNldHRpbmdzQ2FyZENvbG9yKCkpLCBib3JkZXIg
-PSBudWxsKSB7CiAgICAgICAgQ29sdW1uKE1vZGlmaWVyLnBhZGRpbmcoMTYu
-ZHApKSB7CiAgICAgICAgICAgIFJvdyh2ZXJ0aWNhbEFsaWdubWVudCA9IEFs
-aWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5KSB7CiAgICAgICAgICAgICAgICBJ
-Y29uKEljb25zLk91dGxpbmVkLktleSwgbnVsbCwgdGludCA9IE1hdGVyaWFs
-VGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeSwgbW9kaWZpZXIgPSBNb2RpZmll
-ci5zaXplKDI0LmRwKSkKICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmll
-ci53aWR0aCgxNi5kcCkpCiAgICAgICAgICAgICAgICBDb2x1bW4oTW9kaWZp
-ZXIud2VpZ2h0KDFmKSkgewogICAgICAgICAgICAgICAgICAgIFRleHQoTC5z
-ZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3MucGhvbmVUb29sc0tleSwgZm9udFNp
-emUgPSAxNi5zcCwgbGluZUhlaWdodCA9IDIxLnNwLCBmb250V2VpZ2h0ID0g
-Rm9udFdlaWdodC5NZWRpdW0sIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xv
-clNjaGVtZS5vblN1cmZhY2UpCiAgICAgICAgICAgICAgICAgICAgVGV4dChM
-LnNldHRpbmdzLnNlcnZlcnNTZXR0aW5ncy5wcm90ZWN0c1RoaXNQaG9uZXNU
-b29sc0FnZW50c1NlbmQsIGZvbnRTaXplID0gMTMuc3AsIGNvbG9yID0gc3Vi
-dGxlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAg
-ICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoMTAuZHApKQogICAgICAgICAg
-ICB2YWwga2V5IGJ5IGFpLmFudGlnZW0uZGF0YS5yZW1vdGUuTG9jYWxTZXJ2
-ZXJBdXRoLmN1cnJlbnRLZXkuY29sbGVjdEFzU3RhdGUoKQogICAgICAgICAg
-ICBpZiAocmV2ZWFsKSBUZXh0KGtleSA/OiBhaS5hbnRpZ2VtLmRhdGEucmVt
-b3RlLkxvY2FsU2VydmVyQXV0aC5rZXkoY29udGV4dCksIGZvbnRGYW1pbHkg
-PSBGb250RmFtaWx5Lk1vbm9zcGFjZSkKICAgICAgICAgICAgVGV4dEJ1dHRv
-bihvbkNsaWNrID0gewogICAgICAgICAgICAgICAgYWkuYW50aWdlbS5kYXRh
-LnNlY3VyaXR5LlNlY3JldENsaXBib2FyZC5jb3B5KGNvbnRleHQsIEwuc2V0
-dGluZ3Muc2VydmVyc1NldHRpbmdzLnBob25lVG9vbHNLZXksIGFpLmFudGln
-ZW0uZGF0YS5yZW1vdGUuTG9jYWxTZXJ2ZXJBdXRoLmtleShjb250ZXh0KSkK
-ICAgICAgICAgICAgICAgIFRvYXN0Lm1ha2VUZXh0KGNvbnRleHQsIEwuc2V0
-dGluZ3MuY29ubmVjdGlvbnMuY29waWVkLCBUb2FzdC5MRU5HVEhfU0hPUlQp
-LnNob3coKQogICAgICAgICAgICB9LCBtb2RpZmllciA9IE1vZGlmaWVyLnNl
-YXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5TRVJWRVJfU0VDVVJJ
-VFksIEwuY29tbW9uLmNvcHkpKSB7IFRleHQoTC5jb21tb24uY29weSkgfQog
-ICAgICAgICAgICBPdXRsaW5lZEJ1dHRvbihvbkNsaWNrID0geyBjb25maXJt
-TmV3UGhvbmVLZXkgPSB0cnVlIH0sIG1vZGlmaWVyID0gTW9kaWZpZXIuZmls
-bE1heFdpZHRoKCksIHNoYXBlID0gUm91bmRlZENvcm5lclNoYXBlKDguZHAp
-KSB7CiAgICAgICAgICAgICAgICBJY29uKEljb25zLk91dGxpbmVkLlNodWZm
-bGUsIG51bGwsIG1vZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgxNS5kcCkpOyBT
-cGFjZXIoTW9kaWZpZXIud2lkdGgoNi5kcCkpOyBUZXh0KEwuc2V0dGluZ3Mu
-c2VydmVyc1NldHRpbmdzLm5ld0tleSwgTW9kaWZpZXIuc2VhcmNoYWJsZVNl
-dHRpbmcoU2V0dGluZ3NTZWN0aW9uLlNFUlZFUl9TRUNVUklUWSwgTC5zZXR0
-aW5ncy5zZXJ2ZXJzU2V0dGluZ3MubmV3S2V5KSwgZm9udFNpemUgPSAxNC5z
-cCkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCn0K
+package ai.antigem.ui.settings.connections
+
+import ai.antigem.ui.settings.*
+import ai.antigem.ui.settings.search.searchableSetting
+import ai.antigem.ui.settings.SettingsSection.*
+import ai.antigem.ui.settings.navigation.*
+import androidx.compose.material.icons.outlined.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.text.input.VisualTransformation
+import ai.antigem.ui.settings.components.*
+import android.widget.Toast
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.ContentCopy
+import androidx.compose.material.icons.outlined.Key
+import androidx.compose.material.icons.outlined.Security
+import androidx.compose.material.icons.outlined.Shuffle
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.Card
+import androidx.compose.material3.CardDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import ai.antigem.data.preferences.AuthPreferences
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import ai.antigem.i18n.L
+
+@Composable
+internal fun ServerDraft.Security() {
+    val context = LocalContext.current
+    val coroutineScope = rememberCoroutineScope()
+    val subtle = MaterialTheme.colorScheme.onSurfaceVariant
+    var reveal by remember(LocalSettingsPresented.current) { mutableStateOf(false) }
+    val mask = if (reveal) VisualTransformation.None else PasswordVisualTransformation()
+    ConnectionCard {
+        TextButton(onClick = { reveal = !reveal }, modifier = Modifier.searchableSetting(SettingsSection.SERVER_SECURITY, L.settings.connections.secrets)) {
+            Text(L.settings.connections.secrets)
+            Text(if (reveal) L.common.hide else L.common.show, Modifier.padding(start = 8.dp))
+        }
+    }
+    if (confirmNewPhoneKey && LocalSettingsPresented.current) {
+        AlertDialog(
+            onDismissRequest = { confirmNewPhoneKey = false },
+            title = { Text(L.settings.serversSettings.makeANewKey, fontWeight = FontWeight.Bold, fontSize = 17.sp) },
+            text = { Text(L.settings.serversSettings.newKeyMcpWarning, fontSize = 13.5.sp) },
+            confirmButton = {
+                Button(
+                    onClick = {
+                        confirmNewPhoneKey = false
+                        ai.antigem.data.remote.LocalServerAuth.rotate(context)
+                        coroutineScope.launch(Dispatchers.IO) { runCatching { ai.antigem.data.adb.DeviceAccess.ensureTerminalCommands(context) } }
+                        ai.antigem.ui.browser.BrowserExtensionManager.instance.restartHost()
+                        Toast.makeText(context, L.settings.serversSettings.newKeyMcpRepair, Toast.LENGTH_LONG).show()
+                    },
+                    shape = RoundedCornerShape(8.dp)
+                ) { Text(L.settings.serversSettings.makeNewKey, fontWeight = FontWeight.Bold) }
+            },
+            dismissButton = { TextButton(onClick = { confirmNewPhoneKey = false }) { Text(L.common.cancel) } },
+            shape = RoundedCornerShape(16.dp), containerColor = MaterialTheme.colorScheme.surface
+        )
+    }
+
+    // ----- Proxy access header: a second lock in front of the bridge and the hub (no proxy in tunnel mode) -----
+    if (remote && !tunnel) Card(Modifier.searchableSetting(
+        SettingsSection.SERVER_SECURITY, L.settings.serversSettings.proxyAccessHeaderSecondLayer, hint = L.settings.serversSettings.optionalTheAppAddsThisHeader,
+        keywords = "nginx reverse secret caddy"
+    ).fillMaxWidth(), RoundedCornerShape(16.dp), CardDefaults.cardColors(containerColor = settingsCardColor()), border = null) {
+        Column(Modifier.padding(16.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(Icons.Outlined.Security, null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(24.dp))
+                Spacer(Modifier.width(16.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(L.settings.serversSettings.proxyAccessHeaderSecondLayer, fontSize = 16.sp, lineHeight = 21.sp, fontWeight = FontWeight.Medium, color = MaterialTheme.colorScheme.onSurface)
+                    Text(
+                        L.settings.serversSettings.optionalTheAppAddsThisHeader,
+                        fontSize = 13.sp, color = subtle
+                    )
+                }
+            }
+            Spacer(Modifier.height(12.dp))
+            OutlinedTextField(
+                value = edgeName, onValueChange = { edgeName = it.trim(); hubTestStatus = null; bridgeTestStatus = null; saveFeedback = null },
+                label = { Text(L.settings.serversSettings.headerName) }, singleLine = true, shape = RoundedCornerShape(10.dp),
+                modifier = Modifier.searchableSetting(SettingsSection.SERVER_SECURITY, L.settings.serversSettings.headerName).invalidField("edgeName").fillMaxWidth()
+            )
+            Spacer(Modifier.height(8.dp))
+            OutlinedTextField(
+                value = edgeValue, visualTransformation = mask, onValueChange = { edgeValue = it.trim(); hubTestStatus = null; bridgeTestStatus = null; saveFeedback = null },
+                label = { Text(L.settings.serversSettings.headerValueSecret) }, singleLine = true, shape = RoundedCornerShape(10.dp),
+                placeholder = { Text(L.settings.serversSettings.emptyOff) },
+                textStyle = androidx.compose.ui.text.TextStyle(fontFamily = FontFamily.Monospace, fontSize = 13.sp),
+                modifier = Modifier.searchableSetting(SettingsSection.SERVER_SECURITY, L.settings.serversSettings.headerValueSecret).invalidField("edgeValue").fillMaxWidth()
+            )
+            Spacer(Modifier.height(8.dp))
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedButton(
+                    onClick = { edgeValue = AuthPreferences.generateEdgeHeaderValue(); hubTestStatus = null; bridgeTestStatus = null; saveFeedback = null },
+                    modifier = Modifier.weight(1f), shape = RoundedCornerShape(8.dp)
+                ) { Icon(Icons.Outlined.Shuffle, null, modifier = Modifier.size(15.dp)); Spacer(Modifier.width(6.dp)); Text(L.settings.serversSettings.generate, Modifier.searchableSetting(SettingsSection.SERVER_SECURITY, L.settings.serversSettings.generate), fontSize = 14.sp) }
+                OutlinedButton(
+                    enabled = edgeValue.isNotBlank(),
+                    onClick = {
+                        val nginxVar = "http_" + edgeName.trim().lowercase().replace('-', '_')
+                        val snippet = L.settings.serversSettings.mapNginxvarAntigemKeyOkDefault(nginxVar, edgeValue.trim())
+                        ai.antigem.data.security.SecretClipboard.copy(context, L.settings.shell.nginxRule, snippet)
+                        Toast.makeText(context, L.settings.serversSettings.nginxRuleCopied, Toast.LENGTH_SHORT).show()
+                    },
+                    modifier = Modifier.weight(1f), shape = RoundedCornerShape(8.dp)
+                ) { Icon(Icons.Outlined.ContentCopy, null, modifier = Modifier.size(15.dp)); Spacer(Modifier.width(6.dp)); Text(L.settings.serversSettings.copyNginxRule, Modifier.searchableSetting(SettingsSection.SERVER_SECURITY, L.settings.serversSettings.copyNginxRule), fontSize = 14.sp) }
+            }
+            Spacer(Modifier.height(6.dp))
+            Text(
+                L.settings.shell.proxyValue,
+                fontSize = 13.sp, color = subtle
+            )
+        }
+    }
+
+    // ----- Security token -----
+    Card(Modifier.searchableSetting(
+        SettingsSection.SERVER_SECURITY, L.settings.serversSettings.securityTokenHeaderObfuscation, keywords = "secret auth password randomize"
+    ).fillMaxWidth(), RoundedCornerShape(16.dp), CardDefaults.cardColors(containerColor = settingsCardColor()), border = null) {
+        Column(Modifier.padding(16.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(Icons.Outlined.Security, null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(24.dp))
+                Spacer(Modifier.width(16.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(L.settings.serversSettings.securityTokenHeaderObfuscation, fontSize = 16.sp, lineHeight = 21.sp, fontWeight = FontWeight.Medium, color = MaterialTheme.colorScheme.onSurface)
+                    Text(
+                        if (remote && tunnel) L.settings.serversSettings.theSecretThatProtectsTheBridge
+                        else if (remote) L.settings.connections.http
+                        else L.settings.serversSettings.protectsTheIdeBridgeAndThe,
+                        fontSize = 13.sp, color = subtle
+                    )
+                }
+            }
+            Spacer(Modifier.height(14.dp))
+            OutlinedTextField(
+                value = securityToken, visualTransformation = mask,
+                onValueChange = {
+                    bridgeTestStatus = null
+                    securityToken = it.take(AuthPreferences.TOKEN_LENGTH).filter { c -> c.isLetterOrDigit() }
+                    saveFeedback = null
+                },
+                label = { Text(L.settings.serversSettings.n12CharacterSecretToken) },
+                modifier = Modifier.searchableSetting(SettingsSection.SERVER_SECURITY, L.settings.serversSettings.n12CharacterSecretToken).invalidField("securityToken").fillMaxWidth(), singleLine = true, shape = RoundedCornerShape(10.dp),
+                trailingIcon = {
+                    Text(
+                        "${securityToken.length}/12", fontSize = 13.sp,
+                        color = if (securityToken.length == AuthPreferences.TOKEN_LENGTH) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurface.copy(alpha = 0.5f),
+                        modifier = Modifier.padding(end = 12.dp)
+                    )
+                }
+            )
+            Spacer(Modifier.height(8.dp))
+            val framedHeader = AuthPreferences.buildFramedHeader(securityToken)
+            if (reveal) Text(L.settings.serversSettings.httpFramedHeaderFramedheader(framedHeader), fontSize = 13.sp, fontFamily = FontFamily.Monospace, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.7f))
+            Spacer(Modifier.height(10.dp))
+            Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                OutlinedButton(
+                    onClick = { securityToken = AuthPreferences.generateRandomToken(); bridgeTestStatus = null; saveFeedback = null },
+                    modifier = Modifier.weight(1f), shape = RoundedCornerShape(8.dp)
+                ) {
+                    Icon(Icons.Outlined.Shuffle, null, modifier = Modifier.size(15.dp)); Spacer(Modifier.width(6.dp)); Text(L.settings.serversSettings.randomize, Modifier.searchableSetting(SettingsSection.SERVER_SECURITY, L.settings.serversSettings.randomize), fontSize = 14.sp)
+                }
+                OutlinedButton(
+                    onClick = {
+                        ai.antigem.data.security.SecretClipboard.copy(context, L.settings.shell.framedHeader, framedHeader)
+                        Toast.makeText(context, L.settings.connections.copied, Toast.LENGTH_SHORT).show()
+                    },
+                    modifier = Modifier.weight(1f), shape = RoundedCornerShape(8.dp)
+                ) {
+                    Icon(Icons.Outlined.ContentCopy, null, modifier = Modifier.size(15.dp)); Spacer(Modifier.width(6.dp)); Text(L.settings.serversSettings.copyHeader, Modifier.searchableSetting(SettingsSection.SERVER_SECURITY, L.settings.serversSettings.copyHeader), fontSize = 14.sp)
+                }
+            }
+        }
+    }
+
+    // ----- Phone tools key (LocalServerAuth): the other direction, agents -> this phone's MCP / REST server -----
+    Card(Modifier.searchableSetting(
+        SettingsSection.SERVER_SECURITY, L.settings.serversSettings.phoneToolsKey, hint = L.settings.serversSettings.protectsThisPhonesToolsAgentsSend,
+        keywords = "mcp device id rotate new"
+    ).fillMaxWidth(), RoundedCornerShape(16.dp), CardDefaults.cardColors(containerColor = settingsCardColor()), border = null) {
+        Column(Modifier.padding(16.dp)) {
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Icon(Icons.Outlined.Key, null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(24.dp))
+                Spacer(Modifier.width(16.dp))
+                Column(Modifier.weight(1f)) {
+                    Text(L.settings.serversSettings.phoneToolsKey, fontSize = 16.sp, lineHeight = 21.sp, fontWeight = FontWeight.Medium, color = MaterialTheme.colorScheme.onSurface)
+                    Text(L.settings.serversSettings.protectsThisPhonesToolsAgentsSend, fontSize = 13.sp, color = subtle)
+                }
+            }
+            Spacer(Modifier.height(10.dp))
+            val key by ai.antigem.data.remote.LocalServerAuth.currentKey.collectAsState()
+            if (reveal) Text(key ?: ai.antigem.data.remote.LocalServerAuth.key(context), fontFamily = FontFamily.Monospace)
+            TextButton(onClick = {
+                ai.antigem.data.security.SecretClipboard.copy(context, L.settings.serversSettings.phoneToolsKey, ai.antigem.data.remote.LocalServerAuth.key(context))
+                Toast.makeText(context, L.settings.connections.copied, Toast.LENGTH_SHORT).show()
+            }, modifier = Modifier.searchableSetting(SettingsSection.SERVER_SECURITY, L.common.copy)) { Text(L.common.copy) }
+            OutlinedButton(onClick = { confirmNewPhoneKey = true }, modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(8.dp)) {
+                Icon(Icons.Outlined.Shuffle, null, modifier = Modifier.size(15.dp)); Spacer(Modifier.width(6.dp)); Text(L.settings.serversSettings.newKey, Modifier.searchableSetting(SettingsSection.SERVER_SECURITY, L.settings.serversSettings.newKey), fontSize = 14.sp)
+            }
+        }
+    }
+
+}
