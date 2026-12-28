@@ -10,6 +10,7 @@ on:
       - '**/*.xml'
       - '**/*.go'
       - '**/*.toml'
+      - 'app/src/main/assets/i18n/**'
       - 'gradle/**'
       - 'gradlew'
       - 'gradle.properties'
