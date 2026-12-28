@@ -1,61 +1,54 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYWkuYW50
-aWdlbS51aS5zZXR0aW5ncy5jb21wb25lbnRzLioKaW1wb3J0IGFpLmFudGln
-ZW0uaTE4bi5MCmltcG9ydCBhaS5hbnRpZ2VtLnRoZW1lLkFjY2VudAppbXBv
-cnQgYWkuYW50aWdlbS50aGVtZS5QYWxldHRlCmltcG9ydCBhaS5hbnRpZ2Vt
-LnRoZW1lLlRoZW1lTWFuYWdlcgppbXBvcnQgYWkuYW50aWdlbS50aGVtZS5s
-YWJlbAppbXBvcnQgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5zZWFyY2guU2Vh
-cmNoYWJsZVNldHRpbmcKaW1wb3J0IGFpLmFudGlnZW0udWkuc2V0dGluZ3Mu
-c2VhcmNoLnNlYXJjaERlcGVuZGVuY3kKaW1wb3J0IGFuZHJvaWR4LmNvbXBv
-c2UuZm91bmRhdGlvbi5sYXlvdXQuKgppbXBvcnQgYW5kcm9pZHguY29tcG9z
-ZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuKgppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNv
-bXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWku
-Z3JhcGhpY3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5p
-dC5kcAoKLyoqIFNoYXJlZCBieSBUaGVtZSAmIGNvbG9ycyBhbmQgdGhlIGRy
-YXdlci4gKi8KQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIFRoZW1lR2FsbGVy
-eShjYXJkQmc6IENvbG9yKSB7CiAgICB2YWwgc3RhdGUgPSBUaGVtZU1hbmFn
-ZXIuYXBwZWFyYW5jZQogICAgU3VyZmFjZShzaGFwZSA9IFJvdW5kZWRDb3Ju
-ZXJTaGFwZShpZiAoaW5TZXR0aW5nc1BhZ2UoKSkgU2V0dGluZ3NDb3JuZXIg
-ZWxzZSAxOC5kcCksIGNvbG9yID0gY2FyZEJnKSB7CiAgICAgICAgQ29sdW1u
-KE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpKSB7CiAgICAgICAgICAgIC8vIEEg
-c2VhcmNoIGZvciBhIGhpZGRlbiBjaG9pY2UgbGVhZHMgdG8gdGhlIHN3aXRj
-aCB0aGF0IHJldmVhbHMgaXQuCiAgICAgICAgICAgIHNlYXJjaERlcGVuZGVu
-Y3koIXN0YXRlLm1vbmV0LCAic2V0dGluZ3MuZXRhLm1vbmV0IiwgTC5zZXR0
-aW5ncy5ldGEubW9uZXQpIHsKICAgICAgICAgICAgICAgIGl0IGluIHNldE9m
-KCJzZXR0aW5ncy5ldGEucGFsZXR0ZSIsICJzZXR0aW5ncy5ldGEuYWNjZW50
-IiwgInNldHRpbmdzLmV0YS5ibGFjayIpCiAgICAgICAgICAgIH0KICAgICAg
-ICAgICAgU2VhcmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLlRIRU1F
-UywgTC5zZXR0aW5ncy5ldGEubW9uZXQsIGhpbnQgPSBMLnNldHRpbmdzLmV0
-YS5tb25ldEhpbnQsIGtleXdvcmRzID0gImR5bmFtaWMgY29sb3JzIG1hdGVy
-aWFsIHlvdSIpIHsKICAgICAgICAgICAgICAgIFNldHRpbmdzU3dpdGNoKEwu
-c2V0dGluZ3MuZXRhLm1vbmV0LCBzdGF0ZS5tb25ldCwKICAgICAgICAgICAg
-ICAgICAgICAgICAgeyBUaGVtZU1hbmFnZXIudXBkYXRlKHN0YXRlLmNvcHko
-bW9uZXQgPSBpdCkpIH0sIGhpbnQgPSBMLnNldHRpbmdzLmV0YS5tb25ldEhp
-bnQpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgKHN0YXRlLm1vbmV0
-KSB7CiAgICAgICAgICAgICAgICBpZiAoaW5TZXR0aW5nc1BhZ2UoKSkgU2V0
-dGluZ3NSdWxlKCkKICAgICAgICAgICAgICAgIFNlYXJjaGFibGVTZXR0aW5n
-KFNldHRpbmdzU2VjdGlvbi5USEVNRVMsIEwuc2V0dGluZ3MuZXRhLnBhbGV0
-dGUsIGtleXdvcmRzID0gIm1vbmV0IHRvbmFsIHNwb3QgbW9ub2Nocm9tZSBj
-bWYiKSB7CiAgICAgICAgICAgICAgICAgICAgU2V0dGluZ3NDaG9pY2UoTC5z
-ZXR0aW5ncy5ldGEucGFsZXR0ZSwgc3RhdGUucGFsZXR0ZSwgUGFsZXR0ZS5l
-bnRyaWVzLm1hcCB7IGl0IHRvIGl0LmxhYmVsIH0pIHsKICAgICAgICAgICAg
-ICAgICAgICAgICAgVGhlbWVNYW5hZ2VyLnVwZGF0ZShzdGF0ZS5jb3B5KHBh
-bGV0dGUgPSBpdCkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAg
-ICAgICAgfQogICAgICAgICAgICAgICAgaWYgKGluU2V0dGluZ3NQYWdlKCkp
-IFNldHRpbmdzUnVsZSgpCiAgICAgICAgICAgICAgICBTZWFyY2hhYmxlU2V0
-dGluZyhTZXR0aW5nc1NlY3Rpb24uVEhFTUVTLCBMLnNldHRpbmdzLmV0YS5h
-Y2NlbnQsIGtleXdvcmRzID0gIm1vbmV0IHNlZWQgY29sb3IiKSB7CiAgICAg
-ICAgICAgICAgICAgICAgU2V0dGluZ3NDaG9pY2UoTC5zZXR0aW5ncy5ldGEu
-YWNjZW50LCBzdGF0ZS5hY2NlbnQsIEFjY2VudC5lbnRyaWVzLm1hcCB7IGl0
-IHRvIGl0LmxhYmVsIH0pIHsKICAgICAgICAgICAgICAgICAgICAgICAgVGhl
-bWVNYW5hZ2VyLnVwZGF0ZShzdGF0ZS5jb3B5KGFjY2VudCA9IGl0KSkKICAg
-ICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAg
-ICAgICAgICBpZiAoaW5TZXR0aW5nc1BhZ2UoKSkgU2V0dGluZ3NSdWxlKCkK
-ICAgICAgICAgICAgICAgIFNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2Vj
-dGlvbi5USEVNRVMsIEwuc2V0dGluZ3MuZXRhLmJsYWNrLCBrZXl3b3JkcyA9
-ICJtb25ldCBhbW9sZWQgb2xlZCIpIHsKICAgICAgICAgICAgICAgICAgICBT
-ZXR0aW5nc1N3aXRjaChMLnNldHRpbmdzLmV0YS5ibGFjaywgc3RhdGUucHVy
-ZUJsYWNrLAogICAgICAgICAgICAgICAgICAgICAgICB7IFRoZW1lTWFuYWdl
-ci51cGRhdGUoc3RhdGUuY29weShwdXJlQmxhY2sgPSBpdCkpIH0pCiAgICAg
-ICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package ai.antigem.ui.settings
+
+import ai.antigem.ui.settings.components.*
+import ai.antigem.i18n.L
+import ai.antigem.theme.Accent
+import ai.antigem.theme.Palette
+import ai.antigem.theme.ThemeManager
+import ai.antigem.theme.label
+import ai.antigem.ui.settings.search.SearchableSetting
+import ai.antigem.ui.settings.search.searchDependency
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.*
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.dp
+
+/** Shared by Theme & colors and the drawer. */
+@Composable
+internal fun ThemeGallery(cardBg: Color) {
+    val state = ThemeManager.appearance
+    Surface(shape = RoundedCornerShape(if (inSettingsPage()) SettingsCorner else 18.dp), color = cardBg) {
+        Column(Modifier.fillMaxWidth()) {
+            // A search for a hidden choice leads to the switch that reveals it.
+            searchDependency(!state.monet, "settings.eta.monet", L.settings.eta.monet) {
+                it in setOf("settings.eta.palette", "settings.eta.accent", "settings.eta.black")
+            }
+            SearchableSetting(SettingsSection.THEMES, L.settings.eta.monet, hint = L.settings.eta.monetHint, keywords = "dynamic colors material you") {
+                SettingsSwitch(L.settings.eta.monet, state.monet,
+                        { ThemeManager.update(state.copy(monet = it)) }, hint = L.settings.eta.monetHint)
+            }
+            if (state.monet) {
+                if (inSettingsPage()) SettingsRule()
+                SearchableSetting(SettingsSection.THEMES, L.settings.eta.palette, keywords = "monet tonal spot monochrome cmf") {
+                    SettingsChoice(L.settings.eta.palette, state.palette, Palette.entries.map { it to it.label }) {
+                        ThemeManager.update(state.copy(palette = it))
+                    }
+                }
+                if (inSettingsPage()) SettingsRule()
+                SearchableSetting(SettingsSection.THEMES, L.settings.eta.accent, keywords = "monet seed color") {
+                    SettingsChoice(L.settings.eta.accent, state.accent, Accent.entries.map { it to it.label }) {
+                        ThemeManager.update(state.copy(accent = it))
+                    }
+                }
+                if (inSettingsPage()) SettingsRule()
+                SearchableSetting(SettingsSection.THEMES, L.settings.eta.black, keywords = "monet amoled oled") {
+                    SettingsSwitch(L.settings.eta.black, state.pureBlack,
+                        { ThemeManager.update(state.copy(pureBlack = it)) })
+                }
+            }
+        }
+    }
+}
