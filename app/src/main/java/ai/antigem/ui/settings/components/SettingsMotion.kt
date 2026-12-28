@@ -1,79 +1,89 @@
-Ly8gQmFzZWQgb24gTWFuZ2ktMTEvRXRhIDBmYmJkNGIsIEFnZW50QXBwUm9v
-dC5rdCwgUm9vdE9wYXF1ZVNsaWRlVHJhbnNpdGlvbiAoR1BMLTMuMCkuCnBh
-Y2thZ2UgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5jb21wb25lbnRzCgppbXBv
-cnQgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5uYXZpZ2F0aW9uLlNldHRpbmdz
-VmlzaXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUu
-QW5pbWF0YWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24u
-Y29yZS5FYXNpbmcKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9u
-LmNvcmUudHdlZW4KaW1wb3J0IGtvdGxpbi5tYXRoLlBJCmltcG9ydCBrb3Rs
-aW4ubWF0aC5jb3MKaW1wb3J0IGtvdGxpbi5tYXRoLmV4cAppbXBvcnQga290
-bGluLm1hdGguc2luCmltcG9ydCBrb3RsaW4ubWF0aC5zcXJ0CmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkJveAppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4U2l6
-ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLioKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNv
-bXBvc2UudWkuTW90aW9uRHVyYXRpb25TY2FsZQppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS51aS5kcmF3LmRyYXdXaXRoQ29udGVudAppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS51aS5ncmFwaGljcy5ncmFwaGljc0xheWVyCmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsTGF5b3V0RGlyZWN0aW9u
-CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuTGF5b3V0RGlyZWN0
-aW9uCmltcG9ydCBrb3RsaW4ubWF0aC5yb3VuZFRvSW50CgpAQ29tcG9zYWJs
-ZQppbnRlcm5hbCBmdW4gc2V0dGluZ3NNb3Rpb25FbmFibGVkKCk6IEJvb2xl
-YW4gPQogICAgKHJlbWVtYmVyQ29yb3V0aW5lU2NvcGUoKS5jb3JvdXRpbmVD
-b250ZXh0W01vdGlvbkR1cmF0aW9uU2NhbGVdPy5zY2FsZUZhY3RvciA/OiAx
-ZikgPiAwZgoKLy8gQWRhcHRlZCBmcm9tIG1pdWl4LW5hdiAwLjkuNS1yYzA2
-IE5hdlNldHRsZUVhc2luZy5rdCBhbmQgTmF2RHJpdmVyLmt0LgovLyBDb3B5
-cmlnaHQgMjAyNiBjb21wb3NlLW1pdWl4LXVpIGNvbnRyaWJ1dG9ycywgQXBh
-Y2hlLTIuMC4gS2VlcCB0aGUgZXhpc3RpbmcgbmF2aWdhdGlvbiBvd25lci4K
-cHJpdmF0ZSB2YWwgcGFnZUVhc2luZyA9IHJ1biB7CiAgICB2YWwgZnJlcXVl
-bmN5ID0gMiAqIFBJIC8gLjgKICAgIHZhbCBkZWNheSA9IC45NSAqIGZyZXF1
-ZW5jeQogICAgdmFsIGRhbXBlZCA9IHNxcnQoZnJlcXVlbmN5ICogZnJlcXVl
-bmN5IC0gZGVjYXkgKiBkZWNheSkKICAgIEVhc2luZyB7IHRpbWUgLT4KICAg
-ICAgICB2YWwgYW5nbGUgPSBkYW1wZWQgKiB0aW1lCiAgICAgICAgKDEuMCAt
-IGV4cCgtZGVjYXkgKiB0aW1lKSAqIChjb3MoYW5nbGUpICsgZGVjYXkgLyBk
-YW1wZWQgKiBzaW4oYW5nbGUpKSkudG9GbG9hdCgpCiAgICB9Cn0KCmludGVy
-bmFsIGZ1biBzZXR0aW5nc01vdGlvbigpID0gdHdlZW48RmxvYXQ+KGR1cmF0
-aW9uTWlsbGlzID0gNTAwLCBlYXNpbmcgPSBwYWdlRWFzaW5nKQoKcHJpdmF0
-ZSBjbGFzcyBQYWdlUGFpcih2YWwgYmFzZTogU2V0dGluZ3NWaXNpdCwgdmFs
-IGNvdmVyOiBTZXR0aW5nc1Zpc2l0LCBpbml0aWFsOiBGbG9hdCkgewogICAg
-dmFsIHByb2dyZXNzID0gQW5pbWF0YWJsZShpbml0aWFsKS5hcHBseSB7IHVw
-ZGF0ZUJvdW5kcygwZiwgMWYpIH0KfQoKLyoqIE9uZSBwYWlyIGF0IG1vc3Qu
-IFJldmVyc2FsIHJldXNlcyBib3RoIGtleWVkIHBhZ2VzIGFuZCB0aGUgc2Ft
-ZSBhbmltYXRpb24gdmFsdWUuICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1
-biBTZXR0aW5nc1BhZ2VzKAogICAgY3VycmVudDogU2V0dGluZ3NWaXNpdCwK
-ICAgIGNvbnRlbnQ6IEBDb21wb3NhYmxlIChTZXR0aW5nc1Zpc2l0LCBCb29s
-ZWFuKSAtPiBVbml0CikgewogICAgdmFsIGFuaW1hdGUgPSBzZXR0aW5nc01v
-dGlvbkVuYWJsZWQoKQogICAgdmFsIGRpcmVjdGlvbiA9IGlmIChMb2NhbExh
-eW91dERpcmVjdGlvbi5jdXJyZW50ID09IExheW91dERpcmVjdGlvbi5SdGwp
-IC0xZiBlbHNlIDFmCiAgICB2YXIgbGFzdCBieSByZW1lbWJlciB7IG11dGFi
-bGVTdGF0ZU9mKGN1cnJlbnQpIH0KICAgIHZhciBydW5uaW5nIGJ5IHJlbWVt
-YmVyIHsgbXV0YWJsZVN0YXRlT2Y8UGFnZVBhaXI/PihudWxsKSB9CiAgICB2
-YWwgcGFpciA9IHdoZW4gewogICAgICAgICFhbmltYXRlIC0+IG51bGwKICAg
-ICAgICBydW5uaW5nPy5sZXQgeyBjdXJyZW50ID09IGl0LmJhc2UgfHwgY3Vy
-cmVudCA9PSBpdC5jb3ZlciB9ID09IHRydWUgLT4gcnVubmluZwogICAgICAg
-IGN1cnJlbnQgPT0gbGFzdCAtPiBudWxsCiAgICAgICAgY3VycmVudC5pZCA+
-IGxhc3QuaWQgLT4gUGFnZVBhaXIobGFzdCwgY3VycmVudCwgMGYpCiAgICAg
-ICAgZWxzZSAtPiBQYWdlUGFpcihjdXJyZW50LCBsYXN0LCAxZikKICAgIH0K
-ICAgIFNpZGVFZmZlY3QgewogICAgICAgIGxhc3QgPSBjdXJyZW50CiAgICAg
-ICAgcnVubmluZyA9IHBhaXIKICAgIH0KICAgIExhdW5jaGVkRWZmZWN0KHBh
-aXIsIGN1cnJlbnQpIHsKICAgICAgICBpZiAocGFpciAhPSBudWxsKSB7CiAg
-ICAgICAgICAgIHBhaXIucHJvZ3Jlc3MuYW5pbWF0ZVRvKGlmIChjdXJyZW50
-ID09IHBhaXIuY292ZXIpIDFmIGVsc2UgMGYsIHNldHRpbmdzTW90aW9uKCkp
-CiAgICAgICAgICAgIGlmIChydW5uaW5nID09PSBwYWlyKSBydW5uaW5nID0g
-bnVsbAogICAgICAgIH0KICAgIH0KICAgIHZhbCBwYWdlcyA9IGlmIChwYWly
-ID09IG51bGwpIGxpc3RPZihjdXJyZW50KSBlbHNlIGxpc3RPZihwYWlyLmJh
-c2UsIHBhaXIuY292ZXIpCiAgICBmb3IgKHBhZ2UgaW4gcGFnZXMpIGtleShw
-YWdlLmlkKSB7CiAgICAgICAgdmFsIGJlaGluZCA9IHBhZ2UgPT0gcGFpcj8u
-YmFzZQogICAgICAgIEJveChNb2RpZmllci5maWxsTWF4U2l6ZSgpLmdyYXBo
-aWNzTGF5ZXIgewogICAgICAgICAgICB2YWwgZnJhY3Rpb24gPSBwYWlyPy5w
-cm9ncmVzcz8udmFsdWUgPzogMWYKICAgICAgICAgICAgdmFsIHNoaWZ0ID0g
-aWYgKGJlaGluZCkgLS4yNWYgKiBmcmFjdGlvbiBlbHNlIDFmIC0gZnJhY3Rp
-b24KICAgICAgICAgICAgdHJhbnNsYXRpb25YID0gKGRpcmVjdGlvbiAqIHNo
-aWZ0ICogc2l6ZS53aWR0aCkucm91bmRUb0ludCgpLnRvRmxvYXQoKQogICAg
-ICAgICAgICBjbGlwID0gdHJ1ZQogICAgICAgIH0uZHJhd1dpdGhDb250ZW50
-IHsKICAgICAgICAgICAgZHJhd0NvbnRlbnQoKQogICAgICAgICAgICBpZiAo
-YmVoaW5kICYmIHBhaXIgIT0gbnVsbCkgZHJhd1JlY3QoQ29sb3IuQmxhY2ss
-IGFscGhhID0gLjE1ZiAqIHBhaXIucHJvZ3Jlc3MudmFsdWUpCiAgICAgICAg
-fSkgewogICAgICAgICAgICBjb250ZW50KHBhZ2UsIHBhaXIgPT0gbnVsbCkK
-ICAgICAgICB9CiAgICB9Cn0K
+// Based on Mangi-11/Eta 0fbbd4b, AgentAppRoot.kt, RootOpaqueSlideTransition (GPL-3.0).
+package ai.antigem.ui.settings.components
+
+import ai.antigem.ui.settings.navigation.SettingsVisit
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.Easing
+import androidx.compose.animation.core.tween
+import kotlin.math.PI
+import kotlin.math.cos
+import kotlin.math.exp
+import kotlin.math.sin
+import kotlin.math.sqrt
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.MotionDurationScale
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
+import kotlin.math.roundToInt
+
+@Composable
+internal fun settingsMotionEnabled(): Boolean =
+    (rememberCoroutineScope().coroutineContext[MotionDurationScale]?.scaleFactor ?: 1f) > 0f
+
+// Adapted from miuix-nav 0.9.5-rc06 NavSettleEasing.kt and NavDriver.kt.
+// Copyright 2026 compose-miuix-ui contributors, Apache-2.0. Keep the existing navigation owner.
+private val pageEasing = run {
+    val frequency = 2 * PI / .8
+    val decay = .95 * frequency
+    val damped = sqrt(frequency * frequency - decay * decay)
+    Easing { time ->
+        val angle = damped * time
+        (1.0 - exp(-decay * time) * (cos(angle) + decay / damped * sin(angle))).toFloat()
+    }
+}
+
+internal fun settingsMotion() = tween<Float>(durationMillis = 500, easing = pageEasing)
+
+private class PagePair(val base: SettingsVisit, val cover: SettingsVisit, initial: Float) {
+    val progress = Animatable(initial).apply { updateBounds(0f, 1f) }
+}
+
+/** One pair at most. Reversal reuses both keyed pages and the same animation value. */
+@Composable
+internal fun SettingsPages(
+    current: SettingsVisit,
+    content: @Composable (SettingsVisit, Boolean) -> Unit
+) {
+    val animate = settingsMotionEnabled()
+    val direction = if (LocalLayoutDirection.current == LayoutDirection.Rtl) -1f else 1f
+    var last by remember { mutableStateOf(current) }
+    var running by remember { mutableStateOf<PagePair?>(null) }
+    val pair = when {
+        !animate -> null
+        running?.let { current == it.base || current == it.cover } == true -> running
+        current == last -> null
+        current.id > last.id -> PagePair(last, current, 0f)
+        else -> PagePair(current, last, 1f)
+    }
+    SideEffect {
+        last = current
+        running = pair
+    }
+    LaunchedEffect(pair, current) {
+        if (pair != null) {
+            pair.progress.animateTo(if (current == pair.cover) 1f else 0f, settingsMotion())
+            if (running === pair) running = null
+        }
+    }
+    val pages = if (pair == null) listOf(current) else listOf(pair.base, pair.cover)
+    for (page in pages) key(page.id) {
+        val behind = page == pair?.base
+        Box(Modifier.fillMaxSize().graphicsLayer {
+            val fraction = pair?.progress?.value ?: 1f
+            val shift = if (behind) -.25f * fraction else 1f - fraction
+            translationX = (direction * shift * size.width).roundToInt().toFloat()
+            clip = true
+        }.drawWithContent {
+            drawContent()
+            if (behind && pair != null) drawRect(Color.Black, alpha = .15f * pair.progress.value)
+        }) {
+            content(page, pair == null)
+        }
+    }
+}
