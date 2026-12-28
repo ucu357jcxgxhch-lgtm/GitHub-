@@ -1,252 +1,240 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYWkuYW50
-aWdlbS5CdWlsZENvbmZpZwppbXBvcnQgYWkuYW50aWdlbS5pMThuLkwKaW1w
-b3J0IGFpLmFudGlnZW0udWkuc2V0dGluZ3MuY29tcG9uZW50cy5TZXR0aW5n
-c0RldGFpbFJvdwppbXBvcnQgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5jb25u
-ZWN0aW9ucy4qCmltcG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLnNlYXJj
-aC5zZWFyY2hhYmxlU2V0dGluZwppbXBvcnQgYW5kcm9pZC5hcHAuQWN0aXZp
-dHlNYW5hZ2VyCmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuQ29udGV4dAppbXBv
-cnQgYW5kcm9pZC5vcy5CdWlsZAppbXBvcnQgYW5kcm9pZC5vcy5EZWJ1Zwpp
-bXBvcnQgYW5kcm9pZC5vcy5TeXN0ZW1DbG9jawppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLm1hdGVyaWFsLmljb25zLkljb25zCmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLm1hdGVyaWFsLmljb25zLm91dGxpbmVkLkZvbGRlcgppbXBv
-cnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5vdXRsaW5lZC5J
-bmZvCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLm91
-dGxpbmVkLk1lbW9yeQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlh
-bC5pY29ucy5vdXRsaW5lZC5MYW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2Uu
-bWF0ZXJpYWwuaWNvbnMub3V0bGluZWQuU2V0dGluZ3MKaW1wb3J0IGFuZHJv
-aWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNpcmN1bGFyUHJvZ3Jlc3NJbmRpY2F0
-b3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFs
-VGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHRCdXR0b24K
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuTGF1bmNoZWRFZmZlY3QK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5nZXRWYWx1ZQppbXBv
-cnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLm11dGFibGVJbnRTdGF0ZU9m
-CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJsZVN0YXRl
-T2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5yZW1lbWJlcgpp
-bXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnJlbWVtYmVyQ29yb3V0
-aW5lU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5zZXRW
-YWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1w
-b3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJv
-aWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9jYWxDb250ZXh0CmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNv
-bXBvc2UudWkudW5pdC5zcAppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLkRp
-c3BhdGNoZXJzCmltcG9ydCBrb3RsaW54LmNvcm91dGluZXMubGF1bmNoCmlt
-cG9ydCBrb3RsaW54LmNvcm91dGluZXMud2l0aENvbnRleHQKaW1wb3J0IGph
-dmEuaW8uRmlsZQppbXBvcnQgamF2YS5uaW8uZmlsZS5GaWxlVmlzaXRSZXN1
-bHQKaW1wb3J0IGphdmEubmlvLmZpbGUuRmlsZXMKaW1wb3J0IGphdmEubmlv
-LmZpbGUuUGF0aAppbXBvcnQgamF2YS5uaW8uZmlsZS5TaW1wbGVGaWxlVmlz
-aXRvcgppbXBvcnQgamF2YS5uaW8uZmlsZS5hdHRyaWJ1dGUuQmFzaWNGaWxl
-QXR0cmlidXRlcwoKLyoqIE9uZSBtZWFzdXJlbWVudCBvZiB0aGUgcnVubmlu
-ZyBhcHAgKHRha2VuIG9mZiB0aGUgbWFpbiB0aHJlYWQgd2hlbiB0aGUgcGFn
-ZSBvcGVucywgYW5kIG9uIFJlZnJlc2gpLiAqLwpwcml2YXRlIGNsYXNzIFJ1
-bnRpbWVTbmFwc2hvdCgKICAgIHZhbCBhcHA6IExpc3Q8UGFpcjxTdHJpbmcs
-IFN0cmluZz4+LAogICAgdmFsIG1lbW9yeTogTGlzdDxQYWlyPFN0cmluZywg
-U3RyaW5nPj4sCiAgICB2YWwgcHJvY2VzczogTGlzdDxQYWlyPFN0cmluZywg
-U3RyaW5nPj4sCiAgICB2YWwgcG9ydHM6IExpc3Q8SW50PiwKKQoKLyoqCiAq
-IERldmVsb3BlciBvcHRpb25zIOKGkiBSdW50aW1lIGluZm86IHRoZSBhcHAn
-cyBtZW1vcnksIHRocmVhZHMsIG9wZW4gZmlsZXMsIGxpc3RlbmluZyBwb3J0
-cywgV2ViVmlldyBhbmQgdGhlIHNpemUgb2YgaXRzCiAqIGZvbGRlcnMuIE5v
-dGhpbmcgcnVucyB1bnRpbCB0aGUgcGFnZSBpcyBvcGVuOyBmb2xkZXIgc2l6
-ZXMgb25seSBvbiBNZWFzdXJlICh3YWxraW5nIHRoZSBMaW51eCBlbnZpcm9u
-bWVudCB0YWtlcyBhIHdoaWxlKS4KICovCkBDb21wb3NhYmxlCmludGVybmFs
-IGZ1biBEZXZlbG9wZXJSdW50aW1lU2NyZWVuKCkgewogICAgdmFsIGNvbnRl
-eHQgPSBMb2NhbENvbnRleHQuY3VycmVudAogICAgdmFsIHNjb3BlID0gcmVt
-ZW1iZXJDb3JvdXRpbmVTY29wZSgpCiAgICB2YXIgdGljayBieSByZW1lbWJl
-ciB7IG11dGFibGVJbnRTdGF0ZU9mKDApIH0KICAgIHZhciBzbmFwc2hvdCBi
-eSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mPFJ1bnRpbWVTbmFwc2hvdD8+
-KG51bGwpIH0KICAgIHZhciBmb2xkZXJzIGJ5IHJlbWVtYmVyIHsgbXV0YWJs
-ZVN0YXRlT2Y8TGlzdDxQYWlyPFN0cmluZywgTG9uZz4+Pz4obnVsbCkgfQog
-ICAgdmFyIG1lYXN1cmluZyBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9m
-KGZhbHNlKSB9CgogICAgdmFyIGZhaWxlZCBieSByZW1lbWJlciB7IG11dGFi
-bGVTdGF0ZU9mKGZhbHNlKSB9CiAgICBpZiAoTG9jYWxTZXR0aW5nc1JlYWR5
-LmN1cnJlbnQpIExhdW5jaGVkRWZmZWN0KHRpY2spIHsKICAgICAgICBzbmFw
-c2hvdCA9IHdpdGhDb250ZXh0KERpc3BhdGNoZXJzLkRlZmF1bHQpIHsgcnVu
-Q2F0Y2hpbmcgeyBtZWFzdXJlKGNvbnRleHQpIH0uZ2V0T3JOdWxsKCkgfQog
-ICAgICAgIGZhaWxlZCA9IHNuYXBzaG90ID09IG51bGwKICAgIH0KCiAgICBD
-b25uZWN0aW9uQ29sdW1uIHsKICAgICAgICBDb25uZWN0aW9uQ2FyZCB7CiAg
-ICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgZmFpbGVkID0gZmFs
-c2U7IHRpY2srKyB9LAogICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2Rp
-Zmllci5zZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uREVWX1JV
-TlRJTUUsIEwuY29tbW9uLnJlZnJlc2gsIGtleXdvcmRzID0gInNuYXBzaG90
-IHByb2Nlc3MgbWVtb3J5IHBvcnRzIikpIHsKICAgICAgICAgICAgICAgIFRl
-eHQoTC5jb21tb24ucmVmcmVzaCkKICAgICAgICAgICAgfQogICAgICAgICAg
-ICBpZiAoZmFpbGVkKSBUZXh0KEwuc2V0dGluZ3Muc3lzdGVtUGFnZXMuY2hl
-Y2tGYWlsZWQsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5l
-cnJvcikKICAgICAgICB9CiAgICAgICAgdmFsIHMgPSBzbmFwc2hvdAogICAg
-ICAgIGlmIChzID09IG51bGwpIHsKICAgICAgICAgICAgaWYgKCFmYWlsZWQp
-IENpcmN1bGFyUHJvZ3Jlc3NJbmRpY2F0b3IoTW9kaWZpZXIuc2l6ZSgyOC5k
-cCkuYWxpZ24oQWxpZ25tZW50LkNlbnRlckhvcml6b250YWxseSksIHN0cm9r
-ZVdpZHRoID0gMi41LmRwKQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAg
-IGFpLmFudGlnZW0udWkuc2V0dGluZ3Muc2VhcmNoLlNlYXJjaGFibGVTZXR0
-aW5nKFNldHRpbmdzU2VjdGlvbi5ERVZfUlVOVElNRSwgTC5zZXR0aW5ncy5k
-ZXZlbG9wZXIucnVudGltZS5hcHApIHsKICAgICAgICAgICAgICAgIEluZm9D
-YXJkKEljb25zLk91dGxpbmVkLkluZm8sIEwuc2V0dGluZ3MuZGV2ZWxvcGVy
-LnJ1bnRpbWUuYXBwLCBzLmFwcCkKICAgICAgICAgICAgfQogICAgICAgICAg
-ICBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLnNlYXJjaC5TZWFyY2hhYmxlU2V0
-dGluZyhTZXR0aW5nc1NlY3Rpb24uREVWX1JVTlRJTUUsIEwuc2V0dGluZ3Mu
-ZGV2ZWxvcGVyLnJ1bnRpbWUubWVtb3J5KSB7CiAgICAgICAgICAgICAgICBJ
-bmZvQ2FyZChJY29ucy5PdXRsaW5lZC5NZW1vcnksIEwuc2V0dGluZ3MuZGV2
-ZWxvcGVyLnJ1bnRpbWUubWVtb3J5LCBzLm1lbW9yeSkKICAgICAgICAgICAg
-fQogICAgICAgICAgICBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLnNlYXJjaC5T
-ZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uREVWX1JVTlRJTUUs
-IEwuc2V0dGluZ3MuZGV2ZWxvcGVyLnJ1bnRpbWUucHJvY2VzcykgewogICAg
-ICAgICAgICAgICAgSW5mb0NhcmQoSWNvbnMuT3V0bGluZWQuU2V0dGluZ3Ms
-IEwuc2V0dGluZ3MuZGV2ZWxvcGVyLnJ1bnRpbWUucHJvY2Vzcywgcy5wcm9j
-ZXNzKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGFpLmFudGlnZW0udWku
-c2V0dGluZ3Muc2VhcmNoLlNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2Vj
-dGlvbi5ERVZfUlVOVElNRSwgTC5zZXR0aW5ncy5kZXZlbG9wZXIucnVudGlt
-ZS5wb3J0cykgewogICAgICAgICAgICAgICAgSW5mb0NhcmQoSWNvbnMuT3V0
-bGluZWQuTGFuLCBMLnNldHRpbmdzLmRldmVsb3Blci5ydW50aW1lLnBvcnRz
-LAogICAgICAgICAgICAgICAgICAgIGxpc3RPZigiMTI3LjAuMC4xIiB0byBp
-ZiAocy5wb3J0cy5pc0VtcHR5KCkpIEwuc2V0dGluZ3MuZGV2ZWxvcGVyLnJ1
-bnRpbWUubm9uZSBlbHNlIHMucG9ydHMuam9pblRvU3RyaW5nKCIsICIpKSkK
-ICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBDb25uZWN0aW9uQ2Fy
-ZCB7CiAgICAgICAgICAgIGFpLmFudGlnZW0udWkuc2V0dGluZ3Muc2VhcmNo
-LlNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5ERVZfUlVOVElN
-RSwgTC5zZXR0aW5ncy5kZXZlbG9wZXIucnVudGltZS5mb2xkZXJzKSB7CiAg
-ICAgICAgICAgICAgICBEZXZDYXJkVGl0bGUoSWNvbnMuT3V0bGluZWQuRm9s
-ZGVyLCBMLnNldHRpbmdzLmRldmVsb3Blci5ydW50aW1lLmZvbGRlcnMpCiAg
-ICAgICAgICAgIH0KICAgICAgICAgICAgdmFsIGYgPSBmb2xkZXJzCiAgICAg
-ICAgICAgIGlmIChmID09IG51bGwpIHsKICAgICAgICAgICAgICAgIFRleHQo
-TC5zZXR0aW5ncy5kZXZlbG9wZXIucnVudGltZS5mb2xkZXJzSGludCwgZm9u
-dFNpemUgPSAxMS41LnNwLCBsaW5lSGVpZ2h0ID0gMTUuc3AsCiAgICAgICAg
-ICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1l
-Lm9uU3VyZmFjZS5jb3B5KGFscGhhID0gMC42ZikpCiAgICAgICAgICAgIH0g
-ZWxzZSB7CiAgICAgICAgICAgICAgICBmLmZvckVhY2ggeyAobmFtZSwgc2l6
-ZSkgLT4gU2V0dGluZ3NEZXRhaWxSb3cobmFtZSwgZm9ybWF0Qnl0ZXMoc2l6
-ZSkpIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBUZXh0QnV0dG9uKAog
-ICAgICAgICAgICAgICAgb25DbGljayA9IHsKICAgICAgICAgICAgICAgICAg
-ICBtZWFzdXJpbmcgPSB0cnVlCiAgICAgICAgICAgICAgICAgICAgc2NvcGUu
-bGF1bmNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgZm9sZGVycyA9IHdp
-dGhDb250ZXh0KERpc3BhdGNoZXJzLklPKSB7IHJ1bkNhdGNoaW5nIHsgZm9s
-ZGVyU2l6ZXMoY29udGV4dCkgfS5nZXRPckRlZmF1bHQoZW1wdHlMaXN0KCkp
-IH0KICAgICAgICAgICAgICAgICAgICAgICAgbWVhc3VyaW5nID0gZmFsc2UK
-ICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9LAogICAg
-ICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5zZWFyY2hhYmxlU2V0
-dGluZyhTZXR0aW5nc1NlY3Rpb24uREVWX1JVTlRJTUUsIEwuc2V0dGluZ3Mu
-ZGV2ZWxvcGVyLnJ1bnRpbWUubWVhc3VyZSwKICAgICAgICAgICAgICAgICAg
-ICBoaW50ID0gTC5zZXR0aW5ncy5kZXZlbG9wZXIucnVudGltZS5mb2xkZXJz
-SGludCwga2V5d29yZHMgPSAic2l6ZXMgZm9sZGVycyBkaXNrIHN0b3JhZ2Ui
-KSwKICAgICAgICAgICAgICAgIGVuYWJsZWQgPSAhbWVhc3VyaW5nCiAgICAg
-ICAgICAgICkgeyBUZXh0KGlmIChtZWFzdXJpbmcpIEwuc2V0dGluZ3MuZGV2
-ZWxvcGVyLnJ1bnRpbWUubWVhc3VyaW5nIGVsc2UgTC5zZXR0aW5ncy5kZXZl
-bG9wZXIucnVudGltZS5tZWFzdXJlKSB9CiAgICAgICAgfQogICAgfQp9CgpA
-Q29tcG9zYWJsZQpwcml2YXRlIGZ1biBJbmZvQ2FyZChpY29uOiBhbmRyb2lk
-eC5jb21wb3NlLnVpLmdyYXBoaWNzLnZlY3Rvci5JbWFnZVZlY3RvciwgdGl0
-bGU6IFN0cmluZywgcm93czogTGlzdDxQYWlyPFN0cmluZywgU3RyaW5nPj4p
-IHsKICAgIENvbm5lY3Rpb25DYXJkIHsKICAgICAgICBEZXZDYXJkVGl0bGUo
-aWNvbiwgdGl0bGUpCiAgICAgICAgcm93cy5mb3JFYWNoIHsgKGssIHYpIC0+
-IFNldHRpbmdzRGV0YWlsUm93KGssIHYpIH0KICAgIH0KfQoKcHJpdmF0ZSBm
-dW4gbWVhc3VyZShjb250ZXh0OiBDb250ZXh0KTogUnVudGltZVNuYXBzaG90
-IHsKICAgIHZhbCBUID0gTC5zZXR0aW5ncy5kZXZlbG9wZXIucnVudGltZQog
-ICAgdmFsIHJ0ID0gUnVudGltZS5nZXRSdW50aW1lKCkKICAgIHZhbCBhbSA9
-IGNvbnRleHQuZ2V0U3lzdGVtU2VydmljZShDb250ZXh0LkFDVElWSVRZX1NF
-UlZJQ0UpIGFzIEFjdGl2aXR5TWFuYWdlcgogICAgdmFsIGRldmljZSA9IEFj
-dGl2aXR5TWFuYWdlci5NZW1vcnlJbmZvKCkuYWxzbyB7IGFtLmdldE1lbW9y
-eUluZm8oaXQpIH0KICAgIHZhbCBtaSA9IERlYnVnLk1lbW9yeUluZm8oKS5h
-bHNvIHsgRGVidWcuZ2V0TWVtb3J5SW5mbyhpdCkgfQogICAgdmFsIHN0YXR1
-cyA9IHJ1bkNhdGNoaW5nIHsgRmlsZSgiL3Byb2Mvc2VsZi9zdGF0dXMiKS5y
-ZWFkTGluZXMoKSB9LmdldE9yRGVmYXVsdChlbXB0eUxpc3QoKSkKICAgIHZh
-bCB0aHJlYWRzID0gc3RhdHVzLmZpcnN0T3JOdWxsIHsgaXQuc3RhcnRzV2l0
-aCgiVGhyZWFkczoiKSB9Py5zdWJzdHJpbmdBZnRlcignOicpPy50cmltKCkg
-PzogVGhyZWFkLmFjdGl2ZUNvdW50KCkudG9TdHJpbmcoKQogICAgdmFsIGZk
-cyA9IHJ1bkNhdGNoaW5nIHsgRmlsZSgiL3Byb2Mvc2VsZi9mZCIpLmxpc3Qo
-KT8uc2l6ZT8udG9TdHJpbmcoKSB9LmdldE9yTnVsbCgpID86ICItIgogICAg
-dmFsIHVwTXMgPSBTeXN0ZW1DbG9jay5lbGFwc2VkUmVhbHRpbWUoKSAtIGFu
-ZHJvaWQub3MuUHJvY2Vzcy5nZXRTdGFydEVsYXBzZWRSZWFsdGltZSgpCiAg
-ICB2YWwgd2ViVmlldyA9IHJ1bkNhdGNoaW5nIHsKICAgICAgICBpZiAoQnVp
-bGQuVkVSU0lPTi5TREtfSU5UID49IDI2KSBhbmRyb2lkLndlYmtpdC5XZWJW
-aWV3LmdldEN1cnJlbnRXZWJWaWV3UGFja2FnZSgpPy5sZXQgeyAiJHtpdC5w
-YWNrYWdlTmFtZX0gJHtpdC52ZXJzaW9uTmFtZX0iIH0gZWxzZSBudWxsCiAg
-ICB9LmdldE9yTnVsbCgpID86ICItIgoKICAgIHJldHVybiBSdW50aW1lU25h
-cHNob3QoCiAgICAgICAgYXBwID0gbGlzdE9mKAogICAgICAgICAgICAiQW50
-aUdlbSIgdG8gIiR7QnVpbGRDb25maWcuVkVSU0lPTl9OQU1FfSAoJHtCdWls
-ZENvbmZpZy5WRVJTSU9OX0NPREV9KSAke0J1aWxkQ29uZmlnLkJVSUxEX1RZ
-UEV9IiwKICAgICAgICAgICAgVC5wYWNrYWdlTmFtZSB0byBjb250ZXh0LnBh
-Y2thZ2VOYW1lLAogICAgICAgICAgICAiQW5kcm9pZCIgdG8gIiR7QnVpbGQu
-VkVSU0lPTi5SRUxFQVNFfSAoQVBJICR7QnVpbGQuVkVSU0lPTi5TREtfSU5U
-fSkiLAogICAgICAgICAgICBULmRldmljZSB0byAiJHtCdWlsZC5NQU5VRkFD
-VFVSRVJ9ICR7QnVpbGQuTU9ERUx9IiwKICAgICAgICAgICAgIkFCSSIgdG8g
-QnVpbGQuU1VQUE9SVEVEX0FCSVMuam9pblRvU3RyaW5nKCIsICIpLAogICAg
-ICAgICAgICAiV2ViVmlldyIgdG8gd2ViVmlldywKICAgICAgICApLAogICAg
-ICAgIG1lbW9yeSA9IGxpc3RPZigKICAgICAgICAgICAgVC5qYXZhSGVhcCB0
-byAiJHtmb3JtYXRCeXRlcyhydC50b3RhbE1lbW9yeSgpIC0gcnQuZnJlZU1l
-bW9yeSgpKX0gLyAke2Zvcm1hdEJ5dGVzKHJ0Lm1heE1lbW9yeSgpKX0iLAog
-ICAgICAgICAgICBULm5hdGl2ZUhlYXAgdG8gZm9ybWF0Qnl0ZXMoRGVidWcu
-Z2V0TmF0aXZlSGVhcEFsbG9jYXRlZFNpemUoKSksCiAgICAgICAgICAgIFQu
-dG90YWwgdG8gZm9ybWF0Qnl0ZXMobWkudG90YWxQc3MgKiAxMDI0TCksCiAg
-ICAgICAgICAgIFQuZGV2aWNlRnJlZSB0byAiJHtmb3JtYXRCeXRlcyhkZXZp
-Y2UuYXZhaWxNZW0pfSAvICR7Zm9ybWF0Qnl0ZXMoZGV2aWNlLnRvdGFsTWVt
-KX0iLAogICAgICAgICksCiAgICAgICAgcHJvY2VzcyA9IGxpc3RPZigKICAg
-ICAgICAgICAgIlBJRCIgdG8gYW5kcm9pZC5vcy5Qcm9jZXNzLm15UGlkKCku
-dG9TdHJpbmcoKSwKICAgICAgICAgICAgVC50aHJlYWRzIHRvIHRocmVhZHMs
-CiAgICAgICAgICAgIFQub3BlbkZpbGVzIHRvIGZkcywKICAgICAgICAgICAg
-VC51cHRpbWUgdG8gZm9ybWF0RHVyYXRpb24odXBNcyksCiAgICAgICAgKSwK
-ICAgICAgICBwb3J0cyA9IGxpc3RlbmluZ1BvcnRzKCksCiAgICApCn0KCi8q
-KiBUQ1AgcG9ydHMgdGhpcyBhcHAncyB1c2VyIGxpc3RlbnMgb24gKHRoZSBh
-cHAsIGl0cyBicmlkZ2UgYW5kIGFnZW50cyBydW4gYXMgdGhlIHNhbWUgTGlu
-dXggdXNlcikuICovCnByaXZhdGUgZnVuIGxpc3RlbmluZ1BvcnRzKCk6IExp
-c3Q8SW50PiB7CiAgICB2YWwgdWlkID0gYW5kcm9pZC5vcy5Qcm9jZXNzLm15
-VWlkKCkudG9TdHJpbmcoKQogICAgdmFsIG91dCA9IHNvcnRlZFNldE9mPElu
-dD4oKQogICAgZm9yIChuYW1lIGluIGxpc3RPZigiL3Byb2MvbmV0L3RjcCIs
-ICIvcHJvYy9uZXQvdGNwNiIpKSB7CiAgICAgICAgcnVuQ2F0Y2hpbmcgewog
-ICAgICAgICAgICBGaWxlKG5hbWUpLnJlYWRMaW5lcygpLmRyb3AoMSkuZm9y
-RWFjaCB7IGxpbmUgLT4KICAgICAgICAgICAgICAgIHZhbCBmID0gbGluZS50
-cmltKCkuc3BsaXQoUmVnZXgoIlxccysiKSkKICAgICAgICAgICAgICAgIC8v
-IHNsIGxvY2FsIHJlbSBzdCB0eDpyeCB0cjp3aGVuIHJldHJuc210IHVpZCDi
-gKY7IHN0IDBBID0gTElTVEVOCiAgICAgICAgICAgICAgICBpZiAoZi5zaXpl
-ID4gNyAmJiBmWzNdID09ICIwQSIgJiYgZls3XSA9PSB1aWQpIGZbMV0uc3Vi
-c3RyaW5nQWZ0ZXJMYXN0KCc6JykudG9JbnRPck51bGwoMTYpPy5sZXQgeyBv
-dXQgKz0gaXQgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAg
-cmV0dXJuIG91dC50b0xpc3QoKQp9CgovKioKICogVGhlIGFwcCdzIGZvbGRl
-cnMgYW5kIHRoZWlyIHNpemVzLCBiaWdnZXN0IGZpcnN0LiBTeW1ib2xpYyBs
-aW5rcyBhcmVuJ3QgZm9sbG93ZWQgYW5kIG90aGVyIGZpbGUgc3lzdGVtcyBt
-b3VudGVkIGluc2lkZQogKiAoYSBjaHJvb3QncyAvcHJvYywgL3NkY2FyZCkg
-YXJlbid0IGVudGVyZWQuCiAqLwpwcml2YXRlIGZ1biBmb2xkZXJTaXplcyhj
-b250ZXh0OiBDb250ZXh0KTogTGlzdDxQYWlyPFN0cmluZywgTG9uZz4+IHsK
-ICAgIHZhbCBkYXRhRGlyID0gY29udGV4dC5maWxlc0Rpci5wYXJlbnRGaWxl
-ID86IHJldHVybiBlbXB0eUxpc3QoKQogICAgdmFsIHJvb3RzID0gKGRhdGFE
-aXIubGlzdEZpbGVzKCk/LnRvTGlzdCgpLm9yRW1wdHkoKSArIGxpc3RPZk5v
-dE51bGwoY29udGV4dC5leHRlcm5hbENhY2hlRGlyPy5wYXJlbnRGaWxlKSkK
-ICAgICAgICAuZmlsdGVyIHsgaXQuaXNEaXJlY3RvcnkgfQogICAgcmV0dXJu
-IHJvb3RzLm1hcCB7IGRpciAtPgogICAgICAgIHZhbCBsYWJlbCA9IGlmIChk
-aXIuYWJzb2x1dGVQYXRoLnN0YXJ0c1dpdGgoZGF0YURpci5hYnNvbHV0ZVBh
-dGgpKSBkaXIubmFtZSBlbHNlICJleHRlcm5hbC8ke2Rpci5uYW1lfSIKICAg
-ICAgICBsYWJlbCB0byBzaXplT2YoZGlyLnRvUGF0aCgpKQogICAgfS5zb3J0
-ZWRCeURlc2NlbmRpbmcgeyBpdC5zZWNvbmQgfQp9Cgpwcml2YXRlIGZ1biBz
-aXplT2Yocm9vdDogUGF0aCk6IExvbmcgewogICAgdmFyIHRvdGFsID0gMEwK
-ICAgIHZhbCByb290RGV2ID0gcnVuQ2F0Y2hpbmcgeyBhbmRyb2lkLnN5c3Rl
-bS5Pcy5sc3RhdChyb290LnRvU3RyaW5nKCkpLnN0X2RldiB9LmdldE9yTnVs
-bCgpCiAgICBydW5DYXRjaGluZyB7CiAgICAgICAgRmlsZXMud2Fsa0ZpbGVU
-cmVlKHJvb3QsIG9iamVjdCA6IFNpbXBsZUZpbGVWaXNpdG9yPFBhdGg+KCkg
-ewogICAgICAgICAgICBvdmVycmlkZSBmdW4gcHJlVmlzaXREaXJlY3Rvcnko
-ZGlyOiBQYXRoLCBhdHRyczogQmFzaWNGaWxlQXR0cmlidXRlcyk6IEZpbGVW
-aXNpdFJlc3VsdCB7CiAgICAgICAgICAgICAgICBpZiAocm9vdERldiAhPSBu
-dWxsICYmIGRpciAhPSByb290KSB7CiAgICAgICAgICAgICAgICAgICAgdmFs
-IGRldiA9IHJ1bkNhdGNoaW5nIHsgYW5kcm9pZC5zeXN0ZW0uT3MubHN0YXQo
-ZGlyLnRvU3RyaW5nKCkpLnN0X2RldiB9LmdldE9yTnVsbCgpCiAgICAgICAg
-ICAgICAgICAgICAgaWYgKGRldiAhPSBudWxsICYmIGRldiAhPSByb290RGV2
-KSByZXR1cm4gRmlsZVZpc2l0UmVzdWx0LlNLSVBfU1VCVFJFRQogICAgICAg
-ICAgICAgICAgfQogICAgICAgICAgICAgICAgcmV0dXJuIEZpbGVWaXNpdFJl
-c3VsdC5DT05USU5VRQogICAgICAgICAgICB9CgogICAgICAgICAgICBvdmVy
-cmlkZSBmdW4gdmlzaXRGaWxlKGZpbGU6IFBhdGgsIGF0dHJzOiBCYXNpY0Zp
-bGVBdHRyaWJ1dGVzKTogRmlsZVZpc2l0UmVzdWx0IHsKICAgICAgICAgICAg
-ICAgIGlmIChhdHRycy5pc1JlZ3VsYXJGaWxlKSB0b3RhbCArPSBhdHRycy5z
-aXplKCkKICAgICAgICAgICAgICAgIHJldHVybiBGaWxlVmlzaXRSZXN1bHQu
-Q09OVElOVUUKICAgICAgICAgICAgfQoKICAgICAgICAgICAgb3ZlcnJpZGUg
-ZnVuIHZpc2l0RmlsZUZhaWxlZChmaWxlOiBQYXRoLCBleGM6IGphdmEuaW8u
-SU9FeGNlcHRpb24pOiBGaWxlVmlzaXRSZXN1bHQgPSBGaWxlVmlzaXRSZXN1
-bHQuQ09OVElOVUUKICAgICAgICB9KQogICAgfQogICAgcmV0dXJuIHRvdGFs
-Cn0KCnByaXZhdGUgZnVuIGZvcm1hdEJ5dGVzKGJ5dGVzOiBMb25nKTogU3Ry
-aW5nID0gd2hlbiB7CiAgICBieXRlcyA+PSAxTCBzaGwgMzAgLT4gIiUuMmYg
-R0IiLmZvcm1hdChieXRlcyAvICgxTCBzaGwgMzApLnRvRG91YmxlKCkpCiAg
-ICBieXRlcyA+PSAxTCBzaGwgMjAgLT4gIiUuMWYgTUIiLmZvcm1hdChieXRl
-cyAvICgxTCBzaGwgMjApLnRvRG91YmxlKCkpCiAgICBieXRlcyA+PSAxTCBz
-aGwgMTAgLT4gIiUuMGYgS0IiLmZvcm1hdChieXRlcyAvICgxTCBzaGwgMTAp
-LnRvRG91YmxlKCkpCiAgICBlbHNlIC0+ICIkYnl0ZXMgQiIKfQoKcHJpdmF0
-ZSBmdW4gZm9ybWF0RHVyYXRpb24obXM6IExvbmcpOiBTdHJpbmcgewogICAg
-dmFsIHMgPSBtcyAvIDEwMDAKICAgIHZhbCBoID0gcyAvIDM2MDAKICAgIHZh
-bCBtID0gKHMgJSAzNjAwKSAvIDYwCiAgICByZXR1cm4gaWYgKGggPiAwKSAi
-JHtofWggJHttfW0iIGVsc2UgIiR7bX1tICR7cyAlIDYwfXMiCn0K
+package ai.antigem.ui.settings
+
+import ai.antigem.BuildConfig
+import ai.antigem.i18n.L
+import ai.antigem.ui.settings.components.SettingsDetailRow
+import ai.antigem.ui.settings.connections.*
+import ai.antigem.ui.settings.search.searchableSetting
+import android.app.ActivityManager
+import android.content.Context
+import android.os.Build
+import android.os.Debug
+import android.os.SystemClock
+import androidx.compose.foundation.layout.size
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Folder
+import androidx.compose.material.icons.outlined.Info
+import androidx.compose.material.icons.outlined.Memory
+import androidx.compose.material.icons.outlined.Lan
+import androidx.compose.material.icons.outlined.Settings
+import androidx.compose.material3.CircularProgressIndicator
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.io.File
+import java.nio.file.FileVisitResult
+import java.nio.file.Files
+import java.nio.file.Path
+import java.nio.file.SimpleFileVisitor
+import java.nio.file.attribute.BasicFileAttributes
+
+/** One measurement of the running app (taken off the main thread when the page opens, and on Refresh). */
+private class RuntimeSnapshot(
+    val app: List<Pair<String, String>>,
+    val memory: List<Pair<String, String>>,
+    val process: List<Pair<String, String>>,
+    val ports: List<Int>,
+)
+
+/**
+ * Developer options → Runtime info: the app's memory, threads, open files, listening ports, WebView and the size of its
+ * folders. Nothing runs until the page is open; folder sizes only on Measure (walking the Linux environment takes a while).
+ */
+@Composable
+internal fun DeveloperRuntimeScreen() {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    var tick by remember { mutableIntStateOf(0) }
+    var snapshot by remember { mutableStateOf<RuntimeSnapshot?>(null) }
+    var folders by remember { mutableStateOf<List<Pair<String, Long>>?>(null) }
+    var measuring by remember { mutableStateOf(false) }
+
+    var failed by remember { mutableStateOf(false) }
+    if (LocalSettingsReady.current) LaunchedEffect(tick) {
+        snapshot = withContext(Dispatchers.Default) { runCatching { measure(context) }.getOrNull() }
+        failed = snapshot == null
+    }
+
+    ConnectionColumn {
+        ConnectionCard {
+            TextButton(onClick = { failed = false; tick++ },
+                modifier = Modifier.searchableSetting(SettingsSection.DEV_RUNTIME, L.common.refresh, keywords = "snapshot process memory ports")) {
+                Text(L.common.refresh)
+            }
+            if (failed) Text(L.settings.systemPages.checkFailed, color = MaterialTheme.colorScheme.error)
+        }
+        val s = snapshot
+        if (s == null) {
+            if (!failed) CircularProgressIndicator(Modifier.size(28.dp).align(Alignment.CenterHorizontally), strokeWidth = 2.5.dp)
+        } else {
+            ai.antigem.ui.settings.search.SearchableSetting(SettingsSection.DEV_RUNTIME, L.settings.developer.runtime.app) {
+                InfoCard(Icons.Outlined.Info, L.settings.developer.runtime.app, s.app)
+            }
+            ai.antigem.ui.settings.search.SearchableSetting(SettingsSection.DEV_RUNTIME, L.settings.developer.runtime.memory) {
+                InfoCard(Icons.Outlined.Memory, L.settings.developer.runtime.memory, s.memory)
+            }
+            ai.antigem.ui.settings.search.SearchableSetting(SettingsSection.DEV_RUNTIME, L.settings.developer.runtime.process) {
+                InfoCard(Icons.Outlined.Settings, L.settings.developer.runtime.process, s.process)
+            }
+            ai.antigem.ui.settings.search.SearchableSetting(SettingsSection.DEV_RUNTIME, L.settings.developer.runtime.ports) {
+                InfoCard(Icons.Outlined.Lan, L.settings.developer.runtime.ports,
+                    listOf("127.0.0.1" to if (s.ports.isEmpty()) L.settings.developer.runtime.none else s.ports.joinToString(", ")))
+            }
+        }
+        ConnectionCard {
+            ai.antigem.ui.settings.search.SearchableSetting(SettingsSection.DEV_RUNTIME, L.settings.developer.runtime.folders) {
+                DevCardTitle(Icons.Outlined.Folder, L.settings.developer.runtime.folders)
+            }
+            val f = folders
+            if (f == null) {
+                Text(L.settings.developer.runtime.foldersHint, fontSize = 11.5.sp, lineHeight = 15.sp,
+                    color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f))
+            } else {
+                f.forEach { (name, size) -> SettingsDetailRow(name, formatBytes(size)) }
+            }
+            TextButton(
+                onClick = {
+                    measuring = true
+                    scope.launch {
+                        folders = withContext(Dispatchers.IO) { runCatching { folderSizes(context) }.getOrDefault(emptyList()) }
+                        measuring = false
+                    }
+                },
+                modifier = Modifier.searchableSetting(SettingsSection.DEV_RUNTIME, L.settings.developer.runtime.measure,
+                    hint = L.settings.developer.runtime.foldersHint, keywords = "sizes folders disk storage"),
+                enabled = !measuring
+            ) { Text(if (measuring) L.settings.developer.runtime.measuring else L.settings.developer.runtime.measure) }
+        }
+    }
+}
+
+@Composable
+private fun InfoCard(icon: androidx.compose.ui.graphics.vector.ImageVector, title: String, rows: List<Pair<String, String>>) {
+    ConnectionCard {
+        DevCardTitle(icon, title)
+        rows.forEach { (k, v) -> SettingsDetailRow(k, v) }
+    }
+}
+
+private fun measure(context: Context): RuntimeSnapshot {
+    val T = L.settings.developer.runtime
+    val rt = Runtime.getRuntime()
+    val am = context.getSystemService(Context.ACTIVITY_SERVICE) as ActivityManager
+    val device = ActivityManager.MemoryInfo().also { am.getMemoryInfo(it) }
+    val mi = Debug.MemoryInfo().also { Debug.getMemoryInfo(it) }
+    val status = runCatching { File("/proc/self/status").readLines() }.getOrDefault(emptyList())
+    val threads = status.firstOrNull { it.startsWith("Threads:") }?.substringAfter(':')?.trim() ?: Thread.activeCount().toString()
+    val fds = runCatching { File("/proc/self/fd").list()?.size?.toString() }.getOrNull() ?: "-"
+    val upMs = SystemClock.elapsedRealtime() - android.os.Process.getStartElapsedRealtime()
+    val webView = runCatching {
+        if (Build.VERSION.SDK_INT >= 26) android.webkit.WebView.getCurrentWebViewPackage()?.let { "${it.packageName} ${it.versionName}" } else null
+    }.getOrNull() ?: "-"
+
+    return RuntimeSnapshot(
+        app = listOf(
+            "AntiGem" to "${BuildConfig.VERSION_NAME} (${BuildConfig.VERSION_CODE}) ${BuildConfig.BUILD_TYPE}",
+            T.packageName to context.packageName,
+            "Android" to "${Build.VERSION.RELEASE} (API ${Build.VERSION.SDK_INT})",
+            T.device to "${Build.MANUFACTURER} ${Build.MODEL}",
+            "ABI" to Build.SUPPORTED_ABIS.joinToString(", "),
+            "WebView" to webView,
+        ),
+        memory = listOf(
+            T.javaHeap to "${formatBytes(rt.totalMemory() - rt.freeMemory())} / ${formatBytes(rt.maxMemory())}",
+            T.nativeHeap to formatBytes(Debug.getNativeHeapAllocatedSize()),
+            T.total to formatBytes(mi.totalPss * 1024L),
+            T.deviceFree to "${formatBytes(device.availMem)} / ${formatBytes(device.totalMem)}",
+        ),
+        process = listOf(
+            "PID" to android.os.Process.myPid().toString(),
+            T.threads to threads,
+            T.openFiles to fds,
+            T.uptime to formatDuration(upMs),
+        ),
+        ports = listeningPorts(),
+    )
+}
+
+/** TCP ports this app's user listens on (the app, its bridge and agents run as the same Linux user). */
+private fun listeningPorts(): List<Int> {
+    val uid = android.os.Process.myUid().toString()
+    val out = sortedSetOf<Int>()
+    for (name in listOf("/proc/net/tcp", "/proc/net/tcp6")) {
+        runCatching {
+            File(name).readLines().drop(1).forEach { line ->
+                val f = line.trim().split(Regex("\\s+"))
+                // sl local rem st tx:rx tr:when retrnsmt uid …; st 0A = LISTEN
+                if (f.size > 7 && f[3] == "0A" && f[7] == uid) f[1].substringAfterLast(':').toIntOrNull(16)?.let { out += it }
+            }
+        }
+    }
+    return out.toList()
+}
+
+/**
+ * The app's folders and their sizes, biggest first. Symbolic links aren't followed and other file systems mounted inside
+ * (a chroot's /proc, /sdcard) aren't entered.
+ */
+private fun folderSizes(context: Context): List<Pair<String, Long>> {
+    val dataDir = context.filesDir.parentFile ?: return emptyList()
+    val roots = (dataDir.listFiles()?.toList().orEmpty() + listOfNotNull(context.externalCacheDir?.parentFile))
+        .filter { it.isDirectory }
+    return roots.map { dir ->
+        val label = if (dir.absolutePath.startsWith(dataDir.absolutePath)) dir.name else "external/${dir.name}"
+        label to sizeOf(dir.toPath())
+    }.sortedByDescending { it.second }
+}
+
+private fun sizeOf(root: Path): Long {
+    var total = 0L
+    val rootDev = runCatching { android.system.Os.lstat(root.toString()).st_dev }.getOrNull()
+    runCatching {
+        Files.walkFileTree(root, object : SimpleFileVisitor<Path>() {
+            override fun preVisitDirectory(dir: Path, attrs: BasicFileAttributes): FileVisitResult {
+                if (rootDev != null && dir != root) {
+                    val dev = runCatching { android.system.Os.lstat(dir.toString()).st_dev }.getOrNull()
+                    if (dev != null && dev != rootDev) return FileVisitResult.SKIP_SUBTREE
+                }
+                return FileVisitResult.CONTINUE
+            }
+
+            override fun visitFile(file: Path, attrs: BasicFileAttributes): FileVisitResult {
+                if (attrs.isRegularFile) total += attrs.size()
+                return FileVisitResult.CONTINUE
+            }
+
+            override fun visitFileFailed(file: Path, exc: java.io.IOException): FileVisitResult = FileVisitResult.CONTINUE
+        })
+    }
+    return total
+}
+
+private fun formatBytes(bytes: Long): String = when {
+    bytes >= 1L shl 30 -> "%.2f GB".format(bytes / (1L shl 30).toDouble())
+    bytes >= 1L shl 20 -> "%.1f MB".format(bytes / (1L shl 20).toDouble())
+    bytes >= 1L shl 10 -> "%.0f KB".format(bytes / (1L shl 10).toDouble())
+    else -> "$bytes B"
+}
+
+private fun formatDuration(ms: Long): String {
+    val s = ms / 1000
+    val h = s / 3600
+    val m = (s % 3600) / 60
+    return if (h > 0) "${h}h ${m}m" else "${m}m ${s % 60}s"
+}
