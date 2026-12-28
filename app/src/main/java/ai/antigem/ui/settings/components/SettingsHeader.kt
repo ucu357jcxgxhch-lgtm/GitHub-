@@ -1,125 +1,120 @@
-Ly8gQWRhcHRlZCBmcm9tIE1hbmdpLTExL0V0YSAwZmJiZDRiLCBBZGFwdGl2
-ZVRvcEFwcEJhci5rdCBhbmQgVG9wQmFyQnV0dG9ucy5rdCwgR1BMLTMuMC4K
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmNvbXBvbmVudHMKCmlt
-cG9ydCBhaS5hbnRpZ2VtLmkxOG4uTAppbXBvcnQgYWkuYW50aWdlbS50aGVt
-ZS5HbGFzc1N0cmVuZ3RoCmltcG9ydCBhaS5hbnRpZ2VtLnRoZW1lLkxvY2Fs
-VWlTdXJmYWNlQ29uZmlnCmltcG9ydCBhaS5hbnRpZ2VtLnRoZW1lLmFkanVz
-dEJsdXIKaW1wb3J0IGFpLmFudGlnZW0udWkuY29tcG9uZW50cy4qCmltcG9y
-dCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLnNlYXJjaC5TZXR0aW5nc1NlYXJj
-aE5hdgppbXBvcnQgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5zZWFyY2guTG9j
-YWxTZXR0aW5nc1NlYXJjaE5hdgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5m
-b3VuZGF0aW9uLmZvY3VzYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5m
-b3VuZGF0aW9uLmdlc3R1cmVzLmF3YWl0RWFjaEdlc3R1cmUKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5nZXN0dXJlcy5hd2FpdEZpcnN0
-RG93bgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmdlc3R1
-cmVzLmF3YWl0TG9uZ1ByZXNzT3JDYW5jZWxsYXRpb24KaW1wb3J0IGFuZHJv
-aWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuKgppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5tYXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS5ydW50aW1lLioKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWku
-QWxpZ25tZW50CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVy
-CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmZvY3VzLkZvY3VzUmVxdWVz
-dGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmZvY3VzLmZvY3VzUmVx
-dWVzdGVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmlucHV0LnBvaW50
-ZXIucG9pbnRlcklucHV0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNl
-bWFudGljcy4qCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQuZHAK
-aW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5iYXNpYy5TY3JvbGxCZWhh
-dmlvcgppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLmJsdXIuQmFja2Ry
-b3AKaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5nbGFzcy5HbGFzc0lj
-b25CdXR0b24KaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5nbGFzcy5H
-bGFzc1RvcEFwcEJhcgppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLmds
-YXNzLkdsYXNzVG9wQXBwQmFyRGVmYXVsdHMKaW1wb3J0IHRvcC55dWtvbmdh
-Lm1pdWl4LmttcC5pY29uLk1pdWl4SWNvbnMKaW1wb3J0IHRvcC55dWtvbmdh
-Lm1pdWl4LmttcC5pY29uLnN5bWJvbC5DaGV2cm9uQmFja3dhcmQKaW1wb3J0
-IHRvcC55dWtvbmdhLm1pdWl4LmttcC5pY29uLnN5bWJvbC5TZWFyY2gKaW1w
-b3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5zeW1ib2wuVmFyaWFibGVTeW1i
-b2wKaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5zeW1ib2wucmVtZW1i
-ZXJTeW1ib2xQYWludGVyCgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gU2V0
-dGluZ3NIZWFkZXIoCiAgICB0aXRsZTogU3RyaW5nLAogICAgd2lkZTogQm9v
-bGVhbiwKICAgIGJlaGF2aW9yOiBTY3JvbGxCZWhhdmlvciwKICAgIHNjcm9s
-bGVkOiBCb29sZWFuLAogICAgbGl2ZTogQm9vbGVhbiwKICAgIHBhZ2U6IENo
-YXRCYWNrZHJvcD8sCiAgICBiYWNrOiAoKSAtPiBVbml0LAogICAgY2xvc2U6
-ICgpIC0+IFVuaXQsCiAgICBzZWFyY2g6ICgpIC0+IFVuaXQsCiAgICBzZWFy
-Y2hGb2N1czogRm9jdXNSZXF1ZXN0ZXIKKSB7CiAgICB2YWwgc3VyZmFjZSA9
-IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuc3VyZmFjZQogICAgdmFsIGNs
-b3NlTGFiZWwgPSBMLnNldHRpbmdzLnNoZWxsLmNsb3NlCiAgICB2YWwgdGl0
-bGVGb2N1cyA9IExvY2FsU2V0dGluZ3NTZWFyY2hOYXYuY3VycmVudD8udGl0
-bGVGb2N1cwogICAgdmFsIGZvY3VzYWJsZVRpdGxlID0gaWYgKHRpdGxlRm9j
-dXMgPT0gbnVsbCkgTW9kaWZpZXIgZWxzZSBNb2RpZmllci5mb2N1c1JlcXVl
-c3Rlcih0aXRsZUZvY3VzKS5mb2N1c2FibGUoKQogICAgdmFsIGNvbmZpZyA9
-IExvY2FsVWlTdXJmYWNlQ29uZmlnLmN1cnJlbnQKICAgIHZhbCBjdXN0b20g
-PSBwYWdlICE9IG51bGwgJiYgbGl2ZSAmJiAoY29uZmlnLmJsdXJQZXJjZW50
-ICE9IEdsYXNzU3RyZW5ndGguU1RBTkRBUkQucGVyY2VudCB8fCBjb25maWcu
-bGlxdWlkICE9IG51bGwpCiAgICB2YWwgYmFyOiBAQ29tcG9zYWJsZSAoQmFj
-a2Ryb3A/KSAtPiBVbml0ID0geyBiYWNrZHJvcCAtPgogICAgICAgIHZhbCBs
-ZW5zID0gYmFja2Ryb3AudGFrZUlmIHsgY3VzdG9tIH0KICAgICAgICBHbGFz
-c1RvcEFwcEJhcigKICAgICAgICAgICAgdGl0bGUgPSB0aXRsZSwKICAgICAg
-ICAgICAgY29udGVudE1vZGlmaWVyID0gZm9jdXNhYmxlVGl0bGUuc2VtYW50
-aWNzKG1lcmdlRGVzY2VuZGFudHMgPSB0cnVlKSB7CiAgICAgICAgICAgICAg
-ICBoZWFkaW5nKCkKICAgICAgICAgICAgICAgIGNvbnRlbnREZXNjcmlwdGlv
-biA9IHRpdGxlCiAgICAgICAgICAgIH0udGFsa0JhY2tGb2N1c01hcmsoU2V0
-dGluZ3NTZWFyY2hOYXYuUEFHRV9USVRMRV9NQVJLKSwKICAgICAgICAgICAg
-ZXhwYW5kYWJsZSA9ICF3aWRlLAogICAgICAgICAgICBzY3JvbGxCZWhhdmlv
-ciA9IGJlaGF2aW9yLAogICAgICAgICAgICBpc0NvbnRlbnRTY3JvbGxlZCA9
-IHNjcm9sbGVkLAogICAgICAgICAgICBiYWNrZHJvcCA9IGJhY2tkcm9wLAog
-ICAgICAgICAgICBtYXRlcmlhbCA9IEdsYXNzVG9wQXBwQmFyRGVmYXVsdHMu
-YnV0dG9uTWF0ZXJpYWwoKS5hZGp1c3RCbHVyKGNvbmZpZy5ibHVyUGVyY2Vu
-dCksCiAgICAgICAgICAgIHByb2dyZXNzaXZlQmx1ciA9IGxpdmUgJiYgIWN1
-c3RvbSwKICAgICAgICAgICAgdGl0bGVCbHVyUmFkaXVzID0gMC5kcCwKICAg
-ICAgICAgICAgYmFuZEJydXNoID0gaWYgKGN1c3RvbSkgYW5kcm9pZHguY29t
-cG9zZS51aS5ncmFwaGljcy5Tb2xpZENvbG9yKGFuZHJvaWR4LmNvbXBvc2Uu
-dWkuZ3JhcGhpY3MuQ29sb3IuVHJhbnNwYXJlbnQpIGVsc2UgcmVtZW1iZXIo
-c3VyZmFjZSkgeyBHbGFzc1RvcEFwcEJhckRlZmF1bHRzLmJhbmRCcnVzaChz
-dXJmYWNlKSB9LAogICAgICAgICAgICBuYXZpZ2F0aW9uSWNvbiA9IHsKICAg
-ICAgICAgICAgICAgIHZhbCBhbmNob3IgPSByZW1lbWJlckNoYXRBbmNob3Io
-KQogICAgICAgICAgICAgICAgdmFyIG9wZW4gYnkgcmVtZW1iZXIgeyBtdXRh
-YmxlU3RhdGVPZihmYWxzZSkgfQogICAgICAgICAgICAgICAgSGVhZGVyQWN0
-aW9uKE1pdWl4SWNvbnMuU3ltYm9sLkNoZXZyb25CYWNrd2FyZCwgTC5jb21t
-b24uYmFjaywgbGl2ZSwgbGVucywgYmFjaywKICAgICAgICAgICAgICAgICAg
-ICBNb2RpZmllci5jaGF0QW5jaG9yKGFuY2hvciwgR2xhc3NUb3BBcHBCYXJE
-ZWZhdWx0cy5CdXR0b25TaXplIC8gMikKICAgICAgICAgICAgICAgICAgICAg
-ICAgLnNlbWFudGljcyB7IGN1c3RvbUFjdGlvbnMgPSBsaXN0T2YoQ3VzdG9t
-QWNjZXNzaWJpbGl0eUFjdGlvbihjbG9zZUxhYmVsKSB7IGNsb3NlKCk7IHRy
-dWUgfSkgfQogICAgICAgICAgICAgICAgICAgICAgICAucG9pbnRlcklucHV0
-KGFuY2hvcikgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgYXdhaXRF
-YWNoR2VzdHVyZSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
-dmFsIGRvd24gPSBhd2FpdEZpcnN0RG93bihyZXF1aXJlVW5jb25zdW1lZCA9
-IGZhbHNlKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChh
-d2FpdExvbmdQcmVzc09yQ2FuY2VsbGF0aW9uKGRvd24uaWQpICE9IG51bGwp
-IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgb3BlbiA9
-IHRydWUKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZG8g
-ewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFs
-IGV2ZW50ID0gYXdhaXRQb2ludGVyRXZlbnQoKQogICAgICAgICAgICAgICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgZXZlbnQuY2hhbmdlcy5mb3JFYWNo
-IHsgaXQuY29uc3VtZSgpIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgICAgICAgfSB3aGlsZSAoZXZlbnQuY2hhbmdlcy5hbnkgeyBpdC5wcmVz
-c2VkIH0pCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAg
-ICAgICB9CiAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICBDaGF0
-RHJvcGRvd25NZW51KGFuY2hvciwgb3BlbiwgeyBvcGVuID0gZmFsc2UgfSwg
-aG9yaXpvbnRhbEFsaWdubWVudCA9IEFsaWdubWVudC5TdGFydCkgewogICAg
-ICAgICAgICAgICAgICAgIENoYXRNZW51Um93KGNsb3NlTGFiZWwpIHsgb3Bl
-biA9IGZhbHNlOyBjbG9zZSgpIH0KICAgICAgICAgICAgICAgIH0KICAgICAg
-ICAgICAgfSwKICAgICAgICAgICAgYWN0aW9ucyA9IHsKICAgICAgICAgICAg
-ICAgIEhlYWRlckFjdGlvbihNaXVpeEljb25zLlN5bWJvbC5TZWFyY2gsIEwu
-c2V0dGluZ3Muc2VhcmNoLnNlYXJjaFNldHRpbmdzLCBsaXZlLCBsZW5zLCBz
-ZWFyY2gsCiAgICAgICAgICAgICAgICAgICAgTW9kaWZpZXIuZm9jdXNSZXF1
-ZXN0ZXIoc2VhcmNoRm9jdXMpLnRhbGtCYWNrRm9jdXNNYXJrKFNldHRpbmdz
-U2VhcmNoTmF2LlNFQVJDSF9NQVJLKSkKICAgICAgICAgICAgfQogICAgICAg
-ICkKICAgIH0KICAgIGlmIChjdXN0b20pIENoYXRIZWFkZXJCYW5kKGJhcikg
-ZWxzZSBiYXIocGFnZSkKfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gSGVh
-ZGVyQWN0aW9uKAogICAgc3ltYm9sOiBWYXJpYWJsZVN5bWJvbCwKICAgIGxh
-YmVsOiBTdHJpbmcsCiAgICBsaXZlOiBCb29sZWFuLAogICAgbGVuczogQmFj
-a2Ryb3A/LAogICAgY2xpY2s6ICgpIC0+IFVuaXQsCiAgICBtb2RpZmllcjog
-TW9kaWZpZXIgPSBNb2RpZmllcgopIHsKICAgIHZhbCBpY29uOiBAQ29tcG9z
-YWJsZSAoKSAtPiBVbml0ID0gewogICAgICAgIEljb24ocmVtZW1iZXJTeW1i
-b2xQYWludGVyKHN5bWJvbCksIGxhYmVsLCBNb2RpZmllci5zaXplKDI4LmRw
-KSwgdGludCA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNl
-KQogICAgfQogICAgQm94KE1vZGlmaWVyLnNpemVJbihtaW5XaWR0aCA9IDQ4
-LmRwLCBtaW5IZWlnaHQgPSA0OC5kcCksIGNvbnRlbnRBbGlnbm1lbnQgPSBB
-bGlnbm1lbnQuQ2VudGVyKSB7CiAgICAgICAgaWYgKGxpdmUgJiYgbGVucyA9
-PSBudWxsKSBHbGFzc0ljb25CdXR0b24ob25DbGljayA9IGNsaWNrLCBtb2Rp
-ZmllciA9IG1vZGlmaWVyLCBjb250ZW50ID0gaWNvbikKICAgICAgICBlbHNl
-IENoYXRDaXJjbGVCdXR0b24ob25DbGljayA9IGNsaWNrLCBtb2RpZmllciA9
-IG1vZGlmaWVyLCBiYWNrZHJvcCA9IGxlbnMsIGNvbnRlbnQgPSBpY29uKQog
-ICAgfQp9Cg==
+// Adapted from Mangi-11/Eta 0fbbd4b, AdaptiveTopAppBar.kt and TopBarButtons.kt, GPL-3.0.
+package ai.antigem.ui.settings.components
+
+import ai.antigem.i18n.L
+import ai.antigem.theme.GlassStrength
+import ai.antigem.theme.LocalUiSurfaceConfig
+import ai.antigem.theme.adjustBlur
+import ai.antigem.ui.components.*
+import ai.antigem.ui.settings.search.SettingsSearchNav
+import ai.antigem.ui.settings.search.LocalSettingsSearchNav
+import androidx.compose.foundation.focusable
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.awaitLongPressOrCancellation
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.focus.focusRequester
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.semantics.*
+import androidx.compose.ui.unit.dp
+import top.yukonga.miuix.kmp.basic.ScrollBehavior
+import top.yukonga.miuix.kmp.blur.Backdrop
+import top.yukonga.miuix.kmp.glass.GlassIconButton
+import top.yukonga.miuix.kmp.glass.GlassTopAppBar
+import top.yukonga.miuix.kmp.glass.GlassTopAppBarDefaults
+import top.yukonga.miuix.kmp.icon.MiuixIcons
+import top.yukonga.miuix.kmp.icon.symbol.ChevronBackward
+import top.yukonga.miuix.kmp.icon.symbol.Search
+import top.yukonga.miuix.kmp.symbol.VariableSymbol
+import top.yukonga.miuix.kmp.symbol.rememberSymbolPainter
+
+@Composable
+internal fun SettingsHeader(
+    title: String,
+    wide: Boolean,
+    behavior: ScrollBehavior,
+    scrolled: Boolean,
+    live: Boolean,
+    page: ChatBackdrop?,
+    back: () -> Unit,
+    close: () -> Unit,
+    search: () -> Unit,
+    searchFocus: FocusRequester
+) {
+    val surface = MaterialTheme.colorScheme.surface
+    val closeLabel = L.settings.shell.close
+    val titleFocus = LocalSettingsSearchNav.current?.titleFocus
+    val focusableTitle = if (titleFocus == null) Modifier else Modifier.focusRequester(titleFocus).focusable()
+    val config = LocalUiSurfaceConfig.current
+    val custom = page != null && live && (config.blurPercent != GlassStrength.STANDARD.percent || config.liquid != null)
+    val bar: @Composable (Backdrop?) -> Unit = { backdrop ->
+        val lens = backdrop.takeIf { custom }
+        GlassTopAppBar(
+            title = title,
+            contentModifier = focusableTitle.semantics(mergeDescendants = true) {
+                heading()
+                contentDescription = title
+            }.talkBackFocusMark(SettingsSearchNav.PAGE_TITLE_MARK),
+            expandable = !wide,
+            scrollBehavior = behavior,
+            isContentScrolled = scrolled,
+            backdrop = backdrop,
+            material = GlassTopAppBarDefaults.buttonMaterial().adjustBlur(config.blurPercent),
+            progressiveBlur = live && !custom,
+            titleBlurRadius = 0.dp,
+            bandBrush = if (custom) androidx.compose.ui.graphics.SolidColor(androidx.compose.ui.graphics.Color.Transparent) else remember(surface) { GlassTopAppBarDefaults.bandBrush(surface) },
+            navigationIcon = {
+                val anchor = rememberChatAnchor()
+                var open by remember { mutableStateOf(false) }
+                HeaderAction(MiuixIcons.Symbol.ChevronBackward, L.common.back, live, lens, back,
+                    Modifier.chatAnchor(anchor, GlassTopAppBarDefaults.ButtonSize / 2)
+                        .semantics { customActions = listOf(CustomAccessibilityAction(closeLabel) { close(); true }) }
+                        .pointerInput(anchor) {
+                            awaitEachGesture {
+                                val down = awaitFirstDown(requireUnconsumed = false)
+                                if (awaitLongPressOrCancellation(down.id) != null) {
+                                    open = true
+                                    do {
+                                        val event = awaitPointerEvent()
+                                        event.changes.forEach { it.consume() }
+                                    } while (event.changes.any { it.pressed })
+                                }
+                            }
+                        }
+                )
+                ChatDropdownMenu(anchor, open, { open = false }, horizontalAlignment = Alignment.Start) {
+                    ChatMenuRow(closeLabel) { open = false; close() }
+                }
+            },
+            actions = {
+                HeaderAction(MiuixIcons.Symbol.Search, L.settings.search.searchSettings, live, lens, search,
+                    Modifier.focusRequester(searchFocus).talkBackFocusMark(SettingsSearchNav.SEARCH_MARK))
+            }
+        )
+    }
+    if (custom) ChatHeaderBand(bar) else bar(page)
+}
+
+@Composable
+private fun HeaderAction(
+    symbol: VariableSymbol,
+    label: String,
+    live: Boolean,
+    lens: Backdrop?,
+    click: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val icon: @Composable () -> Unit = {
+        Icon(rememberSymbolPainter(symbol), label, Modifier.size(28.dp), tint = MaterialTheme.colorScheme.onSurface)
+    }
+    Box(Modifier.sizeIn(minWidth = 48.dp, minHeight = 48.dp), contentAlignment = Alignment.Center) {
+        if (live && lens == null) GlassIconButton(onClick = click, modifier = modifier, content = icon)
+        else ChatCircleButton(onClick = click, modifier = modifier, backdrop = lens, content = icon)
+    }
+}
