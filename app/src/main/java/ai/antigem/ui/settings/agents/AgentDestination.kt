@@ -1,126 +1,106 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmFnZW50cwoKaW1wb3J0
-IGFpLmFudGlnZW0uZGF0YS5hZ2VudC5hZ3kuQWd5Q2xvdWQKaW1wb3J0IGFp
-LmFudGlnZW0uZG9tYWluLm1vZGVsLkFnZW50S2luZAppbXBvcnQgYWkuYW50
-aWdlbS51aS5hZ2VudHMuKgppbXBvcnQgYWkuYW50aWdlbS51aS5jaGF0LkNo
-YXRWaWV3TW9kZWwKaW1wb3J0IGFpLmFudGlnZW0udWkuY2xhdWRlLkNsYXVk
-ZVNldHRpbmdzRGVwcwppbXBvcnQgYWkuYW50aWdlbS51aS5jbGF1ZGUuQ2xh
-dWRlU2V0dGluZ3NTY3JlZW4KaW1wb3J0IGFpLmFudGlnZW0udWkuY29kZXgu
-Q29kZXhTZXR0aW5nc1NjcmVlbgppbXBvcnQgYWkuYW50aWdlbS51aS5kc2gu
-RHNoU2V0dGluZ3NTY3JlZW4KaW1wb3J0IGFpLmFudGlnZW0udWkub3BlbmNv
-ZGUuT3BlbkNvZGVTZXR0aW5nc1NjcmVlbgppbXBvcnQgYWkuYW50aWdlbS51
-aS5zZXR0aW5ncy4qCmltcG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLlNl
-dHRpbmdzU2VjdGlvbi4qCmltcG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdz
-Lm5hdmlnYXRpb24uKgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1l
-LioKCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBBZ2VudERlc3RpbmF0aW9u
-KAogICAgdm06IENoYXRWaWV3TW9kZWwsCiAgICB2aXNpdDogU2V0dGluZ3NW
-aXNpdCwKICAgIG5hdjogU2V0dGluZ3NOYXZpZ2F0aW9uLAogICAgc3RhdHVz
-ZXM6IExpc3Q8QWdlbnRTdGF0dXNFbnRyeT4KKSB7CiAgICB2YWwgcm91dGUg
-PSB2aXNpdC5yb3V0ZQogICAgdmFsIHNlY3Rpb24gPSByb3V0ZS5zZWN0aW9u
-CiAgICB2YWwgcmVhID0geyBuYXYub3BlblByZXJlcXVpc2l0ZShSRUEpIH0K
-ICAgIHZhbCBncm91cHMgPSB7IG5hdi5vcGVuUHJlcmVxdWlzaXRlKFJFQV9H
-Uk9VUFMpIH0KICAgIHZhbCBvd25lciA9IHJlbWVtYmVyKHZpc2l0LmlkLCBu
-YXYpIHsgQWdlbnRFZGl0b3IodmlzaXQuaWQsIG5hdikgfQogICAgQ29tcG9z
-aXRpb25Mb2NhbFByb3ZpZGVyKExvY2FsQWdlbnRFZGl0b3IgcHJvdmlkZXMg
-b3duZXIpIHsKICAgICAgICB3aGVuIChzZWN0aW9uKSB7CiAgICAgICAgICAg
-IEFHRU5UX1NFTEVDVElPTiAtPiBBZ2VudHNTZXR0aW5nc1BhZ2Uodm0uZW5h
-YmxlZEFnZW50cy5ob21lVmFsdWUoKSwgdm0uaXNBcHBseWluZ0FnZW50cy5o
-b21lVmFsdWUoKSwgdm06OmFwcGx5QWdlbnRzKQogICAgICAgICAgICBHTE9C
-QUxfQ09OVEVYVCAtPiBHbG9iYWxDb250ZXh0U2NyZWVuKCkKICAgICAgICAg
-ICAgQUdFTlRfTUVNT1JZIC0+IEFnZW50TWVtb3J5U2NyZWVuKG5hdjo6b3Bl
-bikKICAgICAgICAgICAgTUVNT1JZX0xJU1QgLT4gTWFuYWdlTWVtb3JpZXMo
-KQogICAgICAgICAgICBBR0VOVF9ISVNUT1JZIC0+IEFnZW50SGlzdG9yeVNj
-cmVlbigpCiAgICAgICAgICAgIEVHTSwgRUdNX1NFVFVQLCBFR01fUkVQT1JU
-UywgRUdNX1JFVklFVywgRUdNX0lOU1RSVUNUSU9OUyAtPiBFZ21TY3JlZW4o
-c2VjdGlvbiwgbmF2OjpvcGVuKQogICAgICAgICAgICBBTlRJR1JBVklUWSwg
-Q0xBVURFLCBPUEVOQ09ERSwgQ09ERVgsIERTSCwgTE9DQUwgLT4gQWdlbnRE
-aXJlY3Rvcnkoc2VjdGlvbiwgc3RhdHVzZXMsIGlmIChzZWN0aW9uID09IExP
-Q0FMKSB2bS5sb2NhbEJhY2tlbmQuc3RhdGUuaG9tZVZhbHVlKCkgZWxzZSBu
-dWxsLCBuYXY6Om9wZW4pCiAgICAgICAgICAgIExPQ0FMX1JVTlRJTUUsIExP
-Q0FMX01PREVMUywgTE9DQUxfREVGQVVMVFMgLT4KICAgICAgICAgICAgICAg
-IGFpLmFudGlnZW0udWkubG9jYWwuTG9jYWxBZ2VudFNldHRpbmdzU2NyZWVu
-KHNlY3Rpb24sIG5hdjo6b3BlbikgeyB2bS5sb2NhbEJhY2tlbmQucmVmcmVz
-aE1vZGVscygpIH0KICAgICAgICAgICAgQUdZX0NMSSAtPiBBZ2VudENvbHVt
-biB7CiAgICAgICAgICAgICAgICBBZ2VudFRhcmdldChhaS5hbnRpZ2VtLmkx
-OG4uTC5jb21tb24uYW50aWdyYXZpdHkpCiAgICAgICAgICAgICAgICBBZ3lD
-bGlDYXJkKCkKICAgICAgICAgICAgICAgIEFneVVuaW5zdGFsbENhcmQoKQog
-ICAgICAgICAgICB9CiAgICAgICAgICAgIEFHWV9BQ0NPVU5ULCBBR1lfQUND
-T1VOVFMgLT4gQWdlbnRDb2x1bW4gewogICAgICAgICAgICAgICAgdmFsIHN0
-YXR1cyA9IHN0YXR1c2VzLmZpcnN0T3JOdWxsIHsgaXQuYWdlbnQgPT0gQWdl
-bnRLaW5kLkFHWSB9CiAgICAgICAgICAgICAgICB2YWwgYXV0aCA9IHZtLmFn
-eUF1dGhJbmZvLmhvbWVWYWx1ZSgpCiAgICAgICAgICAgICAgICBBZ2VudFRh
-cmdldChhaS5hbnRpZ2VtLmkxOG4uTC5jb21tb24uYW50aWdyYXZpdHkpCiAg
-ICAgICAgICAgICAgICB2YWwgcHJvdmlkZXIgPSBhaS5hbnRpZ2VtLmRhdGEu
-YWdlbnQuYWd5LkFneVByb3ZpZGVyLnN0YXRlLmhvbWVWYWx1ZSgpCiAgICAg
-ICAgICAgICAgICBpZiAoKHByb3ZpZGVyLmVuYWJsZWQgfHwgcHJvdmlkZXIu
-cGVuZGluZykgJiYgYWkuYW50aWdlbS5kYXRhLmFnZW50LmFneS5BZ3lQcm92
-aWRlci5sb2NhbCgpKSB7CiAgICAgICAgICAgICAgICAgICAgQWdlbnRDYXJk
-IHsKICAgICAgICAgICAgICAgICAgICAgICAgYW5kcm9pZHguY29tcG9zZS5t
-YXRlcmlhbDMuVGV4dCh3aGVuIHsKICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgIHByb3ZpZGVyLmJ1c3kgLT4gYWkuYW50aWdlbS5pMThuLkwuY29tbW9u
-LnJlc3RhcnRpbmcKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHByb3Zp
-ZGVyLnBlbmRpbmcgLT4gYWkuYW50aWdlbS5pMThuLkwuYWd5UHJvdmlkZXIu
-ZmFpbGVkCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IGFp
-LmFudGlnZW0uaTE4bi5MLmFneVByb3ZpZGVyLmFjdGl2ZQogICAgICAgICAg
-ICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAg
-ICAgICAgICAgIH0gZWxzZSBpZiAoc2VjdGlvbiA9PSBBR1lfQUNDT1VOVCkg
-QWd5QWNjb3VudENhcmQoc3RhdHVzLCBhdXRoLCB7IHZtLmxvZ291dEZyb21B
-Z3lIdWIoKSB9LCB7IHZtLmNhbmNlbEFneUxvZ2luKCkgfSkKICAgICAgICAg
-ICAgICAgIGVsc2UgQWd5QWNjb3VudHNDYXJkKHN0YXR1cywgYXV0aCkKICAg
-ICAgICAgICAgfQogICAgICAgICAgICBBR1lfUFJPVklERVIgLT4gQWd5UHJv
-dmlkZXJQYWdlKHZtLmFneUJhY2tlbmQpCiAgICAgICAgICAgIEFHWV9QUklW
-QUNZIC0+IEFnZW50Q29sdW1uIHsKICAgICAgICAgICAgICAgIEFneUh1YkNv
-bm5lY3Rpb25DYXJkKCkKICAgICAgICAgICAgICAgIEFneVRlbGVtZXRyeUNh
-cmQoKQogICAgICAgICAgICAgICAgQWd5QnJvd3NlckFjY2Vzc0NhcmQoKQog
-ICAgICAgICAgICB9CiAgICAgICAgICAgIEFHWV9DTE9VRCAtPiBBZ2VudENv
-bHVtbiB7CiAgICAgICAgICAgICAgICBpZiAoYWkuYW50aWdlbS5kYXRhLmFn
-ZW50LmFneS5BZ3lQcm92aWRlci5zdGF0ZS5ob21lVmFsdWUoKS5lbmFibGVk
-ICYmIGFpLmFudGlnZW0uZGF0YS5hZ2VudC5hZ3kuQWd5UHJvdmlkZXIubG9j
-YWwoKSkgewogICAgICAgICAgICAgICAgICAgIEFnZW50Q2FyZCB7IGFuZHJv
-aWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRleHQoYWkuYW50aWdlbS5pMThuLkwu
-YWd5UHJvdmlkZXIuY2xvdWQpIH0KICAgICAgICAgICAgICAgIH0gZWxzZSBh
-aS5hbnRpZ2VtLnVpLmNsb3VkLkFneUNsb3VkU2V0dGluZ3NDYXJkIHsgcHJv
-amVjdCAtPgogICAgICAgICAgICAgICAgICAgIGlmIChuYXYudmlzaXQuaWQg
-PT0gdmlzaXQuaWQgJiYgIW5hdi5zZWFyY2hPcGVuICYmIEFneUNsb3VkLmVu
-YWJsZWQudmFsdWUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgQWd5Q2xv
-dWQuc2VsZWN0KHByb2plY3QpCiAgICAgICAgICAgICAgICAgICAgICAgIHZt
-LnN0YXJ0TmV3Q2hhdChBZ2VudEtpbmQuQUdZLCB1c2VTaGFyZWREcmFmdCA9
-IHRydWUpCiAgICAgICAgICAgICAgICAgICAgICAgIHZtLmFneUJhY2tlbmQu
-c2V0TmV3Q2hhdENsb3VkUHJvamVjdChwcm9qZWN0KQogICAgICAgICAgICAg
-ICAgICAgICAgICBuYXYuZG9uZSgpCiAgICAgICAgICAgICAgICAgICAgfQog
-ICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIEFH
-WV9WT0lDRSAtPiBBZ2VudENvbHVtbiB7IGFpLmFudGlnZW0udWkudm9pY2Uu
-QWd5Vm9pY2VDYWxsU2V0dGluZ3NDYXJkKCkgfQogICAgICAgICAgICBDT01N
-QU5EUywgQUdZX1JVTEVTLCBBR1lfUFJPSkVDVFMsIEFHWV9BUFBST1ZBTCAt
-PiBBZ2VudFBlcm1pc3Npb25zKHZtLCBzZWN0aW9uLCBuYXY6Om9wZW4pCiAg
-ICAgICAgICAgIENMQVVERV9QQUdFIC0+IHsKICAgICAgICAgICAgICAgIHZh
-bCBkZXBzID0gcmVtZW1iZXIodm0pIHsgQ2xhdWRlU2V0dGluZ3NEZXBzKHZt
-LmNsYXVkZUFjY291bnQsIHZtLmNsYXVkZUNvbmZpZywgdm0uY2xhdWRlQmFj
-a2VuZCwgdm0uY2xhdWRlUHJlZnMpIH0KICAgICAgICAgICAgICAgIENsYXVk
-ZVNldHRpbmdzU2NyZWVuKGRlcHMsIChyb3V0ZSBhcyBTZXR0aW5nc1JvdXRl
-LkNsYXVkZSkucGFnZSwgcmVhLCBncm91cHMsCiAgICAgICAgICAgICAgICAg
-ICAgb25EZWZhdWx0cyA9IHsgbmF2Lm9wZW4oU2V0dGluZ3NSb3V0ZS5DbGF1
-ZGUoYWkuYW50aWdlbS51aS5jbGF1ZGUuQ2xhdWRlU2V0dGluZ3NQYWdlLkRF
-RkFVTFRTKSkgfSkKICAgICAgICAgICAgfQogICAgICAgICAgICBPUEVOQ09E
-RV9QQUdFIC0+IE9wZW5Db2RlU2V0dGluZ3NTY3JlZW4odm0ub3BlbkNvZGVC
-YWNrZW5kLCAocm91dGUgYXMgU2V0dGluZ3NSb3V0ZS5PcGVuQ29kZSkucGFn
-ZSwgcmVhLCBncm91cHMpCiAgICAgICAgICAgIENPREVYX1BBR0UgLT4gQ29k
-ZXhTZXR0aW5nc1NjcmVlbih2bS5jb2RleEJhY2tlbmQsIChyb3V0ZSBhcyBT
-ZXR0aW5nc1JvdXRlLkNvZGV4KS5wYWdlLCByZWEsIGdyb3VwcykKICAgICAg
-ICAgICAgRFNIX1BBR0UgLT4gRHNoU2V0dGluZ3NTY3JlZW4odm0uZHNoQmFj
-a2VuZCwgKHJvdXRlIGFzIFNldHRpbmdzUm91dGUuRHNoKS5wYWdlLCByZWEs
-IGdyb3VwcykKICAgICAgICAgICAgZWxzZSAtPiBlcnJvcigiVW5leHBlY3Rl
-ZCBhZ2VudCBzZWN0aW9uICRzZWN0aW9uIikKICAgICAgICB9CiAgICB9Cn0K
-CnByaXZhdGUgY2xhc3MgQWdlbnRFZGl0b3IodmFsIGlkOiBMb25nLCB2YWwg
-bmF2OiBTZXR0aW5nc05hdmlnYXRpb24pCnByaXZhdGUgdmFsIExvY2FsQWdl
-bnRFZGl0b3IgPSBjb21wb3NpdGlvbkxvY2FsT2Y8QWdlbnRFZGl0b3I/PiB7
-IG51bGwgfQoKLyoqIEF0IG1vc3Qgb25lIGRpcnR5IGZvcm0gcGVyIGFnZW50
-IHZpc2l0LiBTZWFyY2ggb3ZlcmxheXMga2VlcCBpdHMgZ3VhcmQgaW5zdGFs
-bGVkLiAqLwpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gQWdlbnRFZGl0R3Vh
-cmQoZGlydHk6IEJvb2xlYW4sIGRpc2NhcmQ6ICgpIC0+IFVuaXQpIHsKICAg
-IHZhbCBvd25lciA9IExvY2FsQWdlbnRFZGl0b3IuY3VycmVudCA/OiByZXR1
-cm4KICAgIHZhbCBjdXJyZW50RGlzY2FyZCBieSByZW1lbWJlclVwZGF0ZWRT
-dGF0ZShkaXNjYXJkKQogICAgaWYgKGRpcnR5KSBEaXNwb3NhYmxlRWZmZWN0
-KG93bmVyKSB7CiAgICAgICAgb3duZXIubmF2LmFnZW50RWRpdHNbb3duZXIu
-aWRdID0geyBjdXJyZW50RGlzY2FyZCgpIH0KICAgICAgICBvbkRpc3Bvc2Ug
-eyBvd25lci5uYXYuYWdlbnRFZGl0cy5yZW1vdmUob3duZXIuaWQpIH0KICAg
-IH0KfQo=
+package ai.antigem.ui.settings.agents
+
+import ai.antigem.data.agent.agy.AgyCloud
+import ai.antigem.domain.model.AgentKind
+import ai.antigem.ui.agents.*
+import ai.antigem.ui.chat.ChatViewModel
+import ai.antigem.ui.claude.ClaudeSettingsDeps
+import ai.antigem.ui.claude.ClaudeSettingsScreen
+import ai.antigem.ui.codex.CodexSettingsScreen
+import ai.antigem.ui.dsh.DshSettingsScreen
+import ai.antigem.ui.opencode.OpenCodeSettingsScreen
+import ai.antigem.ui.settings.*
+import ai.antigem.ui.settings.SettingsSection.*
+import ai.antigem.ui.settings.navigation.*
+import androidx.compose.runtime.*
+
+@Composable
+internal fun AgentDestination(
+    vm: ChatViewModel,
+    visit: SettingsVisit,
+    nav: SettingsNavigation,
+    statuses: List<AgentStatusEntry>
+) {
+    val route = visit.route
+    val section = route.section
+    val rea = { nav.openPrerequisite(REA) }
+    val groups = { nav.openPrerequisite(REA_GROUPS) }
+    val owner = remember(visit.id, nav) { AgentEditor(visit.id, nav) }
+    CompositionLocalProvider(LocalAgentEditor provides owner) {
+        when (section) {
+            AGENT_SELECTION -> AgentsSettingsPage(vm.enabledAgents.homeValue(), vm.isApplyingAgents.homeValue(), vm::applyAgents)
+            GLOBAL_CONTEXT -> GlobalContextScreen()
+            AGENT_MEMORY -> AgentMemoryScreen(nav::open)
+            MEMORY_LIST -> ManageMemories()
+            AGENT_HISTORY -> AgentHistoryScreen()
+            EGM, EGM_SETUP, EGM_REPORTS, EGM_REVIEW, EGM_INSTRUCTIONS -> EgmScreen(section, nav::open)
+            ANTIGRAVITY, CLAUDE, OPENCODE, CODEX, DSH, LOCAL -> AgentDirectory(section, statuses, if (section == LOCAL) vm.localBackend.state.homeValue() else null, nav::open)
+            LOCAL_RUNTIME, LOCAL_MODELS, LOCAL_DEFAULTS ->
+                ai.antigem.ui.local.LocalAgentSettingsScreen(section, nav::open) { vm.localBackend.refreshModels() }
+            AGY_CLI -> AgentColumn {
+                AgentTarget(ai.antigem.i18n.L.common.antigravity)
+                AgyCliCard()
+                AgyUninstallCard()
+            }
+            AGY_ACCOUNT, AGY_ACCOUNTS -> AgentColumn {
+                val status = statuses.firstOrNull { it.agent == AgentKind.AGY }
+                val auth = vm.agyAuthInfo.homeValue()
+                AgentTarget(ai.antigem.i18n.L.common.antigravity)
+                val provider = ai.antigem.data.agent.agy.AgyProvider.state.homeValue()
+                if ((provider.enabled || provider.pending) && ai.antigem.data.agent.agy.AgyProvider.local()) {
+                    AgentCard {
+                        androidx.compose.material3.Text(when {
+                            provider.busy -> ai.antigem.i18n.L.common.restarting
+                            provider.pending -> ai.antigem.i18n.L.agyProvider.failed
+                            else -> ai.antigem.i18n.L.agyProvider.active
+                        })
+                    }
+                } else if (section == AGY_ACCOUNT) AgyAccountCard(status, auth, { vm.logoutFromAgyHub() }, { vm.cancelAgyLogin() })
+                else AgyAccountsCard(status, auth)
+            }
+            AGY_PROVIDER -> AgyProviderPage(vm.agyBackend)
+            AGY_PRIVACY -> AgentColumn {
+                AgyHubConnectionCard()
+                AgyTelemetryCard()
+                AgyBrowserAccessCard()
+            }
+            AGY_CLOUD -> AgentColumn {
+                if (ai.antigem.data.agent.agy.AgyProvider.state.homeValue().enabled && ai.antigem.data.agent.agy.AgyProvider.local()) {
+                    AgentCard { androidx.compose.material3.Text(ai.antigem.i18n.L.agyProvider.cloud) }
+                } else ai.antigem.ui.cloud.AgyCloudSettingsCard { project ->
+                    if (nav.visit.id == visit.id && !nav.searchOpen && AgyCloud.enabled.value) {
+                        AgyCloud.select(project)
+                        vm.startNewChat(AgentKind.AGY, useSharedDraft = true)
+                        vm.agyBackend.setNewChatCloudProject(project)
+                        nav.done()
+                    }
+                }
+            }
+            AGY_VOICE -> AgentColumn { ai.antigem.ui.voice.AgyVoiceCallSettingsCard() }
+            COMMANDS, AGY_RULES, AGY_PROJECTS, AGY_APPROVAL -> AgentPermissions(vm, section, nav::open)
+            CLAUDE_PAGE -> {
+                val deps = remember(vm) { ClaudeSettingsDeps(vm.claudeAccount, vm.claudeConfig, vm.claudeBackend, vm.claudePrefs) }
+                ClaudeSettingsScreen(deps, (route as SettingsRoute.Claude).page, rea, groups,
+                    onDefaults = { nav.open(SettingsRoute.Claude(ai.antigem.ui.claude.ClaudeSettingsPage.DEFAULTS)) })
+            }
+            OPENCODE_PAGE -> OpenCodeSettingsScreen(vm.openCodeBackend, (route as SettingsRoute.OpenCode).page, rea, groups)
+            CODEX_PAGE -> CodexSettingsScreen(vm.codexBackend, (route as SettingsRoute.Codex).page, rea, groups)
+            DSH_PAGE -> DshSettingsScreen(vm.dshBackend, (route as SettingsRoute.Dsh).page, rea, groups)
+            else -> error("Unexpected agent section $section")
+        }
+    }
+}
+
+private class AgentEditor(val id: Long, val nav: SettingsNavigation)
+private val LocalAgentEditor = compositionLocalOf<AgentEditor?> { null }
+
+/** At most one dirty form per agent visit. Search overlays keep its guard installed. */
+@Composable
+internal fun AgentEditGuard(dirty: Boolean, discard: () -> Unit) {
+    val owner = LocalAgentEditor.current ?: return
+    val currentDiscard by rememberUpdatedState(discard)
+    if (dirty) DisposableEffect(owner) {
+        owner.nav.agentEdits[owner.id] = { currentDiscard() }
+        onDispose { owner.nav.agentEdits.remove(owner.id) }
+    }
+}
