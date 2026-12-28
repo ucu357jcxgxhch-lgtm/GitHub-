@@ -1,253 +1,232 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYWkuYW50
-aWdlbS5kYXRhLmRlYnVnLlRyb3VibGVzaG9vdAppbXBvcnQgYWkuYW50aWdl
-bS5pMThuLkwKaW1wb3J0IGFpLmFudGlnZW0udWkuc2V0dGluZ3MuY29tcG9u
-ZW50cy4qCmltcG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmNvbm5lY3Rp
-b25zLioKaW1wb3J0IGFpLmFudGlnZW0udWkuc2V0dGluZ3Muc2VhcmNoLnNl
-YXJjaGFibGVTZXR0aW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5k
-YXRpb24ubGF5b3V0LmhlaWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5y
-dW50aW1lLnNuYXBzaG90RmxvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5y
-dW50aW1lLnNhdmVhYmxlLnJlbWVtYmVyU2F2ZWFibGUKaW1wb3J0IGFpLmFu
-dGlnZW0udGhlbWUuQXBwQ29sb3JzCmltcG9ydCBhaS5hbnRpZ2VtLnRoZW1l
-LkNsYXVkZVRlcnJhY290dGEKaW1wb3J0IGFuZHJvaWQuY29udGVudC5Db250
-ZXh0CmltcG9ydCBhbmRyb2lkLmNvbnRlbnQuSW50ZW50CmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLmZvdW5kYXRpb24uaG9yaXpvbnRhbFNjcm9sbAppbXBv
-cnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdl
-bWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91
-dC5Cb3gKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlv
-dXQuQ29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24u
-bGF5b3V0LlJvdwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9u
-LmxheW91dC5maWxsTWF4U2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5m
-b3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFuZHJvaWR4
-LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuTGF6eUNvbHVtbgppbXBv
-cnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxhenkuaXRlbXMKaW1w
-b3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5LnJlbWVtYmVy
-TGF6eUxpc3RTdGF0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0
-aW9uLnJlbWVtYmVyU2Nyb2xsU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBv
-c2UuZm91bmRhdGlvbi50ZXh0LnNlbGVjdGlvbi5TZWxlY3Rpb25Db250YWlu
-ZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVyaWFs
-VGhlbWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk91dGxp
-bmVkVGV4dEZpZWxkCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFs
-My5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0
-QnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9z
-YWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLkRpc3Bvc2Fi
-bGVFZmZlY3QKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5MYXVu
-Y2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmdl
-dFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUubXV0YWJs
-ZUludFN0YXRlT2YKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5t
-dXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1l
-LnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUucmVt
-ZW1iZXJDb3JvdXRpbmVTY29wZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5y
-dW50aW1lLnNldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFs
-aWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgpp
-bXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xvcgppbXBv
-cnQgYW5kcm9pZHguY29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRGYW1p
-bHkKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS51aS51bml0LnNwCmltcG9ydCBrb3RsaW54LmNv
-cm91dGluZXMuRGlzcGF0Y2hlcnMKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5l
-cy5kZWxheQppbXBvcnQga290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBv
-cnQga290bGlueC5jb3JvdXRpbmVzLndpdGhDb250ZXh0CmltcG9ydCBqYXZh
-LmlvLkZpbGUKaW1wb3J0IGphdmEudGV4dC5TaW1wbGVEYXRlRm9ybWF0Cmlt
-cG9ydCBqYXZhLnV0aWwuRGF0ZQppbXBvcnQgamF2YS51dGlsLkxvY2FsZQoK
-LyoqIFRoZSBtb3N0IGxpbmVzIGtlcHQgKG9sZGVyIG9uZXMgZHJvcCBvZmYp
-LiAqLwpwcml2YXRlIGNvbnN0IHZhbCBNQVhfTElORVMgPSAzMDAwCnByaXZh
-dGUgdmFsIExFVkVMUyA9IGxpc3RPZignVicsICdEJywgJ0knLCAnVycsICdF
-JykKLy8gIjEyLTA3IDEwOjAwOjAwLjEyMyAgMTIzNCAgNTY3OCBJIFRhZzog
-bWVzc2FnZSIgKGxvZ2NhdCAtdiB0aHJlYWR0aW1lKQpwcml2YXRlIHZhbCBM
-RVZFTF9SRSA9IFJlZ2V4KCIiIl5cUytccytcUytccytcZCtccytcZCtccyso
-W1ZESVdFRkFdKVxzIiIiKQoKcHJpdmF0ZSBjbGFzcyBMb2dMaW5lKHZhbCB0
-ZXh0OiBTdHJpbmcsIHZhbCBsZXZlbDogQ2hhcikKCnByaXZhdGUgZnVuIGxl
-dmVsUmFuayhjOiBDaGFyKTogSW50ID0gd2hlbiAoYykgewogICAgJ1YnIC0+
-IDA7ICdEJyAtPiAxOyAnSScgLT4gMjsgJ1cnIC0+IDM7ICdFJywgJ0YnLCAn
-QScgLT4gNDsgZWxzZSAtPiAyCn0KCi8qKgogKiBEZXZlbG9wZXIgb3B0aW9u
-cyDihpIgQXBwIGxvZzogdGhpcyBhcHAncyBvd24gbG9nY2F0IChBbmRyb2lk
-IGxldHMgYW4gYXBwIHJlYWQgaXRzIG93biBsaW5lcyksIGxpdmUuIFRoZSBy
-ZWFkZXIgcnVucwogKiBvbmx5IHdoaWxlIHRoZSBwYWdlIGlzIG9wZW47IGxp
-bmVzIGNvbWUgaW4gYmF0Y2hlcyBhIGZldyB0aW1lcyBhIHNlY29uZC4gQSBm
-aWx0ZXIsIGEgbG93ZXN0IGxldmVsLCBwYXVzZSwgY2xlYXIsIGFuZAogKiBz
-aGFyZSAod2l0aCBrZXlzLCBlLW1haWwgYW5kIHB1YmxpYyBJUCBhZGRyZXNz
-ZXMgaGlkZGVuKS4KICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBEZXZl
-bG9wZXJMb2dTY3JlZW4oKSB7CiAgICB2YWwgY29udGV4dCA9IExvY2FsQ29u
-dGV4dC5jdXJyZW50CiAgICB2YWwgc2NvcGUgPSByZW1lbWJlckNvcm91dGlu
-ZVNjb3BlKCkKICAgIC8vIG5vdCBzbmFwc2hvdCBzdGF0ZTogW3ZlcnNpb25d
-IHNheXMgd2hlbiB0aGV5IGNoYW5nZWQKICAgIHZhbCBsaW5lcyA9IHJlbWVt
-YmVyIHsgQXJyYXlEZXF1ZTxMb2dMaW5lPigpIH0KICAgIHZhbCBpbmNvbWlu
-ZyA9IHJlbWVtYmVyIHsgQXJyYXlMaXN0PExvZ0xpbmU+KCkgfQogICAgdmFy
-IHZlcnNpb24gYnkgcmVtZW1iZXIgeyBtdXRhYmxlSW50U3RhdGVPZigwKSB9
-CiAgICB2YXIgcGF1c2VkIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2Yo
-ZmFsc2UpIH0KICAgIHZhciBmaWx0ZXIgYnkgcmVtZW1iZXJTYXZlYWJsZSB7
-IG11dGFibGVTdGF0ZU9mKCIiKSB9CiAgICB2YXIgbWluTGV2ZWwgYnkgcmVt
-ZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKCdWJykgfQogICAgdmFy
-IGVycm9yIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2Y8U3RyaW5nPz4o
-bnVsbCkgfQogICAgdmFyIGZvbGxvdyBieSByZW1lbWJlciB7IG11dGFibGVT
-dGF0ZU9mKHRydWUpIH0KICAgIHZhbCBmb3JlZ3JvdW5kID0gc2V0dXBGb3Jl
-Z3JvdW5kKCkKICAgIGlmIChmb3JlZ3JvdW5kKSB7CiAgICAgICAgLy8gQSBy
-ZWFkZXIgb3ducyBpdHMgcHJvY2VzcyBldmVuIGlmIHRoZSBwYWdlIGNsb3Nl
-cyB3aGlsZSBsb2djYXQgaXMgc3RhcnRpbmcuCiAgICAgICAgdmFsIHByb2Nl
-c3MgPSByZW1lbWJlciB7IGphdmEudXRpbC5jb25jdXJyZW50LmF0b21pYy5B
-dG9taWNSZWZlcmVuY2U8UHJvY2Vzcz8+KCkgfQogICAgICAgIHZhbCBjbG9z
-ZWQgPSByZW1lbWJlciB7IGphdmEudXRpbC5jb25jdXJyZW50LmF0b21pYy5B
-dG9taWNCb29sZWFuKCkgfQogICAgICAgIERpc3Bvc2FibGVFZmZlY3QoVW5p
-dCkgewogICAgICAgICAgICBvbkRpc3Bvc2UgewogICAgICAgICAgICAgICAg
-Y2xvc2VkLnNldCh0cnVlKQogICAgICAgICAgICAgICAgcHJvY2Vzcy5nZXRB
-bmRTZXQobnVsbCk/LmRlc3Ryb3koKQogICAgICAgICAgICB9CiAgICAgICAg
-fQogICAgICAgIExhdW5jaGVkRWZmZWN0KFVuaXQpIHsKICAgICAgICAgICAg
-ZXJyb3IgPSBudWxsCiAgICAgICAgICAgIHZhbCB0YWlsID0gaWYgKGxpbmVz
-LmlzRW1wdHkoKSkgIjUwMCIgZWxzZSAiMSIKICAgICAgICAgICAgd2l0aENv
-bnRleHQoRGlzcGF0Y2hlcnMuSU8pIHsKICAgICAgICAgICAgICAgIHJ1bkNh
-dGNoaW5nIHsKICAgICAgICAgICAgICAgICAgICB2YWwgcmVhZGVyID0gUHJv
-Y2Vzc0J1aWxkZXIoImxvZ2NhdCIsICItdiIsICJ0aHJlYWR0aW1lIiwgIi1U
-IiwgdGFpbCwKICAgICAgICAgICAgICAgICAgICAgICAgIi0tcGlkIiwgYW5k
-cm9pZC5vcy5Qcm9jZXNzLm15UGlkKCkudG9TdHJpbmcoKSkucmVkaXJlY3RF
-cnJvclN0cmVhbSh0cnVlKS5zdGFydCgpCiAgICAgICAgICAgICAgICAgICAg
-cHJvY2Vzcy5zZXQocmVhZGVyKQogICAgICAgICAgICAgICAgICAgIGlmIChj
-bG9zZWQuZ2V0KCkpIHJlYWRlci5kZXN0cm95KCkKICAgICAgICAgICAgICAg
-ICAgICByZWFkZXIuaW5wdXRTdHJlYW0uYnVmZmVyZWRSZWFkZXIoKS51c2VM
-aW5lcyB7IHNlcSAtPgogICAgICAgICAgICAgICAgICAgICAgICBmb3IgKHJh
-dyBpbiBzZXEpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChj
-bG9zZWQuZ2V0KCkpIGJyZWFrCiAgICAgICAgICAgICAgICAgICAgICAgICAg
-ICB2YWwgbGV2ZWwgPSBMRVZFTF9SRS5maW5kKHJhdyk/Lmdyb3VwVmFsdWVz
-Py5nZXQoMSk/LmZpcnN0T3JOdWxsKCkgPzogJ0knCiAgICAgICAgICAgICAg
-ICAgICAgICAgICAgICBzeW5jaHJvbml6ZWQoaW5jb21pbmcpIHsKICAgICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICBpbmNvbWluZy5hZGQoTG9nTGlu
-ZShyYXcsIGxldmVsKSkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
-ICBpZiAoaW5jb21pbmcuc2l6ZSA+IE1BWF9MSU5FUykgaW5jb21pbmcuc3Vi
-TGlzdCgwLCBpbmNvbWluZy5zaXplIC0gTUFYX0xJTkVTKS5jbGVhcigpCiAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAg
-ICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAg
-ICB9Lm9uRmFpbHVyZSB7IGlmICghY2xvc2VkLmdldCgpKSBlcnJvciA9IGl0
-Lm1lc3NhZ2UgPzogaXQudG9TdHJpbmcoKSB9CiAgICAgICAgICAgIH0KICAg
-ICAgICB9CiAgICB9CiAgICAvLyBuZXcgbGluZXMgb250byB0aGUgc2NyZWVu
-IGEgZmV3IHRpbWVzIGEgc2Vjb25kIChoZWxkIHdoaWxlIHBhdXNlZCkKICAg
-IGlmIChmb3JlZ3JvdW5kKSBMYXVuY2hlZEVmZmVjdChwYXVzZWQsIGZvbGxv
-dykgewogICAgICAgIHdoaWxlICghcGF1c2VkICYmIGZvbGxvdykgewogICAg
-ICAgICAgICB2YWwgYmF0Y2ggPSBzeW5jaHJvbml6ZWQoaW5jb21pbmcpIHsg
-aWYgKGluY29taW5nLmlzRW1wdHkoKSkgbnVsbCBlbHNlIEFycmF5TGlzdChp
-bmNvbWluZykuYWxzbyB7IGluY29taW5nLmNsZWFyKCkgfSB9CiAgICAgICAg
-ICAgIGlmIChiYXRjaCAhPSBudWxsKSB7CiAgICAgICAgICAgICAgICBsaW5l
-cy5hZGRBbGwoYmF0Y2gpCiAgICAgICAgICAgICAgICB3aGlsZSAobGluZXMu
-c2l6ZSA+IE1BWF9MSU5FUykgbGluZXMucmVtb3ZlRmlyc3QoKQogICAgICAg
-ICAgICAgICAgdmVyc2lvbisrCiAgICAgICAgICAgIH0KICAgICAgICAgICAg
-ZGVsYXkoMjUwKQogICAgICAgIH0KICAgIH0KCiAgICB2YWwgc2hvd24gPSBy
-ZW1lbWJlcih2ZXJzaW9uLCBmaWx0ZXIsIG1pbkxldmVsKSB7CiAgICAgICAg
-dmFsIHEgPSBmaWx0ZXIudHJpbSgpCiAgICAgICAgdmFsIG1pbiA9IGxldmVs
-UmFuayhtaW5MZXZlbCkKICAgICAgICBsaW5lcy5maWx0ZXIgeyBsZXZlbFJh
-bmsoaXQubGV2ZWwpID49IG1pbiAmJiAocS5pc0VtcHR5KCkgfHwgaXQudGV4
-dC5jb250YWlucyhxLCBpZ25vcmVDYXNlID0gdHJ1ZSkpIH0KICAgIH0KICAg
-IHZhbCBsaXN0U3RhdGUgPSByZW1lbWJlckxhenlMaXN0U3RhdGUoKQogICAg
-TGF1bmNoZWRFZmZlY3QobGlzdFN0YXRlKSB7CiAgICAgICAgc25hcHNob3RG
-bG93IHsgbGlzdFN0YXRlLmlzU2Nyb2xsSW5Qcm9ncmVzcyB0byBsaXN0U3Rh
-dGUuY2FuU2Nyb2xsRm9yd2FyZCB9LmNvbGxlY3QgeyAobW92aW5nLCBiZWxv
-dykgLT4KICAgICAgICAgICAgaWYgKG1vdmluZykgZm9sbG93ID0gIWJlbG93
-CiAgICAgICAgfQogICAgfQogICAgTGF1bmNoZWRFZmZlY3Qoc2hvd24sIGZv
-bGxvdykgewogICAgICAgIGlmIChmb2xsb3cgJiYgIWxpc3RTdGF0ZS5pc1Nj
-cm9sbEluUHJvZ3Jlc3MgJiYgc2hvd24uaXNOb3RFbXB0eSgpKSBsaXN0U3Rh
-dGUuc2Nyb2xsVG9JdGVtKHNob3duLmxhc3RJbmRleCkKICAgIH0KICAgIENv
-bm5lY3Rpb25Db2x1bW4gewogICAgICAgIFNldHRpbmdzQ2FyZFJvdyB7CiAg
-ICAgICAgICAgIE91dGxpbmVkVGV4dEZpZWxkKGZpbHRlciwgeyBmaWx0ZXIg
-PSBpdCB9LCBsYWJlbCA9IHsgVGV4dChMLnNldHRpbmdzLmRldmVsb3Blci5s
-b2dzLmZpbHRlcikgfSwgc2luZ2xlTGluZSA9IHRydWUsCiAgICAgICAgICAg
-ICAgICBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnBhZGRp
-bmcoMTYuZHApLnNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5E
-RVZfTE9HUywgTC5zZXR0aW5ncy5kZXZlbG9wZXIubG9ncy5maWx0ZXIpKQog
-ICAgICAgICAgICBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLnNlYXJjaC5TZWFy
-Y2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uREVWX0xPR1MsIEwuc2V0
-dGluZ3Muc3lzdGVtUGFnZXMuc2V2ZXJpdHkpIHsKICAgICAgICAgICAgICAg
-IFNldHRpbmdzQ2hvaWNlKEwuc2V0dGluZ3Muc3lzdGVtUGFnZXMuc2V2ZXJp
-dHksIG1pbkxldmVsLCBMRVZFTFMubWFwIHsgaXQgdG8gaXQudG9TdHJpbmco
-KSB9KSB7IG1pbkxldmVsID0gaXQgfQogICAgICAgICAgICB9CiAgICAgICAg
-ICAgIFNldHRpbmdzUnVsZSgpCiAgICAgICAgICAgIFJvdyhNb2RpZmllci5m
-aWxsTWF4V2lkdGgoKS5ob3Jpem9udGFsU2Nyb2xsKHJlbWVtYmVyU2Nyb2xs
-U3RhdGUoKSkucGFkZGluZyhob3Jpem9udGFsID0gOC5kcCkpIHsKICAgICAg
-ICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgcGF1c2VkID0gIXBh
-dXNlZCB9LCBtb2RpZmllciA9IE1vZGlmaWVyLnNlYXJjaGFibGVTZXR0aW5n
-KFNldHRpbmdzU2VjdGlvbi5ERVZfTE9HUywKICAgICAgICAgICAgICAgICAg
-ICBMLmNvbW1vbi5wYXVzZSwga2V5d29yZHMgPSAicmVzdW1lIGxvZ2NhdCIp
-KSB7IFRleHQoaWYgKHBhdXNlZCkgTC5zZXR0aW5ncy5kZXZlbG9wZXIubG9n
-cy5yZXN1bWUgZWxzZSBMLmNvbW1vbi5wYXVzZSkgfQogICAgICAgICAgICAg
-ICAgVGV4dEJ1dHRvbihvbkNsaWNrID0gewogICAgICAgICAgICAgICAgICAg
-IHN5bmNocm9uaXplZChpbmNvbWluZykgeyBpbmNvbWluZy5jbGVhcigpIH0K
-ICAgICAgICAgICAgICAgICAgICBsaW5lcy5jbGVhcigpCiAgICAgICAgICAg
-ICAgICAgICAgdmVyc2lvbisrCiAgICAgICAgICAgICAgICAgICAgZm9sbG93
-ID0gdHJ1ZQogICAgICAgICAgICAgICAgfSwgbW9kaWZpZXIgPSBNb2RpZmll
-ci5zZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uREVWX0xPR1Ms
-IEwuY29tbW9uLmNsZWFyKSkgeyBUZXh0KEwuY29tbW9uLmNsZWFyKSB9CiAg
-ICAgICAgICAgICAgICBUZXh0QnV0dG9uKGVuYWJsZWQgPSBzaG93bi5pc05v
-dEVtcHR5KCksIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAgc2Nv
-cGUubGF1bmNoIHsKICAgICAgICAgICAgICAgICAgICAgICAgcnVuQ2F0Y2hp
-bmcgeyBzaGFyZUxvZyhjb250ZXh0LCBzaG93bi5qb2luVG9TdHJpbmcoIlxu
-IikgeyBpdC50ZXh0IH0pIH0ub25GYWlsdXJlIHsKICAgICAgICAgICAgICAg
-ICAgICAgICAgICAgIGFuZHJvaWQud2lkZ2V0LlRvYXN0Lm1ha2VUZXh0KGNv
-bnRleHQsIGl0Lm1lc3NhZ2UsIGFuZHJvaWQud2lkZ2V0LlRvYXN0LkxFTkdU
-SF9MT05HKS5zaG93KCkKICAgICAgICAgICAgICAgICAgICAgICAgfQogICAg
-ICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0sIG1vZGlmaWVy
-ID0gTW9kaWZpZXIuc2VhcmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9u
-LkRFVl9MT0dTLCBMLmNvbW1vbi5zaGFyZSwKICAgICAgICAgICAgICAgICAg
-ICBoaW50ID0gTC5zZXR0aW5ncy5kZXZlbG9wZXIubG9ncy5zaGFyZU5vdGUp
-KSB7IFRleHQoTC5jb21tb24uc2hhcmUpIH0KICAgICAgICAgICAgfQogICAg
-ICAgICAgICBUZXh0KEwuc2V0dGluZ3MuZGV2ZWxvcGVyLmxvZ3Muc2hhcmVO
-b3RlICsgIiAiICsgTC5zZXR0aW5ncy5zeXN0ZW1QYWdlcy5sb2dXYXJuaW5n
-LAogICAgICAgICAgICAgICAgTW9kaWZpZXIucGFkZGluZygxNi5kcCksIHN0
-eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmJvZHlTbWFsbCkKICAg
-ICAgICB9CiAgICAgICAgQ29ubmVjdGlvbkNhcmQgewogICAgICAgICAgICBU
-ZXh0KEwuc2V0dGluZ3MuZGV2ZWxvcGVyLmxvZ3MubGluZXMoc2hvd24uc2l6
-ZSkpCiAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgZm9sbG93
-ID0gdHJ1ZTsgc2NvcGUubGF1bmNoIHsgaWYgKHNob3duLmlzTm90RW1wdHko
-KSkgbGlzdFN0YXRlLnNjcm9sbFRvSXRlbShzaG93bi5sYXN0SW5kZXgpIH0g
-fSwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuc2VhcmNo
-YWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLkRFVl9MT0dTLCBMLnNldHRp
-bmdzLnNldHVwLmxhdGVzdCkpIHsgVGV4dChMLnNldHRpbmdzLnNldHVwLmxh
-dGVzdCkgfQogICAgICAgICAgICBCb3goTW9kaWZpZXIuZmlsbE1heFdpZHRo
-KCkuaGVpZ2h0KDM2MC5kcCkpIHsKICAgICAgICAgICAgICAgIHdoZW4gewog
-ICAgICAgICAgICAgICAgICAgIGVycm9yICE9IG51bGwgLT4gTWVzc2FnZShM
-LnNldHRpbmdzLmRldmVsb3Blci5sb2dzLmZhaWxlZChlcnJvcikpCiAgICAg
-ICAgICAgICAgICAgICAgc2hvd24uaXNFbXB0eSgpIC0+IE1lc3NhZ2UoaWYg
-KGxpbmVzLmlzRW1wdHkoKSkgTC5zZXR0aW5ncy5kZXZlbG9wZXIubG9ncy5l
-bXB0eSBlbHNlIEwuc2V0dGluZ3MuZGV2ZWxvcGVyLmxvZ3Mubm9NYXRjaCkK
-ICAgICAgICAgICAgICAgICAgICBlbHNlIC0+IFNlbGVjdGlvbkNvbnRhaW5l
-ciB7CiAgICAgICAgICAgICAgICAgICAgICAgIExhenlDb2x1bW4oc3RhdGUg
-PSBsaXN0U3RhdGUsIG1vZGlmaWVyID0gTW9kaWZpZXIuZmlsbE1heFNpemUo
-KSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgaXRlbXMoc2hvd24p
-IHsgbGluZSAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRl
-eHQobGluZS50ZXh0LCBmb250U2l6ZSA9IDEyLnNwLCBsaW5lSGVpZ2h0ID0g
-MTYuc3AsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGZv
-bnRGYW1pbHkgPSBGb250RmFtaWx5Lk1vbm9zcGFjZSwgY29sb3IgPSBsZXZl
-bENvbG9yKGxpbmUubGV2ZWwpKQogICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgfQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAg
-ICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAg
-ICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBNZXNzYWdl
-KHRleHQ6IFN0cmluZykgewogICAgQm94KE1vZGlmaWVyLmZpbGxNYXhTaXpl
-KCkucGFkZGluZygxNi5kcCksIGNvbnRlbnRBbGlnbm1lbnQgPSBBbGlnbm1l
-bnQuQ2VudGVyKSB7CiAgICAgICAgVGV4dCh0ZXh0LCBmb250U2l6ZSA9IDEy
-LjUuc3AsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1
-cmZhY2UuY29weShhbHBoYSA9IDAuNmYpKQogICAgfQp9CgpAQ29tcG9zYWJs
-ZQpwcml2YXRlIGZ1biBsZXZlbENvbG9yKGxldmVsOiBDaGFyKTogQ29sb3Ig
-PSB3aGVuIChsZXZlbCkgewogICAgJ0UnLCAnRicsICdBJyAtPiBBcHBDb2xv
-cnMuZGFuZ2VyCiAgICAnVycgLT4gQXBwQ29sb3JzLndhcm5pbmcKICAgICdJ
-JyAtPiBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZQogICAg
-J0QnIC0+IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlLmNv
-cHkoYWxwaGEgPSAwLjc1ZikKICAgIGVsc2UgLT4gTWF0ZXJpYWxUaGVtZS5j
-b2xvclNjaGVtZS5vblN1cmZhY2UuY29weShhbHBoYSA9IDAuNTVmKQp9Cgov
-KiogVGhlIGxpbmVzIGFzIGEgLnR4dCBmaWxlIHRvIGFub3RoZXIgYXBwLCBz
-Y3J1YmJlZCBmaXJzdCAoYXMgdGhlIHRyb3VibGVzaG9vdCByZXBvcnQpLiAq
-Lwpwcml2YXRlIHN1c3BlbmQgZnVuIHNoYXJlTG9nKGNvbnRleHQ6IENvbnRl
-eHQsIHRleHQ6IFN0cmluZykgewogICAgdmFsIGZpbGUgPSB3aXRoQ29udGV4
-dChEaXNwYXRjaGVycy5JTykgewogICAgICAgIHZhbCBkaXIgPSBGaWxlKGNv
-bnRleHQuY2FjaGVEaXIsICJkZXZsb2ciKS5hcHBseSB7IG1rZGlycygpIH0K
-ICAgICAgICBkaXIubGlzdEZpbGVzKCk/LmZvckVhY2ggeyBpdC5kZWxldGUo
-KSB9CiAgICAgICAgRmlsZShkaXIsICJhbnRpZ2VtLWxvZy0ke1NpbXBsZURh
-dGVGb3JtYXQoInl5eXlNTWRkLUhIbW1zcyIsIExvY2FsZS5VUykuZm9ybWF0
-KERhdGUoKSl9LnR4dCIpLmFwcGx5IHsKICAgICAgICAgICAgd3JpdGVUZXh0
-KFRyb3VibGVzaG9vdC5zY3J1YkZvclNoYXJlKGNvbnRleHQsIHRleHQpKQog
-ICAgICAgIH0KICAgIH0KICAgIHZhbCB1cmkgPSBhbmRyb2lkeC5jb3JlLmNv
-bnRlbnQuRmlsZVByb3ZpZGVyLmdldFVyaUZvckZpbGUoY29udGV4dCwgIiR7
-Y29udGV4dC5wYWNrYWdlTmFtZX0uZmlsZXByb3ZpZGVyIiwgZmlsZSkKICAg
-IHZhbCBzZW5kID0gSW50ZW50KEludGVudC5BQ1RJT05fU0VORCkuYXBwbHkg
-ewogICAgICAgIHR5cGUgPSAidGV4dC9wbGFpbiIKICAgICAgICBwdXRFeHRy
-YShJbnRlbnQuRVhUUkFfU1RSRUFNLCB1cmkpCiAgICAgICAgcHV0RXh0cmEo
-SW50ZW50LkVYVFJBX1NVQkpFQ1QsIGZpbGUubmFtZSkKICAgICAgICBhZGRG
-bGFncyhJbnRlbnQuRkxBR19HUkFOVF9SRUFEX1VSSV9QRVJNSVNTSU9OKQog
-ICAgfQogICAgY29udGV4dC5zdGFydEFjdGl2aXR5KEludGVudC5jcmVhdGVD
-aG9vc2VyKHNlbmQsIEwuY29tbW9uLnNoYXJlKS5hZGRGbGFncyhJbnRlbnQu
-RkxBR19BQ1RJVklUWV9ORVdfVEFTSykpCn0K
+package ai.antigem.ui.settings
+
+import ai.antigem.data.debug.Troubleshoot
+import ai.antigem.i18n.L
+import ai.antigem.ui.settings.components.*
+import ai.antigem.ui.settings.connections.*
+import ai.antigem.ui.settings.search.searchableSetting
+import androidx.compose.foundation.layout.height
+import androidx.compose.runtime.snapshotFlow
+import androidx.compose.runtime.saveable.rememberSaveable
+import ai.antigem.theme.AppColors
+import ai.antigem.theme.ClaudeTerracotta
+import android.content.Context
+import android.content.Intent
+import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.selection.SelectionContainer
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+import java.io.File
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
+
+/** The most lines kept (older ones drop off). */
+private const val MAX_LINES = 3000
+private val LEVELS = listOf('V', 'D', 'I', 'W', 'E')
+// "12-07 10:00:00.123  1234  5678 I Tag: message" (logcat -v threadtime)
+private val LEVEL_RE = Regex("""^\S+\s+\S+\s+\d+\s+\d+\s+([VDIWEFA])\s""")
+
+private class LogLine(val text: String, val level: Char)
+
+private fun levelRank(c: Char): Int = when (c) {
+    'V' -> 0; 'D' -> 1; 'I' -> 2; 'W' -> 3; 'E', 'F', 'A' -> 4; else -> 2
+}
+
+/**
+ * Developer options → App log: this app's own logcat (Android lets an app read its own lines), live. The reader runs
+ * only while the page is open; lines come in batches a few times a second. A filter, a lowest level, pause, clear, and
+ * share (with keys, e-mail and public IP addresses hidden).
+ */
+@Composable
+internal fun DeveloperLogScreen() {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    // not snapshot state: [version] says when they changed
+    val lines = remember { ArrayDeque<LogLine>() }
+    val incoming = remember { ArrayList<LogLine>() }
+    var version by remember { mutableIntStateOf(0) }
+    var paused by remember { mutableStateOf(false) }
+    var filter by rememberSaveable { mutableStateOf("") }
+    var minLevel by rememberSaveable { mutableStateOf('V') }
+    var error by remember { mutableStateOf<String?>(null) }
+    var follow by remember { mutableStateOf(true) }
+    val foreground = setupForeground()
+    if (foreground) {
+        // A reader owns its process even if the page closes while logcat is starting.
+        val process = remember { java.util.concurrent.atomic.AtomicReference<Process?>() }
+        val closed = remember { java.util.concurrent.atomic.AtomicBoolean() }
+        DisposableEffect(Unit) {
+            onDispose {
+                closed.set(true)
+                process.getAndSet(null)?.destroy()
+            }
+        }
+        LaunchedEffect(Unit) {
+            error = null
+            val tail = if (lines.isEmpty()) "500" else "1"
+            withContext(Dispatchers.IO) {
+                runCatching {
+                    val reader = ProcessBuilder("logcat", "-v", "threadtime", "-T", tail,
+                        "--pid", android.os.Process.myPid().toString()).redirectErrorStream(true).start()
+                    process.set(reader)
+                    if (closed.get()) reader.destroy()
+                    reader.inputStream.bufferedReader().useLines { seq ->
+                        for (raw in seq) {
+                            if (closed.get()) break
+                            val level = LEVEL_RE.find(raw)?.groupValues?.get(1)?.firstOrNull() ?: 'I'
+                            synchronized(incoming) {
+                                incoming.add(LogLine(raw, level))
+                                if (incoming.size > MAX_LINES) incoming.subList(0, incoming.size - MAX_LINES).clear()
+                            }
+                        }
+                    }
+                }.onFailure { if (!closed.get()) error = it.message ?: it.toString() }
+            }
+        }
+    }
+    // new lines onto the screen a few times a second (held while paused)
+    if (foreground) LaunchedEffect(paused, follow) {
+        while (!paused && follow) {
+            val batch = synchronized(incoming) { if (incoming.isEmpty()) null else ArrayList(incoming).also { incoming.clear() } }
+            if (batch != null) {
+                lines.addAll(batch)
+                while (lines.size > MAX_LINES) lines.removeFirst()
+                version++
+            }
+            delay(250)
+        }
+    }
+
+    val shown = remember(version, filter, minLevel) {
+        val q = filter.trim()
+        val min = levelRank(minLevel)
+        lines.filter { levelRank(it.level) >= min && (q.isEmpty() || it.text.contains(q, ignoreCase = true)) }
+    }
+    val listState = rememberLazyListState()
+    LaunchedEffect(listState) {
+        snapshotFlow { listState.isScrollInProgress to listState.canScrollForward }.collect { (moving, below) ->
+            if (moving) follow = !below
+        }
+    }
+    LaunchedEffect(shown, follow) {
+        if (follow && !listState.isScrollInProgress && shown.isNotEmpty()) listState.scrollToItem(shown.lastIndex)
+    }
+    ConnectionColumn {
+        SettingsCardRow {
+            OutlinedTextField(filter, { filter = it }, label = { Text(L.settings.developer.logs.filter) }, singleLine = true,
+                modifier = Modifier.fillMaxWidth().padding(16.dp).searchableSetting(SettingsSection.DEV_LOGS, L.settings.developer.logs.filter))
+            ai.antigem.ui.settings.search.SearchableSetting(SettingsSection.DEV_LOGS, L.settings.systemPages.severity) {
+                SettingsChoice(L.settings.systemPages.severity, minLevel, LEVELS.map { it to it.toString() }) { minLevel = it }
+            }
+            SettingsRule()
+            Row(Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()).padding(horizontal = 8.dp)) {
+                TextButton(onClick = { paused = !paused }, modifier = Modifier.searchableSetting(SettingsSection.DEV_LOGS,
+                    L.common.pause, keywords = "resume logcat")) { Text(if (paused) L.settings.developer.logs.resume else L.common.pause) }
+                TextButton(onClick = {
+                    synchronized(incoming) { incoming.clear() }
+                    lines.clear()
+                    version++
+                    follow = true
+                }, modifier = Modifier.searchableSetting(SettingsSection.DEV_LOGS, L.common.clear)) { Text(L.common.clear) }
+                TextButton(enabled = shown.isNotEmpty(), onClick = {
+                    scope.launch {
+                        runCatching { shareLog(context, shown.joinToString("\n") { it.text }) }.onFailure {
+                            android.widget.Toast.makeText(context, it.message, android.widget.Toast.LENGTH_LONG).show()
+                        }
+                    }
+                }, modifier = Modifier.searchableSetting(SettingsSection.DEV_LOGS, L.common.share,
+                    hint = L.settings.developer.logs.shareNote)) { Text(L.common.share) }
+            }
+            Text(L.settings.developer.logs.shareNote + " " + L.settings.systemPages.logWarning,
+                Modifier.padding(16.dp), style = MaterialTheme.typography.bodySmall)
+        }
+        ConnectionCard {
+            Text(L.settings.developer.logs.lines(shown.size))
+            TextButton(onClick = { follow = true; scope.launch { if (shown.isNotEmpty()) listState.scrollToItem(shown.lastIndex) } },
+                modifier = Modifier.searchableSetting(SettingsSection.DEV_LOGS, L.settings.setup.latest)) { Text(L.settings.setup.latest) }
+            Box(Modifier.fillMaxWidth().height(360.dp)) {
+                when {
+                    error != null -> Message(L.settings.developer.logs.failed(error))
+                    shown.isEmpty() -> Message(if (lines.isEmpty()) L.settings.developer.logs.empty else L.settings.developer.logs.noMatch)
+                    else -> SelectionContainer {
+                        LazyColumn(state = listState, modifier = Modifier.fillMaxSize()) {
+                            items(shown) { line ->
+                                Text(line.text, fontSize = 12.sp, lineHeight = 16.sp,
+                                    fontFamily = FontFamily.Monospace, color = levelColor(line.level))
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun Message(text: String) {
+    Box(Modifier.fillMaxSize().padding(16.dp), contentAlignment = Alignment.Center) {
+        Text(text, fontSize = 12.5.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f))
+    }
+}
+
+@Composable
+private fun levelColor(level: Char): Color = when (level) {
+    'E', 'F', 'A' -> AppColors.danger
+    'W' -> AppColors.warning
+    'I' -> MaterialTheme.colorScheme.onSurface
+    'D' -> MaterialTheme.colorScheme.onSurface.copy(alpha = 0.75f)
+    else -> MaterialTheme.colorScheme.onSurface.copy(alpha = 0.55f)
+}
+
+/** The lines as a .txt file to another app, scrubbed first (as the troubleshoot report). */
+private suspend fun shareLog(context: Context, text: String) {
+    val file = withContext(Dispatchers.IO) {
+        val dir = File(context.cacheDir, "devlog").apply { mkdirs() }
+        dir.listFiles()?.forEach { it.delete() }
+        File(dir, "antigem-log-${SimpleDateFormat("yyyyMMdd-HHmmss", Locale.US).format(Date())}.txt").apply {
+            writeText(Troubleshoot.scrubForShare(context, text))
+        }
+    }
+    val uri = androidx.core.content.FileProvider.getUriForFile(context, "${context.packageName}.fileprovider", file)
+    val send = Intent(Intent.ACTION_SEND).apply {
+        type = "text/plain"
+        putExtra(Intent.EXTRA_STREAM, uri)
+        putExtra(Intent.EXTRA_SUBJECT, file.name)
+        addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+    }
+    context.startActivity(Intent.createChooser(send, L.common.share).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+}
