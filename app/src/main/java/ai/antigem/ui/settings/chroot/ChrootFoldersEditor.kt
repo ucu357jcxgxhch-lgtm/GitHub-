@@ -1,270 +1,197 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmNocm9vdAoKaW1wb3J0
-IGFpLmFudGlnZW0uZGF0YS5sb2NhbC5Mb2NhbEVudmlyb25tZW50TWFuYWdl
-cgppbXBvcnQgYWkuYW50aWdlbS5kYXRhLmxvY2FsLlN0b3JhZ2VQYXRocwpp
-bXBvcnQgYWkuYW50aWdlbS5kYXRhLmxvY2FsLmNocm9vdC5DaHJvb3RCaW5k
-CmltcG9ydCBhaS5hbnRpZ2VtLmRhdGEubG9jYWwuY2hyb290LkNocm9vdE1h
-bmFnZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLk1hdGVy
-aWFsVGhlbWUKaW1wb3J0IGFpLmFudGlnZW0udGhlbWUuQXBwQ29sb3JzCmlt
-cG9ydCBhaS5hbnRpZ2VtLnVpLmNvbXBvbmVudHMubWVyZ2VkSW50b1Jvdwpp
-bXBvcnQgYWkuYW50aWdlbS51aS5jb21wb25lbnRzLnRvZ2dsZVJvd1NlbWFu
-dGljcwppbXBvcnQgYWkuYW50aWdlbS51aS5jb21wb25lbnRzLnJlbWVtYmVy
-RmlsZVBpY2tlckxhdW5jaGVyCmltcG9ydCBhbmRyb2lkeC5hY3Rpdml0eS5y
-ZXN1bHQuY29udHJhY3QuQWN0aXZpdHlSZXN1bHRDb250cmFjdHMKaW1wb3J0
-IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1l
-bnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQu
-Q29sdW1uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5
-b3V0LkV4cGVyaW1lbnRhbExheW91dEFwaQppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS5mb3VuZGF0aW9uLmxheW91dC5GbG93Um93CmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LlJvdwppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5TcGFjZXIKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFdpZHRo
-CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0Lmhl
-aWdodAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91
-dC5wYWRkaW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24u
-bGF5b3V0LnNpemUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlv
-bi5sYXlvdXQud2lkdGgKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRh
-dGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVyU2hhcGUKaW1wb3J0IGFuZHJvaWR4
-LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMuSWNvbnMKaW1wb3J0IGFuZHJvaWR4
-LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMub3V0bGluZWQuQWRkCmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsLmljb25zLm91dGxpbmVkLkZvbGRl
-ck9wZW4KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFzc2lz
-dENoaXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRv
-bgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQnV0dG9uRGVm
-YXVsdHMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkNoZWNr
-Ym94CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DaGVja2Jv
-eERlZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5J
-Y29uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5l
-ZEJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuT3V0
-bGluZWRUZXh0RmllbGQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJp
-YWwzLlRleHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLlRl
-eHRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21w
-b3NhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuZ2V0VmFs
-dWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5tdXRhYmxlU3Rh
-dGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNldFZhbHVl
-CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS51aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQKaW1wb3J0IGFuZHJv
-aWR4LmNvbXBvc2UudWkuc2VtYW50aWNzLlJvbGUKaW1wb3J0IGFuZHJvaWR4
-LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRGYW1pbHkKaW1wb3J0IGFuZHJv
-aWR4LmNvbXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS51aS51bml0LnNwCmltcG9ydCBhaS5hbnRpZ2VtLmkxOG4uTAppbXBv
-cnQgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5TZXR0aW5nc1NlY3Rpb24KaW1w
-b3J0IGFpLmFudGlnZW0udWkuc2V0dGluZ3Muc2VhcmNoLnNlYXJjaGFibGVT
-ZXR0aW5nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFi
-bGUucmVtZW1iZXJTYXZlYWJsZQoKaW50ZXJuYWwgdmFsIEZvbGRlclNhdmVy
-ID0gYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNhdmVhYmxlLmxpc3RTYXZl
-cjxMaXN0PENocm9vdEJpbmQ+LCBTdHJpbmc+KAogICAgc2F2ZSA9IHsgZm9s
-ZGVycyAtPiBmb2xkZXJzLmZsYXRNYXAgeyBsaXN0T2YoaXQuc291cmNlLCBp
-dC50YXJnZXQsIGl0LnJlYWRPbmx5LnRvU3RyaW5nKCkpIH0gfSwKICAgIHJl
-c3RvcmUgPSB7IGl0ZW1zIC0+IGl0ZW1zLmNodW5rZWQoMykubWFwIHsgQ2hy
-b290QmluZChpdFswXSwgaXRbMV0sIGl0WzJdLnRvQm9vbGVhbigpKSB9IH0K
-KQoKLyoqCiAqIFRoZSBmb2xkZXJzIG9mIHRoZSBwaG9uZSBzaGFyZWQgaW50
-byB0aGUgY2hyb290OiBhcyBtYW55IGFzIHRoZSB1c2VyIGxpa2VzLCBlYWNo
-IHdpdGggdGhlIHBhdGggaXQgZ2V0cyBpbnNpZGUKICogVWJ1bnR1IGFuZCBv
-cHRpb25hbGx5IHJlYWQtb25seS4gVXNlZCBieSB0aGUgc2V0dXAgcGFnZSBh
-bmQgYnkgdGhlIGNocm9vdCdzIHNldHRpbmdzLgogKi8KQE9wdEluKEV4cGVy
-aW1lbnRhbExheW91dEFwaTo6Y2xhc3MpCkBDb21wb3NhYmxlCmludGVybmFs
-IGZ1biBDaHJvb3RGb2xkZXJzRWRpdG9yKHVzZXI6IFN0cmluZywgYmluZHM6
-IExpc3Q8Q2hyb290QmluZD4sIG9uQ2hhbmdlOiAoTGlzdDxDaHJvb3RCaW5k
-PikgLT4gVW5pdCkgewogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQu
-Y3VycmVudAogICAgdmFyIGFkZGluZyBieSByZW1lbWJlclNhdmVhYmxlIHsg
-bXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIHZhciBzb3VyY2UgYnkgcmVt
-ZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKCIiKSB9CiAgICB2YXIg
-dGFyZ2V0IGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZigi
-IikgfQogICAgdmFyIHRhcmdldEVkaXRlZCBieSByZW1lbWJlclNhdmVhYmxl
-IHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIHZhciByZWFkT25seSBi
-eSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0K
-ICAgIHZhciBwaWNrRXJyb3IgYnkgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFi
-bGVTdGF0ZU9mPFN0cmluZz8+KG51bGwpIH0KCiAgICBmdW4gY2hvb3NlKHBh
-dGg6IFN0cmluZywgaW5zaWRlOiBTdHJpbmc/ID0gbnVsbCwgcmVhZE9ubHlE
-ZWZhdWx0OiBCb29sZWFuPyA9IG51bGwpIHsKICAgICAgICBzb3VyY2UgPSBw
-YXRoCiAgICAgICAgcGlja0Vycm9yID0gbnVsbAogICAgICAgIGlmIChpbnNp
-ZGUgIT0gbnVsbCB8fCAhdGFyZ2V0RWRpdGVkKSB7CiAgICAgICAgICAgIHRh
-cmdldCA9IGluc2lkZSA/OiBzdWdnZXN0VGFyZ2V0KHBhdGgsIHVzZXIsIGJp
-bmRzKQogICAgICAgICAgICB0YXJnZXRFZGl0ZWQgPSBpbnNpZGUgIT0gbnVs
-bAogICAgICAgIH0KICAgICAgICBpZiAocmVhZE9ubHlEZWZhdWx0ICE9IG51
-bGwpIHJlYWRPbmx5ID0gcmVhZE9ubHlEZWZhdWx0CiAgICB9CgogICAgdmFs
-IHBpY2tlciA9IHJlbWVtYmVyRmlsZVBpY2tlckxhdW5jaGVyKEFjdGl2aXR5
-UmVzdWx0Q29udHJhY3RzLk9wZW5Eb2N1bWVudFRyZWUoKSkgeyB1cmkgLT4K
-ICAgICAgICBpZiAodXJpID09IG51bGwpIHJldHVybkByZW1lbWJlckZpbGVQ
-aWNrZXJMYXVuY2hlcgogICAgICAgIHZhbCBwYXRoID0gU3RvcmFnZVBhdGhz
-LnRyZWVVcmlUb1BhdGgodXJpKQogICAgICAgIGlmIChwYXRoICE9IG51bGwp
-IGNob29zZShwYXRoKQogICAgICAgIGVsc2UgcGlja0Vycm9yID0gTC5zZXR0
-aW5ncy5jaHJvb3RGb2xkZXJzRWRpdG9yLnRoYXRGb2xkZXJJc05vdE9uVGhl
-CiAgICB9CgogICAgVGV4dCgKICAgICAgICBMLnNldHRpbmdzLmNocm9vdEZv
-bGRlcnNFZGl0b3Iuc2hhcmVkRm9sZGVycywgZm9udFNpemUgPSAxNi5zcCwg
-Zm9udFdlaWdodCA9IEZvbnRXZWlnaHQuTWVkaXVtLCBjb2xvciA9IE1hdGVy
-aWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlLAogICAgICAgIG1vZGlm
-aWVyID0gTW9kaWZpZXIuc2VhcmNoYWJsZVNldHRpbmcoCiAgICAgICAgICAg
-IFNldHRpbmdzU2VjdGlvbi5VQlVOVFVfU1RPUkFHRSwgTC5zZXR0aW5ncy5j
-aHJvb3RGb2xkZXJzRWRpdG9yLnNoYXJlZEZvbGRlcnMsIGhpbnQgPSBMLnNl
-dHRpbmdzLmNocm9vdEZvbGRlcnNFZGl0b3IuZm9sZGVyc09mVGhlUGhvbmVZ
-b3Vyc09yLAogICAgICAgICAgICBrZXl3b3JkcyA9ICJiaW5kIG1vdW50IHBo
-b25lIGRpcmVjdG9yaWVzIgogICAgICAgICkKICAgICkKICAgIENocm9vdE5v
-dGUoTC5zZXR0aW5ncy5jaHJvb3RGb2xkZXJzRWRpdG9yLmZvbGRlcnNPZlRo
-ZVBob25lWW91cnNPcikKICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoNC5k
-cCkpCiAgICBpZiAoYmluZHMuaXNFbXB0eSgpKSBUZXh0KEwuc2V0dGluZ3Mu
-Y2hyb290Rm9sZGVyc0VkaXRvci5ub25lWWV0LCBmb250U2l6ZSA9IDEyLnNw
-LCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNl
-VmFyaWFudCkKICAgIGJpbmRzLmZvckVhY2ggeyBiIC0+CiAgICAgICAgUm93
-KE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnBhZGRpbmcodmVydGljYWwgPSAz
-LmRwKSwgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVy
-dGljYWxseSkgewogICAgICAgICAgICBDb2x1bW4oTW9kaWZpZXIud2VpZ2h0
-KDFmKSkgewogICAgICAgICAgICAgICAgUm93KHZlcnRpY2FsQWxpZ25tZW50
-ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHkpIHsKICAgICAgICAgICAg
-ICAgICAgICBUZXh0KGIudGFyZ2V0LCBmb250U2l6ZSA9IDEyLjUuc3AsIGZv
-bnRGYW1pbHkgPSBGb250RmFtaWx5Lk1vbm9zcGFjZSwgZm9udFdlaWdodCA9
-IEZvbnRXZWlnaHQuU2VtaUJvbGQsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5j
-b2xvclNjaGVtZS5vblN1cmZhY2UpCiAgICAgICAgICAgICAgICAgICAgaWYg
-KGIucmVhZE9ubHkpIHsgU3BhY2VyKE1vZGlmaWVyLndpZHRoKDYuZHApKTsg
-Q2hyb290VGFnKEwuc2V0dGluZ3MuY29ubmVjdGlvbnMucmVhZE9ubHksIEFw
-cENvbG9ycy5pbmZvKSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAg
-ICAgICBUZXh0KEwuc2V0dGluZ3MuY29ubmVjdGlvbnMuYmluZFNvdXJjZShi
-LnNvdXJjZSwgYi50YXJnZXQpLCBmb250U2l6ZSA9IDExLnNwLCBmb250RmFt
-aWx5ID0gRm9udEZhbWlseS5Nb25vc3BhY2UsIGNvbG9yID0gTWF0ZXJpYWxU
-aGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50KQogICAgICAgICAg
-ICB9CiAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgb25DaGFu
-Z2UoYmluZHMgLSBiKSB9KSB7IFRleHQoTC5jb21tb24ucmVtb3ZlLCBjb2xv
-ciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUuZXJyb3IsIGZvbnRTaXpl
-ID0gMTIuc3ApIH0KICAgICAgICB9CiAgICB9CgogICAgaWYgKCFhZGRpbmcp
-IHsKICAgICAgICBPdXRsaW5lZEJ1dHRvbigKICAgICAgICAgICAgb25DbGlj
-ayA9IHsgYWRkaW5nID0gdHJ1ZTsgc291cmNlID0gIiI7IHRhcmdldCA9ICIi
-OyB0YXJnZXRFZGl0ZWQgPSBmYWxzZTsgcmVhZE9ubHkgPSBmYWxzZTsgcGlj
-a0Vycm9yID0gbnVsbCB9LAogICAgICAgICAgICBzaGFwZSA9IFJvdW5kZWRD
-b3JuZXJTaGFwZSgxMC5kcCksIG1vZGlmaWVyID0gTW9kaWZpZXIuc2VhcmNo
-YWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLlVCVU5UVV9TVE9SQUdFLCBM
-LnNldHRpbmdzLmNocm9vdEZvbGRlcnNFZGl0b3IuYWRkQUZvbGRlcikucGFk
-ZGluZyh0b3AgPSA2LmRwKQogICAgICAgICkgewogICAgICAgICAgICBJY29u
-KEljb25zLk91dGxpbmVkLkFkZCwgbnVsbCwgTW9kaWZpZXIuc2l6ZSgxNi5k
-cCkpCiAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci53aWR0aCg0LmRwKSkK
-ICAgICAgICAgICAgVGV4dChMLnNldHRpbmdzLmNocm9vdEZvbGRlcnNFZGl0
-b3IuYWRkQUZvbGRlcikKICAgICAgICB9CiAgICAgICAgcmV0dXJuCiAgICB9
-CgogICAgdmFsIGhvbWUgPSBMb2NhbEVudmlyb25tZW50TWFuYWdlci5nZXRI
-b21lRGlyKGNvbnRleHQpLmFic29sdXRlUGF0aAogICAgQ29sdW1uKE1vZGlm
-aWVyLmZpbGxNYXhXaWR0aCgpLnBhZGRpbmcodG9wID0gOC5kcCkpIHsKICAg
-ICAgICBDb2x1bW4gewogICAgICAgICAgICBUZXh0KEwuc2V0dGluZ3MuY2hy
-b290Rm9sZGVyc0VkaXRvci5uMVRoZUZvbGRlck9uVGhlUGhvbmUsIGZvbnRT
-aXplID0gMTIuNS5zcCwgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuU2VtaUJv
-bGQsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZh
-Y2UpCiAgICAgICAgICAgIEZsb3dSb3coaG9yaXpvbnRhbEFycmFuZ2VtZW50
-ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNi5kcCkpIHsKICAgICAgICAgICAg
-ICAgIEFzc2lzdENoaXAob25DbGljayA9IHsgY2hvb3NlKGhvbWUsICIvaG9t
-ZS8kdXNlci9hbnRpZ2VtX2hvbWUiKSB9LCBsYWJlbCA9IHsgVGV4dChMLnNl
-dHRpbmdzLmNocm9vdEZvbGRlcnNFZGl0b3IuYW50aWdlbUhvbWUpIH0pCiAg
-ICAgICAgICAgICAgICBBc3Npc3RDaGlwKG9uQ2xpY2sgPSB7IGNob29zZSgi
-L3N0b3JhZ2UvZW11bGF0ZWQvMC9Eb3dubG9hZCIpIH0sIGxhYmVsID0geyBU
-ZXh0KEwuY29tbW9uLmRvd25sb2FkKSB9KQogICAgICAgICAgICAgICAgQXNz
-aXN0Q2hpcChvbkNsaWNrID0geyBjaG9vc2UoIi9zdG9yYWdlL2VtdWxhdGVk
-LzAvRG9jdW1lbnRzIikgfSwgbGFiZWwgPSB7IFRleHQoTC5zZXR0aW5ncy5j
-aHJvb3RGb2xkZXJzRWRpdG9yLmRvY3VtZW50cykgfSkKICAgICAgICAgICAg
-ICAgIEFzc2lzdENoaXAob25DbGljayA9IHsgY2hvb3NlKCIvc3RvcmFnZS9l
-bXVsYXRlZC8wL0RDSU0iKSB9LCBsYWJlbCA9IHsgVGV4dChMLnNldHRpbmdz
-LmNocm9vdEZvbGRlcnNFZGl0b3IuZGNpbSkgfSkKICAgICAgICAgICAgICAg
-IEFzc2lzdENoaXAob25DbGljayA9IHsgY2hvb3NlKCIvc3RvcmFnZS9lbXVs
-YXRlZC8wL1BpY3R1cmVzIikgfSwgbGFiZWwgPSB7IFRleHQoTC5zZXR0aW5n
-cy5jaHJvb3RGb2xkZXJzRWRpdG9yLnBpY3R1cmVzKSB9KQogICAgICAgICAg
-ICAgICAgQXNzaXN0Q2hpcChvbkNsaWNrID0geyBwaWNrZXIubGF1bmNoKG51
-bGwpIH0sIGxhYmVsID0geyBUZXh0KEwuc2V0dGluZ3MuY2hyb290Rm9sZGVy
-c0VkaXRvci5icm93c2UpIH0sCiAgICAgICAgICAgICAgICAgICAgbGVhZGlu
-Z0ljb24gPSB7IEljb24oSWNvbnMuT3V0bGluZWQuRm9sZGVyT3BlbiwgbnVs
-bCwgTW9kaWZpZXIuc2l6ZSgxNi5kcCkpIH0pCiAgICAgICAgICAgIH0KICAg
-ICAgICAgICAgLy8gQW5kcm9pZCdzIG93biBmb2xkZXJzLCBhdCB0aGUgc2Ft
-ZSBwbGFjZSBpbnNpZGUgVWJ1bnR1ICh0aGUgc3lzdGVtIG9uZXMgcmVhZC1v
-bmx5KQogICAgICAgICAgICBSb3codmVydGljYWxBbGlnbm1lbnQgPSBBbGln
-bm1lbnQuQ2VudGVyVmVydGljYWxseSkgewogICAgICAgICAgICAgICAgVGV4
-dChMLnNldHRpbmdzLmNocm9vdEZvbGRlcnNFZGl0b3IuYW5kcm9pZCwgZm9u
-dFNpemUgPSAxMS41LnNwLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JT
-Y2hlbWUub25TdXJmYWNlVmFyaWFudCwgbW9kaWZpZXIgPSBNb2RpZmllci5w
-YWRkaW5nKGVuZCA9IDYuZHApKQogICAgICAgICAgICAgICAgRmxvd1Jvdyho
-b3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg2
-LmRwKSkgewogICAgICAgICAgICAgICAgICAgIGxpc3RPZigiL3N5c3RlbSIg
-dG8gdHJ1ZSwgIi92ZW5kb3IiIHRvIHRydWUsICIvYXBleCIgdG8gdHJ1ZSwg
-Ii9wcm9kdWN0IiB0byB0cnVlLCAiL2RhdGEvbG9jYWwvdG1wIiB0byBmYWxz
-ZSkuZm9yRWFjaCB7IChwLCBybykgLT4KICAgICAgICAgICAgICAgICAgICAg
-ICAgQXNzaXN0Q2hpcChvbkNsaWNrID0geyBjaG9vc2UocCwgcmVhZE9ubHlE
-ZWZhdWx0ID0gcm8pIH0sIGxhYmVsID0geyBUZXh0KHAsIGZvbnRGYW1pbHkg
-PSBGb250RmFtaWx5Lk1vbm9zcGFjZSwgZm9udFNpemUgPSAxMi5zcCkgfSkK
-ICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAg
-ICAgICAgIH0KICAgICAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoc291cmNl
-LCB7IGNob29zZShpdCkgfSwgbGFiZWwgPSB7IFRleHQoTC5zZXR0aW5ncy5j
-aHJvb3RGb2xkZXJzRWRpdG9yLnBob25lRm9sZGVyQW55UGF0aCkgfSwgc2lu
-Z2xlTGluZSA9IHRydWUsCiAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1v
-ZGlmaWVyLmZpbGxNYXhXaWR0aCgpKQogICAgICAgICAgICBwaWNrRXJyb3I/
-LmxldCB7IENocm9vdE5vdGUoaXQsIEFwcENvbG9ycy53YXJuaW5nKSB9CiAg
-ICAgICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoOC5kcCkpCiAgICAg
-ICAgICAgIFRleHQoTC5zZXR0aW5ncy5jaHJvb3RGb2xkZXJzRWRpdG9yLm4y
-V2hlcmVJdFNob3dzVXBJbnNpZGUsIGZvbnRTaXplID0gMTIuNS5zcCwgZm9u
-dFdlaWdodCA9IEZvbnRXZWlnaHQuU2VtaUJvbGQsIGNvbG9yID0gTWF0ZXJp
-YWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2UpCiAgICAgICAgICAgIE91
-dGxpbmVkVGV4dEZpZWxkKHRhcmdldCwgeyB0YXJnZXQgPSBpdC50cmltKCk7
-IHRhcmdldEVkaXRlZCA9IHRydWUgfSwgbGFiZWwgPSB7IFRleHQoTC5zZXR0
-aW5ncy5jaHJvb3RGb2xkZXJzRWRpdG9yLnBhdGhJbnNpZGVVYnVudHUpIH0s
-IHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAgICAgICAgcGxhY2Vob2xk
-ZXIgPSB7IFRleHQoTC5zZXR0aW5ncy5jb25uZWN0aW9ucy5mb2xkZXJIaW50
-KHVzZXIpKSB9LCBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgp
-KQogICAgICAgICAgICBSb3codmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1l
-bnQuQ2VudGVyVmVydGljYWxseSwgbW9kaWZpZXIgPSBNb2RpZmllci50b2dn
-bGVSb3dTZW1hbnRpY3MocmVhZE9ubHksIHsgcmVhZE9ubHkgPSBpdCB9LCBy
-b2xlID0gUm9sZS5DaGVja2JveCkpIHsKICAgICAgICAgICAgICAgIENoZWNr
-Ym94KHJlYWRPbmx5LCBudWxsLCBjb2xvcnMgPSBDaGVja2JveERlZmF1bHRz
-LmNvbG9ycyhjaGVja2VkQ29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2No
-ZW1lLnByaW1hcnkpLCBtb2RpZmllciA9IE1vZGlmaWVyLm1lcmdlZEludG9S
-b3coKSkKICAgICAgICAgICAgICAgIFRleHQoTC5zZXR0aW5ncy5jaHJvb3RG
-b2xkZXJzRWRpdG9yLnJlYWRPbmx5VWJ1bnR1Q2FuUmVhZEJ1dCwgZm9udFNp
-emUgPSAxMi5zcCwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1l
-Lm9uU3VyZmFjZSkKICAgICAgICAgICAgfQogICAgICAgICAgICB2YWwgc3Jj
-ID0gc291cmNlLnRyaW0oKS50cmltRW5kKCcvJykKICAgICAgICAgICAgdmFs
-IGRzdCA9IHRhcmdldC50cmltKCkudHJpbUVuZCgnLycpCiAgICAgICAgICAg
-IHZhbCBwcm9ibGVtID0gd2hlbiB7CiAgICAgICAgICAgICAgICBzcmMuaXNF
-bXB0eSgpIC0+IEwuc2V0dGluZ3MuY2hyb290Rm9sZGVyc0VkaXRvci5waWNr
-T3JUeXBlVGhlUGhvbmVGb2xkZXIKICAgICAgICAgICAgICAgICFDaHJvb3RN
-YW5hZ2VyLmlzQmluZFNvdXJjZShzcmMpIC0+IEwuc2V0dGluZ3MuY2hyb290
-Rm9sZGVyc0VkaXRvci51c2VUaGVGb2xkZXJzRnVsbFBhdGhTdGFydGluZwog
-ICAgICAgICAgICAgICAgZHN0LmlzRW1wdHkoKSAtPiBMLnNldHRpbmdzLmNo
-cm9vdEZvbGRlcnNFZGl0b3IudHlwZVdoZXJlSXRTaG93c1VwSW5zaWRlCiAg
-ICAgICAgICAgICAgICBlbHNlIC0+IENocm9vdE1hbmFnZXIuYmluZFRhcmdl
-dFByb2JsZW0oZHN0LCB1c2VyKQogICAgICAgICAgICAgICAgICAgID86IGlm
-IChiaW5kcy5hbnkgeyBpdC50YXJnZXQudHJpbUVuZCgnLycpID09IGRzdCB9
-KSBMLnNldHRpbmdzLmNocm9vdEZvbGRlcnNFZGl0b3Iuc29tZXRoaW5nSXNB
-bHJlYWR5U2hhcmVkQXREc3QoZHN0KSBlbHNlIG51bGwKICAgICAgICAgICAg
-fQogICAgICAgICAgICBpZiAocHJvYmxlbSAhPSBudWxsKSBDaHJvb3ROb3Rl
-KHByb2JsZW0sIEFwcENvbG9ycy53YXJuaW5nKQogICAgICAgICAgICBSb3co
-aG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnko
-OC5kcCksIG1vZGlmaWVyID0gTW9kaWZpZXIucGFkZGluZyh0b3AgPSA2LmRw
-KSkgewogICAgICAgICAgICAgICAgQnV0dG9uKAogICAgICAgICAgICAgICAg
-ICAgIG9uQ2xpY2sgPSB7IG9uQ2hhbmdlKGJpbmRzICsgQ2hyb290QmluZChz
-cmMsIGRzdCwgcmVhZE9ubHkpKTsgYWRkaW5nID0gZmFsc2UgfSwKICAgICAg
-ICAgICAgICAgICAgICBlbmFibGVkID0gcHJvYmxlbSA9PSBudWxsLAogICAg
-ICAgICAgICAgICAgICAgIGNvbG9ycyA9IEJ1dHRvbkRlZmF1bHRzLmJ1dHRv
-bkNvbG9ycyhjb250YWluZXJDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JT
-Y2hlbWUucHJpbWFyeSksIHNoYXBlID0gUm91bmRlZENvcm5lclNoYXBlKDEw
-LmRwKQogICAgICAgICAgICAgICAgKSB7IFRleHQoTC5jb21tb24uYWRkKSB9
-CiAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7IGFkZGlu
-ZyA9IGZhbHNlIH0pIHsgVGV4dChMLmNvbW1vbi5jYW5jZWwpIH0KICAgICAg
-ICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKLyoqIFRvcCBmb2xkZXJzIG9m
-IEFuZHJvaWQncyBvd24gKG5vdCBVYnVudHUncyk6IHNoYXJlZCBhdCB0aGUg
-c2FtZSBwbGFjZSBpbnNpZGUgVWJ1bnR1LiAqLwpwcml2YXRlIHZhbCBBTkRS
-T0lEX1RPUFMgPSBzZXRPZigic3lzdGVtIiwgInZlbmRvciIsICJhcGV4Iiwg
-InByb2R1Y3QiLCAib2RtIiwgInN5c3RlbV9leHQiLCAiZGF0YSIsICJsaW5r
-ZXJjb25maWciLCAibWV0YWRhdGEiLAogICAgIm9lbSIsICJlZnMiLCAicGVy
-c2lzdCIsICJjYWNoZSIsICJhY2N0IiwgImNvbmZpZyIsICJkZWJ1Z19yYW1k
-aXNrIiwgIm9kbV9kbGttIiwgInZlbmRvcl9kbGttIiwgInN5c3RlbV9kbGtt
-IikKCi8qKiBBbmRyb2lkJ3Mgb3duIGZvbGRlcnMgYXQgdGhlIHNhbWUgcGxh
-Y2UsIGV2ZXJ5dGhpbmcgZWxzZSBhdCB+Lzxmb2xkZXIgbmFtZT47IHVuaXF1
-ZSBhbW9uZyB0aGUgc2hhcmVkIGZvbGRlcnMuICovCnByaXZhdGUgZnVuIHN1
-Z2dlc3RUYXJnZXQocGF0aDogU3RyaW5nLCB1c2VyOiBTdHJpbmcsIGJpbmRz
-OiBMaXN0PENocm9vdEJpbmQ+KTogU3RyaW5nIHsKICAgIHZhbCBjbGVhbiA9
-IHBhdGgudHJpbUVuZCgnLycpCiAgICB2YWwgdG9wID0gY2xlYW4ucmVtb3Zl
-UHJlZml4KCIvIikuc3Vic3RyaW5nQmVmb3JlKCcvJykKICAgIGlmICh0b3Ag
-aW4gQU5EUk9JRF9UT1BTICYmIENocm9vdE1hbmFnZXIuaXNQbGFpblBhdGgo
-Y2xlYW4pICYmIENocm9vdE1hbmFnZXIuYmluZFRhcmdldFByb2JsZW0oY2xl
-YW4sIHVzZXIpID09IG51bGwgJiYKICAgICAgICBiaW5kcy5ub25lIHsgaXQu
-dGFyZ2V0ID09IGNsZWFuIH0pIHJldHVybiBjbGVhbgogICAgdmFsIGJhc2Ug
-PSBjbGVhbi5zdWJzdHJpbmdBZnRlckxhc3QoJy8nKS5yZXBsYWNlKFJlZ2V4
-KCJbXkEtWmEtejAtOS5fLV0rIiksICJfIikudHJpbSgnXycsICcuJykuaWZC
-bGFuayB7ICJmb2xkZXIiIH0KICAgIHZhciBjYW5kaWRhdGUgPSAiL2hvbWUv
-JHVzZXIvJGJhc2UiCiAgICB2YXIgbiA9IDIKICAgIHdoaWxlIChiaW5kcy5h
-bnkgeyBpdC50YXJnZXQgPT0gY2FuZGlkYXRlIH0pIGNhbmRpZGF0ZSA9ICIv
-aG9tZS8kdXNlci8kYmFzZS0ke24rK30iCiAgICByZXR1cm4gY2FuZGlkYXRl
-Cn0K
+package ai.antigem.ui.settings.chroot
+
+import ai.antigem.data.local.LocalEnvironmentManager
+import ai.antigem.data.local.StoragePaths
+import ai.antigem.data.local.chroot.ChrootBind
+import ai.antigem.data.local.chroot.ChrootManager
+import androidx.compose.material3.MaterialTheme
+import ai.antigem.theme.AppColors
+import ai.antigem.ui.components.mergedIntoRow
+import ai.antigem.ui.components.toggleRowSemantics
+import ai.antigem.ui.components.rememberFilePickerLauncher
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Add
+import androidx.compose.material.icons.outlined.FolderOpen
+import androidx.compose.material3.AssistChip
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.CheckboxDefaults
+import androidx.compose.material3.Icon
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import ai.antigem.i18n.L
+import ai.antigem.ui.settings.SettingsSection
+import ai.antigem.ui.settings.search.searchableSetting
+import androidx.compose.runtime.saveable.rememberSaveable
+
+internal val FolderSaver = androidx.compose.runtime.saveable.listSaver<List<ChrootBind>, String>(
+    save = { folders -> folders.flatMap { listOf(it.source, it.target, it.readOnly.toString()) } },
+    restore = { items -> items.chunked(3).map { ChrootBind(it[0], it[1], it[2].toBoolean()) } }
+)
+
+/**
+ * The folders of the phone shared into the chroot: as many as the user likes, each with the path it gets inside
+ * Ubuntu and optionally read-only. Used by the setup page and by the chroot's settings.
+ */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun ChrootFoldersEditor(user: String, binds: List<ChrootBind>, onChange: (List<ChrootBind>) -> Unit) {
+    val context = LocalContext.current
+    var adding by rememberSaveable { mutableStateOf(false) }
+    var source by rememberSaveable { mutableStateOf("") }
+    var target by rememberSaveable { mutableStateOf("") }
+    var targetEdited by rememberSaveable { mutableStateOf(false) }
+    var readOnly by rememberSaveable { mutableStateOf(false) }
+    var pickError by rememberSaveable { mutableStateOf<String?>(null) }
+
+    fun choose(path: String, inside: String? = null, readOnlyDefault: Boolean? = null) {
+        source = path
+        pickError = null
+        if (inside != null || !targetEdited) {
+            target = inside ?: suggestTarget(path, user, binds)
+            targetEdited = inside != null
+        }
+        if (readOnlyDefault != null) readOnly = readOnlyDefault
+    }
+
+    val picker = rememberFilePickerLauncher(ActivityResultContracts.OpenDocumentTree()) { uri ->
+        if (uri == null) return@rememberFilePickerLauncher
+        val path = StoragePaths.treeUriToPath(uri)
+        if (path != null) choose(path)
+        else pickError = L.settings.chrootFoldersEditor.thatFolderIsNotOnThe
+    }
+
+    Text(
+        L.settings.chrootFoldersEditor.sharedFolders, fontSize = 16.sp, fontWeight = FontWeight.Medium, color = MaterialTheme.colorScheme.onSurface,
+        modifier = Modifier.searchableSetting(
+            SettingsSection.UBUNTU_STORAGE, L.settings.chrootFoldersEditor.sharedFolders, hint = L.settings.chrootFoldersEditor.foldersOfThePhoneYoursOr,
+            keywords = "bind mount phone directories"
+        )
+    )
+    ChrootNote(L.settings.chrootFoldersEditor.foldersOfThePhoneYoursOr)
+    Spacer(Modifier.height(4.dp))
+    if (binds.isEmpty()) Text(L.settings.chrootFoldersEditor.noneYet, fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+    binds.forEach { b ->
+        Row(Modifier.fillMaxWidth().padding(vertical = 3.dp), verticalAlignment = Alignment.CenterVertically) {
+            Column(Modifier.weight(1f)) {
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(b.target, fontSize = 12.5.sp, fontFamily = FontFamily.Monospace, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.onSurface)
+                    if (b.readOnly) { Spacer(Modifier.width(6.dp)); ChrootTag(L.settings.connections.readOnly, AppColors.info) }
+                }
+                Text(L.settings.connections.bindSource(b.source, b.target), fontSize = 11.sp, fontFamily = FontFamily.Monospace, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+            TextButton(onClick = { onChange(binds - b) }) { Text(L.common.remove, color = MaterialTheme.colorScheme.error, fontSize = 12.sp) }
+        }
+    }
+
+    if (!adding) {
+        OutlinedButton(
+            onClick = { adding = true; source = ""; target = ""; targetEdited = false; readOnly = false; pickError = null },
+            shape = RoundedCornerShape(10.dp), modifier = Modifier.searchableSetting(SettingsSection.UBUNTU_STORAGE, L.settings.chrootFoldersEditor.addAFolder).padding(top = 6.dp)
+        ) {
+            Icon(Icons.Outlined.Add, null, Modifier.size(16.dp))
+            Spacer(Modifier.width(4.dp))
+            Text(L.settings.chrootFoldersEditor.addAFolder)
+        }
+        return
+    }
+
+    val home = LocalEnvironmentManager.getHomeDir(context).absolutePath
+    Column(Modifier.fillMaxWidth().padding(top = 8.dp)) {
+        Column {
+            Text(L.settings.chrootFoldersEditor.n1TheFolderOnThePhone, fontSize = 12.5.sp, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.onSurface)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                AssistChip(onClick = { choose(home, "/home/$user/antigem_home") }, label = { Text(L.settings.chrootFoldersEditor.antigemHome) })
+                AssistChip(onClick = { choose("/storage/emulated/0/Download") }, label = { Text(L.common.download) })
+                AssistChip(onClick = { choose("/storage/emulated/0/Documents") }, label = { Text(L.settings.chrootFoldersEditor.documents) })
+                AssistChip(onClick = { choose("/storage/emulated/0/DCIM") }, label = { Text(L.settings.chrootFoldersEditor.dcim) })
+                AssistChip(onClick = { choose("/storage/emulated/0/Pictures") }, label = { Text(L.settings.chrootFoldersEditor.pictures) })
+                AssistChip(onClick = { picker.launch(null) }, label = { Text(L.settings.chrootFoldersEditor.browse) },
+                    leadingIcon = { Icon(Icons.Outlined.FolderOpen, null, Modifier.size(16.dp)) })
+            }
+            // Android's own folders, at the same place inside Ubuntu (the system ones read-only)
+            Row(verticalAlignment = Alignment.CenterVertically) {
+                Text(L.settings.chrootFoldersEditor.android, fontSize = 11.5.sp, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(end = 6.dp))
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    listOf("/system" to true, "/vendor" to true, "/apex" to true, "/product" to true, "/data/local/tmp" to false).forEach { (p, ro) ->
+                        AssistChip(onClick = { choose(p, readOnlyDefault = ro) }, label = { Text(p, fontFamily = FontFamily.Monospace, fontSize = 12.sp) })
+                    }
+                }
+            }
+            OutlinedTextField(source, { choose(it) }, label = { Text(L.settings.chrootFoldersEditor.phoneFolderAnyPath) }, singleLine = true,
+                modifier = Modifier.fillMaxWidth())
+            pickError?.let { ChrootNote(it, AppColors.warning) }
+            Spacer(Modifier.height(8.dp))
+            Text(L.settings.chrootFoldersEditor.n2WhereItShowsUpInside, fontSize = 12.5.sp, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.onSurface)
+            OutlinedTextField(target, { target = it.trim(); targetEdited = true }, label = { Text(L.settings.chrootFoldersEditor.pathInsideUbuntu) }, singleLine = true,
+                placeholder = { Text(L.settings.connections.folderHint(user)) }, modifier = Modifier.fillMaxWidth())
+            Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.toggleRowSemantics(readOnly, { readOnly = it }, role = Role.Checkbox)) {
+                Checkbox(readOnly, null, colors = CheckboxDefaults.colors(checkedColor = MaterialTheme.colorScheme.primary), modifier = Modifier.mergedIntoRow())
+                Text(L.settings.chrootFoldersEditor.readOnlyUbuntuCanReadBut, fontSize = 12.sp, color = MaterialTheme.colorScheme.onSurface)
+            }
+            val src = source.trim().trimEnd('/')
+            val dst = target.trim().trimEnd('/')
+            val problem = when {
+                src.isEmpty() -> L.settings.chrootFoldersEditor.pickOrTypeThePhoneFolder
+                !ChrootManager.isBindSource(src) -> L.settings.chrootFoldersEditor.useTheFoldersFullPathStarting
+                dst.isEmpty() -> L.settings.chrootFoldersEditor.typeWhereItShowsUpInside
+                else -> ChrootManager.bindTargetProblem(dst, user)
+                    ?: if (binds.any { it.target.trimEnd('/') == dst }) L.settings.chrootFoldersEditor.somethingIsAlreadySharedAtDst(dst) else null
+            }
+            if (problem != null) ChrootNote(problem, AppColors.warning)
+            Row(horizontalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 6.dp)) {
+                Button(
+                    onClick = { onChange(binds + ChrootBind(src, dst, readOnly)); adding = false },
+                    enabled = problem == null,
+                    colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.primary), shape = RoundedCornerShape(10.dp)
+                ) { Text(L.common.add) }
+                TextButton(onClick = { adding = false }) { Text(L.common.cancel) }
+            }
+        }
+    }
+}
+
+/** Top folders of Android's own (not Ubuntu's): shared at the same place inside Ubuntu. */
+private val ANDROID_TOPS = setOf("system", "vendor", "apex", "product", "odm", "system_ext", "data", "linkerconfig", "metadata",
+    "oem", "efs", "persist", "cache", "acct", "config", "debug_ramdisk", "odm_dlkm", "vendor_dlkm", "system_dlkm")
+
+/** Android's own folders at the same place, everything else at ~/<folder name>; unique among the shared folders. */
+private fun suggestTarget(path: String, user: String, binds: List<ChrootBind>): String {
+    val clean = path.trimEnd('/')
+    val top = clean.removePrefix("/").substringBefore('/')
+    if (top in ANDROID_TOPS && ChrootManager.isPlainPath(clean) && ChrootManager.bindTargetProblem(clean, user) == null &&
+        binds.none { it.target == clean }) return clean
+    val base = clean.substringAfterLast('/').replace(Regex("[^A-Za-z0-9._-]+"), "_").trim('_', '.').ifBlank { "folder" }
+    var candidate = "/home/$user/$base"
+    var n = 2
+    while (binds.any { it.target == candidate }) candidate = "/home/$user/$base-${n++}"
+    return candidate
+}
