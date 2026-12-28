@@ -1,21 +1,24 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmFwcGVhcmFuY2UKCmlt
-cG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLioKaW1wb3J0IGFpLmFudGln
-ZW0udWkuc2V0dGluZ3MuU2V0dGluZ3NTZWN0aW9uLioKaW1wb3J0IGFpLmFu
-dGlnZW0udWkuc2V0dGluZ3MuaG9tZS5TZXR0aW5nc0hvbWVJY29ucwppbXBv
-cnQgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5ob21lLmhvbWVBY2NlbnRzCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQoKQENv
-bXBvc2FibGUKaW50ZXJuYWwgZnVuIEFwcGVhcmFuY2VQYWdlKG9wZW46IChT
-ZXR0aW5nc1NlY3Rpb24pIC0+IFVuaXQpIHsKICAgIHZhbCAoYmx1ZSwgZ3Jl
-ZW4sIGFtYmVyLCBvcmFuZ2UsIHZpb2xldCkgPSBob21lQWNjZW50cygpCiAg
-ICB3aXRoKFNldHRpbmdzSG9tZUljb25zKSB7CiAgICAgICAgU2V0dGluZ3NS
-b3dMaXN0KGxpc3RPZigKICAgICAgICAgICAgbGlzdE9mKAogICAgICAgICAg
-ICAgICAgU2V0dGluZ3NSb3dJdGVtKFRoZW1lLCBvcmFuZ2UsIFRIRU1FUy50
-aXRsZSkgeyBvcGVuKFRIRU1FUykgfSwKICAgICAgICAgICAgICAgIFNldHRp
-bmdzUm93SXRlbShUZXh0U2l6ZSwgZ3JlZW4sIFRFWFRfU0laRS50aXRsZSkg
-eyBvcGVuKFRFWFRfU0laRSkgfSwKICAgICAgICAgICAgICAgIFNldHRpbmdz
-Um93SXRlbShGb250LCB2aW9sZXQsIENVU1RPTV9GT05UUy50aXRsZSkgeyBv
-cGVuKENVU1RPTV9GT05UUykgfSwKICAgICAgICAgICAgICAgIFNldHRpbmdz
-Um93SXRlbShHbGFzcywgYmx1ZSwgR0xBU1NfTU9USU9OLnRpdGxlKSB7IG9w
-ZW4oR0xBU1NfTU9USU9OKSB9CiAgICAgICAgICAgICksCiAgICAgICAgICAg
-IGxpc3RPZihTZXR0aW5nc1Jvd0l0ZW0oUGF3LCBhbWJlciwgUEVUUy50aXRs
-ZSkgeyBvcGVuKFBFVFMpIH0pCiAgICAgICAgKSkKICAgIH0KfQoK
+package ai.antigem.ui.settings.appearance
+
+import ai.antigem.ui.settings.*
+import ai.antigem.ui.settings.SettingsSection.*
+import ai.antigem.ui.settings.home.SettingsHomeIcons
+import ai.antigem.ui.settings.home.homeAccents
+import androidx.compose.runtime.Composable
+
+@Composable
+internal fun AppearancePage(open: (SettingsSection) -> Unit) {
+    val (blue, green, amber, orange, violet) = homeAccents()
+    with(SettingsHomeIcons) {
+        SettingsRowList(listOf(
+            listOf(
+                SettingsRowItem(Theme, orange, THEMES.title) { open(THEMES) },
+                SettingsRowItem(TextSize, green, TEXT_SIZE.title) { open(TEXT_SIZE) },
+                SettingsRowItem(Font, violet, CUSTOM_FONTS.title) { open(CUSTOM_FONTS) },
+                SettingsRowItem(Glass, blue, GLASS_MOTION.title) { open(GLASS_MOTION) }
+            ),
+            listOf(SettingsRowItem(Paw, amber, PETS.title) { open(PETS) })
+        ))
+    }
+}
+
