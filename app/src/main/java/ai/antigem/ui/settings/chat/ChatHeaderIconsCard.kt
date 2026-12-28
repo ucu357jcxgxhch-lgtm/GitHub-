@@ -1,77 +1,68 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmNoYXQKCmltcG9ydCBh
-aS5hbnRpZ2VtLmkxOG4uTAppbXBvcnQgYWkuYW50aWdlbS51aS5zZXR0aW5n
-cy5TZXR0aW5nc1NlY3Rpb24KaW1wb3J0IGFpLmFudGlnZW0udWkuc2V0dGlu
-Z3Muc2VhcmNoLnNlYXJjaGFibGVTZXR0aW5nCmltcG9ydCBhaS5hbnRpZ2Vt
-LnVpLmNvbXBvbmVudHMuY2hhdFN5bWJvbFZlY3RvcgppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC4qCmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLnJ1bnRpbWUuKgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51
-aS5Nb2RpZmllcgppbXBvcnQgdG9wLnl1a29uZ2EubWl1aXgua21wLmljb24u
-TWl1aXhJY29ucwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5p
-Y29ucy5JY29ucwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5p
-Y29ucy5vdXRsaW5lZC4qCmltcG9ydCBhaS5hbnRpZ2VtLnVpLmNvbXBvbmVu
-dHMuTmV3Q2hhdEljb24KaW1wb3J0IHRvcC55dWtvbmdhLm1pdWl4LmttcC5p
-Y29uLnN5bWJvbC5Nb3JlCgovKiogVGhlIHByZXZpZXcgaW5jbHVkZXMgdGhl
-IGZpeGVkIE1vcmUgYnV0dG9uIGFzIHdlbGwgYXMgdGhlIGNvbmZpZ3VyYWJs
-ZSBzaG9ydGN1dHMuICovCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBoZWFk
-ZXJTaG9ydGN1dEljb24oaXRlbUlkOiBTdHJpbmcpID0gd2hlbiAoaXRlbUlk
-KSB7CiAgICAibmV3Y2hhdCIgLT4gTmV3Q2hhdEljb24KICAgICJpZGUiIC0+
-IEljb25zLk91dGxpbmVkLkNvZGUKICAgICJ0ZXJtaW5hbCIgLT4gSWNvbnMu
-T3V0bGluZWQuVGVybWluYWwKICAgICJicm93c2VyIiAtPiBJY29ucy5PdXRs
-aW5lZC5MYW5ndWFnZQogICAgIm5vdGVzIiAtPiBJY29ucy5PdXRsaW5lZC5F
-ZGl0Tm90ZQogICAgImZpbGVzIiAtPiBJY29ucy5PdXRsaW5lZC5Gb2xkZXJP
-cGVuCiAgICAicnVuIiAtPiBJY29ucy5PdXRsaW5lZC5QbGF5Q2lyY2xlCiAg
-ICAibW9yZSIgLT4gY2hhdFN5bWJvbFZlY3RvcihNaXVpeEljb25zLlN5bWJv
-bC5Nb3JlKQogICAgImZ1bGxzY3JlZW4iIC0+IEljb25zLk91dGxpbmVkLkZ1
-bGxzY3JlZW4KICAgICJtaW5pbWl6ZSIgLT4gSWNvbnMuT3V0bGluZWQuTWlu
-aW1pemUKICAgICJ0ZWxlbWV0cnkiIC0+IEljb25zLk91dGxpbmVkLlNwZWVk
-CiAgICBlbHNlIC0+IEljb25zLk91dGxpbmVkLkFkZENvbW1lbnQKfQoKaW50
-ZXJuYWwgZnVuIHNob3J0Y3V0TGFiZWwoaXRlbUlkOiBTdHJpbmcpID0gd2hl
-biAoaXRlbUlkKSB7CiAgICAibmV3Y2hhdCIgLT4gTC5zZXR0aW5ncy5kaWFs
-b2cubmV3Q2hhdAogICAgImlkZSIgLT4gTC5zZXR0aW5ncy5kaWFsb2cuaWRl
-Q29kZUVkaXRvcgogICAgInRlcm1pbmFsIiAtPiBMLmNvbW1vbi50ZXJtaW5h
-bAogICAgImJyb3dzZXIiIC0+IEwuc2V0dGluZ3MuZGlhbG9nLndlYkJyb3dz
-ZXIKICAgICJub3RlcyIgLT4gTC5jb21tb24ubm90ZXNUb0RvcwogICAgImZp
-bGVzIiAtPiBMLnNldHRpbmdzLmRpYWxvZy5maWxlc0ZpbGVFeHBsb3Jlcgog
-ICAgInJ1biIgLT4gTC5zZXR0aW5ncy5kaWFsb2cucnVuQnVpbGRSdW5Db21t
-YW5kcwogICAgIm1vcmUiIC0+IEwuc2V0dGluZ3MuZGlhbG9nLmNoYXRNZW51
-SGVhZGVySXRlbQogICAgIm1pbmltaXplIiAtPiBMLmNoYXQuc2NyZWVuLm1p
-bmltaXplVG9CdWJibGUKICAgICJmdWxsc2NyZWVuIiAtPiBMLmNoYXQuc2Ny
-ZWVuLm9wZW5GdWxsU2NyZWVuCiAgICAidGVsZW1ldHJ5IiAtPiBMLmNoYXQu
-c2NyZWVuLmNoYXRUZWxlbWV0cnlUb2tlbnMKICAgIGVsc2UgLT4gaXRlbUlk
-Cn0KCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBDaGF0SGVhZGVySWNvbnND
-YXJkKGl0ZW1zOiBMaXN0PFN0cmluZz4sIG9uU2V0SXRlbXM6IChMaXN0PFN0
-cmluZz4pIC0+IFVuaXQpIHsKICAgIHZhbCBhbGwgPSBsaXN0T2YoIm5ld2No
-YXQiLCAiaWRlIiwgInRlcm1pbmFsIiwgImJyb3dzZXIiLCAibm90ZXMiLCAi
-ZmlsZXMiLCAicnVuIikKICAgIENvbHVtbihNb2RpZmllci5zZWFyY2hhYmxl
-U2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uQ0hBVF9IRUFERVIsIEwuc2V0dGlu
-Z3MuZGlhbG9nLmNoYXRIZWFkZXJJY29ucywKICAgICAgICBoaW50ID0gTC5z
-ZXR0aW5ncy5kaWFsb2cuc2hvcnRjdXRCdXR0b25zSW5UaGVDaGF0c1RvcCwg
-a2V5d29yZHMgPSAidG9wIGJhciB0b29sYmFyIGJ1dHRvbnMgc2hvcnRjdXRz
-IG1vcmUgY2hhdCBtZW51IG92ZXJmbG93IikpIHsKICAgICAgICBhaS5hbnRp
-Z2VtLnVpLnNldHRpbmdzLmNvbXBvbmVudHMuU2V0dGluZ3NHcm91cExhYmVs
-KEwuc2V0dGluZ3MuZGlhbG9nLmNoYXRIZWFkZXJJY29ucykKICAgICAgICBP
-cmRlckdyb3VwcyhpdGVtcy5maWx0ZXIgeyBpdCBpbiBhbGwgfSwgYWxsLCBm
-YWxzZSwgb25TZXRJdGVtcykgeyBpdGVtSWQgLT4KICAgICAgICAgICAgICAg
-IHZhbCB0YXJnZXQgPSB3aGVuIChpdGVtSWQpIHsKICAgICAgICAgICAgICAg
-ICAgICAibmV3Y2hhdCIgLT4gTW9kaWZpZXIuc2VhcmNoYWJsZVNldHRpbmco
-U2V0dGluZ3NTZWN0aW9uLkNIQVRfSEVBREVSLCBMLnNldHRpbmdzLmRpYWxv
-Zy5uZXdDaGF0KQogICAgICAgICAgICAgICAgICAgICJpZGUiIC0+IE1vZGlm
-aWVyLnNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5DSEFUX0hF
-QURFUiwgTC5zZXR0aW5ncy5kaWFsb2cuaWRlQ29kZUVkaXRvcikKICAgICAg
-ICAgICAgICAgICAgICAidGVybWluYWwiIC0+IE1vZGlmaWVyLnNlYXJjaGFi
-bGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5DSEFUX0hFQURFUiwgTC5jb21t
-b24udGVybWluYWwpCiAgICAgICAgICAgICAgICAgICAgImJyb3dzZXIiIC0+
-IE1vZGlmaWVyLnNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5D
-SEFUX0hFQURFUiwgTC5zZXR0aW5ncy5kaWFsb2cud2ViQnJvd3NlcikKICAg
-ICAgICAgICAgICAgICAgICAibm90ZXMiIC0+IE1vZGlmaWVyLnNlYXJjaGFi
-bGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5DSEFUX0hFQURFUiwgTC5jb21t
-b24ubm90ZXNUb0RvcykKICAgICAgICAgICAgICAgICAgICAiZmlsZXMiIC0+
-IE1vZGlmaWVyLnNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5D
-SEFUX0hFQURFUiwgTC5zZXR0aW5ncy5kaWFsb2cuZmlsZXNGaWxlRXhwbG9y
-ZXIpCiAgICAgICAgICAgICAgICAgICAgInJ1biIgLT4gTW9kaWZpZXIuc2Vh
-cmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLkNIQVRfSEVBREVSLCBM
-LnNldHRpbmdzLmRpYWxvZy5ydW5CdWlsZFJ1bkNvbW1hbmRzKQogICAgICAg
-ICAgICAgICAgICAgIGVsc2UgLT4gTW9kaWZpZXIKICAgICAgICAgICAgICAg
-IH0KICAgICAgICAgICAgT3JkZXJJdGVtKHNob3J0Y3V0TGFiZWwoaXRlbUlk
-KSwgaGVhZGVyU2hvcnRjdXRJY29uKGl0ZW1JZCksIHRhcmdldCkKICAgICAg
-ICB9CiAgICB9Cn0K
+package ai.antigem.ui.settings.chat
+
+import ai.antigem.i18n.L
+import ai.antigem.ui.settings.SettingsSection
+import ai.antigem.ui.settings.search.searchableSetting
+import ai.antigem.ui.components.chatSymbolVector
+import androidx.compose.foundation.layout.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
+import top.yukonga.miuix.kmp.icon.MiuixIcons
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.*
+import ai.antigem.ui.components.NewChatIcon
+import top.yukonga.miuix.kmp.icon.symbol.More
+
+/** The preview includes the fixed More button as well as the configurable shortcuts. */
+@Composable
+internal fun headerShortcutIcon(itemId: String) = when (itemId) {
+    "newchat" -> NewChatIcon
+    "ide" -> Icons.Outlined.Code
+    "terminal" -> Icons.Outlined.Terminal
+    "browser" -> Icons.Outlined.Language
+    "notes" -> Icons.Outlined.EditNote
+    "files" -> Icons.Outlined.FolderOpen
+    "run" -> Icons.Outlined.PlayCircle
+    "more" -> chatSymbolVector(MiuixIcons.Symbol.More)
+    "fullscreen" -> Icons.Outlined.Fullscreen
+    "minimize" -> Icons.Outlined.Minimize
+    "telemetry" -> Icons.Outlined.Speed
+    else -> Icons.Outlined.AddComment
+}
+
+internal fun shortcutLabel(itemId: String) = when (itemId) {
+    "newchat" -> L.settings.dialog.newChat
+    "ide" -> L.settings.dialog.ideCodeEditor
+    "terminal" -> L.common.terminal
+    "browser" -> L.settings.dialog.webBrowser
+    "notes" -> L.common.notesToDos
+    "files" -> L.settings.dialog.filesFileExplorer
+    "run" -> L.settings.dialog.runBuildRunCommands
+    "more" -> L.settings.dialog.chatMenuHeaderItem
+    "minimize" -> L.chat.screen.minimizeToBubble
+    "fullscreen" -> L.chat.screen.openFullScreen
+    "telemetry" -> L.chat.screen.chatTelemetryTokens
+    else -> itemId
+}
+
+@Composable
+internal fun ChatHeaderIconsCard(items: List<String>, onSetItems: (List<String>) -> Unit) {
+    val all = listOf("newchat", "ide", "terminal", "browser", "notes", "files", "run")
+    Column(Modifier.searchableSetting(SettingsSection.CHAT_HEADER, L.settings.dialog.chatHeaderIcons,
+        hint = L.settings.dialog.shortcutButtonsInTheChatsTop, keywords = "top bar toolbar buttons shortcuts more chat menu overflow")) {
+        ai.antigem.ui.settings.components.SettingsGroupLabel(L.settings.dialog.chatHeaderIcons)
+        OrderGroups(items.filter { it in all }, all, false, onSetItems) { itemId ->
+                val target = when (itemId) {
+                    "newchat" -> Modifier.searchableSetting(SettingsSection.CHAT_HEADER, L.settings.dialog.newChat)
+                    "ide" -> Modifier.searchableSetting(SettingsSection.CHAT_HEADER, L.settings.dialog.ideCodeEditor)
+                    "terminal" -> Modifier.searchableSetting(SettingsSection.CHAT_HEADER, L.common.terminal)
+                    "browser" -> Modifier.searchableSetting(SettingsSection.CHAT_HEADER, L.settings.dialog.webBrowser)
+                    "notes" -> Modifier.searchableSetting(SettingsSection.CHAT_HEADER, L.common.notesToDos)
+                    "files" -> Modifier.searchableSetting(SettingsSection.CHAT_HEADER, L.settings.dialog.filesFileExplorer)
+                    "run" -> Modifier.searchableSetting(SettingsSection.CHAT_HEADER, L.settings.dialog.runBuildRunCommands)
+                    else -> Modifier
+                }
+            OrderItem(shortcutLabel(itemId), headerShortcutIcon(itemId), target)
+        }
+    }
+}
