@@ -27,6 +27,25 @@ jobs:
           ref: antigem-import
           fetch-depth: 0
 
+      # The imported branch contains mixed/incomplete AntiGem source files.
+      # Overlay one coherent upstream snapshot before compiling, preserving this repo's CI workflow.
+      - name: Sync coherent AntiGem source snapshot
+        uses: actions/checkout@v4
+        with:
+          repository: antigem/antigem
+          ref: main
+          path: upstream-source
+          fetch-depth: 1
+
+      - name: Overlay upstream source files
+        run: |
+          rsync -a \\
+            --exclude='.git/' \\
+            --exclude='.github/' \\
+            --exclude='upstream-source/' \\
+            upstream-source/ ./
+          rm -rf upstream-source
+
       # Imported branch has .gitmodules metadata but no gitlink entries.
       # Fetch the two upstream source trees explicitly instead of git submodule update.
       - name: Checkout Termux terminal sources
