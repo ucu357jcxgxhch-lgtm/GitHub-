@@ -1,369 +1,235 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmNocm9vdAoKaW1wb3J0
-IGFpLmFudGlnZW0uZGF0YS5sb2NhbC5jaHJvb3QuQ2hyb290Q29uZmlnCmlt
-cG9ydCBhaS5hbnRpZ2VtLmRhdGEubG9jYWwuY2hyb290LkNocm9vdERuc01v
-ZGUKaW1wb3J0IGFpLmFudGlnZW0uZGF0YS5sb2NhbC5jaHJvb3QuQ2hyb290
-SW5zdGFsbAppbXBvcnQgYWkuYW50aWdlbS5kYXRhLmxvY2FsLmNocm9vdC5D
-aHJvb3RNYW5hZ2VyCmltcG9ydCBhaS5hbnRpZ2VtLmRhdGEubG9jYWwuY2hy
-b290LkNocm9vdE5zTW9kZQppbXBvcnQgYWkuYW50aWdlbS5kYXRhLmxvY2Fs
-LmNocm9vdC5DaHJvb3RQYWNrYWdlQnVuZGxlCmltcG9ydCBhaS5hbnRpZ2Vt
-LmRhdGEubG9jYWwuY2hyb290LkNocm9vdFNjcmlwdHMKaW1wb3J0IGFpLmFu
-dGlnZW0udGhlbWUuQXBwQ29sb3JzCmltcG9ydCBhaS5hbnRpZ2VtLnVpLmNv
-bXBvbmVudHMubWVyZ2VkSW50b1JvdwppbXBvcnQgYWkuYW50aWdlbS51aS5j
-b21wb25lbnRzLnRvZ2dsZVJvd1NlbWFudGljcwppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5BcnJhbmdlbWVudAppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Db2x1bW4KaW1w
-b3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuRXhwZXJp
-bWVudGFsTGF5b3V0QXBpCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5k
-YXRpb24ubGF5b3V0LkZsb3dSb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2Uu
-Zm91bmRhdGlvbi5sYXlvdXQuUm93CmltcG9ydCBhbmRyb2lkeC5jb21wb3Nl
-LmZvdW5kYXRpb24ubGF5b3V0LlNwYWNlcgppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS5mb3VuZGF0aW9uLmxheW91dC5maWxsTWF4V2lkdGgKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuaGVpZ2h0CmltcG9y
-dCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LnBhZGRpbmcK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3Vu
-ZGVkQ29ybmVyU2hhcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJp
-YWwuaWNvbnMuSWNvbnMKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJp
-YWwuaWNvbnMub3V0bGluZWQuSW52ZW50b3J5MgppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS5tYXRlcmlhbC5pY29ucy5vdXRsaW5lZC5QZXJzb24KaW1wb3J0
-IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMub3V0bGluZWQuU2V0
-dGluZ3MKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkFsZXJ0
-RGlhbG9nCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5CdXR0
-b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLkJ1dHRvbkRl
-ZmF1bHRzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5DaGVj
-a2JveAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuQ2hlY2ti
-b3hEZWZhdWx0cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMu
-T3V0bGluZWRCdXR0b24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJp
-YWwzLk91dGxpbmVkVGV4dEZpZWxkCmltcG9ydCBhbmRyb2lkeC5jb21wb3Nl
-Lm1hdGVyaWFsMy5UZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVy
-aWFsMy5UZXh0QnV0dG9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRp
-bWUuQ29tcG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1l
-LmNvbGxlY3RBc1N0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRp
-bWUuZ2V0VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5t
-dXRhYmxlU3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1l
-LnJlbWVtYmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2V0
-VmFsdWUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50Cmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29udGV4dAppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3MuUm9sZQppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS51aS50ZXh0LmZvbnQuRm9udFdlaWdodAppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS51aS50ZXh0LmlucHV0LlBhc3N3b3JkVmlzdWFs
-VHJhbnNmb3JtYXRpb24KaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5p
-dC5kcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LnNwCmltcG9y
-dCBhaS5hbnRpZ2VtLmkxOG4uTAppbXBvcnQgYWkuYW50aWdlbS51aS5zZXR0
-aW5ncy5TZXR0aW5nc1NlY3Rpb24KaW1wb3J0IGFpLmFudGlnZW0udWkuc2V0
-dGluZ3MuU2V0dGluZ3NTZWN0aW9uLioKaW1wb3J0IGFpLmFudGlnZW0udWku
-c2V0dGluZ3MuY29ubmVjdGlvbnMuKgppbXBvcnQgYWkuYW50aWdlbS51aS5z
-ZXR0aW5ncy5Mb2NhbFNldHRpbmdzUHJlc2VudGVkCmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUucmVtZW1iZXJTYXZlYWJsZQpp
-bXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5vdXRsaW5l
-ZC4qCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlh
-bFRoZW1lCmltcG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLnNlYXJjaC5T
-ZWFyY2hhYmxlU2V0dGluZwppbXBvcnQgYWkuYW50aWdlbS51aS5zZXR0aW5n
-cy5zZWFyY2guc2VhcmNoYWJsZVNldHRpbmcKCkBDb21wb3NhYmxlCmludGVy
-bmFsIGZ1biBDaHJvb3RDb25maWdTZWN0aW9uKHNlY3Rpb246IFNldHRpbmdz
-U2VjdGlvbiwgaW5zdGFsbDogQ2hyb290SW5zdGFsbCwgY29uZjogQ2hyb290
-Q29uZmlnLCBlbmFibGVkOiBCb29sZWFuLCBvblNhdmU6IChDaHJvb3RDb25m
-aWcpIC0+IFVuaXQpIHsKICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0
-LmN1cnJlbnQKICAgIHZhciBzZGNhcmQgYnkgcmVtZW1iZXJTYXZlYWJsZShj
-b25mKSB7IG11dGFibGVTdGF0ZU9mKGNvbmYubW91bnRTZGNhcmQpIH0KICAg
-IHZhciBzZGNhcmRSbyBieSByZW1lbWJlclNhdmVhYmxlKGNvbmYpIHsgbXV0
-YWJsZVN0YXRlT2YoY29uZi5zZGNhcmRSZWFkT25seSkgfQogICAgdmFyIHN0
-b3JhZ2UgYnkgcmVtZW1iZXJTYXZlYWJsZShjb25mKSB7IG11dGFibGVTdGF0
-ZU9mKGNvbmYubW91bnRTdG9yYWdlKSB9CiAgICB2YXIgZG5zQXV0byBieSBy
-ZW1lbWJlclNhdmVhYmxlKGNvbmYpIHsgbXV0YWJsZVN0YXRlT2YoY29uZi5k
-bnNNb2RlID09IENocm9vdERuc01vZGUuQVVUTykgfQogICAgdmFyIGRucyBi
-eSByZW1lbWJlclNhdmVhYmxlKGNvbmYpIHsgbXV0YWJsZVN0YXRlT2YoY29u
-Zi5jdXN0b21EbnMuam9pblRvU3RyaW5nKCIsICIpLmlmQmxhbmsgeyAiMS4x
-LjEuMSwgOC44LjguOCIgfSkgfQogICAgdmFyIHNobSBieSByZW1lbWJlclNh
-dmVhYmxlKGNvbmYpIHsgbXV0YWJsZVN0YXRlT2YoY29uZi5zaG1NYi50b1N0
-cmluZygpKSB9CiAgICB2YXIgbnMgYnkgcmVtZW1iZXJTYXZlYWJsZShjb25m
-KSB7IG11dGFibGVTdGF0ZU9mKGNvbmYubnNNb2RlKSB9CiAgICB2YXIgYmlu
-ZHMgYnkgcmVtZW1iZXJTYXZlYWJsZShjb25mLCBzdGF0ZVNhdmVyID0gRm9s
-ZGVyU2F2ZXIpIHsgbXV0YWJsZVN0YXRlT2YoY29uZi5iaW5kcykgfQogICAg
-dmFsIGluQXBwID0gQ2hyb290TWFuYWdlci5pc0luQXBwU3RvcmFnZShjb250
-ZXh0LCBpbnN0YWxsLnBhdGgpCiAgICBhaS5hbnRpZ2VtLnVpLnNldHRpbmdz
-LnNlYXJjaC5zZWFyY2hEZXBlbmRlbmN5KCFzZGNhcmQsICJzZXR0aW5ncy5j
-aHJvb3RTZXR0aW5nc1NjcmVlbnMucGhvbmVTdG9yYWdlQXRTZGNhcmQiLCBM
-LnNldHRpbmdzLmNocm9vdFNldHRpbmdzU2NyZWVucy5waG9uZVN0b3JhZ2VB
-dFNkY2FyZCkgewogICAgICAgIGl0ID09ICJzZXR0aW5ncy5jaHJvb3RTZXR0
-aW5nc1NjcmVlbnMucmVhZE9ubHlTZGNhcmQiIHx8IGl0ID09ICJzZXR0aW5n
-cy5jaHJvb3RTZXR0aW5nc1NjcmVlbnMudXNiRHJpdmVzQW5kU2RDYXJkc1N0
-b3JhZ2UiCiAgICB9CiAgICBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLnNlYXJj
-aC5zZWFyY2hEZXBlbmRlbmN5KGRuc0F1dG8sICJzZXR0aW5ncy5jaHJvb3RT
-ZXR0aW5nc1NjcmVlbnMuYXV0b21hdGljRG5zIiwgTC5zZXR0aW5ncy5jaHJv
-b3RTZXR0aW5nc1NjcmVlbnMuYXV0b21hdGljRG5zKSB7CiAgICAgICAgaXQg
-PT0gInNldHRpbmdzLmNocm9vdFNldHRpbmdzU2NyZWVucy5kbnNTZXJ2ZXJz
-IgogICAgfQogICAgdmFsIGRuc0xpc3QgPSBkbnMuc3BsaXQoJywnLCAnICcp
-Lm1hcCB7IGl0LnRyaW0oKSB9LmZpbHRlciB7IGl0LmlzTm90RW1wdHkoKSB9
-CgogICAgQ2hyb290U2VjdGlvbihMLmNvbW1vbi5zZXR0aW5ncywgTC5zZXR0
-aW5ncy5jb25uZWN0aW9ucy5jb25maWcsCiAgICAgICAgSWNvbnMuT3V0bGlu
-ZWQuU2V0dGluZ3MsIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFy
-eSkgewogICAgICAgIGlmIChzZWN0aW9uID09IFVCVU5UVV9TVE9SQUdFKSB7
-CiAgICAgICAgU2VhcmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLlVC
-VU5UVV9TVE9SQUdFLCBMLnNldHRpbmdzLmNocm9vdFNldHRpbmdzU2NyZWVu
-cy5waG9uZVN0b3JhZ2VBdFNkY2FyZCwga2V5d29yZHMgPSAiaW50ZXJuYWwg
-ZmlsZXMgbW91bnQgYW5kcm9pZCIpIHsKICAgICAgICAgICAgQ2hyb290U3dp
-dGNoUm93KEwuc2V0dGluZ3MuY2hyb290U2V0dGluZ3NTY3JlZW5zLnBob25l
-U3RvcmFnZUF0U2RjYXJkLCBudWxsLCBzZGNhcmQpIHsgc2RjYXJkID0gaXQg
-fQogICAgICAgIH0KICAgICAgICBpZiAoc2RjYXJkKSBTZWFyY2hhYmxlU2V0
-dGluZygKICAgICAgICAgICAgU2V0dGluZ3NTZWN0aW9uLlVCVU5UVV9TVE9S
-QUdFLCBMLnNldHRpbmdzLmNocm9vdFNldHRpbmdzU2NyZWVucy5yZWFkT25s
-eVNkY2FyZCwgaGludCA9IEwuc2V0dGluZ3MuY2hyb290U2V0dGluZ3NTY3Jl
-ZW5zLnByb2dyYW1zSW5UaGVDaHJvb3RDYW5ub3RDaGFuZ2UsCiAgICAgICAg
-ICAgIGtleXdvcmRzID0gIndyaXRlIHByb3RlY3Qgc3RvcmFnZSIKICAgICAg
-ICApIHsKICAgICAgICAgICAgQ2hyb290U3dpdGNoUm93KEwuc2V0dGluZ3Mu
-Y2hyb290U2V0dGluZ3NTY3JlZW5zLnJlYWRPbmx5U2RjYXJkLCBMLnNldHRp
-bmdzLmNocm9vdFNldHRpbmdzU2NyZWVucy5wcm9ncmFtc0luVGhlQ2hyb290
-Q2Fubm90Q2hhbmdlLCBzZGNhcmRSbykgeyBzZGNhcmRSbyA9IGl0IH0KICAg
-ICAgICB9CiAgICAgICAgaWYgKHNkY2FyZCkgU2VhcmNoYWJsZVNldHRpbmco
-U2V0dGluZ3NTZWN0aW9uLlVCVU5UVV9TVE9SQUdFLCBMLnNldHRpbmdzLmNo
-cm9vdFNldHRpbmdzU2NyZWVucy51c2JEcml2ZXNBbmRTZENhcmRzU3RvcmFn
-ZSwga2V5d29yZHMgPSAib3RnIGV4dGVybmFsIHZvbHVtZSBtb3VudCIpIHsK
-ICAgICAgICAgICAgQ2hyb290U3dpdGNoUm93KEwuc2V0dGluZ3MuY2hyb290
-U2V0dGluZ3NTY3JlZW5zLnVzYkRyaXZlc0FuZFNkQ2FyZHNTdG9yYWdlLAog
-ICAgICAgICAgICAgICAgaWYgKHNkY2FyZFJvKSBMLnNldHRpbmdzLmNocm9v
-dFNldHRpbmdzU2NyZWVucy5vZmZXaXRoQVJlYWRPbmx5U2RjYXJkCiAgICAg
-ICAgICAgICAgICBlbHNlIEwuc2V0dGluZ3MuY2hyb290U2V0dGluZ3NTY3Jl
-ZW5zLmV2ZXJ5Vm9sdW1lQXRTdG9yYWdlQWxzb0RyaXZlcywKICAgICAgICAg
-ICAgICAgIHN0b3JhZ2UgJiYgIXNkY2FyZFJvLCBlbmFibGVkID0gIXNkY2Fy
-ZFJvKSB7IHN0b3JhZ2UgPSBpdCB9CiAgICAgICAgfQogICAgICAgIENocm9v
-dE5vdGUoTC5zZXR0aW5ncy5jaHJvb3RTZXR0aW5nc1NjcmVlbnMudXNiRGV2
-aWNlc0ZvckZhc3Rib290QWRiU2VyaWFsKGluc3RhbGwudXNlcikpCiAgICAg
-ICAgQ2hyb290Rm9sZGVyc0VkaXRvcih1c2VyID0gaW5zdGFsbC51c2VyLCBi
-aW5kcyA9IGJpbmRzKSB7IGJpbmRzID0gaXQgfQogICAgICAgIH0gZWxzZSB7
-CiAgICAgICAgU2VhcmNoYWJsZVNldHRpbmcoCiAgICAgICAgICAgIFNldHRp
-bmdzU2VjdGlvbi5VQlVOVFVfTkVUV09SSywgTC5zZXR0aW5ncy5jaHJvb3RT
-ZXR0aW5nc1NjcmVlbnMuYXV0b21hdGljRG5zLCBoaW50ID0gTC5zZXR0aW5n
-cy5jaHJvb3RTZXR0aW5nc1NjcmVlbnMudGhlUGhvbmVzRG5zU2VydmVyc0F0
-RXZlcnksCiAgICAgICAgICAgIGtleXdvcmRzID0gIm5ldHdvcmsgcmVzb2x2
-ZXIgaW50ZXJuZXQiCiAgICAgICAgKSB7CiAgICAgICAgICAgIENocm9vdFN3
-aXRjaFJvdyhMLnNldHRpbmdzLmNocm9vdFNldHRpbmdzU2NyZWVucy5hdXRv
-bWF0aWNEbnMsIEwuc2V0dGluZ3MuY2hyb290U2V0dGluZ3NTY3JlZW5zLnRo
-ZVBob25lc0Ruc1NlcnZlcnNBdEV2ZXJ5LCBkbnNBdXRvKSB7IGRuc0F1dG8g
-PSBpdCB9CiAgICAgICAgfQogICAgICAgIGlmICghZG5zQXV0bykgT3V0bGlu
-ZWRUZXh0RmllbGQoCiAgICAgICAgICAgIGRucywgeyBkbnMgPSBpdCB9LCBs
-YWJlbCA9IHsgVGV4dChMLnNldHRpbmdzLmNocm9vdFNldHRpbmdzU2NyZWVu
-cy5kbnNTZXJ2ZXJzKSB9LCBzaW5nbGVMaW5lID0gdHJ1ZSwKICAgICAgICAg
-ICAgbW9kaWZpZXIgPSBNb2RpZmllci5zZWFyY2hhYmxlU2V0dGluZyhTZXR0
-aW5nc1NlY3Rpb24uVUJVTlRVX05FVFdPUkssIEwuc2V0dGluZ3MuY2hyb290
-U2V0dGluZ3NTY3JlZW5zLmRuc1NlcnZlcnMsIGtleXdvcmRzID0gImN1c3Rv
-bSByZXNvbHZlciBuYW1lc2VydmVyIikuZmlsbE1heFdpZHRoKCkKICAgICAg
-ICApCiAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoc2htLCB7IHNobSA9IGl0
-LmZpbHRlcihDaGFyOjppc0RpZ2l0KS50YWtlKDUpIH0sIGxhYmVsID0geyBU
-ZXh0KEwuc2V0dGluZ3MuY29ubmVjdGlvbnMuc2htKSB9LCBzaW5nbGVMaW5l
-ID0gdHJ1ZSwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5zZWFy
-Y2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uVUJVTlRVX05FVFdPUkss
-IEwuc2V0dGluZ3MuY29ubmVjdGlvbnMuc2htKS5maWxsTWF4V2lkdGgoKS5w
-YWRkaW5nKHRvcCA9IDYuZHApKQogICAgICAgIFNwYWNlcihNb2RpZmllci5o
-ZWlnaHQoNi5kcCkpCiAgICAgICAgVGV4dCgKICAgICAgICAgICAgTC5zZXR0
-aW5ncy5jaHJvb3RTZXR0aW5nc1NjcmVlbnMubW91bnROYW1lc3BhY2UsIGZv
-bnRTaXplID0gMTYuc3AsIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0Lk1lZGl1
-bSwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFj
-ZSwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5zZWFyY2hhYmxl
-U2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uVUJVTlRVX05FVFdPUkssIEwuc2V0
-dGluZ3MuY2hyb290U2V0dGluZ3NTY3JlZW5zLm1vdW50TmFtZXNwYWNlLCBr
-ZXl3b3JkcyA9ICJwcml2YXRlIGdsb2JhbCB1bnNoYXJlIikKICAgICAgICAp
-CiAgICAgICAgQ2hyb290UmFkaW9Sb3coQ2hyb290TnNNb2RlLlBSSVZBVEUu
-bGFiZWwsIEwuc2V0dGluZ3MuY2hyb290U2V0dGluZ3NTY3JlZW5zLm1vdW50
-c09ubHlJbnNpZGVUaGVDaHJvb3RzT3duLAogICAgICAgICAgICBucyA9PSBD
-aHJvb3ROc01vZGUuUFJJVkFURSkgeyBucyA9IENocm9vdE5zTW9kZS5QUklW
-QVRFIH0KICAgICAgICBDaHJvb3RSYWRpb1JvdyhDaHJvb3ROc01vZGUuR0xP
-QkFMLmxhYmVsLCBMLnNldHRpbmdzLmNocm9vdFNldHRpbmdzU2NyZWVucy5t
-b3VudHNWaXNpYmxlVG9UaGVXaG9sZVBob25lLAogICAgICAgICAgICBucyA9
-PSBDaHJvb3ROc01vZGUuR0xPQkFMLCBlbmFibGVkID0gIWluQXBwKSB7IG5z
-ID0gQ2hyb290TnNNb2RlLkdMT0JBTCB9CiAgICAgICAgU3BhY2VyKE1vZGlm
-aWVyLmhlaWdodCg2LmRwKSkKICAgICAgICB9CiAgICAgICAgdmFsIHZhbGlk
-ID0gc2VjdGlvbiA9PSBVQlVOVFVfU1RPUkFHRSB8fCAoKGRuc0F1dG8gfHwg
-KGRuc0xpc3QuaXNOb3RFbXB0eSgpICYmIGRuc0xpc3QuYWxsIHsgQ2hyb290
-TWFuYWdlci5pc0Ruc1NlcnZlcihpdCkgfSkpICYmCiAgICAgICAgICAgIChz
-aG0udG9JbnRPck51bGwoKSA/OiAwKSBpbiAxNi4uODE5MikKICAgICAgICBp
-ZiAoIXZhbGlkKSBDaHJvb3ROb3RlKGlmICgoc2htLnRvSW50T3JOdWxsKCkg
-PzogMCkgIWluIDE2Li44MTkyKSBMLnNldHRpbmdzLmNvbm5lY3Rpb25zLm1v
-dW50TGltaXQgZWxzZSBMLnNldHRpbmdzLmNocm9vdFNldHVwLmNoZWNrVGhl
-RG5zU2VydmVycywgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5lcnJvcikK
-ICAgICAgICBCdXR0b24oCiAgICAgICAgICAgIG9uQ2xpY2sgPSB7CiAgICAg
-ICAgICAgICAgICBpZiAoc2VjdGlvbiA9PSBVQlVOVFVfU1RPUkFHRSkgb25T
-YXZlKGNvbmYuY29weSgKICAgICAgICAgICAgICAgICAgICBtb3VudFNkY2Fy
-ZCA9IHNkY2FyZCwgc2RjYXJkUmVhZE9ubHkgPSBzZGNhcmRSbywgbW91bnRT
-dG9yYWdlID0gc3RvcmFnZSwgYmluZHMgPSBiaW5kcwogICAgICAgICAgICAg
-ICAgKSkgZWxzZSBvblNhdmUoY29uZi5jb3B5KAogICAgICAgICAgICAgICAg
-ICAgIG5zTW9kZSA9IG5zLAogICAgICAgICAgICAgICAgICAgIHNobU1iID0g
-c2htLnRvSW50T3JOdWxsKCk/LmNvZXJjZUluKDE2LCA4MTkyKSA/OiBjb25m
-LnNobU1iLAogICAgICAgICAgICAgICAgICAgIGRuc01vZGUgPSBpZiAoZG5z
-QXV0bykgQ2hyb290RG5zTW9kZS5BVVRPIGVsc2UgQ2hyb290RG5zTW9kZS5D
-VVNUT00sCiAgICAgICAgICAgICAgICAgICAgY3VzdG9tRG5zID0gaWYgKGRu
-c0F1dG8pIGNvbmYuY3VzdG9tRG5zIGVsc2UgZG5zTGlzdAogICAgICAgICAg
-ICAgICAgKSkKICAgICAgICAgICAgfSwKICAgICAgICAgICAgZW5hYmxlZCA9
-IGVuYWJsZWQgJiYgdmFsaWQsIGNvbG9ycyA9IEJ1dHRvbkRlZmF1bHRzLmJ1
-dHRvbkNvbG9ycyhjb250YWluZXJDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29s
-b3JTY2hlbWUucHJpbWFyeSksCiAgICAgICAgICAgIHNoYXBlID0gUm91bmRl
-ZENvcm5lclNoYXBlKDEwLmRwKSwgbW9kaWZpZXIgPSAoaWYgKHNlY3Rpb24g
-PT0gVUJVTlRVX1NUT1JBR0UpIE1vZGlmaWVyLnNlYXJjaGFibGVTZXR0aW5n
-KFNldHRpbmdzU2VjdGlvbi5VQlVOVFVfU1RPUkFHRSwgTC5zZXR0aW5ncy5j
-aHJvb3RTZXR0aW5nc1NjcmVlbnMuc2F2ZVNldHRpbmdzKQogICAgICAgICAg
-ICAgICAgZWxzZSBNb2RpZmllci5zZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5n
-c1NlY3Rpb24uVUJVTlRVX05FVFdPUkssIEwuc2V0dGluZ3MuY2hyb290U2V0
-dGluZ3NTY3JlZW5zLnNhdmVTZXR0aW5ncykpLnBhZGRpbmcodG9wID0gOC5k
-cCkKICAgICAgICApIHsgVGV4dChMLnNldHRpbmdzLmNocm9vdFNldHRpbmdz
-U2NyZWVucy5zYXZlU2V0dGluZ3MpIH0KICAgICAgICBpZiAobnMgIT0gY29u
-Zi5uc01vZGUpIENocm9vdE5vdGUoTC5zZXR0aW5ncy5jaHJvb3RTZXR0aW5n
-c1NjcmVlbnMudGhlTmFtZXNwYWNlQ2hhbmdlc0FmdGVyU3RvcEV2ZXJ5dGhp
-bmcsIEFwcENvbG9ycy53YXJuaW5nKQogICAgICAgIGlmIChiaW5kcyAhPSBj
-b25mLmJpbmRzKSBDaHJvb3ROb3RlKEwuc2V0dGluZ3MuY2hyb290U2V0dGlu
-Z3NTY3JlZW5zLnNhdmVUaGVuU3RvcEV2ZXJ5dGhpbmdTdGFydFNoYXJlZCwg
-QXBwQ29sb3JzLndhcm5pbmcpCiAgICB9Cn0KCkBPcHRJbihFeHBlcmltZW50
-YWxMYXlvdXRBcGk6OmNsYXNzKQpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4g
-Q2hyb290UGFja2FnZXNTZWN0aW9uKGluc3RhbGw6IENocm9vdEluc3RhbGwp
-IHsKICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1cnJlbnQKICAg
-IHZhciBidW5kbGVzIGJ5IHJlbWVtYmVyU2F2ZWFibGUoc3RhdGVTYXZlciA9
-IFBhY2thZ2VTYXZlcikgeyBtdXRhYmxlU3RhdGVPZihlbXB0eVNldDxDaHJv
-b3RQYWNrYWdlQnVuZGxlPigpKSB9CiAgICB2YXIgZXh0cmEgYnkgcmVtZW1i
-ZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKCIiKSB9CiAgICB2YWwgbmFt
-ZXMgPSBleHRyYS5zcGxpdChSZWdleCgiW1xccyxdKyIpKS5maWx0ZXIgeyBp
-dC5pc05vdEJsYW5rKCkgfQogICAgU2VhcmNoYWJsZVNldHRpbmcoU2V0dGlu
-Z3NTZWN0aW9uLlVCVU5UVV9QQUNLQUdFUywgTC5zZXR0aW5ncy5jaHJvb3RT
-ZXR0aW5nc1NjcmVlbnMucGFja2FnZXMsIGtleXdvcmRzID0gImFwdCBpbnN0
-YWxsIHNvZnR3YXJlIikgewogICAgICAgIENocm9vdFNlY3Rpb24oTC5zZXR0
-aW5ncy5jaHJvb3RTZXR0aW5nc1NjcmVlbnMucGFja2FnZXMsIEwuc2V0dGlu
-Z3MuY29ubmVjdGlvbnMuYXB0LCBJY29ucy5PdXRsaW5lZC5JbnZlbnRvcnky
-LCBBcHBDb2xvcnMuc3VjY2VzcykgewogICAgICAgICAgICBDaHJvb3RQYWNr
-YWdlQnVuZGxlLmVudHJpZXMuZm9yRWFjaCB7IGIgLT4KICAgICAgICAgICAg
-ICAgIFJvdyh2ZXJ0aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJW
-ZXJ0aWNhbGx5LCBtb2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgp
-LnRvZ2dsZVJvd1NlbWFudGljcyhiIGluIGJ1bmRsZXMsIHsgb24gLT4gYnVu
-ZGxlcyA9IGlmIChvbikgYnVuZGxlcyArIGIgZWxzZSBidW5kbGVzIC0gYiB9
-LCByb2xlID0gUm9sZS5DaGVja2JveCkpIHsKICAgICAgICAgICAgICAgICAg
-ICBDaGVja2JveChiIGluIGJ1bmRsZXMsIG51bGwsCiAgICAgICAgICAgICAg
-ICAgICAgICAgIGNvbG9ycyA9IENoZWNrYm94RGVmYXVsdHMuY29sb3JzKGNo
-ZWNrZWRDb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJpbWFy
-eSksIG1vZGlmaWVyID0gTW9kaWZpZXIubWVyZ2VkSW50b1JvdygpKQogICAg
-ICAgICAgICAgICAgICAgIENvbHVtbihNb2RpZmllci53ZWlnaHQoMWYpKSB7
-CiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoYi50aXRsZSwgZm9udFNp
-emUgPSAxMy5zcCwgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuU2VtaUJvbGQs
-IGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2Up
-CiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoYi5kZXNjcmlwdGlvbiwg
-Zm9udFNpemUgPSAxMS5zcCwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9y
-U2NoZW1lLm9uU3VyZmFjZVZhcmlhbnQpCiAgICAgICAgICAgICAgICAgICAg
-fQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAg
-IE91dGxpbmVkVGV4dEZpZWxkKGV4dHJhLCB7IGV4dHJhID0gaXQgfSwgbGFi
-ZWwgPSB7IFRleHQoTC5zZXR0aW5ncy5jaHJvb3RTZXR0aW5nc1NjcmVlbnMu
-cGFja2FnZXNTcGFjZVNlcGFyYXRlZCkgfSwgbW9kaWZpZXIgPSBNb2RpZmll
-ci5zZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uVUJVTlRVX1BB
-Q0tBR0VTLCBMLnNldHRpbmdzLmNocm9vdFNldHRpbmdzU2NyZWVucy5wYWNr
-YWdlc1NwYWNlU2VwYXJhdGVkKS5maWxsTWF4V2lkdGgoKSkKICAgICAgICAg
-ICAgdmFsIGJhZCA9IG5hbWVzLmZpbHRlciB7ICFDaHJvb3RTY3JpcHRzLmlz
-UGFja2FnZU5hbWUoaXQpIH0KICAgICAgICAgICAgaWYgKGJhZC5pc05vdEVt
-cHR5KCkpIENocm9vdE5vdGUoTC5zZXR0aW5ncy5jaHJvb3RTZXR0aW5nc1Nj
-cmVlbnMubm90UGFja2FnZU5hbWVzVmFsdWUoYmFkLmpvaW5Ub1N0cmluZygi
-ICIpKSwgTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5lcnJvcikKICAgICAg
-ICAgICAgRmxvd1Jvdyhob3Jpem9udGFsQXJyYW5nZW1lbnQgPSBBcnJhbmdl
-bWVudC5zcGFjZWRCeSg4LmRwKSwgdmVydGljYWxBcnJhbmdlbWVudCA9IEFy
-cmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApLCBtb2RpZmllciA9IE1vZGlmaWVy
-LnBhZGRpbmcodG9wID0gOC5kcCkpIHsKICAgICAgICAgICAgICAgIEJ1dHRv
-bigKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAg
-ICAgICAgICAgICAgICB2YWwgcGtncyA9IGJ1bmRsZXMuZmxhdE1hcCB7IGl0
-LnBhY2thZ2VzIH0gKyBuYW1lcwogICAgICAgICAgICAgICAgICAgICAgICB2
-YWwgbm9kZSA9IGJ1bmRsZXMuYW55IHsgaXQubm9kZUpzIH0KICAgICAgICAg
-ICAgICAgICAgICAgICAgQ2hyb290TWFuYWdlci5ydW5UYXNrKGNvbnRleHQs
-IEwuc2V0dGluZ3MuY2hyb290U2V0dGluZ3NTY3JlZW5zLmluc3RhbGxpbmdQ
-YWNrYWdlcykgeyBsb2cgLT4KICAgICAgICAgICAgICAgICAgICAgICAgICAg
-IENocm9vdE1hbmFnZXIuZXhlY0FzUm9vdChjb250ZXh0LCBpbnN0YWxsLnBh
-dGgsIENocm9vdFNjcmlwdHMucGFja2FnZXNTY3JpcHQocGtncywgbm9kZSwg
-dXBncmFkZSA9IGZhbHNlKSwgbG9nKQogICAgICAgICAgICAgICAgICAgICAg
-ICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGJ1bmRsZXMgPSBlbXB0eVNl
-dCgpOyBleHRyYSA9ICIiCiAgICAgICAgICAgICAgICAgICAgfSwKICAgICAg
-ICAgICAgICAgICAgICBlbmFibGVkID0gKGJ1bmRsZXMuaXNOb3RFbXB0eSgp
-IHx8IG5hbWVzLmlzTm90RW1wdHkoKSkgJiYgYmFkLmlzRW1wdHkoKSwKICAg
-ICAgICAgICAgICAgICAgICBjb2xvcnMgPSBCdXR0b25EZWZhdWx0cy5idXR0
-b25Db2xvcnMoY29udGFpbmVyQ29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9y
-U2NoZW1lLnByaW1hcnkpLCBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgx
-MC5kcCkKICAgICAgICAgICAgICAgICkgeyBUZXh0KEwuY29tbW9uLmluc3Rh
-bGwpIH0KICAgICAgICAgICAgICAgIE91dGxpbmVkQnV0dG9uKG9uQ2xpY2sg
-PSB7CiAgICAgICAgICAgICAgICAgICAgQ2hyb290TWFuYWdlci5ydW5UYXNr
-KGNvbnRleHQsIEwuc2V0dGluZ3MuY2hyb290U2V0dGluZ3NTY3JlZW5zLnVw
-ZGF0aW5nVWJ1bnR1KSB7IGxvZyAtPgogICAgICAgICAgICAgICAgICAgICAg
-ICBDaHJvb3RNYW5hZ2VyLmV4ZWNBc1Jvb3QoY29udGV4dCwgaW5zdGFsbC5w
-YXRoLCBDaHJvb3RTY3JpcHRzLnBhY2thZ2VzU2NyaXB0KGVtcHR5TGlzdCgp
-LCBub2RlSnMgPSBmYWxzZSwgdXBncmFkZSA9IHRydWUpLCBsb2cpCiAgICAg
-ICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSwgc2hhcGUgPSBS
-b3VuZGVkQ29ybmVyU2hhcGUoMTAuZHApLAogICAgICAgICAgICAgICAgbW9k
-aWZpZXIgPSBNb2RpZmllci5zZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1Nl
-Y3Rpb24uVUJVTlRVX1BBQ0tBR0VTLCBMLnNldHRpbmdzLmNocm9vdFNldHRp
-bmdzU2NyZWVucy51cGRhdGVVcGdyYWRlQWxsLCBrZXl3b3JkcyA9ICJhcHQg
-dWJ1bnR1IHBhY2thZ2VzIG5ld2VyIikpIHsgVGV4dChMLnNldHRpbmdzLmNo
-cm9vdFNldHRpbmdzU2NyZWVucy51cGRhdGVVcGdyYWRlQWxsKSB9CiAgICAg
-ICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCkBPcHRJbihFeHBlcmltZW50
-YWxMYXlvdXRBcGk6OmNsYXNzKQpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4g
-Q2hyb290VXNlclNlY3Rpb24oaW5zdGFsbDogQ2hyb290SW5zdGFsbCkgewog
-ICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudAogICAgdmFy
-IHBhc3N3b3JkIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2YoIiIpIH0K
-ICAgIHZhciBjb25maXJtIGJ5IHJlbWVtYmVyIHsgbXV0YWJsZVN0YXRlT2Yo
-ZmFsc2UpIH0KICAgIGlmIChjb25maXJtICYmIExvY2FsU2V0dGluZ3NQcmVz
-ZW50ZWQuY3VycmVudCkgQWxlcnREaWFsb2coCiAgICAgICAgb25EaXNtaXNz
-UmVxdWVzdCA9IHsgY29uZmlybSA9IGZhbHNlIH0sCiAgICAgICAgdGl0bGUg
-PSB7IFRleHQoTC5zZXR0aW5ncy5jaHJvb3RTZXR0aW5nc1NjcmVlbnMuc3Vk
-b05vUGFzc3dvcmQpIH0sCiAgICAgICAgdGV4dCA9IHsgVGV4dChMLnNldHRp
-bmdzLmNvbm5lY3Rpb25zLmNvbmZpcm1TdWRvKGluc3RhbGwudXNlciwgaW5z
-dGFsbC5wYXRoKSkgfSwKICAgICAgICBjb25maXJtQnV0dG9uID0geyBUZXh0
-QnV0dG9uKG9uQ2xpY2sgPSB7CiAgICAgICAgICAgIGNvbmZpcm0gPSBmYWxz
-ZQogICAgICAgICAgICBDaHJvb3RNYW5hZ2VyLnJ1blRhc2soY29udGV4dCwg
-TC5zZXR0aW5ncy5jaHJvb3RTZXR0aW5nc1NjcmVlbnMuc3Vkb05vUGFzc3dv
-cmQpIHsgbG9nIC0+CiAgICAgICAgICAgICAgICBDaHJvb3RNYW5hZ2VyLmV4
-ZWNBc1Jvb3QoY29udGV4dCwgaW5zdGFsbC5wYXRoLCBDaHJvb3RTY3JpcHRz
-LnN1ZG9TY3JpcHQoaW5zdGFsbC51c2VyLCB0cnVlKSwgbG9nKQogICAgICAg
-ICAgICB9CiAgICAgICAgfSkgeyBUZXh0KEwuc2V0dGluZ3MuY2hyb290U2V0
-dGluZ3NTY3JlZW5zLnN1ZG9Ob1Bhc3N3b3JkKSB9IH0sCiAgICAgICAgZGlz
-bWlzc0J1dHRvbiA9IHsgVGV4dEJ1dHRvbihvbkNsaWNrID0geyBjb25maXJt
-ID0gZmFsc2UgfSkgeyBUZXh0KEwuY29tbW9uLmNhbmNlbCkgfSB9CiAgICAp
-CiAgICBDaHJvb3RTZWN0aW9uKEwuc2V0dGluZ3MuY2hyb290U2V0dGluZ3NT
-Y3JlZW5zLnVzZXJVc2VyKGluc3RhbGwudXNlciksIEwuc2V0dGluZ3MuY29u
-bmVjdGlvbnMuYWNjb3VudFVpZChhbmRyb2lkLm9zLlByb2Nlc3MubXlVaWQo
-KSksCiAgICAgICAgSWNvbnMuT3V0bGluZWQuUGVyc29uLCBBcHBDb2xvcnMu
-YWNjZW50UGluaykgewogICAgICAgIE91dGxpbmVkVGV4dEZpZWxkKHBhc3N3
-b3JkLCB7IHBhc3N3b3JkID0gaXQucmVwbGFjZSgiXG4iLCAiIikgfSwgbGFi
-ZWwgPSB7IFRleHQoTC5zZXR0aW5ncy5jaHJvb3RTZXR0aW5nc1NjcmVlbnMu
-bmV3UGFzc3dvcmQpIH0sIHNpbmdsZUxpbmUgPSB0cnVlLAogICAgICAgICAg
-ICB2aXN1YWxUcmFuc2Zvcm1hdGlvbiA9IFBhc3N3b3JkVmlzdWFsVHJhbnNm
-b3JtYXRpb24oKSwgbW9kaWZpZXIgPSBNb2RpZmllci5zZWFyY2hhYmxlU2V0
-dGluZyhTZXR0aW5nc1NlY3Rpb24uVUJVTlRVX1BBQ0tBR0VTLCBMLnNldHRp
-bmdzLmNocm9vdFNldHRpbmdzU2NyZWVucy5uZXdQYXNzd29yZCkuZmlsbE1h
-eFdpZHRoKCkpCiAgICAgICAgRmxvd1Jvdyhob3Jpem9udGFsQXJyYW5nZW1l
-bnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSwgdmVydGljYWxBcnJh
-bmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDguZHApLCBtb2RpZmll
-ciA9IE1vZGlmaWVyLnBhZGRpbmcodG9wID0gOC5kcCkpIHsKICAgICAgICAg
-ICAgT3V0bGluZWRCdXR0b24ob25DbGljayA9IHsKICAgICAgICAgICAgICAg
-IHZhbCBwID0gcGFzc3dvcmQKICAgICAgICAgICAgICAgIHBhc3N3b3JkID0g
-IiIKICAgICAgICAgICAgICAgIENocm9vdE1hbmFnZXIucnVuVGFzayhjb250
-ZXh0LCBMLnNldHRpbmdzLmNocm9vdFNldHRpbmdzU2NyZWVucy5jaGFuZ2lu
-Z1RoZVBhc3N3b3JkKSB7IGxvZyAtPiBDaHJvb3RNYW5hZ2VyLmV4ZWNBc1Jv
-b3QoY29udGV4dCwgaW5zdGFsbC5wYXRoLCBDaHJvb3RTY3JpcHRzLnBhc3N3
-b3JkU2NyaXB0KGluc3RhbGwudXNlciwgcCksIGxvZykgfQogICAgICAgICAg
-ICB9LCBlbmFibGVkID0gcGFzc3dvcmQuaXNOb3RCbGFuaygpLCBzaGFwZSA9
-IFJvdW5kZWRDb3JuZXJTaGFwZSgxMC5kcCksCiAgICAgICAgICAgICAgICBt
-b2RpZmllciA9IE1vZGlmaWVyLnNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdz
-U2VjdGlvbi5VQlVOVFVfUEFDS0FHRVMsIEwuc2V0dGluZ3MuY2hyb290U2V0
-dGluZ3NTY3JlZW5zLnNldFBhc3N3b3JkLCBrZXl3b3JkcyA9ICJ1c2VyIGxv
-Z2luIGNoYW5nZSIpKSB7IFRleHQoTC5zZXR0aW5ncy5jaHJvb3RTZXR0aW5n
-c1NjcmVlbnMuc2V0UGFzc3dvcmQpIH0KICAgICAgICAgICAgT3V0bGluZWRC
-dXR0b24ob25DbGljayA9IHsKICAgICAgICAgICAgICAgIGNvbmZpcm0gPSB0
-cnVlCiAgICAgICAgICAgIH0sIHNoYXBlID0gUm91bmRlZENvcm5lclNoYXBl
-KDEwLmRwKSwKICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIu
-c2VhcmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLlVCVU5UVV9QQUNL
-QUdFUywgTC5zZXR0aW5ncy5jaHJvb3RTZXR0aW5nc1NjcmVlbnMuc3Vkb05v
-UGFzc3dvcmQsIGtleXdvcmRzID0gInJvb3QgYWRtaW4gbm9wYXNzd2QiKSkg
-eyBUZXh0KEwuc2V0dGluZ3MuY2hyb290U2V0dGluZ3NTY3JlZW5zLnN1ZG9O
-b1Bhc3N3b3JkKSB9CiAgICAgICAgICAgIE91dGxpbmVkQnV0dG9uKG9uQ2xp
-Y2sgPSB7CiAgICAgICAgICAgICAgICBDaHJvb3RNYW5hZ2VyLnJ1blRhc2so
-Y29udGV4dCwgTC5zZXR0aW5ncy5jaHJvb3RTZXR0aW5nc1NjcmVlbnMuc3Vk
-b0Fza1Bhc3N3b3JkKSB7IGxvZyAtPiBDaHJvb3RNYW5hZ2VyLmV4ZWNBc1Jv
-b3QoY29udGV4dCwgaW5zdGFsbC5wYXRoLCBDaHJvb3RTY3JpcHRzLnN1ZG9T
-Y3JpcHQoaW5zdGFsbC51c2VyLCBmYWxzZSksIGxvZykgfQogICAgICAgICAg
-ICB9LCBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgxMC5kcCksCiAgICAg
-ICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnNlYXJjaGFibGVTZXR0
-aW5nKFNldHRpbmdzU2VjdGlvbi5VQlVOVFVfUEFDS0FHRVMsIEwuc2V0dGlu
-Z3MuY2hyb290U2V0dGluZ3NTY3JlZW5zLnN1ZG9Bc2tQYXNzd29yZCwga2V5
-d29yZHMgPSAicm9vdCBhZG1pbiBzZWN1cmUiKSkgeyBUZXh0KEwuc2V0dGlu
-Z3MuY2hyb290U2V0dGluZ3NTY3JlZW5zLnN1ZG9Bc2tQYXNzd29yZCkgfQog
-ICAgICAgIH0KICAgICAgICBDaHJvb3ROb3RlKEwuc2V0dGluZ3MuY2hyb290
-U2V0dGluZ3NTY3JlZW5zLnN1ZG9Bc2tQYXNzd29yZE5lZWRzQVBhc3N3b3Jk
-KQogICAgfQp9Cgo=
+package ai.antigem.ui.settings.chroot
+
+import ai.antigem.data.local.chroot.ChrootConfig
+import ai.antigem.data.local.chroot.ChrootDnsMode
+import ai.antigem.data.local.chroot.ChrootInstall
+import ai.antigem.data.local.chroot.ChrootManager
+import ai.antigem.data.local.chroot.ChrootNsMode
+import ai.antigem.data.local.chroot.ChrootPackageBundle
+import ai.antigem.data.local.chroot.ChrootScripts
+import ai.antigem.theme.AppColors
+import ai.antigem.ui.components.mergedIntoRow
+import ai.antigem.ui.components.toggleRowSemantics
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Inventory2
+import androidx.compose.material.icons.outlined.Person
+import androidx.compose.material.icons.outlined.Settings
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
+import androidx.compose.material3.Checkbox
+import androidx.compose.material3.CheckboxDefaults
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import ai.antigem.i18n.L
+import ai.antigem.ui.settings.SettingsSection
+import ai.antigem.ui.settings.SettingsSection.*
+import ai.antigem.ui.settings.connections.*
+import ai.antigem.ui.settings.LocalSettingsPresented
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.material.icons.outlined.*
+import androidx.compose.material3.MaterialTheme
+import ai.antigem.ui.settings.search.SearchableSetting
+import ai.antigem.ui.settings.search.searchableSetting
+
+@Composable
+internal fun ChrootConfigSection(section: SettingsSection, install: ChrootInstall, conf: ChrootConfig, enabled: Boolean, onSave: (ChrootConfig) -> Unit) {
+    val context = LocalContext.current
+    var sdcard by rememberSaveable(conf) { mutableStateOf(conf.mountSdcard) }
+    var sdcardRo by rememberSaveable(conf) { mutableStateOf(conf.sdcardReadOnly) }
+    var storage by rememberSaveable(conf) { mutableStateOf(conf.mountStorage) }
+    var dnsAuto by rememberSaveable(conf) { mutableStateOf(conf.dnsMode == ChrootDnsMode.AUTO) }
+    var dns by rememberSaveable(conf) { mutableStateOf(conf.customDns.joinToString(", ").ifBlank { "1.1.1.1, 8.8.8.8" }) }
+    var shm by rememberSaveable(conf) { mutableStateOf(conf.shmMb.toString()) }
+    var ns by rememberSaveable(conf) { mutableStateOf(conf.nsMode) }
+    var binds by rememberSaveable(conf, stateSaver = FolderSaver) { mutableStateOf(conf.binds) }
+    val inApp = ChrootManager.isInAppStorage(context, install.path)
+    ai.antigem.ui.settings.search.searchDependency(!sdcard, "settings.chrootSettingsScreens.phoneStorageAtSdcard", L.settings.chrootSettingsScreens.phoneStorageAtSdcard) {
+        it == "settings.chrootSettingsScreens.readOnlySdcard" || it == "settings.chrootSettingsScreens.usbDrivesAndSdCardsStorage"
+    }
+    ai.antigem.ui.settings.search.searchDependency(dnsAuto, "settings.chrootSettingsScreens.automaticDns", L.settings.chrootSettingsScreens.automaticDns) {
+        it == "settings.chrootSettingsScreens.dnsServers"
+    }
+    val dnsList = dns.split(',', ' ').map { it.trim() }.filter { it.isNotEmpty() }
+
+    ChrootSection(L.common.settings, L.settings.connections.config,
+        Icons.Outlined.Settings, MaterialTheme.colorScheme.primary) {
+        if (section == UBUNTU_STORAGE) {
+        SearchableSetting(SettingsSection.UBUNTU_STORAGE, L.settings.chrootSettingsScreens.phoneStorageAtSdcard, keywords = "internal files mount android") {
+            ChrootSwitchRow(L.settings.chrootSettingsScreens.phoneStorageAtSdcard, null, sdcard) { sdcard = it }
+        }
+        if (sdcard) SearchableSetting(
+            SettingsSection.UBUNTU_STORAGE, L.settings.chrootSettingsScreens.readOnlySdcard, hint = L.settings.chrootSettingsScreens.programsInTheChrootCannotChange,
+            keywords = "write protect storage"
+        ) {
+            ChrootSwitchRow(L.settings.chrootSettingsScreens.readOnlySdcard, L.settings.chrootSettingsScreens.programsInTheChrootCannotChange, sdcardRo) { sdcardRo = it }
+        }
+        if (sdcard) SearchableSetting(SettingsSection.UBUNTU_STORAGE, L.settings.chrootSettingsScreens.usbDrivesAndSdCardsStorage, keywords = "otg external volume mount") {
+            ChrootSwitchRow(L.settings.chrootSettingsScreens.usbDrivesAndSdCardsStorage,
+                if (sdcardRo) L.settings.chrootSettingsScreens.offWithAReadOnlySdcard
+                else L.settings.chrootSettingsScreens.everyVolumeAtStorageAlsoDrives,
+                storage && !sdcardRo, enabled = !sdcardRo) { storage = it }
+        }
+        ChrootNote(L.settings.chrootSettingsScreens.usbDevicesForFastbootAdbSerial(install.user))
+        ChrootFoldersEditor(user = install.user, binds = binds) { binds = it }
+        } else {
+        SearchableSetting(
+            SettingsSection.UBUNTU_NETWORK, L.settings.chrootSettingsScreens.automaticDns, hint = L.settings.chrootSettingsScreens.thePhonesDnsServersAtEvery,
+            keywords = "network resolver internet"
+        ) {
+            ChrootSwitchRow(L.settings.chrootSettingsScreens.automaticDns, L.settings.chrootSettingsScreens.thePhonesDnsServersAtEvery, dnsAuto) { dnsAuto = it }
+        }
+        if (!dnsAuto) OutlinedTextField(
+            dns, { dns = it }, label = { Text(L.settings.chrootSettingsScreens.dnsServers) }, singleLine = true,
+            modifier = Modifier.searchableSetting(SettingsSection.UBUNTU_NETWORK, L.settings.chrootSettingsScreens.dnsServers, keywords = "custom resolver nameserver").fillMaxWidth()
+        )
+        OutlinedTextField(shm, { shm = it.filter(Char::isDigit).take(5) }, label = { Text(L.settings.connections.shm) }, singleLine = true,
+            modifier = Modifier.searchableSetting(SettingsSection.UBUNTU_NETWORK, L.settings.connections.shm).fillMaxWidth().padding(top = 6.dp))
+        Spacer(Modifier.height(6.dp))
+        Text(
+            L.settings.chrootSettingsScreens.mountNamespace, fontSize = 16.sp, fontWeight = FontWeight.Medium, color = MaterialTheme.colorScheme.onSurface,
+            modifier = Modifier.searchableSetting(SettingsSection.UBUNTU_NETWORK, L.settings.chrootSettingsScreens.mountNamespace, keywords = "private global unshare")
+        )
+        ChrootRadioRow(ChrootNsMode.PRIVATE.label, L.settings.chrootSettingsScreens.mountsOnlyInsideTheChrootsOwn,
+            ns == ChrootNsMode.PRIVATE) { ns = ChrootNsMode.PRIVATE }
+        ChrootRadioRow(ChrootNsMode.GLOBAL.label, L.settings.chrootSettingsScreens.mountsVisibleToTheWholePhone,
+            ns == ChrootNsMode.GLOBAL, enabled = !inApp) { ns = ChrootNsMode.GLOBAL }
+        Spacer(Modifier.height(6.dp))
+        }
+        val valid = section == UBUNTU_STORAGE || ((dnsAuto || (dnsList.isNotEmpty() && dnsList.all { ChrootManager.isDnsServer(it) })) &&
+            (shm.toIntOrNull() ?: 0) in 16..8192)
+        if (!valid) ChrootNote(if ((shm.toIntOrNull() ?: 0) !in 16..8192) L.settings.connections.mountLimit else L.settings.chrootSetup.checkTheDnsServers, MaterialTheme.colorScheme.error)
+        Button(
+            onClick = {
+                if (section == UBUNTU_STORAGE) onSave(conf.copy(
+                    mountSdcard = sdcard, sdcardReadOnly = sdcardRo, mountStorage = storage, binds = binds
+                )) else onSave(conf.copy(
+                    nsMode = ns,
+                    shmMb = shm.toIntOrNull()?.coerceIn(16, 8192) ?: conf.shmMb,
+                    dnsMode = if (dnsAuto) ChrootDnsMode.AUTO else ChrootDnsMode.CUSTOM,
+                    customDns = if (dnsAuto) conf.customDns else dnsList
+                ))
+            },
+            enabled = enabled && valid, colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.primary),
+            shape = RoundedCornerShape(10.dp), modifier = (if (section == UBUNTU_STORAGE) Modifier.searchableSetting(SettingsSection.UBUNTU_STORAGE, L.settings.chrootSettingsScreens.saveSettings)
+                else Modifier.searchableSetting(SettingsSection.UBUNTU_NETWORK, L.settings.chrootSettingsScreens.saveSettings)).padding(top = 8.dp)
+        ) { Text(L.settings.chrootSettingsScreens.saveSettings) }
+        if (ns != conf.nsMode) ChrootNote(L.settings.chrootSettingsScreens.theNamespaceChangesAfterStopEverything, AppColors.warning)
+        if (binds != conf.binds) ChrootNote(L.settings.chrootSettingsScreens.saveThenStopEverythingStartShared, AppColors.warning)
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun ChrootPackagesSection(install: ChrootInstall) {
+    val context = LocalContext.current
+    var bundles by rememberSaveable(stateSaver = PackageSaver) { mutableStateOf(emptySet<ChrootPackageBundle>()) }
+    var extra by rememberSaveable { mutableStateOf("") }
+    val names = extra.split(Regex("[\\s,]+")).filter { it.isNotBlank() }
+    SearchableSetting(SettingsSection.UBUNTU_PACKAGES, L.settings.chrootSettingsScreens.packages, keywords = "apt install software") {
+        ChrootSection(L.settings.chrootSettingsScreens.packages, L.settings.connections.apt, Icons.Outlined.Inventory2, AppColors.success) {
+            ChrootPackageBundle.entries.forEach { b ->
+                Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth().toggleRowSemantics(b in bundles, { on -> bundles = if (on) bundles + b else bundles - b }, role = Role.Checkbox)) {
+                    Checkbox(b in bundles, null,
+                        colors = CheckboxDefaults.colors(checkedColor = MaterialTheme.colorScheme.primary), modifier = Modifier.mergedIntoRow())
+                    Column(Modifier.weight(1f)) {
+                        Text(b.title, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.onSurface)
+                        Text(b.description, fontSize = 11.sp, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+            }
+            OutlinedTextField(extra, { extra = it }, label = { Text(L.settings.chrootSettingsScreens.packagesSpaceSeparated) }, modifier = Modifier.searchableSetting(SettingsSection.UBUNTU_PACKAGES, L.settings.chrootSettingsScreens.packagesSpaceSeparated).fillMaxWidth())
+            val bad = names.filter { !ChrootScripts.isPackageName(it) }
+            if (bad.isNotEmpty()) ChrootNote(L.settings.chrootSettingsScreens.notPackageNamesValue(bad.joinToString(" ")), MaterialTheme.colorScheme.error)
+            FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
+                Button(
+                    onClick = {
+                        val pkgs = bundles.flatMap { it.packages } + names
+                        val node = bundles.any { it.nodeJs }
+                        ChrootManager.runTask(context, L.settings.chrootSettingsScreens.installingPackages) { log ->
+                            ChrootManager.execAsRoot(context, install.path, ChrootScripts.packagesScript(pkgs, node, upgrade = false), log)
+                        }
+                        bundles = emptySet(); extra = ""
+                    },
+                    enabled = (bundles.isNotEmpty() || names.isNotEmpty()) && bad.isEmpty(),
+                    colors = ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.primary), shape = RoundedCornerShape(10.dp)
+                ) { Text(L.common.install) }
+                OutlinedButton(onClick = {
+                    ChrootManager.runTask(context, L.settings.chrootSettingsScreens.updatingUbuntu) { log ->
+                        ChrootManager.execAsRoot(context, install.path, ChrootScripts.packagesScript(emptyList(), nodeJs = false, upgrade = true), log)
+                    }
+                }, shape = RoundedCornerShape(10.dp),
+                modifier = Modifier.searchableSetting(SettingsSection.UBUNTU_PACKAGES, L.settings.chrootSettingsScreens.updateUpgradeAll, keywords = "apt ubuntu packages newer")) { Text(L.settings.chrootSettingsScreens.updateUpgradeAll) }
+            }
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun ChrootUserSection(install: ChrootInstall) {
+    val context = LocalContext.current
+    var password by remember { mutableStateOf("") }
+    var confirm by remember { mutableStateOf(false) }
+    if (confirm && LocalSettingsPresented.current) AlertDialog(
+        onDismissRequest = { confirm = false },
+        title = { Text(L.settings.chrootSettingsScreens.sudoNoPassword) },
+        text = { Text(L.settings.connections.confirmSudo(install.user, install.path)) },
+        confirmButton = { TextButton(onClick = {
+            confirm = false
+            ChrootManager.runTask(context, L.settings.chrootSettingsScreens.sudoNoPassword) { log ->
+                ChrootManager.execAsRoot(context, install.path, ChrootScripts.sudoScript(install.user, true), log)
+            }
+        }) { Text(L.settings.chrootSettingsScreens.sudoNoPassword) } },
+        dismissButton = { TextButton(onClick = { confirm = false }) { Text(L.common.cancel) } }
+    )
+    ChrootSection(L.settings.chrootSettingsScreens.userUser(install.user), L.settings.connections.accountUid(android.os.Process.myUid()),
+        Icons.Outlined.Person, AppColors.accentPink) {
+        OutlinedTextField(password, { password = it.replace("\n", "") }, label = { Text(L.settings.chrootSettingsScreens.newPassword) }, singleLine = true,
+            visualTransformation = PasswordVisualTransformation(), modifier = Modifier.searchableSetting(SettingsSection.UBUNTU_PACKAGES, L.settings.chrootSettingsScreens.newPassword).fillMaxWidth())
+        FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(8.dp), modifier = Modifier.padding(top = 8.dp)) {
+            OutlinedButton(onClick = {
+                val p = password
+                password = ""
+                ChrootManager.runTask(context, L.settings.chrootSettingsScreens.changingThePassword) { log -> ChrootManager.execAsRoot(context, install.path, ChrootScripts.passwordScript(install.user, p), log) }
+            }, enabled = password.isNotBlank(), shape = RoundedCornerShape(10.dp),
+                modifier = Modifier.searchableSetting(SettingsSection.UBUNTU_PACKAGES, L.settings.chrootSettingsScreens.setPassword, keywords = "user login change")) { Text(L.settings.chrootSettingsScreens.setPassword) }
+            OutlinedButton(onClick = {
+                confirm = true
+            }, shape = RoundedCornerShape(10.dp),
+                modifier = Modifier.searchableSetting(SettingsSection.UBUNTU_PACKAGES, L.settings.chrootSettingsScreens.sudoNoPassword, keywords = "root admin nopasswd")) { Text(L.settings.chrootSettingsScreens.sudoNoPassword) }
+            OutlinedButton(onClick = {
+                ChrootManager.runTask(context, L.settings.chrootSettingsScreens.sudoAskPassword) { log -> ChrootManager.execAsRoot(context, install.path, ChrootScripts.sudoScript(install.user, false), log) }
+            }, shape = RoundedCornerShape(10.dp),
+                modifier = Modifier.searchableSetting(SettingsSection.UBUNTU_PACKAGES, L.settings.chrootSettingsScreens.sudoAskPassword, keywords = "root admin secure")) { Text(L.settings.chrootSettingsScreens.sudoAskPassword) }
+        }
+        ChrootNote(L.settings.chrootSettingsScreens.sudoAskPasswordNeedsAPassword)
+    }
+}
+
