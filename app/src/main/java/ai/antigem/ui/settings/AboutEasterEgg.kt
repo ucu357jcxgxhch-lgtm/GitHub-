@@ -1,141 +1,147 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYWkuYW50
-aWdlbS5pMThuLkwKaW1wb3J0IGFpLmFudGlnZW0udGhlbWUuQXBwQ29sb3Jz
-CmltcG9ydCBhaS5hbnRpZ2VtLnRoZW1lLkNsYXVkZVRlcnJhY290dGEKaW1w
-b3J0IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLkFuaW1hdGVkVmlzaWJp
-bGl0eQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uY29yZS50
-d2VlbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5hbmltYXRpb24uZmFkZUlu
-CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5mYWRlT3V0Cmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLmFuaW1hdGlvbi5zY2FsZUluCmltcG9y
-dCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uQ2FudmFzCmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZAppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJvcmRlcgppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5Cb3gKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuZmlsbE1heFNpemUK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQucGFk
-ZGluZwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBl
-LlJvdW5kZWRDb3JuZXJTaGFwZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5t
-YXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9z
-ZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50
-aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGlt
-ZS5MYXVuY2hlZEVmZmVjdAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50
-aW1lLmdldFZhbHVlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUu
-bXV0YWJsZUZsb2F0U3RhdGVPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5y
-dW50aW1lLm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3Nl
-LnJ1bnRpbWUucmVtZW1iZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVu
-dGltZS5zZXRWYWx1ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1l
-LndpdGhGcmFtZU5hbm9zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFs
-aWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgpp
-bXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9tZXRyeS5PZmZzZXQKaW1w
-b3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuQ29sb3IKaW1wb3J0
-IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhpY3MuUGF0aAppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5kcmF3c2NvcGUuU3Ryb2tlCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNzLmRyYXdzY29wZS5y
-b3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0uTG9j
-YWxDb250ZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9u
-dC5Gb250V2VpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQu
-c3R5bGUuVGV4dEFsaWduCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVu
-aXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAppbXBv
-cnQga290bGlueC5jb3JvdXRpbmVzLmRlbGF5CmltcG9ydCBrb3RsaW4ucmFu
-ZG9tLlJhbmRvbQoKLyoqIEhvdyBsb25nIHRoZSBnZW1zIGZhbGwsIGFuZCBo
-b3cgbG9uZyB0aGUgbWVzc2FnZSBzdGF5cyBhZnRlciB0aGV5IGxhbmQuICov
-CnByaXZhdGUgY29uc3QgdmFsIFJBSU5fTVMgPSAzMjAwTApwcml2YXRlIGNv
-bnN0IHZhbCBNRVNTQUdFX01TID0gMjYwMEwKCnByaXZhdGUgY2xhc3MgR2Vt
-KHZhbCB4OiBGbG9hdCwgdmFsIGRlbGF5OiBGbG9hdCwgdmFsIHNwZWVkOiBG
-bG9hdCwgdmFsIHNpemU6IEZsb2F0LCB2YWwgc3BpbjogRmxvYXQsIHZhbCBj
-b2xvcjogQ29sb3IpCgovKiogQW5pbWF0aW9ucyBhcmUgb2ZmIGluIHRoZSBw
-aG9uZSdzIHNldHRpbmdzIChEZXZlbG9wZXIgb3B0aW9ucyDihpIgQW5pbWF0
-b3IgZHVyYXRpb24gc2NhbGUgMCk6IG5vIHJhaW4sIG9ubHkgdGhlIG1lc3Nh
-Z2UuICovCmludGVybmFsIGZ1biBhbmltYXRpb25zT2ZmKGNvbnRleHQ6IGFu
-ZHJvaWQuY29udGVudC5Db250ZXh0KTogQm9vbGVhbiA9IHJ1bkNhdGNoaW5n
-IHsKICAgIGFuZHJvaWQucHJvdmlkZXIuU2V0dGluZ3MuR2xvYmFsLmdldEZs
-b2F0KGNvbnRleHQuY29udGVudFJlc29sdmVyLCBhbmRyb2lkLnByb3ZpZGVy
-LlNldHRpbmdzLkdsb2JhbC5BTklNQVRPUl9EVVJBVElPTl9TQ0FMRSwgMWYp
-ID09IDBmCn0uZ2V0T3JEZWZhdWx0KGZhbHNlKQoKLyoqCiAqIFRoZSBlYXN0
-ZXIgZWdnIChBYm91dDogdGFwIHRoZSBiaWcgaWNvbiA1IHRpbWVzKTogZ2Vt
-cyByYWluIG92ZXIgdGhlIHBhZ2UsIHRoZW4gYSBoaWRkZW4gbWVzc2FnZS4g
-RXhpc3RzIG9ubHkgd2hpbGUKICogaXQgcGxheXM7IGl0IG5ldmVyIHRha2Vz
-IHRvdWNoZXMgZXhjZXB0IHRoZSBtZXNzYWdlLiBbb25Eb25lXSAodGhlIG1l
-c3NhZ2UncyB0aW1lIGlzIHVwLCBvciBpdCB3YXMgdGFwcGVkKTogdGhlCiAq
-IGNhbGxlciBvcGVucyB0aGUgR2VtIFZhdWx0IGdhbWUuCiAqLwpAQ29tcG9z
-YWJsZQppbnRlcm5hbCBmdW4gR2VtUmFpbkVhc3RlckVnZyhvbkRvbmU6ICgp
-IC0+IFVuaXQpIHsKICAgIHZhbCBjb250ZXh0ID0gTG9jYWxDb250ZXh0LmN1
-cnJlbnQKICAgIHZhbCBub0FuaW1hdGlvbnMgPSByZW1lbWJlciB7IGFuaW1h
-dGlvbnNPZmYoY29udGV4dCkgfQogICAgdmFsIHBhbGV0dGUgPSBsaXN0T2Yo
-Q2xhdWRlVGVycmFjb3R0YSwgQXBwQ29sb3JzLmFjY2VudFBpbmssIEFwcENv
-bG9ycy5hY2NlbnRUZWFsLCBBcHBDb2xvcnMuYWNjZW50SW5kaWdvLCBBcHBD
-b2xvcnMuc3VjY2VzcywgQXBwQ29sb3JzLmluZm8pCiAgICB2YWwgZ2VtcyA9
-IHJlbWVtYmVyIHsKICAgICAgICB2YWwgciA9IFJhbmRvbShTeXN0ZW0ubmFu
-b1RpbWUoKSkKICAgICAgICBMaXN0KGlmIChub0FuaW1hdGlvbnMpIDAgZWxz
-ZSAzOCkgewogICAgICAgICAgICBHZW0oCiAgICAgICAgICAgICAgICB4ID0g
-ci5uZXh0RmxvYXQoKSwKICAgICAgICAgICAgICAgIGRlbGF5ID0gci5uZXh0
-RmxvYXQoKSAqIDAuNDVmLAogICAgICAgICAgICAgICAgc3BlZWQgPSAwLjc1
-ZiArIHIubmV4dEZsb2F0KCkgKiAwLjZmLAogICAgICAgICAgICAgICAgc2l6
-ZSA9IDEwZiArIHIubmV4dEZsb2F0KCkgKiAxNGYsCiAgICAgICAgICAgICAg
-ICBzcGluID0gKHIubmV4dEZsb2F0KCkgLSAwLjVmKSAqIDcyMGYsCiAgICAg
-ICAgICAgICAgICBjb2xvciA9IHBhbGV0dGVbci5uZXh0SW50KHBhbGV0dGUu
-c2l6ZSldCiAgICAgICAgICAgICkKICAgICAgICB9CiAgICB9CiAgICAvLyAw
-IOKGkiAxIG92ZXIgdGhlIHJhaW4KICAgIHZhciBwcm9ncmVzcyBieSByZW1l
-bWJlciB7IG11dGFibGVGbG9hdFN0YXRlT2YoMGYpIH0KICAgIHZhciBzaG93
-TWVzc2FnZSBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9
-CgogICAgTGF1bmNoZWRFZmZlY3QoVW5pdCkgewogICAgICAgIGlmICghbm9B
-bmltYXRpb25zKSB7CiAgICAgICAgICAgIHZhbCBzdGFydCA9IHdpdGhGcmFt
-ZU5hbm9zIHsgaXQgfQogICAgICAgICAgICB3aGlsZSAocHJvZ3Jlc3MgPCAx
-ZikgewogICAgICAgICAgICAgICAgd2l0aEZyYW1lTmFub3MgeyBub3cgLT4g
-cHJvZ3Jlc3MgPSAoKG5vdyAtIHN0YXJ0KSAvIDFfMDAwXzAwMGYgLyBSQUlO
-X01TKS5jb2VyY2VBdE1vc3QoMWYpIH0KICAgICAgICAgICAgICAgIGlmIChw
-cm9ncmVzcyA+IDAuMzVmKSBzaG93TWVzc2FnZSA9IHRydWUKICAgICAgICAg
-ICAgfQogICAgICAgIH0KICAgICAgICBzaG93TWVzc2FnZSA9IHRydWUKICAg
-ICAgICBkZWxheShNRVNTQUdFX01TKQogICAgICAgIG9uRG9uZSgpCiAgICB9
-CgogICAgQm94KE1vZGlmaWVyLmZpbGxNYXhTaXplKCkpIHsKICAgICAgICBp
-ZiAoZ2Vtcy5pc05vdEVtcHR5KCkgJiYgcHJvZ3Jlc3MgPCAxZikgewogICAg
-ICAgICAgICBDYW52YXMoTW9kaWZpZXIuZmlsbE1heFNpemUoKSkgewogICAg
-ICAgICAgICAgICAgdmFsIGRlbnNpdHkgPSB0aGlzLmRlbnNpdHkKICAgICAg
-ICAgICAgICAgIGdlbXMuZm9yRWFjaCB7IGcgLT4KICAgICAgICAgICAgICAg
-ICAgICB2YWwgdCA9ICgocHJvZ3Jlc3MgLSBnLmRlbGF5KSAvICgxZiAtIGcu
-ZGVsYXkpKS5jb2VyY2VJbigwZiwgMWYpICogZy5zcGVlZAogICAgICAgICAg
-ICAgICAgICAgIGlmICh0IDw9IDBmIHx8IHQgPiAxLjFmKSByZXR1cm5AZm9y
-RWFjaAogICAgICAgICAgICAgICAgICAgIHZhbCBzID0gZy5zaXplICogZGVu
-c2l0eQogICAgICAgICAgICAgICAgICAgIHZhbCBjZW50ZXIgPSBPZmZzZXQo
-Zy54ICogc2l6ZS53aWR0aCwgLXMgKyB0ICogKHNpemUuaGVpZ2h0ICsgMiAq
-IHMpKQogICAgICAgICAgICAgICAgICAgIC8vIGZhZGVzIG91dCBhdCB0aGUg
-dmVyeSBlbmQKICAgICAgICAgICAgICAgICAgICB2YWwgYWxwaGEgPSAoMWYg
-LSAoKHByb2dyZXNzIC0gMC44NWYpIC8gMC4xNWYpLmNvZXJjZUluKDBmLCAx
-ZikpICogMC45ZgogICAgICAgICAgICAgICAgICAgIHJvdGF0ZShnLnNwaW4g
-KiB0LCBjZW50ZXIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHBh
-dGggPSBnZW1QYXRoKGNlbnRlciwgcykKICAgICAgICAgICAgICAgICAgICAg
-ICAgZHJhd1BhdGgocGF0aCwgZy5jb2xvci5jb3B5KGFscGhhID0gYWxwaGEp
-KQogICAgICAgICAgICAgICAgICAgICAgICBkcmF3UGF0aChwYXRoLCBDb2xv
-ci5XaGl0ZS5jb3B5KGFscGhhID0gYWxwaGEgKiAwLjQ1ZiksIHN0eWxlID0g
-U3Ryb2tlKHdpZHRoID0gMS4yZiAqIGRlbnNpdHkpKQogICAgICAgICAgICAg
-ICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAg
-ICAgIH0KICAgICAgICBBbmltYXRlZFZpc2liaWxpdHkoCiAgICAgICAgICAg
-IHZpc2libGUgPSBzaG93TWVzc2FnZSwKICAgICAgICAgICAgZW50ZXIgPSBm
-YWRlSW4odHdlZW4oMzUwKSkgKyBzY2FsZUluKHR3ZWVuKDM1MCksIGluaXRp
-YWxTY2FsZSA9IDAuOWYpLAogICAgICAgICAgICBleGl0ID0gZmFkZU91dCh0
-d2VlbigyMDApKSwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5h
-bGlnbihBbGlnbm1lbnQuQ2VudGVyKQogICAgICAgICkgewogICAgICAgICAg
-ICB2YWwgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMTguZHApCiAgICAg
-ICAgICAgIFRleHQoCiAgICAgICAgICAgICAgICBMLnNldHRpbmdzLmRldmVs
-b3Blci5lZ2dNZXNzYWdlLAogICAgICAgICAgICAgICAgZm9udFNpemUgPSAx
-NS5zcCwKICAgICAgICAgICAgICAgIGZvbnRXZWlnaHQgPSBGb250V2VpZ2h0
-LlNlbWlCb2xkLAogICAgICAgICAgICAgICAgdGV4dEFsaWduID0gVGV4dEFs
-aWduLkNlbnRlciwKICAgICAgICAgICAgICAgIGNvbG9yID0gTWF0ZXJpYWxU
-aGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2UsCiAgICAgICAgICAgICAgICBt
-b2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAgLnBhZGRp
-bmcoMzIuZHApCiAgICAgICAgICAgICAgICAgICAgLmJhY2tncm91bmQoTWF0
-ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlLmNvcHkoYWxwaGEgPSAw
-Ljk2ZiksIHNoYXBlKQogICAgICAgICAgICAgICAgICAgIC5ib3JkZXIoMS5k
-cCwgQ2xhdWRlVGVycmFjb3R0YS5jb3B5KGFscGhhID0gMC41ZiksIHNoYXBl
-KQogICAgICAgICAgICAgICAgICAgIC5jbGlja2FibGUgeyBvbkRvbmUoKSB9
-CiAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDIy
-LmRwLCB2ZXJ0aWNhbCA9IDE4LmRwKQogICAgICAgICAgICApCiAgICAgICAg
-fQogICAgfQp9CgovKiogQSBjdXQgZ2VtOiBhIGZsYXQgdG9wLCBhIGNyb3du
-IGFuZCBhIHBvaW50IGF0IHRoZSBib3R0b20sIFtzXSB3aWRlIGFyb3VuZCBb
-Y10uICovCmludGVybmFsIGZ1biBnZW1QYXRoKGM6IE9mZnNldCwgczogRmxv
-YXQpOiBQYXRoID0gUGF0aCgpLmFwcGx5IHsKICAgIHZhbCBoID0gcyAqIDAu
-NWYKICAgIG1vdmVUbyhjLnggLSBoICogMC41NWYsIGMueSAtIGggKiAwLjdm
-KQogICAgbGluZVRvKGMueCArIGggKiAwLjU1ZiwgYy55IC0gaCAqIDAuN2Yp
-CiAgICBsaW5lVG8oYy54ICsgaCwgYy55IC0gaCAqIDAuMTVmKQogICAgbGlu
-ZVRvKGMueCwgYy55ICsgaCkKICAgIGxpbmVUbyhjLnggLSBoLCBjLnkgLSBo
-ICogMC4xNWYpCiAgICBjbG9zZSgpCn0K
+package ai.antigem.ui.settings
+
+import ai.antigem.i18n.L
+import ai.antigem.theme.AppColors
+import ai.antigem.theme.ClaudeTerracotta
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.runtime.withFrameNanos
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.rotate
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.delay
+import kotlin.random.Random
+
+/** How long the gems fall, and how long the message stays after they land. */
+private const val RAIN_MS = 3200L
+private const val MESSAGE_MS = 2600L
+
+private class Gem(val x: Float, val delay: Float, val speed: Float, val size: Float, val spin: Float, val color: Color)
+
+/** Animations are off in the phone's settings (Developer options → Animator duration scale 0): no rain, only the message. */
+internal fun animationsOff(context: android.content.Context): Boolean = runCatching {
+    android.provider.Settings.Global.getFloat(context.contentResolver, android.provider.Settings.Global.ANIMATOR_DURATION_SCALE, 1f) == 0f
+}.getOrDefault(false)
+
+/**
+ * The easter egg (About: tap the big icon 5 times): gems rain over the page, then a hidden message. Exists only while
+ * it plays; it never takes touches except the message. [onDone] (the message's time is up, or it was tapped): the
+ * caller opens the Gem Vault game.
+ */
+@Composable
+internal fun GemRainEasterEgg(onDone: () -> Unit) {
+    val context = LocalContext.current
+    val noAnimations = remember { animationsOff(context) }
+    val palette = listOf(ClaudeTerracotta, AppColors.accentPink, AppColors.accentTeal, AppColors.accentIndigo, AppColors.success, AppColors.info)
+    val gems = remember {
+        val r = Random(System.nanoTime())
+        List(if (noAnimations) 0 else 38) {
+            Gem(
+                x = r.nextFloat(),
+                delay = r.nextFloat() * 0.45f,
+                speed = 0.75f + r.nextFloat() * 0.6f,
+                size = 10f + r.nextFloat() * 14f,
+                spin = (r.nextFloat() - 0.5f) * 720f,
+                color = palette[r.nextInt(palette.size)]
+            )
+        }
+    }
+    // 0 → 1 over the rain
+    var progress by remember { mutableFloatStateOf(0f) }
+    var showMessage by remember { mutableStateOf(false) }
+
+    LaunchedEffect(Unit) {
+        if (!noAnimations) {
+            val start = withFrameNanos { it }
+            while (progress < 1f) {
+                withFrameNanos { now -> progress = ((now - start) / 1_000_000f / RAIN_MS).coerceAtMost(1f) }
+                if (progress > 0.35f) showMessage = true
+            }
+        }
+        showMessage = true
+        delay(MESSAGE_MS)
+        onDone()
+    }
+
+    Box(Modifier.fillMaxSize()) {
+        if (gems.isNotEmpty() && progress < 1f) {
+            Canvas(Modifier.fillMaxSize()) {
+                val density = this.density
+                gems.forEach { g ->
+                    val t = ((progress - g.delay) / (1f - g.delay)).coerceIn(0f, 1f) * g.speed
+                    if (t <= 0f || t > 1.1f) return@forEach
+                    val s = g.size * density
+                    val center = Offset(g.x * size.width, -s + t * (size.height + 2 * s))
+                    // fades out at the very end
+                    val alpha = (1f - ((progress - 0.85f) / 0.15f).coerceIn(0f, 1f)) * 0.9f
+                    rotate(g.spin * t, center) {
+                        val path = gemPath(center, s)
+                        drawPath(path, g.color.copy(alpha = alpha))
+                        drawPath(path, Color.White.copy(alpha = alpha * 0.45f), style = Stroke(width = 1.2f * density))
+                    }
+                }
+            }
+        }
+        AnimatedVisibility(
+            visible = showMessage,
+            enter = fadeIn(tween(350)) + scaleIn(tween(350), initialScale = 0.9f),
+            exit = fadeOut(tween(200)),
+            modifier = Modifier.align(Alignment.Center)
+        ) {
+            val shape = RoundedCornerShape(18.dp)
+            Text(
+                L.settings.developer.eggMessage,
+                fontSize = 15.sp,
+                fontWeight = FontWeight.SemiBold,
+                textAlign = TextAlign.Center,
+                color = MaterialTheme.colorScheme.onSurface,
+                modifier = Modifier
+                    .padding(32.dp)
+                    .background(MaterialTheme.colorScheme.surface.copy(alpha = 0.96f), shape)
+                    .border(1.dp, ClaudeTerracotta.copy(alpha = 0.5f), shape)
+                    .clickable { onDone() }
+                    .padding(horizontal = 22.dp, vertical = 18.dp)
+            )
+        }
+    }
+}
+
+/** A cut gem: a flat top, a crown and a point at the bottom, [s] wide around [c]. */
+internal fun gemPath(c: Offset, s: Float): Path = Path().apply {
+    val h = s * 0.5f
+    moveTo(c.x - h * 0.55f, c.y - h * 0.7f)
+    lineTo(c.x + h * 0.55f, c.y - h * 0.7f)
+    lineTo(c.x + h, c.y - h * 0.15f)
+    lineTo(c.x, c.y + h)
+    lineTo(c.x - h, c.y - h * 0.15f)
+    close()
+}
