@@ -1,174 +1,153 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmNvbXBvbmVudHMKCmlt
-cG9ydCBhaS5hbnRpZ2VtLmkxOG4uTAppbXBvcnQgYWkuYW50aWdlbS51aS5z
-ZXR0aW5ncy5zZWFyY2guTG9jYWxTZXR0aW5nc1NlYXJjaE5hdgppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC4qCmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uQ2FudmFzCmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZAppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLkNpcmNsZVNoYXBlCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdlb21ldHJ5Lk9mZnNldAppbXBv
-cnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5TdHJva2VDYXAKaW1w
-b3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5MYXlvdXREaXJlY3Rpb24K
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS51aS50ZXh0LmZvbnQuRm9udFdlaWdodAppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3MuY2xlYXJBbmRTZXRTZW1h
-bnRpY3MKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXp5
-Lml0ZW1zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF6
-eS5yZW1lbWJlckxhenlMaXN0U3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBv
-c2UuZm91bmRhdGlvbi50ZXh0LktleWJvYXJkT3B0aW9ucwppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5JY29ucwppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5vdXRsaW5lZC5BZGQKaW1w
-b3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMub3V0bGluZWQu
-UmVtb3ZlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy4qCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuKgppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBv
-c2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc2Vt
-YW50aWNzLmNvbnRlbnREZXNjcmlwdGlvbgppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS51aS5zZW1hbnRpY3Muc2VtYW50aWNzCmltcG9ydCBhbmRyb2lkeC5j
-b21wb3NlLnVpLnNlbWFudGljcy5zdGF0ZURlc2NyaXB0aW9uCmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuS2V5Ym9hcmRUeXBlCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuaW5wdXQuUGFzc3dvcmRW
-aXN1YWxUcmFuc2Zvcm1hdGlvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51
-aS50ZXh0LmlucHV0LlZpc3VhbFRyYW5zZm9ybWF0aW9uCmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKCi8qKiBLZWVwIGZpZWxkcywgbGF1
-bmNoZXJzIGFuZCBlZmZlY3RzIGluIHRoZSB2aXNpdC4gT25seSByZW5kZXJp
-bmcgYmVsb25ncyBpbiBhIHJlY3ljbGFibGUgaXRlbS4gKi8KaW50ZXJuYWwg
-Y2xhc3MgU2V0dGluZ3NGb3JtU2NvcGUgewogICAgY2xhc3MgUGFydCh2YWwg
-a2V5OiBTdHJpbmcsIHZhbCB0eXBlOiBTdHJpbmcsIHZhbCBrZXlzOiBMaXN0
-PFN0cmluZz4sIHZhbCBib2R5OiBAQ29tcG9zYWJsZSAoKSAtPiBVbml0KQog
-ICAgdmFsIHBhcnRzID0gbXV0YWJsZUxpc3RPZjxQYXJ0PigpCgogICAgZnVu
-IHBhcnQoa2V5OiBTdHJpbmcsIHR5cGU6IFN0cmluZywgdmFyYXJnIGtleXM6
-IFN0cmluZywgYm9keTogQENvbXBvc2FibGUgKCkgLT4gVW5pdCkgewogICAg
-ICAgIHBhcnRzLmFkZChQYXJ0KGtleSwgdHlwZSwga2V5cy50b0xpc3QoKSwg
-Ym9keSkpCiAgICB9Cn0KCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBTZXR0
-aW5nc0Zvcm0oCiAgICBhY3Rpb25zOiAoQENvbXBvc2FibGUgKCkgLT4gVW5p
-dCk/ID0gbnVsbCwKICAgIGJ1aWxkOiBTZXR0aW5nc0Zvcm1TY29wZS4oKSAt
-PiBVbml0CikgewogICAgdmFsIHBhcnRzID0gU2V0dGluZ3NGb3JtU2NvcGUo
-KS5hcHBseShidWlsZCkucGFydHMKICAgIHZhbCBuYXYgPSBMb2NhbFNldHRp
-bmdzU2VhcmNoTmF2LmN1cnJlbnQKICAgIHZhbCB0YXJnZXQgPSBuYXY/LnRh
-cmdldAogICAgdmFsIGluZGV4ID0gaWYgKHRhcmdldCA9PSBudWxsKSAtMSBl
-bHNlIHBhcnRzLmluZGV4T2ZGaXJzdCB7IHRhcmdldC5yb3cgaW4gaXQua2V5
-cyB9CiAgICB2YWwgc3RhdGUgPSByZW1lbWJlckxhenlMaXN0U3RhdGUoaW5p
-dGlhbEZpcnN0VmlzaWJsZUl0ZW1JbmRleCA9IGluZGV4LmNvZXJjZUF0TGVh
-c3QoMCkpCiAgICBpZiAobmF2ICE9IG51bGwgJiYgdGFyZ2V0ICE9IG51bGwg
-JiYgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5Mb2NhbFNldHRpbmdzUmVhZHku
-Y3VycmVudCkgTGF1bmNoZWRFZmZlY3QodGFyZ2V0LCBpbmRleCkgewogICAg
-ICAgIGlmIChpbmRleCA+PSAwKSBzdGF0ZS5zY3JvbGxUb0l0ZW0oaW5kZXgp
-CiAgICAgICAgZWxzZSBpZiAobmF2LnRhcmdldCA9PSB0YXJnZXQpIG5hdi5t
-aXNzaW5nKHRhcmdldCkKICAgIH0KICAgIENvbHVtbihNb2RpZmllci5maWxs
-TWF4U2l6ZSgpKSB7CiAgICAgICAgU2V0dGluZ3NMaXN0KE1vZGlmaWVyLndl
-aWdodCgxZiksIHN0YXRlKSB7CiAgICAgICAgICAgIGl0ZW1zKHBhcnRzLCBr
-ZXkgPSB7IGl0LmtleSB9LCBjb250ZW50VHlwZSA9IHsgaXQudHlwZSB9KSB7
-IHBhcnQgLT4KICAgICAgICAgICAgICAgIENvbHVtbihNb2RpZmllci5maWxs
-TWF4V2lkdGgoKS5wYWRkaW5nKGJvdHRvbSA9IFNldHRpbmdzR2FwKSkgeyBw
-YXJ0LmJvZHkoKSB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAg
-aWYgKGFjdGlvbnMgIT0gbnVsbCkgQm94KE1vZGlmaWVyLmZpbGxNYXhXaWR0
-aCgpLm5hdmlnYXRpb25CYXJzUGFkZGluZygpLmltZVBhZGRpbmcoKS5wYWRk
-aW5nKGhvcml6b250YWwgPSAxNi5kcCwgdmVydGljYWwgPSBTZXR0aW5nc0dh
-cCkpIHsKICAgICAgICAgICAgU2V0dGluZ3NDYXJkUm93IHsgQm94KE1vZGlm
-aWVyLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDE2LmRwLCB2ZXJ0aWNhbCA9IDYu
-ZHApKSB7IGFjdGlvbnMoKSB9IH0KICAgICAgICB9CiAgICB9Cn0KCkBPcHRJ
-bihFeHBlcmltZW50YWxNYXRlcmlhbDNBcGk6OmNsYXNzKQpAQ29tcG9zYWJs
-ZQppbnRlcm5hbCBmdW4gU2V0dGluZ3NTbGlkZXIoCiAgICB0aXRsZTogU3Ry
-aW5nLCB2YWx1ZTogRmxvYXQsIHJhbmdlOiBDbG9zZWRGbG9hdGluZ1BvaW50
-UmFuZ2U8RmxvYXQ+LCBzdGVwczogSW50LAogICAgZm9ybWF0OiAoRmxvYXQp
-IC0+IFN0cmluZywgb25DaGFuZ2U6IChGbG9hdCkgLT4gVW5pdCwgb25SZXNl
-dDogKCgpIC0+IFVuaXQpPyA9IG51bGwsCiAgICBvbkZpbmlzaGVkOiAoKCkg
-LT4gVW5pdCk/ID0gbnVsbCwgdHlwb2dyYXBoeTogQm9vbGVhbiA9IGZhbHNl
-LCBhZGp1c3RtZW50OiBGbG9hdD8gPSBudWxsLAogICAgbnVtZXJpY0J1dHRv
-bnM6IEJvb2xlYW4gPSBmYWxzZQopIHsKICAgIHZhbCBjID0gTWF0ZXJpYWxU
-aGVtZS5jb2xvclNjaGVtZQogICAgdmFsIGZyYWN0aW9uID0gKCh2YWx1ZSAt
-IHJhbmdlLnN0YXJ0KSAvIChyYW5nZS5lbmRJbmNsdXNpdmUgLSByYW5nZS5z
-dGFydCkpLmNvZXJjZUluKDBmLCAxZikKICAgIEBDb21wb3NhYmxlIGZ1biBh
-ZGp1c3QodXA6IEJvb2xlYW4pIHsKICAgICAgICB2YWwgZGVzY3JpcHRpb24g
-PSB3aGVuIHsKICAgICAgICAgICAgbnVtZXJpY0J1dHRvbnMgJiYgdXAgLT4g
-TC5zZXR0aW5ncy5hbHBoYS5pbmNyZWFzZVZhbHVlKHRpdGxlKQogICAgICAg
-ICAgICBudW1lcmljQnV0dG9ucyAtPiBMLnNldHRpbmdzLmFscGhhLmRlY3Jl
-YXNlVmFsdWUodGl0bGUpCiAgICAgICAgICAgIHVwIC0+IEwuc2V0dGluZ3Mu
-YWxwaGEubGFyZ2VyCiAgICAgICAgICAgIGVsc2UgLT4gTC5zZXR0aW5ncy5h
-bHBoYS5zbWFsbGVyCiAgICAgICAgfQogICAgICAgIEljb25CdXR0b24oewog
-ICAgICAgICAgICB2YWwgaW5jcmVtZW50ID0gYWRqdXN0bWVudCA/OiAuMDFm
-CiAgICAgICAgICAgIG9uQ2hhbmdlKCh2YWx1ZSArIGlmICh1cCkgaW5jcmVt
-ZW50IGVsc2UgLWluY3JlbWVudCkuY29lcmNlSW4ocmFuZ2UpKQogICAgICAg
-ICAgICBvbkZpbmlzaGVkPy5pbnZva2UoKQogICAgICAgIH0sIGVuYWJsZWQg
-PSBpZiAodXApIHZhbHVlIDwgcmFuZ2UuZW5kSW5jbHVzaXZlIGVsc2UgdmFs
-dWUgPiByYW5nZS5zdGFydCwKICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2Rp
-Zmllci5zZW1hbnRpY3MgeyBjb250ZW50RGVzY3JpcHRpb24gPSBkZXNjcmlw
-dGlvbiB9KSB7CiAgICAgICAgICAgIGlmIChudW1lcmljQnV0dG9ucykgSWNv
-bihpZiAodXApIEljb25zLk91dGxpbmVkLkFkZCBlbHNlIEljb25zLk91dGxp
-bmVkLlJlbW92ZSwgbnVsbCkKICAgICAgICAgICAgZWxzZSBUZXh0KEwuc2V0
-dGluZ3MuYWxwaGEubGV0dGVyLCBNb2RpZmllci5jbGVhckFuZFNldFNlbWFu
-dGljcyB7fSwgZm9udFNpemUgPSBpZiAodXApIDIzLnNwIGVsc2UgMTMuc3Ap
-CiAgICAgICAgfQogICAgfQogICAgQ29sdW1uKE1vZGlmaWVyLmZpbGxNYXhX
-aWR0aCgpKSB7CiAgICAgICAgUm93KHZlcnRpY2FsQWxpZ25tZW50ID0gQWxp
-Z25tZW50LkNlbnRlclZlcnRpY2FsbHkpIHsKICAgICAgICAgICAgVGV4dCh0
-aXRsZSwgTW9kaWZpZXIud2VpZ2h0KDFmKSwgZm9udFNpemUgPSAxNi5zcCwg
-bGluZUhlaWdodCA9IDIxLnNwLCBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5N
-ZWRpdW0pCiAgICAgICAgICAgIFRleHQoZm9ybWF0KHZhbHVlKSwgTW9kaWZp
-ZXIud2VpZ2h0KDFmLCBmaWxsID0gZmFsc2UpLndpZHRoSW4obWluID0gaWYg
-KHR5cG9ncmFwaHkpIDU2LmRwIGVsc2UgMC5kcCksCiAgICAgICAgICAgICAg
-ICBjb2xvciA9IGMucHJpbWFyeSwgdGV4dEFsaWduID0gYW5kcm9pZHguY29t
-cG9zZS51aS50ZXh0LnN0eWxlLlRleHRBbGlnbi5FbmQsCiAgICAgICAgICAg
-ICAgICBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5TWVk
-aXVtLmNvcHkoZm9udEZlYXR1cmVTZXR0aW5ncyA9ICJ0bnVtIikpCiAgICAg
-ICAgICAgIGlmIChvblJlc2V0ICE9IG51bGwpIFRleHRCdXR0b24ob25DbGlj
-ayA9IG9uUmVzZXQpIHsgVGV4dChMLnNldHRpbmdzLmRpYWxvZy5yZXNldCkg
-fQogICAgICAgIH0KICAgICAgICBSb3codmVydGljYWxBbGlnbm1lbnQgPSBB
-bGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSkgewogICAgICAgICAgICBpZiAo
-dHlwb2dyYXBoeSB8fCBhZGp1c3RtZW50ICE9IG51bGwpIGFkanVzdChmYWxz
-ZSkKICAgICAgICAgICAgLy8gTWF0Y2ggTWF0ZXJpYWwncyBjb250cm9sbGVk
-IHNsaWRlciBzbyBwcmVzZXRzIGFuZCBSZXNldCBhbHNvIG1vdmUgdGhlIGN1
-c3RvbSB0aHVtYi4KICAgICAgICAgICAgdmFsIHNsaWRlclN0YXRlID0gcmVt
-ZW1iZXIoc3RlcHMsIHJhbmdlKSB7IFNsaWRlclN0YXRlKHZhbHVlLCBzdGVw
-cywgcmFuZ2UpIH0KICAgICAgICAgICAgc2xpZGVyU3RhdGUudmFsdWUgPSB2
-YWx1ZQogICAgICAgICAgICBTbGlkZXIoCiAgICAgICAgICAgICAgICBzdGF0
-ZSA9IHNsaWRlclN0YXRlLAogICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5n
-ZSA9IG9uQ2hhbmdlLAogICAgICAgICAgICAgICAgb25WYWx1ZUNoYW5nZUZp
-bmlzaGVkID0gb25GaW5pc2hlZCwKICAgICAgICAgICAgICAgIG1vZGlmaWVy
-ID0gTW9kaWZpZXIud2VpZ2h0KDFmKS5zZXR0aW5nc0ZvY3VzUmluZygpLmhl
-aWdodEluKG1pbiA9IDQ4LmRwKS5zZW1hbnRpY3MgewogICAgICAgICAgICAg
-ICAgICAgIGNvbnRlbnREZXNjcmlwdGlvbiA9IHRpdGxlCiAgICAgICAgICAg
-ICAgICAgICAgc3RhdGVEZXNjcmlwdGlvbiA9IGZvcm1hdCh2YWx1ZSkKICAg
-ICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICB0aHVtYiA9IHsgQm94
-KE1vZGlmaWVyLnNpemUoMjAuZHApLmJhY2tncm91bmQoYy5wcmltYXJ5LCBD
-aXJjbGVTaGFwZSkpIH0sCiAgICAgICAgICAgICAgICB0cmFjayA9IHsKICAg
-ICAgICAgICAgICAgICAgICBDYW52YXMoTW9kaWZpZXIuZmlsbE1heFdpZHRo
-KCkuaGVpZ2h0KDYuZHApKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIC8v
-IE1hdGVyaWFsIHBsYWNlcyB0aGUgdGh1bWIgaW4gbG9naWNhbCBjb29yZGlu
-YXRlcy4gTWlycm9yIHRoZSBmaWxsIHRvIG1hdGNoLgogICAgICAgICAgICAg
-ICAgICAgICAgICBmdW4geCh0OiBGbG9hdCkgPSBzaXplLndpZHRoICogaWYg
-KGxheW91dERpcmVjdGlvbiA9PSBMYXlvdXREaXJlY3Rpb24uUnRsKSAxZiAt
-IHQgZWxzZSB0CiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCB5ID0gY2Vu
-dGVyLnkKICAgICAgICAgICAgICAgICAgICAgICAgZHJhd0xpbmUoYy5vblN1
-cmZhY2UuY29weSguMTRmKSwgT2Zmc2V0KDBmLHkpLCBPZmZzZXQoc2l6ZS53
-aWR0aCx5KSwgc2l6ZS5oZWlnaHQsIFN0cm9rZUNhcC5Sb3VuZCkKICAgICAg
-ICAgICAgICAgICAgICAgICAgZHJhd0xpbmUoYy5wcmltYXJ5LCBPZmZzZXQo
-eCgwZikseSksIE9mZnNldCh4KGZyYWN0aW9uKSx5KSwgc2l6ZS5oZWlnaHQs
-IFN0cm9rZUNhcC5Sb3VuZCkKICAgICAgICAgICAgICAgICAgICAgICAgaWYg
-KHR5cG9ncmFwaHkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHZh
-bCBhdCA9IHgoKDFmIC0gcmFuZ2Uuc3RhcnQpIC8gKHJhbmdlLmVuZEluY2x1
-c2l2ZSAtIHJhbmdlLnN0YXJ0KSkKICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgIGRyYXdMaW5lKGMub25TdXJmYWNlVmFyaWFudCwgT2Zmc2V0KGF0LHkg
-KyA3LmRwLnRvUHgoKSksIE9mZnNldChhdCx5ICsgMTEuZHAudG9QeCgpKSwK
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAyLmRwLnRvUHgoKSwg
-U3Ryb2tlQ2FwLlJvdW5kKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAg
-ICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfSkKICAgICAg
-ICAgICAgaWYgKHR5cG9ncmFwaHkgfHwgYWRqdXN0bWVudCAhPSBudWxsKSBh
-ZGp1c3QodHJ1ZSkKICAgICAgICB9CiAgICB9Cn0KCkBDb21wb3NhYmxlCmlu
-dGVybmFsIGZ1biBTZXR0aW5nc0ZpZWxkKAogICAgbGFiZWw6IFN0cmluZywg
-dmFsdWU6IFN0cmluZywgbW9kaWZpZXI6IE1vZGlmaWVyID0gTW9kaWZpZXIs
-IHNlY3JldDogQm9vbGVhbiA9IGZhbHNlLAogICAgbnVtYmVyOiBCb29sZWFu
-ID0gZmFsc2UsIGVycm9yOiBTdHJpbmc/ID0gbnVsbCwgZXhhbXBsZTogU3Ry
-aW5nPyA9IG51bGwsIGNoYW5nZWQ6IChTdHJpbmcpIC0+IFVuaXQKKSB7CiAg
-ICBPdXRsaW5lZFRleHRGaWVsZCgKICAgICAgICB2YWx1ZSwgY2hhbmdlZCwg
-bW9kaWZpZXIsIHNpbmdsZUxpbmUgPSB0cnVlLCBsYWJlbCA9IHsgVGV4dChs
-YWJlbCkgfSwKICAgICAgICB2aXN1YWxUcmFuc2Zvcm1hdGlvbiA9IGlmIChz
-ZWNyZXQpIFBhc3N3b3JkVmlzdWFsVHJhbnNmb3JtYXRpb24oKSBlbHNlIFZp
-c3VhbFRyYW5zZm9ybWF0aW9uLk5vbmUsCiAgICAgICAga2V5Ym9hcmRPcHRp
-b25zID0gS2V5Ym9hcmRPcHRpb25zKGtleWJvYXJkVHlwZSA9IHdoZW4gewog
-ICAgICAgICAgICBzZWNyZXQgLT4gS2V5Ym9hcmRUeXBlLlBhc3N3b3JkCiAg
-ICAgICAgICAgIG51bWJlciAtPiBLZXlib2FyZFR5cGUuTnVtYmVyCiAgICAg
-ICAgICAgIGVsc2UgLT4gS2V5Ym9hcmRUeXBlLlRleHQKICAgICAgICB9KSwK
-ICAgICAgICBpc0Vycm9yID0gZXJyb3IgIT0gbnVsbCwKICAgICAgICBzdXBw
-b3J0aW5nVGV4dCA9IGlmIChlcnJvciAhPSBudWxsIHx8IGV4YW1wbGUgIT0g
-bnVsbCkgKHsgVGV4dChlcnJvciA/OiBleGFtcGxlLm9yRW1wdHkoKSkgfSkg
-ZWxzZSBudWxsCiAgICApCn0K
+package ai.antigem.ui.settings.components
+
+import ai.antigem.i18n.L
+import ai.antigem.ui.settings.search.LocalSettingsSearchNav
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.background
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.ui.unit.sp
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.foundation.lazy.items
+import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.Add
+import androidx.compose.material.icons.outlined.Remove
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.text.input.VisualTransformation
+import androidx.compose.ui.unit.dp
+
+/** Keep fields, launchers and effects in the visit. Only rendering belongs in a recyclable item. */
+internal class SettingsFormScope {
+    class Part(val key: String, val type: String, val keys: List<String>, val body: @Composable () -> Unit)
+    val parts = mutableListOf<Part>()
+
+    fun part(key: String, type: String, vararg keys: String, body: @Composable () -> Unit) {
+        parts.add(Part(key, type, keys.toList(), body))
+    }
+}
+
+@Composable
+internal fun SettingsForm(
+    actions: (@Composable () -> Unit)? = null,
+    build: SettingsFormScope.() -> Unit
+) {
+    val parts = SettingsFormScope().apply(build).parts
+    val nav = LocalSettingsSearchNav.current
+    val target = nav?.target
+    val index = if (target == null) -1 else parts.indexOfFirst { target.row in it.keys }
+    val state = rememberLazyListState(initialFirstVisibleItemIndex = index.coerceAtLeast(0))
+    if (nav != null && target != null && ai.antigem.ui.settings.LocalSettingsReady.current) LaunchedEffect(target, index) {
+        if (index >= 0) state.scrollToItem(index)
+        else if (nav.target == target) nav.missing(target)
+    }
+    Column(Modifier.fillMaxSize()) {
+        SettingsList(Modifier.weight(1f), state) {
+            items(parts, key = { it.key }, contentType = { it.type }) { part ->
+                Column(Modifier.fillMaxWidth().padding(bottom = SettingsGap)) { part.body() }
+            }
+        }
+        if (actions != null) Box(Modifier.fillMaxWidth().navigationBarsPadding().imePadding().padding(horizontal = 16.dp, vertical = SettingsGap)) {
+            SettingsCardRow { Box(Modifier.padding(horizontal = 16.dp, vertical = 6.dp)) { actions() } }
+        }
+    }
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+internal fun SettingsSlider(
+    title: String, value: Float, range: ClosedFloatingPointRange<Float>, steps: Int,
+    format: (Float) -> String, onChange: (Float) -> Unit, onReset: (() -> Unit)? = null,
+    onFinished: (() -> Unit)? = null, typography: Boolean = false, adjustment: Float? = null,
+    numericButtons: Boolean = false
+) {
+    val c = MaterialTheme.colorScheme
+    val fraction = ((value - range.start) / (range.endInclusive - range.start)).coerceIn(0f, 1f)
+    @Composable fun adjust(up: Boolean) {
+        val description = when {
+            numericButtons && up -> L.settings.alpha.increaseValue(title)
+            numericButtons -> L.settings.alpha.decreaseValue(title)
+            up -> L.settings.alpha.larger
+            else -> L.settings.alpha.smaller
+        }
+        IconButton({
+            val increment = adjustment ?: .01f
+            onChange((value + if (up) increment else -increment).coerceIn(range))
+            onFinished?.invoke()
+        }, enabled = if (up) value < range.endInclusive else value > range.start,
+            modifier = Modifier.semantics { contentDescription = description }) {
+            if (numericButtons) Icon(if (up) Icons.Outlined.Add else Icons.Outlined.Remove, null)
+            else Text(L.settings.alpha.letter, Modifier.clearAndSetSemantics {}, fontSize = if (up) 23.sp else 13.sp)
+        }
+    }
+    Column(Modifier.fillMaxWidth()) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(title, Modifier.weight(1f), fontSize = 16.sp, lineHeight = 21.sp, fontWeight = FontWeight.Medium)
+            Text(format(value), Modifier.weight(1f, fill = false).widthIn(min = if (typography) 56.dp else 0.dp),
+                color = c.primary, textAlign = androidx.compose.ui.text.style.TextAlign.End,
+                style = MaterialTheme.typography.bodyMedium.copy(fontFeatureSettings = "tnum"))
+            if (onReset != null) TextButton(onClick = onReset) { Text(L.settings.dialog.reset) }
+        }
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            if (typography || adjustment != null) adjust(false)
+            // Match Material's controlled slider so presets and Reset also move the custom thumb.
+            val sliderState = remember(steps, range) { SliderState(value, steps, range) }
+            sliderState.value = value
+            Slider(
+                state = sliderState,
+                onValueChange = onChange,
+                onValueChangeFinished = onFinished,
+                modifier = Modifier.weight(1f).settingsFocusRing().heightIn(min = 48.dp).semantics {
+                    contentDescription = title
+                    stateDescription = format(value)
+                },
+                thumb = { Box(Modifier.size(20.dp).background(c.primary, CircleShape)) },
+                track = {
+                    Canvas(Modifier.fillMaxWidth().height(6.dp)) {
+                        // Material places the thumb in logical coordinates. Mirror the fill to match.
+                        fun x(t: Float) = size.width * if (layoutDirection == LayoutDirection.Rtl) 1f - t else t
+                        val y = center.y
+                        drawLine(c.onSurface.copy(.14f), Offset(0f,y), Offset(size.width,y), size.height, StrokeCap.Round)
+                        drawLine(c.primary, Offset(x(0f),y), Offset(x(fraction),y), size.height, StrokeCap.Round)
+                        if (typography) {
+                            val at = x((1f - range.start) / (range.endInclusive - range.start))
+                            drawLine(c.onSurfaceVariant, Offset(at,y + 7.dp.toPx()), Offset(at,y + 11.dp.toPx()),
+                                2.dp.toPx(), StrokeCap.Round)
+                        }
+                    }
+                })
+            if (typography || adjustment != null) adjust(true)
+        }
+    }
+}
+
+@Composable
+internal fun SettingsField(
+    label: String, value: String, modifier: Modifier = Modifier, secret: Boolean = false,
+    number: Boolean = false, error: String? = null, example: String? = null, changed: (String) -> Unit
+) {
+    OutlinedTextField(
+        value, changed, modifier, singleLine = true, label = { Text(label) },
+        visualTransformation = if (secret) PasswordVisualTransformation() else VisualTransformation.None,
+        keyboardOptions = KeyboardOptions(keyboardType = when {
+            secret -> KeyboardType.Password
+            number -> KeyboardType.Number
+            else -> KeyboardType.Text
+        }),
+        isError = error != null,
+        supportingText = if (error != null || example != null) ({ Text(error ?: example.orEmpty()) }) else null
+    )
+}
