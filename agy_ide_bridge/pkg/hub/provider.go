@@ -57,13 +57,13 @@ func (m *HubManager) receiveProvider(conn net.Conn) {
 	default:
 		return
 	}
-	err := m.restartWith(func() error {
+	err := m.RestartWith(func() error {
 		m.mu.Lock()
 		defer m.mu.Unlock()
 		m.geminiKey = request.Key
 		m.providerPending = false
 		return nil
-	}, true)
+	})
 	if err == nil {
 		io.WriteString(conn, "ok\n")
 	}
