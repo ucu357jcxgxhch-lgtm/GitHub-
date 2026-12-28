@@ -1,436 +1,337 @@
-QGZpbGU6T3B0SW4oYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91
-dC5FeHBlcmltZW50YWxMYXlvdXRBcGk6OmNsYXNzKQoKcGFja2FnZSBhaS5h
-bnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYWkuYW50aWdlbS51aS5zZXR0
-aW5ncy5jb21wb25lbnRzLioKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91
-bmRhdGlvbi5Cb3JkZXJTdHJva2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2Uu
-Zm91bmRhdGlvbi5jbGlja2FibGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2Uu
-Zm91bmRhdGlvbi5zZWxlY3Rpb24uc2VsZWN0YWJsZQppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC4qCmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLmZvdW5kYXRpb24uU2Nyb2xsU3RhdGUKaW1wb3J0IGFuZHJv
-aWR4LmNvbXBvc2UuZm91bmRhdGlvbi5yZW1lbWJlclNjcm9sbFN0YXRlCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuQ2lyY2xl
-U2hhcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFw
-ZS5Sb3VuZGVkQ29ybmVyU2hhcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2Uu
-Zm91bmRhdGlvbi50ZXh0LktleWJvYXJkT3B0aW9ucwppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5JY29ucwppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5maWxsZWQuQ2xvc2UKaW1wb3J0
-IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNvbnMub3V0bGluZWQuKgpp
-bXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuKgppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS5ydW50aW1lLioKaW1wb3J0IGFuZHJvaWR4LmNvbXBv
-c2UucnVudGltZS5zYXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51
-aS5kcmF3LmNsaXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZHJhdy5k
-cmF3V2l0aENvbnRlbnQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2Vv
-bWV0cnkuQ29ybmVyUmFkaXVzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVp
-Lmdlb21ldHJ5Lk9mZnNldAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5n
-ZW9tZXRyeS5TaXplCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBo
-aWNzLkJydXNoCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmdyYXBoaWNz
-LkNvbG9yCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxv
-Y2FsQ29udGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRp
-Y3MuUm9sZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3Mu
-cm9sZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3Muc2Vt
-YW50aWNzCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy50
-b2dnbGVhYmxlU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuc3Rh
-dGUuVG9nZ2xlYWJsZVN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVp
-LnRleHQuZm9udC5Gb250RmFtaWx5CmltcG9ydCBhbmRyb2lkeC5jb21wb3Nl
-LnVpLnRleHQuZm9udC5Gb250V2VpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21w
-b3NlLnVpLnRleHQuaW5wdXQuS2V5Ym9hcmRUeXBlCmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLnVpLnVuaXQuZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2Uu
-dWkudW5pdC5zcAppbXBvcnQgYWkuYW50aWdlbS5kYXRhLnJlYS5SZWFNYW5h
-Z2VyCmltcG9ydCBhaS5hbnRpZ2VtLnRoZW1lLlF1b3RhR3JlZW4KaW1wb3J0
-IGFpLmFudGlnZW0udWkuY29tcG9uZW50cy5ib3VuY3lWZXJ0aWNhbFNjcm9s
-bAppbXBvcnQgYWkuYW50aWdlbS51aS5jb21wb25lbnRzLm1lcmdlZEludG9S
-b3cKaW1wb3J0IGtvdGxpbnguY29yb3V0aW5lcy5sYXVuY2gKaW1wb3J0IGFp
-LmFudGlnZW0uaTE4bi5MCgovKioKICogVGhlIFJFQSBwcmVzZXQgb2YgZXZl
-cnkgYWdlbnQncyBNQ1Agc2V0dGluZ3MgKEFudGlncmF2aXR5LCBDbGF1ZGUg
-Q29kZSwgT3BlbkNvZGUsIENvZGV4KTogYWRkcyBvciB1cGRhdGVzIGFuIFJF
-QSBNQ1Agc2VydmVyLgogKiBUaGUgdXNlciBjaG9vc2VzIGhvdyB0aGUgYWdl
-bnQgc2VlcyBSRUEncyB0b29scyAob24gZGVtYW5kIHRocm91Z2ggZm91ciBz
-bWFsbCBnYXRld2F5IHRvb2xzLCBvciBldmVyeSB0b29sCiAqIGRpcmVjdGx5
-KSwgd2hpY2ggdG9vbHMgaXQgbWF5IHVzZSAodG9vbCBncm91cHMgb3IgYWxs
-KSwgYW5kIGluIG9uLWRlbWFuZCBtb2RlIHdoaWNoIGdyb3VwcyB0byBvZmZl
-ciBkaXJlY3RseSBhcwogKiB3ZWxsOyBlYWNoIGNob2ljZSBzaG93cyB3aGF0
-IGl0IGRvZXMgYW5kIHdoYXQgaXQgY29zdHMgaW4gY29udGV4dCBwZXIgcmVx
-dWVzdC4KICoKICogQWdlbnQtbmV1dHJhbDogW2V4aXN0aW5nXSBhcmUgdGhp
-cyBhZ2VudCdzIFJFQSBzZXJ2ZXJzIChuYW1lIOKGkiBlbnYpLCBbdGFrZW5O
-YW1lc10gYWxsIGl0cyBzZXJ2ZXIgbmFtZXMuIFtvblNhdmVdCiAqIGdldHMg
-dGhlIG5hbWUgYW5kIGVudjsgdGhlIHBhZ2Ugc2F2ZXMgYSBzdGRpbyBzZXJ2
-ZXIgd2l0aCB0aGUgY29tbWFuZCBbUmVhTWFuYWdlci5MQVVOQ0hFUl0gaW4g
-aXRzIG93biBmb3JtYXQuCiAqIFtjYW5SZXBsYWNlXTogdGhlIGFnZW50IGNh
-biB1cGRhdGUgYSBzZXJ2ZXIgaW4gcGxhY2UgKG90aGVyd2lzZSBhbiBleGlz
-dGluZyBuYW1lIG11c3QgYmUgcmVtb3ZlZCBmaXJzdCkuCiAqLwpAT3B0SW4o
-RXhwZXJpbWVudGFsTGF5b3V0QXBpOjpjbGFzcykKQENvbXBvc2FibGUKaW50
-ZXJuYWwgZnVuIFJlYVNlcnZlckRpYWxvZygKICAgIGFnZW50OiBTdHJpbmcs
-CiAgICBleGlzdGluZzogTWFwPFN0cmluZywgTWFwPFN0cmluZywgU3RyaW5n
-Pj4sCiAgICB0YWtlbk5hbWVzOiBTZXQ8U3RyaW5nPiwKICAgIGNhblJlcGxh
-Y2U6IEJvb2xlYW4sCiAgICBvbkRpc21pc3M6ICgpIC0+IFVuaXQsCiAgICBv
-blNhdmU6IChuYW1lOiBTdHJpbmcsIGVudjogTWFwPFN0cmluZywgU3RyaW5n
-PikgLT4gVW5pdCwKICAgIG9uT3BlblJlYTogKCgpIC0+IFVuaXQpPyA9IG51
-bGwsCiAgICBvbk9wZW5Hcm91cHM6ICgoKSAtPiBVbml0KT8gPSBudWxsCikg
-ewogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3VycmVudAogICAg
-aWYgKExvY2FsU2V0dGluZ3NSZWFkeS5jdXJyZW50KSBMYXVuY2hlZEVmZmVj
-dChVbml0KSB7CiAgICAgICAgUmVhTWFuYWdlci5pbml0KGNvbnRleHQpCiAg
-ICAgICAgUmVhTWFuYWdlci5yZWZyZXNoUGFnZSgpLmpvaW4oKQogICAgfQog
-ICAgdmFsIHN0YXRlIGJ5IFJlYU1hbmFnZXIuc3RhdGUuY29sbGVjdEFzU3Rh
-dGUoKQogICAgLy8gT3BlbnMgb24gdGhlIGFnZW50J3MgZmlyc3QgUkVBIHNl
-cnZlciAodG8gY2hhbmdlIGl0KSBvciBhIGZyZWUgbmFtZSBmb3IgYSBuZXcg
-b25lCiAgICB2YXIgbmFtZSBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJs
-ZVN0YXRlT2YoZXhpc3Rpbmcua2V5cy5maXJzdE9yTnVsbCgpID86IGdlbmVy
-YXRlU2VxdWVuY2UoMSkgeyBpdCArIDEgfS5tYXAgeyBpZiAoaXQgPT0gMSkg
-InJlYSIgZWxzZSAicmVhLSRpdCIgfS5maXJzdCB7IGl0ICFpbiB0YWtlbk5h
-bWVzIH0pIH0KICAgIHZhbCBjdXJyZW50ID0gZXhpc3RpbmdbbmFtZV0KICAg
-IHZhciBjaGFuZ2VkIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3Rh
-dGVPZihmYWxzZSkgfQogICAgdmFyIG1vZGUgYnkgcmVtZW1iZXJTYXZlYWJs
-ZSB7IG11dGFibGVTdGF0ZU9mKFJlYU1hbmFnZXIuTW9kZS5PTl9ERU1BTkQp
-IH0KICAgIHZhciBhbGxUb29scyBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0
-YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIHZhbCBjaG9zZW4gPSByZW1lbWJl
-clNldHVwQ2hvaWNlczxTdHJpbmc+KCkKICAgIHZhbCBkaXJlY3QgPSByZW1l
-bWJlclNldHVwQ2hvaWNlczxTdHJpbmc+KCkKICAgIHZhciBmdWxsU2NoZW1h
-cyBieSByZW1lbWJlclNhdmVhYmxlIHsgbXV0YWJsZVN0YXRlT2YoZmFsc2Up
-IH0KICAgIC8vIExvYWQgdGhlIHNldHRpbmdzIG9mIHRoZSBSRUEgc2VydmVy
-IHRoZSBuYW1lIHBvaW50cyBhdDsgYSBuZXcgbmFtZSBzdGFydHMgZnJvbSB0
-aGUgcmVjb21tZW5kZWQgc2V0dGluZ3MKICAgIHZhciBsb2FkZWRGb3IgYnkg
-cmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mPFN0cmluZz8+KG51
-bGwpIH0KICAgIExhdW5jaGVkRWZmZWN0KG5hbWUsIHN0YXRlLnJlYWR5LCBz
-dGF0ZS5ncm91cHMpIHsKICAgICAgICBpZiAoIXN0YXRlLnJlYWR5IHx8IGxv
-YWRlZEZvciA9PSBuYW1lKSByZXR1cm5ATGF1bmNoZWRFZmZlY3QKICAgICAg
-ICBpZiAoZXhpc3RpbmdbbmFtZV0gPT0gbnVsbCAmJiBzdGF0ZS5ncm91cHMu
-aXNFbXB0eSgpKSByZXR1cm5ATGF1bmNoZWRFZmZlY3QKICAgICAgICB2YWwg
-ZW52ID0gZXhpc3RpbmdbbmFtZV0KICAgICAgICBpZiAoZW52ID09IG51bGwg
-JiYgbG9hZGVkRm9yICE9IG51bGwpIHJldHVybkBMYXVuY2hlZEVmZmVjdCAv
-LyB0eXBpbmcgYSBuZXcgbmFtZSBrZWVwcyB0aGUgY2hvaWNlcyBtYWRlCiAg
-ICAgICAgY2hvc2VuLmNsZWFyKCk7IGRpcmVjdC5jbGVhcigpCiAgICAgICAg
-aWYgKGVudiAhPSBudWxsKSB7CiAgICAgICAgICAgIG1vZGUgPSBSZWFNYW5h
-Z2VyLm1vZGVPZihlbnYpCiAgICAgICAgICAgIHZhbCBncm91cHMgPSBSZWFN
-YW5hZ2VyLmdyb3Vwc09mKGVudikKICAgICAgICAgICAgYWxsVG9vbHMgPSBn
-cm91cHMuaXNFbXB0eSgpCiAgICAgICAgICAgIGNob3Nlbi5hZGRBbGwoZ3Jv
-dXBzKQogICAgICAgICAgICBkaXJlY3QuYWRkQWxsKFJlYU1hbmFnZXIuZGly
-ZWN0R3JvdXBzT2YoZW52KSkKICAgICAgICAgICAgZnVsbFNjaGVtYXMgPSBS
-ZWFNYW5hZ2VyLmZ1bGxPdXRwdXRTY2hlbWFzKGVudikKICAgICAgICB9IGVs
-c2UgewogICAgICAgICAgICAvLyBOZXcgc2VydmVyOiBvbiBkZW1hbmQgY29z
-dHMgdGhlIHNhbWUgd2hhdGV2ZXIgaXQgYWxsb3dzLCBzbyBhbGxvdyBldmVy
-eSBncm91cCB0aGF0IHdvcmtzIHdpdGhvdXQKICAgICAgICAgICAgLy8gZXh0
-cmEgZW5naW5lcyAodGhlIGRlY29tcGlsZXIgc2Vzc2lvbiBuZWVkcyBHaGlk
-cmEvSURBL0hvcHBlci9LdW5hKQogICAgICAgICAgICBtb2RlID0gUmVhTWFu
-YWdlci5Nb2RlLk9OX0RFTUFORAogICAgICAgICAgICBhbGxUb29scyA9IGZh
-bHNlCiAgICAgICAgICAgIGNob3Nlbi5hZGRBbGwoc3RhdGUuZ3JvdXBzLm1h
-cCB7IGl0LmlkIH0uZmlsdGVyIHsgaXQgIT0gImRlY29tcGlsZXIiIH0pCiAg
-ICAgICAgICAgIGZ1bGxTY2hlbWFzID0gZmFsc2UKICAgICAgICB9CiAgICAg
-ICAgbG9hZGVkRm9yID0gbmFtZQogICAgfQogICAgdmFsIGluaXRpYWxHcm91
-cHMgPSBjdXJyZW50Py5sZXQgeyBSZWFNYW5hZ2VyLmdyb3Vwc09mKGl0KSB9
-CiAgICB2YWwgbmFtZUVycm9yID0gd2hlbiB7CiAgICAgICAgbmFtZS5pc0Js
-YW5rKCkgLT4gTC5zZXR0aW5ncy5yZWEuZW50ZXJBTmFtZQogICAgICAgICFS
-ZWdleCgiW0EtWmEtejAtOV8tXSsiKS5tYXRjaGVzKG5hbWUpIC0+IEwuc2V0
-dGluZ3MucmVhLmxldHRlcnNEaWdpdHNBbmRPbmx5CiAgICAgICAgY3VycmVu
-dCA9PSBudWxsICYmIG5hbWUgaW4gdGFrZW5OYW1lcyAtPiBMLnNldHRpbmdz
-LnJlYS5hbm90aGVyU2VydmVySGFzVGhpc05hbWUKICAgICAgICBjdXJyZW50
-ICE9IG51bGwgJiYgIWNhblJlcGxhY2UgLT4gTC5zZXR0aW5ncy5yZWEuYWxy
-ZWFkeUFkZGVkVG9DaGFuZ2VJdFJlbW92ZQogICAgICAgIGVsc2UgLT4gbnVs
-bAogICAgfQogICAgdmFsIHNjb3BlID0gaWYgKGFsbFRvb2xzKSBsaXN0T2Yo
-ImFsbCIpIGVsc2UgY2hvc2VuLnRvTGlzdCgpCiAgICB2YWwgZGlyZWN0SWRz
-ID0gZGlyZWN0LmZpbHRlciB7IGFsbFRvb2xzIHx8IGl0IGluIGNob3NlbiB9
-CiAgICB2YWwgdXNhYmxlID0gc3RhdGUudG9vbHNGb3Ioc2NvcGUpLnNpemUK
-ICAgIHZhbCBkaXJlY3RDb3VudCA9IHN0YXRlLnRvb2xzRm9yKHNjb3BlKS5p
-bnRlcnNlY3QoaWYgKGRpcmVjdElkcy5pc0VtcHR5KCkpIGVtcHR5U2V0KCkg
-ZWxzZSBzdGF0ZS50b29sc0ZvcihkaXJlY3RJZHMpKS5zaXplCiAgICB2YWwg
-b25EZW1hbmRUb2tlbnMgPSBzdGF0ZS5zZXJ2ZXJUb2tlbnMoUmVhTWFuYWdl
-ci5Nb2RlLk9OX0RFTUFORCwgc2NvcGUsIGRpcmVjdElkcywgZnVsbFNjaGVt
-YXMpCiAgICB2YWwgZGlyZWN0VG9rZW5zID0gc3RhdGUuc2VydmVyVG9rZW5z
-KFJlYU1hbmFnZXIuTW9kZS5ESVJFQ1QsIHNjb3BlLCBlbXB0eUxpc3QoKSwg
-ZnVsbFNjaGVtYXMpCiAgICB2YWwgdG9rZW5zID0gaWYgKG1vZGUgPT0gUmVh
-TWFuYWdlci5Nb2RlLk9OX0RFTUFORCkgb25EZW1hbmRUb2tlbnMgZWxzZSBk
-aXJlY3RUb2tlbnMKICAgIGZ1biB0ayh0OiBJbnQ/KSA9IHQ/LmxldCB7IEwu
-c2V0dGluZ3Muc2hlbGwudG9rZW5zKGZvcm1hdFRva2VucyhpdCkpIH0gPzog
-TC5zZXR0aW5ncy5yZWEuc2l6ZVVua25vd25VbnRpbFJlYUlzSW5zdGFsbGVk
-CiAgICB2YWwgZGlhbG9nU2Nyb2xsID0gcmVtZW1iZXJTY3JvbGxTdGF0ZSgp
-CiAgICB2YWwgc2Nyb2xsU2NvcGUgPSByZW1lbWJlckNvcm91dGluZVNjb3Bl
-KCkKCiAgICBpZiAoIUxvY2FsU2V0dGluZ3NSZWFkeS5jdXJyZW50KSByZXR1
-cm4KICAgIHZhbCBkaXNtaXNzID0gdG9vbERpc21pc3MoY2hhbmdlZCwgY2xv
-c2UgPSBvbkRpc21pc3MpCiAgICBBbGVydERpYWxvZygKICAgICAgICBvbkRp
-c21pc3NSZXF1ZXN0ID0gZGlzbWlzcywKICAgICAgICB0aXRsZSA9IHsgVGV4
-dChpZiAoY3VycmVudCAhPSBudWxsICYmIGNhblJlcGxhY2UpIEwuc2V0dGlu
-Z3MucmVhLnJlYVNlcnZlck5hbWVBZ2VudChuYW1lLCBhZ2VudCkgZWxzZSBM
-LnNldHRpbmdzLnJlYS5hZGRSZWFUb0FnZW50KGFnZW50KSkgfSwKICAgICAg
-ICB0ZXh0ID0gewogICAgICAgICAgICAvLyBUaGUgZGlhbG9nIGhhcyBtb3Jl
-IHRoYW4gZml0cyBvbiBhIHNjcmVlbjogYSBzY3JvbGxiYXIsIGEgZmFkZSBh
-dCB0aGUgYm90dG9tIGFuZCBhICJNb3JlIG9wdGlvbnMKICAgICAgICAgICAg
-Ly8gYmVsb3ciIGJ1dHRvbiBtYWtlIHRoYXQgdmlzaWJsZSwgc28gdGhlIGNo
-b2ljZXMgZnVydGhlciBkb3duIGFyZSBub3QgbWlzc2VkCiAgICAgICAgICAg
-IENvbHVtbiB7CiAgICAgICAgICAgIEJveChNb2RpZmllci53ZWlnaHQoMWYs
-IGZpbGwgPSBmYWxzZSkuc2Nyb2xsSW5kaWNhdG9yKGRpYWxvZ1Njcm9sbCwg
-QWxlcnREaWFsb2dEZWZhdWx0cy5jb250YWluZXJDb2xvcikpIHsKICAgICAg
-ICAgICAgQ29sdW1uKAogICAgICAgICAgICAgICAgTW9kaWZpZXIuYm91bmN5
-VmVydGljYWxTY3JvbGwoZGlhbG9nU2Nyb2xsKS5wYWRkaW5nKGVuZCA9IDEw
-LmRwKSwKICAgICAgICAgICAgICAgIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBB
-cnJhbmdlbWVudC5zcGFjZWRCeSgxMC5kcCkKICAgICAgICAgICAgKSB7CiAg
-ICAgICAgICAgICAgICBpZiAoIXN0YXRlLnVzYWJsZSkgewogICAgICAgICAg
-ICAgICAgICAgIFRleHQoTC5zZXR0aW5ncy5yZWEucmVhSXNOb3RJbnN0YWxs
-ZWRZZXRTZXQsIGZvbnRTaXplID0gMTIuNS5zcCwgY29sb3IgPSBBbWJlcikK
-ICAgICAgICAgICAgICAgICAgICBpZiAob25PcGVuUmVhICE9IG51bGwpIE91
-dGxpbmVkQnV0dG9uKG9uQ2xpY2sgPSBvbk9wZW5SZWEpIHsgVGV4dChMLnNl
-dHRpbmdzLnJlYS5vcGVuUmVhU2V0dXApIH0KICAgICAgICAgICAgICAgIH0K
-ICAgICAgICAgICAgICAgIGlmIChhaS5hbnRpZ2VtLmRhdGEucHJlZmVyZW5j
-ZXMuQXV0aFByZWZlcmVuY2VzLmN1cnJlbnRSZW1vdGVNb2RlKSB7CiAgICAg
-ICAgICAgICAgICAgICAgVGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAg
-TC5zZXR0aW5ncy5yZWEuc2VydmVyTW9kZUlzT25BZ2VudHNTdGFydCwKICAg
-ICAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMi41LnNwLCBjb2xv
-ciA9IEFtYmVyCiAgICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAg
-ICAgfQogICAgICAgICAgICAgICAgT3V0bGluZWRUZXh0RmllbGQoCiAgICAg
-ICAgICAgICAgICAgICAgdmFsdWUgPSBuYW1lLCBvblZhbHVlQ2hhbmdlID0g
-eyBjaGFuZ2VkID0gdHJ1ZTsgbmFtZSA9IGl0LnRyaW0oKSB9LCBzaW5nbGVM
-aW5lID0gdHJ1ZSwKICAgICAgICAgICAgICAgICAgICBsYWJlbCA9IHsgVGV4
-dChMLnNldHRpbmdzLnJlYS5zZXJ2ZXJOYW1lKSB9LCBpc0Vycm9yID0gbmFt
-ZUVycm9yICE9IG51bGwsCiAgICAgICAgICAgICAgICAgICAgc3VwcG9ydGlu
-Z1RleHQgPSB7CiAgICAgICAgICAgICAgICAgICAgICAgIFRleHQobmFtZUVy
-cm9yID86IGlmIChjdXJyZW50ICE9IG51bGwpIEwuc2V0dGluZ3MucmVhLmNo
-YW5nZXNUaGVFeGlzdGluZ1JlYVNlcnZlck5hbWUobmFtZSkgZWxzZSBpZiAo
-ZXhpc3RpbmcuaXNOb3RFbXB0eSgpKSBMLnNldHRpbmdzLnJlYS5hTmV3UmVh
-U2VydmVyVHlwZUFuKGV4aXN0aW5nLmtleXMuam9pblRvU3RyaW5nKCkpIGVs
-c2UgTC5zZXR0aW5ncy5yZWEuYU5ld1JlYVNlcnZlcikKICAgICAgICAgICAg
-ICAgICAgICB9LAogICAgICAgICAgICAgICAgICAgIGtleWJvYXJkT3B0aW9u
-cyA9IEtleWJvYXJkT3B0aW9ucyhrZXlib2FyZFR5cGUgPSBLZXlib2FyZFR5
-cGUuQXNjaWkpLAogICAgICAgICAgICAgICAgICAgIG1vZGlmaWVyID0gTW9k
-aWZpZXIuZmlsbE1heFdpZHRoKCkKICAgICAgICAgICAgICAgICkKCiAgICAg
-ICAgICAgICAgICBUZXh0KEwuc2V0dGluZ3MucmVhLmhvd1RoZUFnZW50U2Vl
-c1JlYXNUb29scywgZm9udFNpemUgPSAxMy5zcCwgZm9udFdlaWdodCA9IEZv
-bnRXZWlnaHQuU2VtaUJvbGQpCiAgICAgICAgICAgICAgICBNb2RlQ2FyZCgK
-ICAgICAgICAgICAgICAgICAgICBzZWxlY3RlZCA9IG1vZGUgPT0gUmVhTWFu
-YWdlci5Nb2RlLk9OX0RFTUFORCwKICAgICAgICAgICAgICAgICAgICB0aXRs
-ZSA9IEwuc2V0dGluZ3MucmVhLm9uRGVtYW5kLAogICAgICAgICAgICAgICAg
-ICAgIGJhZGdlID0gTC5jb21tb24ucmVjb21tZW5kZWQsCiAgICAgICAgICAg
-ICAgICAgICAgY29zdCA9IHRrKG9uRGVtYW5kVG9rZW5zKSwKICAgICAgICAg
-ICAgICAgICAgICB0ZXh0ID0gTC5zZXR0aW5ncy5yZWEudGhlQWdlbnRHZXRz
-NFNtYWxsVG9vbHMKICAgICAgICAgICAgICAgICkgeyBjaGFuZ2VkID0gdHJ1
-ZTsgbW9kZSA9IFJlYU1hbmFnZXIuTW9kZS5PTl9ERU1BTkQgfQogICAgICAg
-ICAgICAgICAgTW9kZUNhcmQoCiAgICAgICAgICAgICAgICAgICAgc2VsZWN0
-ZWQgPSBtb2RlID09IFJlYU1hbmFnZXIuTW9kZS5ESVJFQ1QsCiAgICAgICAg
-ICAgICAgICAgICAgdGl0bGUgPSBMLnNldHRpbmdzLnJlYS5kaXJlY3RseSwK
-ICAgICAgICAgICAgICAgICAgICBiYWRnZSA9IG51bGwsCiAgICAgICAgICAg
-ICAgICAgICAgY29zdCA9IHRrKGRpcmVjdFRva2VucyksCiAgICAgICAgICAg
-ICAgICAgICAgdGV4dCA9IEwuc2V0dGluZ3MucmVhLmV2ZXJ5QWxsb3dlZFRv
-b2xJc0FOb3JtYWwKICAgICAgICAgICAgICAgICkgeyBjaGFuZ2VkID0gdHJ1
-ZTsgbW9kZSA9IFJlYU1hbmFnZXIuTW9kZS5ESVJFQ1QgfQoKICAgICAgICAg
-ICAgICAgIFRleHQoTC5zZXR0aW5ncy5yZWEudG9vbHNUaGVBZ2VudE1heVVz
-ZSwgZm9udFNpemUgPSAxMy5zcCwgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQu
-U2VtaUJvbGQpCiAgICAgICAgICAgICAgICBSb3codmVydGljYWxBbGlnbm1l
-bnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseSwgbW9kaWZpZXIgPSBN
-b2RpZmllci5maWxsTWF4V2lkdGgoKS5zZWxlY3RhYmxlKCFhbGxUb29scywg
-cm9sZSA9IFJvbGUuUmFkaW9CdXR0b24pIHsgY2hhbmdlZCA9IHRydWU7IGFs
-bFRvb2xzID0gZmFsc2UgfSkgewogICAgICAgICAgICAgICAgICAgIFJhZGlv
-QnV0dG9uKHNlbGVjdGVkID0gIWFsbFRvb2xzLCBvbkNsaWNrID0gbnVsbCwg
-bW9kaWZpZXIgPSBNb2RpZmllci5wYWRkaW5nKDEyLmRwKSk7IFRleHQoTC5z
-ZXR0aW5ncy5yZWEuY2hvc2VuVG9vbEdyb3VwcywgZm9udFNpemUgPSAxMy5z
-cCkKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIFJvdyh2ZXJ0
-aWNhbEFsaWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5LCBt
-b2RpZmllciA9IE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnNlbGVjdGFibGUo
-YWxsVG9vbHMsIHJvbGUgPSBSb2xlLlJhZGlvQnV0dG9uKSB7IGNoYW5nZWQg
-PSB0cnVlOyBhbGxUb29scyA9IHRydWUgfSkgewogICAgICAgICAgICAgICAg
-ICAgIFJhZGlvQnV0dG9uKHNlbGVjdGVkID0gYWxsVG9vbHMsIG9uQ2xpY2sg
-PSBudWxsLCBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoMTIuZHApKTsg
-VGV4dChMLnNldHRpbmdzLnNoZWxsLmFsbFRvb2xzKHN0YXRlLmFsbFRvb2xO
-YW1lcy5zaXplKSwgZm9udFNpemUgPSAxMy5zcCkKICAgICAgICAgICAgICAg
-IH0KICAgICAgICAgICAgICAgIGlmICghYWxsVG9vbHMpIHsKICAgICAgICAg
-ICAgICAgICAgICBpZiAoc3RhdGUuZ3JvdXBzLmlzRW1wdHkoKSkgewogICAg
-ICAgICAgICAgICAgICAgICAgICBIaW50KEwuc2V0dGluZ3MucmVhLm5vVG9v
-bEdyb3Vwc1lldERvd25sb2FkVGhlKQogICAgICAgICAgICAgICAgICAgIH0g
-ZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIEZsb3dSb3coaG9yaXpv
-bnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNi5kcCks
-IHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSgy
-LmRwKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgc3RhdGUuZ3Jv
-dXBzLmZvckVhY2ggeyBnIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgICAgRmlsdGVyQ2hpcCgKICAgICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgICAgICAgc2VsZWN0ZWQgPSBnLmlkIGluIGNob3NlbiwKICAgICAgICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgb25DbGljayA9IHsgY2hhbmdl
-ZCA9IHRydWU7IGlmIChnLmlkIGluIGNob3NlbikgY2hvc2VuLnJlbW92ZShn
-LmlkKSBlbHNlIGNob3Nlbi5hZGQoZy5pZCkgfSwKICAgICAgICAgICAgICAg
-ICAgICAgICAgICAgICAgICAgICAgbGFiZWwgPSB7CiAgICAgICAgICAgICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICB2YWwgY29zdCA9IGlmIChtb2Rl
-ID09IFJlYU1hbmFnZXIuTW9kZS5ESVJFQ1QpIHN0YXRlLnRva2Vuc0Zvcihs
-aXN0T2YoZy5pZCkpPy5sZXQgeyBMLnNldHRpbmdzLnNoZWxsLnRvb2xDb3N0
-KGZvcm1hdFRva2VucyhpdCkpIH0ub3JFbXB0eSgpIGVsc2UgIiIKICAgICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIFRleHQoTC5zZXR0
-aW5ncy5zaGVsbC50b29sc0Nvc3QoZy5uYW1lLCBnLnRvb2xzLnNpemUsIGNv
-c3QpLCBmb250U2l6ZSA9IDEyLnNwKQogICAgICAgICAgICAgICAgICAgICAg
-ICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgKQogICAgICAgICAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAg
-ICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIEhpbnQo
-CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAobW9kZSA9PSBSZWFN
-YW5hZ2VyLk1vZGUuT05fREVNQU5EKSBMLnNldHRpbmdzLnJlYS5vbkRlbWFu
-ZEFsbG93aW5nTW9yZUdyb3Vwc0Nvc3RzCiAgICAgICAgICAgICAgICAgICAg
-ICAgICAgICBlbHNlIEwuc2V0dGluZ3MucmVhLmRpcmVjdGx5RWFjaEdyb3Vw
-QWRkc0l0c1NpemUKICAgICAgICAgICAgICAgICAgICAgICAgKQogICAgICAg
-ICAgICAgICAgICAgICAgICB2YWwgbWlzc2luZyA9IChpbml0aWFsR3JvdXBz
-Lm9yRW1wdHkoKSArIGNob3NlbiArIGRpcmVjdCkuZGlzdGluY3QoKS5maWx0
-ZXIgeyBpZCAtPiBzdGF0ZS5ncm91cHMubm9uZSB7IGl0LmlkID09IGlkIH0g
-fQogICAgICAgICAgICAgICAgICAgICAgICBpZiAobWlzc2luZy5pc05vdEVt
-cHR5KCkpIFRleHQoTC5zZXR0aW5ncy5yZWEucmVtb3ZlZEdyb3Vwc1N0aWxs
-TmFtZWRIZXJlSm9pbnRvc3RyaW5nKG1pc3Npbmcuam9pblRvU3RyaW5nKCkp
-LCBmb250U2l6ZSA9IDExLjUuc3AsIGNvbG9yID0gQW1iZXIpCiAgICAgICAg
-ICAgICAgICAgICAgICAgIGlmIChvbk9wZW5Hcm91cHMgIT0gbnVsbCkgVGV4
-dEJ1dHRvbihvbkNsaWNrID0gb25PcGVuR3JvdXBzLCBjb250ZW50UGFkZGlu
-ZyA9IFBhZGRpbmdWYWx1ZXMoMC5kcCkpIHsgVGV4dChMLnNldHRpbmdzLnJl
-YS5lZGl0VG9vbEdyb3VwcywgZm9udFNpemUgPSAxMi41LnNwKSB9CiAgICAg
-ICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQoKICAgICAgICAg
-ICAgICAgIGlmIChtb2RlID09IFJlYU1hbmFnZXIuTW9kZS5PTl9ERU1BTkQp
-IHsKICAgICAgICAgICAgICAgICAgICBUZXh0KEwuc2V0dGluZ3MucmVhLmFs
-c29PZmZlckRpcmVjdGx5T3B0aW9uYWwsIGZvbnRTaXplID0gMTMuc3AsIGZv
-bnRXZWlnaHQgPSBGb250V2VpZ2h0LlNlbWlCb2xkKQogICAgICAgICAgICAg
-ICAgICAgIEhpbnQoTC5zZXR0aW5ncy5yZWEuZm9yR3JvdXBzVGhlQWdlbnRV
-c2VzQWxsKQogICAgICAgICAgICAgICAgICAgIHZhbCBvZmZlcmFibGUgPSBz
-dGF0ZS5ncm91cHMuZmlsdGVyIHsgYWxsVG9vbHMgfHwgaXQuaWQgaW4gY2hv
-c2VuIH0KICAgICAgICAgICAgICAgICAgICBGbG93Um93KGhvcml6b250YWxB
-cnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDYuZHApLCB2ZXJ0
-aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMi5kcCkp
-IHsKICAgICAgICAgICAgICAgICAgICAgICAgb2ZmZXJhYmxlLmZvckVhY2gg
-eyBnIC0+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBGaWx0ZXJDaGlw
-KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIHNlbGVjdGVkID0g
-Zy5pZCBpbiBkaXJlY3QsCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgb25DbGljayA9IHsgY2hhbmdlZCA9IHRydWU7IGlmIChnLmlkIGluIGRp
-cmVjdCkgZGlyZWN0LnJlbW92ZShnLmlkKSBlbHNlIGRpcmVjdC5hZGQoZy5p
-ZCkgfSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBsYWJlbCA9
-IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgdmFsIGNv
-c3QgPSBzdGF0ZS50b2tlbnNGb3IobGlzdE9mKGcuaWQpKT8ubGV0IHsgTC5z
-ZXR0aW5ncy5zaGVsbC5hZGRlZENvc3QoZm9ybWF0VG9rZW5zKGl0KSkgfS5v
-ckVtcHR5KCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
-VGV4dChMLnNldHRpbmdzLnNoZWxsLmdyb3VwQ29zdChnLm5hbWUsIGNvc3Qp
-LCBmb250U2l6ZSA9IDEyLnNwKQogICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgICAgIH0KICAgICAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAg
-ICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIH0KICAg
-ICAgICAgICAgICAgIH0KCiAgICAgICAgICAgICAgICBTdXJmYWNlKHNoYXBl
-ID0gUm91bmRlZENvcm5lclNoYXBlKDguZHApLCBjb2xvciA9IE1hdGVyaWFs
-VGhlbWUuY29sb3JTY2hlbWUucHJpbWFyeS5jb3B5KGFscGhhID0gMC4wOGYp
-KSB7CiAgICAgICAgICAgICAgICAgICAgQ29sdW1uKE1vZGlmaWVyLmZpbGxN
-YXhXaWR0aCgpLnBhZGRpbmcoMTAuZHApLCB2ZXJ0aWNhbEFycmFuZ2VtZW50
-ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoMi5kcCkpIHsKICAgICAgICAgICAg
-ICAgICAgICAgICAgVGV4dChMLnNldHRpbmdzLnJlYS52YWx1ZU9mQ29udGV4
-dFBlclJlcXVlc3QodGsodG9rZW5zKS5yZXBsYWNlRmlyc3RDaGFyIHsgaXQu
-dXBwZXJjYXNlKCkgfSksIGZvbnRTaXplID0gMTIuNS5zcCwgZm9udFdlaWdo
-dCA9IEZvbnRXZWlnaHQuTWVkaXVtKQogICAgICAgICAgICAgICAgICAgICAg
-ICBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgaWYgKG1vZGUg
-PT0gUmVhTWFuYWdlci5Nb2RlLk9OX0RFTUFORCkgKGlmIChkaXJlY3RDb3Vu
-dCA+IDApIEwuc2V0dGluZ3MucmVhLmNvdW50VG9vbHNVc2FibGVEaXJlY3Rj
-b3VudE9mZmVyZWQodXNhYmxlLCBkaXJlY3RDb3VudCkgZWxzZSBMLnNldHRp
-bmdzLnJlYS5jb3VudFRvb2xzVXNhYmxlQWxsVGhyb3VnaFRoZSh1c2FibGUp
-KQogICAgICAgICAgICAgICAgICAgICAgICAgICAgZWxzZSBMLnNldHRpbmdz
-LnJlYS51c2FibGVUb29sc0VhY2hPbmVBbk1jcCh1c2FibGUpLAogICAgICAg
-ICAgICAgICAgICAgICAgICAgICAgZm9udFNpemUgPSAxMi5zcAogICAgICAg
-ICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICAgICAgICAgIGlm
-IChtb2RlID09IFJlYU1hbmFnZXIuTW9kZS5PTl9ERU1BTkQgJiYgZGlyZWN0
-VG9rZW5zICE9IG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgICAg
-IFRleHQoTC5zZXR0aW5ncy5yZWEuZGlyZWN0bHlUaGVTYW1lVG9vbHNXb3Vs
-ZENvc3QodGsoZGlyZWN0VG9rZW5zKSksIGZvbnRTaXplID0gMTEuNS5zcCwg
-Y29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZS5j
-b3B5KGFscGhhID0gMC42ZikpCiAgICAgICAgICAgICAgICAgICAgICAgIH0K
-ICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHRva2VucyAhPSBudWxsICYm
-IHRva2VucyA+IDQwXzAwMCkgVGV4dChMLnNldHRpbmdzLnJlYS50aGF0SXNB
-TG90QWdlbnRzR2V0LCBmb250U2l6ZSA9IDExLjUuc3AsIGNvbG9yID0gQW1i
-ZXIpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQog
-ICAgICAgICAgICAgICAgUm93KHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25t
-ZW50LlRvcCwgbW9kaWZpZXIgPSBNb2RpZmllci5jbGlja2FibGUgeyBjaGFu
-Z2VkID0gdHJ1ZTsgZnVsbFNjaGVtYXMgPSAhZnVsbFNjaGVtYXMgfS5zZW1h
-bnRpY3MgeyByb2xlID0gUm9sZS5DaGVja2JveDsgdG9nZ2xlYWJsZVN0YXRl
-ID0gVG9nZ2xlYWJsZVN0YXRlKGZ1bGxTY2hlbWFzKSB9KSB7CiAgICAgICAg
-ICAgICAgICAgICAgQ2hlY2tib3goY2hlY2tlZCA9IGZ1bGxTY2hlbWFzLCBv
-bkNoZWNrZWRDaGFuZ2UgPSBudWxsLCBtb2RpZmllciA9IE1vZGlmaWVyLm1l
-cmdlZEludG9Sb3coKSkKICAgICAgICAgICAgICAgICAgICBDb2x1bW4oTW9k
-aWZpZXIucGFkZGluZyh0b3AgPSAxMi5kcCkpIHsKICAgICAgICAgICAgICAg
-ICAgICAgICAgVGV4dChMLnNldHRpbmdzLnJlYS5mdWxsT3V0cHV0U2NoZW1h
-cywgZm9udFNpemUgPSAxMy5zcCkKICAgICAgICAgICAgICAgICAgICAgICAg
-VGV4dCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIEwuc2V0dGluZ3Mu
-cmVhLmRlc2NyaWJlc1RoZVNoYXBlT2ZFdmVyeVJlYShSZWFNYW5hZ2VyLkZV
-TExfU0NIRU1BX0ZBQ1RPUiksCiAgICAgICAgICAgICAgICAgICAgICAgICAg
-ICBmb250U2l6ZSA9IDExLjUuc3AsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5j
-b2xvclNjaGVtZS5vblN1cmZhY2UuY29weShhbHBoYSA9IDAuNmYpCiAgICAg
-ICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICB9CiAg
-ICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBIaW50KEwuc2V0dGlu
-Z3MucmVhLmNoYW5nZXNBcHBseVdoZW5UaGVTZXJ2ZXJSZXN0YXJ0cykKICAg
-ICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChkaWFs
-b2dTY3JvbGwuY2FuU2Nyb2xsRm9yd2FyZCkgewogICAgICAgICAgICAgICAg
-VGV4dEJ1dHRvbigKICAgICAgICAgICAgICAgICAgICBvbkNsaWNrID0geyBz
-Y3JvbGxTY29wZS5sYXVuY2ggeyBkaWFsb2dTY3JvbGwuYW5pbWF0ZVNjcm9s
-bFRvKGRpYWxvZ1Njcm9sbC5tYXhWYWx1ZSkgfSB9LAogICAgICAgICAgICAg
-ICAgICAgIGNvbnRlbnRQYWRkaW5nID0gUGFkZGluZ1ZhbHVlcyhob3Jpem9u
-dGFsID0gNC5kcCwgdmVydGljYWwgPSAwLmRwKQogICAgICAgICAgICAgICAg
-KSB7CiAgICAgICAgICAgICAgICAgICAgSWNvbihJY29ucy5PdXRsaW5lZC5L
-ZXlib2FyZERvdWJsZUFycm93RG93biwgbnVsbCwgTW9kaWZpZXIuc2l6ZSgx
-OC5kcCkpOyBTcGFjZXIoTW9kaWZpZXIud2lkdGgoNi5kcCkpCiAgICAgICAg
-ICAgICAgICAgICAgVGV4dChMLnNldHRpbmdzLnJlYS5tb3JlT3B0aW9uc0Jl
-bG93LCBmb250U2l6ZSA9IDEyLjUuc3ApCiAgICAgICAgICAgICAgICB9CiAg
-ICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0sCiAgICAgICAg
-Y29uZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgVGV4dEJ1dHRvbigKICAg
-ICAgICAgICAgICAgIGVuYWJsZWQgPSBzdGF0ZS5yZWFkeSAmJiBuYW1lRXJy
-b3IgPT0gbnVsbCAmJiAoYWxsVG9vbHMgfHwgY2hvc2VuLmlzTm90RW1wdHko
-KSksCiAgICAgICAgICAgICAgICBvbkNsaWNrID0gewogICAgICAgICAgICAg
-ICAgICAgIG9uU2F2ZSgKICAgICAgICAgICAgICAgICAgICAgICAgbmFtZSwK
-ICAgICAgICAgICAgICAgICAgICAgICAgUmVhTWFuYWdlci5zZXJ2ZXJFbnYo
-CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBpZiAoYWxsVG9vbHMpIGVt
-cHR5TGlzdCgpIGVsc2UgY2hvc2VuLnRvTGlzdCgpLCBmdWxsU2NoZW1hcywg
-bW9kZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGRpcmVjdEdyb3Vw
-cyA9IGlmIChtb2RlID09IFJlYU1hbmFnZXIuTW9kZS5PTl9ERU1BTkQpIGRp
-cmVjdElkcyBlbHNlIGVtcHR5TGlzdCgpLAogICAgICAgICAgICAgICAgICAg
-ICAgICAgICAgYmFzZSA9IGN1cnJlbnQub3JFbXB0eSgpCiAgICAgICAgICAg
-ICAgICAgICAgICAgICkKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAg
-ICAgICAgICB9CiAgICAgICAgICAgICkgeyBUZXh0KEwuY29tbW9uLnNhdmUp
-IH0KICAgICAgICB9LAogICAgICAgIGRpc21pc3NCdXR0b24gPSB7IFRleHRC
-dXR0b24ob25DbGljayA9IGRpc21pc3MpIHsgVGV4dChMLmNvbW1vbi5jYW5j
-ZWwpIH0gfQogICAgKQp9CgovKiogT25lIGNob2ljZSBvZiBob3cgdGhlIGFn
-ZW50IHNlZXMgdGhlIHRvb2xzOiBhIHNlbGVjdGFibGUgY2FyZCB3aXRoIHdo
-YXQgaXQgZG9lcyBhbmQgd2hhdCBpdCBjb3N0cy4gKi8KQENvbXBvc2FibGUK
-cHJpdmF0ZSBmdW4gTW9kZUNhcmQoc2VsZWN0ZWQ6IEJvb2xlYW4sIHRpdGxl
-OiBTdHJpbmcsIGJhZGdlOiBTdHJpbmc/LCBjb3N0OiBTdHJpbmcsIHRleHQ6
-IFN0cmluZywgb25DbGljazogKCkgLT4gVW5pdCkgewogICAgU3VyZmFjZSgK
-ICAgICAgICBzaGFwZSA9IFJvdW5kZWRDb3JuZXJTaGFwZSgxMC5kcCksCiAg
-ICAgICAgY29sb3IgPSBpZiAoc2VsZWN0ZWQpIE1hdGVyaWFsVGhlbWUuY29s
-b3JTY2hlbWUucHJpbWFyeS5jb3B5KGFscGhhID0gMC4xMGYpIGVsc2UgTWF0
-ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2UuY29weShhbHBoYSA9
-IDAuMDRmKSwKICAgICAgICBib3JkZXIgPSBpZiAoc2VsZWN0ZWQpIEJvcmRl
-clN0cm9rZSgxLjUuZHAsIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUucHJp
-bWFyeSkgZWxzZSBudWxsLAogICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIu
-ZmlsbE1heFdpZHRoKCkuY2xpY2thYmxlKG9uQ2xpY2sgPSBvbkNsaWNrKQog
-ICAgKSB7CiAgICAgICAgUm93KE1vZGlmaWVyLnBhZGRpbmcoZW5kID0gMTAu
-ZHAsIHRvcCA9IDYuZHAsIGJvdHRvbSA9IDEwLmRwKSwgdmVydGljYWxBbGln
-bm1lbnQgPSBBbGlnbm1lbnQuVG9wKSB7CiAgICAgICAgICAgIFJhZGlvQnV0
-dG9uKHNlbGVjdGVkID0gc2VsZWN0ZWQsIG9uQ2xpY2sgPSBvbkNsaWNrKQog
-ICAgICAgICAgICBDb2x1bW4oTW9kaWZpZXIucGFkZGluZyh0b3AgPSAxMi5k
-cCksIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRC
-eSgzLmRwKSkgewogICAgICAgICAgICAgICAgUm93KHZlcnRpY2FsQWxpZ25t
-ZW50ID0gQWxpZ25tZW50LkNlbnRlclZlcnRpY2FsbHksIGhvcml6b250YWxB
-cnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KDYuZHApKSB7CiAg
-ICAgICAgICAgICAgICAgICAgVGV4dCh0aXRsZSwgZm9udFNpemUgPSAxMy41
-LnNwLCBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkKQogICAgICAgICAg
-ICAgICAgICAgIGJhZGdlPy5sZXQgeyBQaWxsKGl0LCBRdW90YUdyZWVuKSB9
-CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBUZXh0KEwuc2V0
-dGluZ3MucmVhLmNvc3RQZXJSZXF1ZXN0KGNvc3QpLCBmb250U2l6ZSA9IDEy
-LnNwLCBmb250V2VpZ2h0ID0gRm9udFdlaWdodC5NZWRpdW0sIGNvbG9yID0g
-TWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5wcmltYXJ5KQogICAgICAgICAg
-ICAgICAgVGV4dCh0ZXh0LCBmb250U2l6ZSA9IDExLjUuc3AsIGNvbG9yID0g
-TWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2UuY29weShhbHBo
-YSA9IDAuN2YpKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9Cgov
-KioKICogQ29tcG9zZSBoYXMgbm8gc2Nyb2xsYmFyIG9mIGl0cyBvd246IGRy
-YXdzIGEgdGhpbiB0aHVtYiBvbiB0aGUgcmlnaHQgb2YgYSBzY3JvbGxpbmcg
-YXJlYSBhbmQgZmFkZXMgaXRzIGJvdHRvbSBlZGdlCiAqIGludG8gW2JhY2tn
-cm91bmRdIHdoaWxlIHRoZXJlIGlzIG1vcmUgYmVsb3csIHNvIGl0IGlzIGNs
-ZWFyIHRoZSBjb250ZW50IGNvbnRpbnVlcy4KICovCmludGVybmFsIGZ1biBN
-b2RpZmllci5zY3JvbGxJbmRpY2F0b3Ioc3RhdGU6IFNjcm9sbFN0YXRlLCBi
-YWNrZ3JvdW5kOiBDb2xvcik6IE1vZGlmaWVyID0gZHJhd1dpdGhDb250ZW50
-IHsKICAgIGRyYXdDb250ZW50KCkKICAgIHZhbCBtYXggPSBzdGF0ZS5tYXhW
-YWx1ZQogICAgaWYgKG1heCA8PSAwIHx8IG1heCA9PSBJbnQuTUFYX1ZBTFVF
-KSByZXR1cm5AZHJhd1dpdGhDb250ZW50CiAgICBpZiAoc3RhdGUuY2FuU2Ny
-b2xsRm9yd2FyZCkgewogICAgICAgIHZhbCBmYWRlID0gMzYuZHAudG9QeCgp
-CiAgICAgICAgZHJhd1JlY3QoCiAgICAgICAgICAgIGJydXNoID0gQnJ1c2gu
-dmVydGljYWxHcmFkaWVudChsaXN0T2YoYmFja2dyb3VuZC5jb3B5KGFscGhh
-ID0gMGYpLCBiYWNrZ3JvdW5kKSwgc3RhcnRZID0gc2l6ZS5oZWlnaHQgLSBm
-YWRlLCBlbmRZID0gc2l6ZS5oZWlnaHQpLAogICAgICAgICAgICB0b3BMZWZ0
-ID0gT2Zmc2V0KDBmLCBzaXplLmhlaWdodCAtIGZhZGUpLAogICAgICAgICAg
-ICBzaXplID0gU2l6ZShzaXplLndpZHRoLCBmYWRlKQogICAgICAgICkKICAg
-IH0KICAgIHZhbCB0cmFjayA9IHNpemUuaGVpZ2h0IC0gOC5kcC50b1B4KCkK
-ICAgIHZhbCB0aHVtYkggPSAodHJhY2sgKiBzaXplLmhlaWdodCAvIChzaXpl
-LmhlaWdodCArIG1heCkpLmNvZXJjZUF0TGVhc3QoMjQuZHAudG9QeCgpKQog
-ICAgdmFsIHRodW1iWSA9IDQuZHAudG9QeCgpICsgKHRyYWNrIC0gdGh1bWJI
-KSAqIHN0YXRlLnZhbHVlIC8gbWF4CiAgICB2YWwgdGh1bWJXID0gNC5kcC50
-b1B4KCkKICAgIGRyYXdSb3VuZFJlY3QoCiAgICAgICAgY29sb3IgPSBDb2xv
-ci5HcmF5LmNvcHkoYWxwaGEgPSAwLjU1ZiksCiAgICAgICAgdG9wTGVmdCA9
-IE9mZnNldChzaXplLndpZHRoIC0gdGh1bWJXLCB0aHVtYlkpLAogICAgICAg
-IHNpemUgPSBTaXplKHRodW1iVywgdGh1bWJIKSwKICAgICAgICBjb3JuZXJS
-YWRpdXMgPSBDb3JuZXJSYWRpdXModGh1bWJXIC8gMikKICAgICkKfQoK
+@file:OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
+
+package ai.antigem.ui.settings
+
+import ai.antigem.ui.settings.components.*
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.ScrollState
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Close
+import androidx.compose.material.icons.outlined.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.geometry.CornerRadius
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.toggleableState
+import androidx.compose.ui.state.ToggleableState
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import ai.antigem.data.rea.ReaManager
+import ai.antigem.theme.QuotaGreen
+import ai.antigem.ui.components.bouncyVerticalScroll
+import ai.antigem.ui.components.mergedIntoRow
+import kotlinx.coroutines.launch
+import ai.antigem.i18n.L
+
+/**
+ * The REA preset of every agent's MCP settings (Antigravity, Claude Code, OpenCode, Codex): adds or updates an REA MCP server.
+ * The user chooses how the agent sees REA's tools (on demand through four small gateway tools, or every tool
+ * directly), which tools it may use (tool groups or all), and in on-demand mode which groups to offer directly as
+ * well; each choice shows what it does and what it costs in context per request.
+ *
+ * Agent-neutral: [existing] are this agent's REA servers (name → env), [takenNames] all its server names. [onSave]
+ * gets the name and env; the page saves a stdio server with the command [ReaManager.LAUNCHER] in its own format.
+ * [canReplace]: the agent can update a server in place (otherwise an existing name must be removed first).
+ */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun ReaServerDialog(
+    agent: String,
+    existing: Map<String, Map<String, String>>,
+    takenNames: Set<String>,
+    canReplace: Boolean,
+    onDismiss: () -> Unit,
+    onSave: (name: String, env: Map<String, String>) -> Unit,
+    onOpenRea: (() -> Unit)? = null,
+    onOpenGroups: (() -> Unit)? = null
+) {
+    val context = LocalContext.current
+    if (LocalSettingsReady.current) LaunchedEffect(Unit) {
+        ReaManager.init(context)
+        ReaManager.refreshPage().join()
+    }
+    val state by ReaManager.state.collectAsState()
+    // Opens on the agent's first REA server (to change it) or a free name for a new one
+    var name by rememberSaveable { mutableStateOf(existing.keys.firstOrNull() ?: generateSequence(1) { it + 1 }.map { if (it == 1) "rea" else "rea-$it" }.first { it !in takenNames }) }
+    val current = existing[name]
+    var changed by rememberSaveable { mutableStateOf(false) }
+    var mode by rememberSaveable { mutableStateOf(ReaManager.Mode.ON_DEMAND) }
+    var allTools by rememberSaveable { mutableStateOf(false) }
+    val chosen = rememberSetupChoices<String>()
+    val direct = rememberSetupChoices<String>()
+    var fullSchemas by rememberSaveable { mutableStateOf(false) }
+    // Load the settings of the REA server the name points at; a new name starts from the recommended settings
+    var loadedFor by rememberSaveable { mutableStateOf<String?>(null) }
+    LaunchedEffect(name, state.ready, state.groups) {
+        if (!state.ready || loadedFor == name) return@LaunchedEffect
+        if (existing[name] == null && state.groups.isEmpty()) return@LaunchedEffect
+        val env = existing[name]
+        if (env == null && loadedFor != null) return@LaunchedEffect // typing a new name keeps the choices made
+        chosen.clear(); direct.clear()
+        if (env != null) {
+            mode = ReaManager.modeOf(env)
+            val groups = ReaManager.groupsOf(env)
+            allTools = groups.isEmpty()
+            chosen.addAll(groups)
+            direct.addAll(ReaManager.directGroupsOf(env))
+            fullSchemas = ReaManager.fullOutputSchemas(env)
+        } else {
+            // New server: on demand costs the same whatever it allows, so allow every group that works without
+            // extra engines (the decompiler session needs Ghidra/IDA/Hopper/Kuna)
+            mode = ReaManager.Mode.ON_DEMAND
+            allTools = false
+            chosen.addAll(state.groups.map { it.id }.filter { it != "decompiler" })
+            fullSchemas = false
+        }
+        loadedFor = name
+    }
+    val initialGroups = current?.let { ReaManager.groupsOf(it) }
+    val nameError = when {
+        name.isBlank() -> L.settings.rea.enterAName
+        !Regex("[A-Za-z0-9_-]+").matches(name) -> L.settings.rea.lettersDigitsAndOnly
+        current == null && name in takenNames -> L.settings.rea.anotherServerHasThisName
+        current != null && !canReplace -> L.settings.rea.alreadyAddedToChangeItRemove
+        else -> null
+    }
+    val scope = if (allTools) listOf("all") else chosen.toList()
+    val directIds = direct.filter { allTools || it in chosen }
+    val usable = state.toolsFor(scope).size
+    val directCount = state.toolsFor(scope).intersect(if (directIds.isEmpty()) emptySet() else state.toolsFor(directIds)).size
+    val onDemandTokens = state.serverTokens(ReaManager.Mode.ON_DEMAND, scope, directIds, fullSchemas)
+    val directTokens = state.serverTokens(ReaManager.Mode.DIRECT, scope, emptyList(), fullSchemas)
+    val tokens = if (mode == ReaManager.Mode.ON_DEMAND) onDemandTokens else directTokens
+    fun tk(t: Int?) = t?.let { L.settings.shell.tokens(formatTokens(it)) } ?: L.settings.rea.sizeUnknownUntilReaIsInstalled
+    val dialogScroll = rememberScrollState()
+    val scrollScope = rememberCoroutineScope()
+
+    if (!LocalSettingsReady.current) return
+    val dismiss = toolDismiss(changed, close = onDismiss)
+    AlertDialog(
+        onDismissRequest = dismiss,
+        title = { Text(if (current != null && canReplace) L.settings.rea.reaServerNameAgent(name, agent) else L.settings.rea.addReaToAgent(agent)) },
+        text = {
+            // The dialog has more than fits on a screen: a scrollbar, a fade at the bottom and a "More options
+            // below" button make that visible, so the choices further down are not missed
+            Column {
+            Box(Modifier.weight(1f, fill = false).scrollIndicator(dialogScroll, AlertDialogDefaults.containerColor)) {
+            Column(
+                Modifier.bouncyVerticalScroll(dialogScroll).padding(end = 10.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                if (!state.usable) {
+                    Text(L.settings.rea.reaIsNotInstalledYetSet, fontSize = 12.5.sp, color = Amber)
+                    if (onOpenRea != null) OutlinedButton(onClick = onOpenRea) { Text(L.settings.rea.openReaSetup) }
+                }
+                if (ai.antigem.data.preferences.AuthPreferences.currentRemoteMode) {
+                    Text(
+                        L.settings.rea.serverModeIsOnAgentsStart,
+                        fontSize = 12.5.sp, color = Amber
+                    )
+                }
+                OutlinedTextField(
+                    value = name, onValueChange = { changed = true; name = it.trim() }, singleLine = true,
+                    label = { Text(L.settings.rea.serverName) }, isError = nameError != null,
+                    supportingText = {
+                        Text(nameError ?: if (current != null) L.settings.rea.changesTheExistingReaServerName(name) else if (existing.isNotEmpty()) L.settings.rea.aNewReaServerTypeAn(existing.keys.joinToString()) else L.settings.rea.aNewReaServer)
+                    },
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Ascii),
+                    modifier = Modifier.fillMaxWidth()
+                )
+
+                Text(L.settings.rea.howTheAgentSeesReasTools, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                ModeCard(
+                    selected = mode == ReaManager.Mode.ON_DEMAND,
+                    title = L.settings.rea.onDemand,
+                    badge = L.common.recommended,
+                    cost = tk(onDemandTokens),
+                    text = L.settings.rea.theAgentGets4SmallTools
+                ) { changed = true; mode = ReaManager.Mode.ON_DEMAND }
+                ModeCard(
+                    selected = mode == ReaManager.Mode.DIRECT,
+                    title = L.settings.rea.directly,
+                    badge = null,
+                    cost = tk(directTokens),
+                    text = L.settings.rea.everyAllowedToolIsANormal
+                ) { changed = true; mode = ReaManager.Mode.DIRECT }
+
+                Text(L.settings.rea.toolsTheAgentMayUse, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth().selectable(!allTools, role = Role.RadioButton) { changed = true; allTools = false }) {
+                    RadioButton(selected = !allTools, onClick = null, modifier = Modifier.padding(12.dp)); Text(L.settings.rea.chosenToolGroups, fontSize = 13.sp)
+                }
+                Row(verticalAlignment = Alignment.CenterVertically, modifier = Modifier.fillMaxWidth().selectable(allTools, role = Role.RadioButton) { changed = true; allTools = true }) {
+                    RadioButton(selected = allTools, onClick = null, modifier = Modifier.padding(12.dp)); Text(L.settings.shell.allTools(state.allToolNames.size), fontSize = 13.sp)
+                }
+                if (!allTools) {
+                    if (state.groups.isEmpty()) {
+                        Hint(L.settings.rea.noToolGroupsYetDownloadThe)
+                    } else {
+                        FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                            state.groups.forEach { g ->
+                                FilterChip(
+                                    selected = g.id in chosen,
+                                    onClick = { changed = true; if (g.id in chosen) chosen.remove(g.id) else chosen.add(g.id) },
+                                    label = {
+                                        val cost = if (mode == ReaManager.Mode.DIRECT) state.tokensFor(listOf(g.id))?.let { L.settings.shell.toolCost(formatTokens(it)) }.orEmpty() else ""
+                                        Text(L.settings.shell.toolsCost(g.name, g.tools.size, cost), fontSize = 12.sp)
+                                    }
+                                )
+                            }
+                        }
+                        Hint(
+                            if (mode == ReaManager.Mode.ON_DEMAND) L.settings.rea.onDemandAllowingMoreGroupsCosts
+                            else L.settings.rea.directlyEachGroupAddsItsSize
+                        )
+                        val missing = (initialGroups.orEmpty() + chosen + direct).distinct().filter { id -> state.groups.none { it.id == id } }
+                        if (missing.isNotEmpty()) Text(L.settings.rea.removedGroupsStillNamedHereJointostring(missing.joinToString()), fontSize = 11.5.sp, color = Amber)
+                        if (onOpenGroups != null) TextButton(onClick = onOpenGroups, contentPadding = PaddingValues(0.dp)) { Text(L.settings.rea.editToolGroups, fontSize = 12.5.sp) }
+                    }
+                }
+
+                if (mode == ReaManager.Mode.ON_DEMAND) {
+                    Text(L.settings.rea.alsoOfferDirectlyOptional, fontSize = 13.sp, fontWeight = FontWeight.SemiBold)
+                    Hint(L.settings.rea.forGroupsTheAgentUsesAll)
+                    val offerable = state.groups.filter { allTools || it.id in chosen }
+                    FlowRow(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                        offerable.forEach { g ->
+                            FilterChip(
+                                selected = g.id in direct,
+                                onClick = { changed = true; if (g.id in direct) direct.remove(g.id) else direct.add(g.id) },
+                                label = {
+                                    val cost = state.tokensFor(listOf(g.id))?.let { L.settings.shell.addedCost(formatTokens(it)) }.orEmpty()
+                                    Text(L.settings.shell.groupCost(g.name, cost), fontSize = 12.sp)
+                                }
+                            )
+                        }
+                    }
+                }
+
+                Surface(shape = RoundedCornerShape(8.dp), color = MaterialTheme.colorScheme.primary.copy(alpha = 0.08f)) {
+                    Column(Modifier.fillMaxWidth().padding(10.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                        Text(L.settings.rea.valueOfContextPerRequest(tk(tokens).replaceFirstChar { it.uppercase() }), fontSize = 12.5.sp, fontWeight = FontWeight.Medium)
+                        Text(
+                            if (mode == ReaManager.Mode.ON_DEMAND) (if (directCount > 0) L.settings.rea.countToolsUsableDirectcountOffered(usable, directCount) else L.settings.rea.countToolsUsableAllThroughThe(usable))
+                            else L.settings.rea.usableToolsEachOneAnMcp(usable),
+                            fontSize = 12.sp
+                        )
+                        if (mode == ReaManager.Mode.ON_DEMAND && directTokens != null) {
+                            Text(L.settings.rea.directlyTheSameToolsWouldCost(tk(directTokens)), fontSize = 11.5.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f))
+                        }
+                        if (tokens != null && tokens > 40_000) Text(L.settings.rea.thatIsALotAgentsGet, fontSize = 11.5.sp, color = Amber)
+                    }
+                }
+                Row(verticalAlignment = Alignment.Top, modifier = Modifier.clickable { changed = true; fullSchemas = !fullSchemas }.semantics { role = Role.Checkbox; toggleableState = ToggleableState(fullSchemas) }) {
+                    Checkbox(checked = fullSchemas, onCheckedChange = null, modifier = Modifier.mergedIntoRow())
+                    Column(Modifier.padding(top = 12.dp)) {
+                        Text(L.settings.rea.fullOutputSchemas, fontSize = 13.sp)
+                        Text(
+                            L.settings.rea.describesTheShapeOfEveryRea(ReaManager.FULL_SCHEMA_FACTOR),
+                            fontSize = 11.5.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f)
+                        )
+                    }
+                }
+                Hint(L.settings.rea.changesApplyWhenTheServerRestarts)
+            }
+            }
+            if (dialogScroll.canScrollForward) {
+                TextButton(
+                    onClick = { scrollScope.launch { dialogScroll.animateScrollTo(dialogScroll.maxValue) } },
+                    contentPadding = PaddingValues(horizontal = 4.dp, vertical = 0.dp)
+                ) {
+                    Icon(Icons.Outlined.KeyboardDoubleArrowDown, null, Modifier.size(18.dp)); Spacer(Modifier.width(6.dp))
+                    Text(L.settings.rea.moreOptionsBelow, fontSize = 12.5.sp)
+                }
+            }
+            }
+        },
+        confirmButton = {
+            TextButton(
+                enabled = state.ready && nameError == null && (allTools || chosen.isNotEmpty()),
+                onClick = {
+                    onSave(
+                        name,
+                        ReaManager.serverEnv(
+                            if (allTools) emptyList() else chosen.toList(), fullSchemas, mode,
+                            directGroups = if (mode == ReaManager.Mode.ON_DEMAND) directIds else emptyList(),
+                            base = current.orEmpty()
+                        )
+                    )
+                }
+            ) { Text(L.common.save) }
+        },
+        dismissButton = { TextButton(onClick = dismiss) { Text(L.common.cancel) } }
+    )
+}
+
+/** One choice of how the agent sees the tools: a selectable card with what it does and what it costs. */
+@Composable
+private fun ModeCard(selected: Boolean, title: String, badge: String?, cost: String, text: String, onClick: () -> Unit) {
+    Surface(
+        shape = RoundedCornerShape(10.dp),
+        color = if (selected) MaterialTheme.colorScheme.primary.copy(alpha = 0.10f) else MaterialTheme.colorScheme.onSurface.copy(alpha = 0.04f),
+        border = if (selected) BorderStroke(1.5.dp, MaterialTheme.colorScheme.primary) else null,
+        modifier = Modifier.fillMaxWidth().clickable(onClick = onClick)
+    ) {
+        Row(Modifier.padding(end = 10.dp, top = 6.dp, bottom = 10.dp), verticalAlignment = Alignment.Top) {
+            RadioButton(selected = selected, onClick = onClick)
+            Column(Modifier.padding(top = 12.dp), verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Text(title, fontSize = 13.5.sp, fontWeight = FontWeight.Bold)
+                    badge?.let { Pill(it, QuotaGreen) }
+                }
+                Text(L.settings.rea.costPerRequest(cost), fontSize = 12.sp, fontWeight = FontWeight.Medium, color = MaterialTheme.colorScheme.primary)
+                Text(text, fontSize = 11.5.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.7f))
+            }
+        }
+    }
+}
+
+/**
+ * Compose has no scrollbar of its own: draws a thin thumb on the right of a scrolling area and fades its bottom edge
+ * into [background] while there is more below, so it is clear the content continues.
+ */
+internal fun Modifier.scrollIndicator(state: ScrollState, background: Color): Modifier = drawWithContent {
+    drawContent()
+    val max = state.maxValue
+    if (max <= 0 || max == Int.MAX_VALUE) return@drawWithContent
+    if (state.canScrollForward) {
+        val fade = 36.dp.toPx()
+        drawRect(
+            brush = Brush.verticalGradient(listOf(background.copy(alpha = 0f), background), startY = size.height - fade, endY = size.height),
+            topLeft = Offset(0f, size.height - fade),
+            size = Size(size.width, fade)
+        )
+    }
+    val track = size.height - 8.dp.toPx()
+    val thumbH = (track * size.height / (size.height + max)).coerceAtLeast(24.dp.toPx())
+    val thumbY = 4.dp.toPx() + (track - thumbH) * state.value / max
+    val thumbW = 4.dp.toPx()
+    drawRoundRect(
+        color = Color.Gray.copy(alpha = 0.55f),
+        topLeft = Offset(size.width - thumbW, thumbY),
+        size = Size(thumbW, thumbH),
+        cornerRadius = CornerRadius(thumbW / 2)
+    )
+}
+
