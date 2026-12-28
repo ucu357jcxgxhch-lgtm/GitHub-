@@ -1,65 +1,80 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYWkuYW50
-aWdlbS51aS5zZXR0aW5ncy5jb21wb25lbnRzLioKaW1wb3J0IGFpLmFudGln
-ZW0udWkuc2V0dGluZ3MuaG9tZS5Ib21lQ2hldnJvbgppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5mb3VuZGF0aW9uLmNsaWNrYWJsZQppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC4qCmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLmZvdW5kYXRpb24ubGF6eS5MYXp5TGlzdFNjb3BlCmltcG9y
-dCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF6eS5pdGVtc0luZGV4
-ZWQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwzLioKaW1wb3J0
-IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5Db21wb3NhYmxlCmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51
-aS5ncmFwaGljcy5Db2xvcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5n
-cmFwaGljcy52ZWN0b3IuSW1hZ2VWZWN0b3IKaW1wb3J0IGFuZHJvaWR4LmNv
-bXBvc2UudWkuc2VtYW50aWNzLlJvbGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBv
-c2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNv
-bXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51
-bml0LnNwCgpjbGFzcyBTZXR0aW5nc1Jvd0l0ZW0oCiAgICB2YWwgaWNvbjog
-QENvbXBvc2FibGUgKE1vZGlmaWVyKSAtPiBVbml0LAogICAgdmFsIHRpdGxl
-OiBTdHJpbmcsCiAgICB2YWwgaWQ6IFN0cmluZz8gPSBudWxsLAogICAgdmFs
-IG9uQ2xpY2s6ICgpIC0+IFVuaXQKKSB7CiAgICBjb25zdHJ1Y3RvcigKICAg
-ICAgICBpY29uOiBJbWFnZVZlY3RvciwgdGludDogQ29sb3IsIHRpdGxlOiBT
-dHJpbmcsCiAgICAgICAgaWQ6IFN0cmluZz8gPSBudWxsLCBvbkNsaWNrOiAo
-KSAtPiBVbml0CiAgICApIDogdGhpcyh7IG1vZGlmaWVyIC0+IEljb24oaWNv
-biwgbnVsbCwgdGludCA9IHRpbnQsIG1vZGlmaWVyID0gbW9kaWZpZXIpIH0s
-CiAgICAgICAgdGl0bGUsIGlkLCBvbkNsaWNrKQp9CgpAQ29tcG9zYWJsZQpm
-dW4gU2V0dGluZ3NSb3dMaXN0KAogICAgZ3JvdXBzOiBMaXN0PExpc3Q8U2V0
-dGluZ3NSb3dJdGVtPj4sCiAgICBtb2RpZmllcjogTW9kaWZpZXIgPSBNb2Rp
-ZmllcgopIHsKICAgIHZhbCBmaWxsID0gc2V0dGluZ3NDYXJkQ29sb3IoKQog
-ICAgU2V0dGluZ3NMaXN0KG1vZGlmaWVyKSB7CiAgICAgICAgZ3JvdXBzLmZp
-bHRlciB7IGl0LmlzTm90RW1wdHkoKSB9LmZvckVhY2hJbmRleGVkIHsgZ3Jv
-dXAsIHJvd3MgLT4KICAgICAgICAgICAgbmF2aWdhdGlvbkdyb3VwKGdyb3Vw
-LnRvU3RyaW5nKCksIHJvd3MsIGZpbGwpCiAgICAgICAgfQogICAgfQp9Cgpp
-bnRlcm5hbCBmdW4gTGF6eUxpc3RTY29wZS5uYXZpZ2F0aW9uR3JvdXAoCiAg
-ICBncm91cDogU3RyaW5nLCByb3dzOiBMaXN0PFNldHRpbmdzUm93SXRlbT4s
-IGNvbG9yOiBDb2xvcgopIHsKICAgIGl0ZW1zSW5kZXhlZChyb3dzLCBrZXkg
-PSB7IGluZGV4LCByb3cgLT4gIm5hdjokZ3JvdXA6JHtyb3cuaWQgPzogaW5k
-ZXh9IiB9LAogICAgICAgIGNvbnRlbnRUeXBlID0geyBfLCBfIC0+ICJuYXZp
-Z2F0aW9uIiB9KSB7IGluZGV4LCBpdGVtIC0+CiAgICAgICAgU2V0dGluZ3NS
-b3coaXRlbSwgaW5kZXgsIHJvd3Muc2l6ZSwgY29sb3IpCiAgICAgICAgaWYg
-KGluZGV4ID09IHJvd3MubGFzdEluZGV4KSBTcGFjZXIoTW9kaWZpZXIuaGVp
-Z2h0KFNldHRpbmdzR2FwKSkKICAgIH0KfQoKLyoqIElubGluZSB2YXJpYW50
-IGZvciBzaG9ydCBncm91cHMgZW1iZWRkZWQgaW4gYSBsZWdhY3kgZm9ybS4g
-Ki8KQENvbXBvc2FibGUKZnVuIFNldHRpbmdzUm93R3JvdXAoaXRlbXM6IExp
-c3Q8U2V0dGluZ3NSb3dJdGVtPikgewogICAgdmFsIGZpbGwgPSBzZXR0aW5n
-c0NhcmRDb2xvcigpCiAgICBDb2x1bW4geyBpdGVtcy5mb3JFYWNoSW5kZXhl
-ZCB7IGksIGl0ZW0gLT4gU2V0dGluZ3NSb3coaXRlbSwgaSwgaXRlbXMuc2l6
-ZSwgZmlsbCkgfSB9Cn0KCkBDb21wb3NhYmxlCmludGVybmFsIGZ1biBTZXR0
-aW5nc1JvdygKICAgIGl0ZW06IFNldHRpbmdzUm93SXRlbSwgaW5kZXg6IElu
-dCwgY291bnQ6IEludCwgY29sb3I6IENvbG9yCikgewogICAgdmFsIHNjaGVt
-ZSA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUKICAgIFNldHRpbmdzQ2Fy
-ZFJvdyhpbmRleCwgY291bnQsIGNvbG9yLCBzZXBhcmF0b3JTdGFydCA9IDU2
-LmRwKSB7CiAgICAgICAgUm93KAogICAgICAgICAgICBNb2RpZmllci5maWxs
-TWF4V2lkdGgoKS5zZXR0aW5nc0ZvY3VzUmluZygpLmNsaWNrYWJsZShyb2xl
-ID0gUm9sZS5CdXR0b24sIG9uQ2xpY2sgPSBpdGVtLm9uQ2xpY2spCiAgICAg
-ICAgICAgICAgICAuaGVpZ2h0SW4obWluID0gNTIuZHApLnBhZGRpbmcoaG9y
-aXpvbnRhbCA9IDE2LmRwLCB2ZXJ0aWNhbCA9IDEyLmRwKSwKICAgICAgICAg
-ICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGlj
-YWxseSwgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3Bh
-Y2VkQnkoMTYuZHApCiAgICAgICAgKSB7CiAgICAgICAgICAgIGl0ZW0uaWNv
-bihNb2RpZmllci5zaXplKDI0LmRwKSkKICAgICAgICAgICAgVGV4dChpdGVt
-LnRpdGxlLCBNb2RpZmllci53ZWlnaHQoMWYpLCBmb250U2l6ZSA9IDE2LnNw
-LCBsaW5lSGVpZ2h0ID0gMjEuc3AsCiAgICAgICAgICAgICAgICBsZXR0ZXJT
-cGFjaW5nID0gMC5zcCwgZm9udFdlaWdodCA9IEZvbnRXZWlnaHQuTWVkaXVt
-LCBjb2xvciA9IHNjaGVtZS5vblN1cmZhY2UpCiAgICAgICAgICAgIEhvbWVD
-aGV2cm9uKCkKICAgICAgICB9CiAgICB9Cn0K
+package ai.antigem.ui.settings
+
+import ai.antigem.ui.settings.components.*
+import ai.antigem.ui.settings.home.HomeChevron
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.lazy.LazyListScope
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.material3.*
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+
+class SettingsRowItem(
+    val icon: @Composable (Modifier) -> Unit,
+    val title: String,
+    val id: String? = null,
+    val onClick: () -> Unit
+) {
+    constructor(
+        icon: ImageVector, tint: Color, title: String,
+        id: String? = null, onClick: () -> Unit
+    ) : this({ modifier -> Icon(icon, null, tint = tint, modifier = modifier) },
+        title, id, onClick)
+}
+
+@Composable
+fun SettingsRowList(
+    groups: List<List<SettingsRowItem>>,
+    modifier: Modifier = Modifier
+) {
+    val fill = settingsCardColor()
+    SettingsList(modifier) {
+        groups.filter { it.isNotEmpty() }.forEachIndexed { group, rows ->
+            navigationGroup(group.toString(), rows, fill)
+        }
+    }
+}
+
+internal fun LazyListScope.navigationGroup(
+    group: String, rows: List<SettingsRowItem>, color: Color
+) {
+    itemsIndexed(rows, key = { index, row -> "nav:$group:${row.id ?: index}" },
+        contentType = { _, _ -> "navigation" }) { index, item ->
+        SettingsRow(item, index, rows.size, color)
+        if (index == rows.lastIndex) Spacer(Modifier.height(SettingsGap))
+    }
+}
+
+/** Inline variant for short groups embedded in a legacy form. */
+@Composable
+fun SettingsRowGroup(items: List<SettingsRowItem>) {
+    val fill = settingsCardColor()
+    Column { items.forEachIndexed { i, item -> SettingsRow(item, i, items.size, fill) } }
+}
+
+@Composable
+internal fun SettingsRow(
+    item: SettingsRowItem, index: Int, count: Int, color: Color
+) {
+    val scheme = MaterialTheme.colorScheme
+    SettingsCardRow(index, count, color, separatorStart = 56.dp) {
+        Row(
+            Modifier.fillMaxWidth().settingsFocusRing().clickable(role = Role.Button, onClick = item.onClick)
+                .heightIn(min = 52.dp).padding(horizontal = 16.dp, vertical = 12.dp),
+            verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            item.icon(Modifier.size(24.dp))
+            Text(item.title, Modifier.weight(1f), fontSize = 16.sp, lineHeight = 21.sp,
+                letterSpacing = 0.sp, fontWeight = FontWeight.Medium, color = scheme.onSurface)
+            HomeChevron()
+        }
+    }
+}
