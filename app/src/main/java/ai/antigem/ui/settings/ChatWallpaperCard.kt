@@ -1,231 +1,191 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYWkuYW50
-aWdlbS5pMThuLkwKaW1wb3J0IGFpLmFudGlnZW0udGhlbWUuQ2hhdFdhbGxw
-YXBlcgppbXBvcnQgYWkuYW50aWdlbS50aGVtZS5DbGF1ZGVUZXJyYWNvdHRh
-CmltcG9ydCBhaS5hbnRpZ2VtLnRoZW1lLlRoZW1lTWFuYWdlcgppbXBvcnQg
-YWkuYW50aWdlbS50aGVtZS50aGVtZUhhc1dhbGxwYXBlcgppbXBvcnQgYWku
-YW50aWdlbS50aGVtZS50aGVtZVdhbGxwYXBlclByZXZpZXcKaW1wb3J0IGFp
-LmFudGlnZW0udWkuY29tcG9uZW50cy5yZW1lbWJlckZpbGVQaWNrZXJMYXVu
-Y2hlcgppbXBvcnQgYW5kcm9pZHguYWN0aXZpdHkucmVzdWx0LlBpY2tWaXN1
-YWxNZWRpYVJlcXVlc3QKaW1wb3J0IGFuZHJvaWR4LmFjdGl2aXR5LnJlc3Vs
-dC5jb250cmFjdC5BY3Rpdml0eVJlc3VsdENvbnRyYWN0cwppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLkJvcmRlclN0cm9rZQppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQKaW1wb3J0
-IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5ib3JkZXIKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5jbGlja2FibGUKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQXJyYW5nZW1lbnQK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuQm94
-CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LkNv
-bHVtbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91
-dC5Sb3cKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlv
-dXQuU3BhY2VyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5kYXRpb24u
-bGF5b3V0LmZpbGxNYXhXaWR0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5m
-b3VuZGF0aW9uLmxheW91dC5oZWlnaHQKaW1wb3J0IGFuZHJvaWR4LmNvbXBv
-c2UuZm91bmRhdGlvbi5sYXlvdXQucGFkZGluZwppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC5zaXplCmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LndpZHRoCmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2VsZWN0aW9uLnNlbGVjdGFibGUK
-aW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zZWxlY3Rpb24u
-c2VsZWN0YWJsZUdyb3VwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5k
-YXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBlCmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRoZW1lCmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLm1hdGVyaWFsMy5PdXRsaW5lZEJ1dHRvbgppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU2xpZGVyCmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLm1hdGVyaWFsMy5TbGlkZXJEZWZhdWx0cwppbXBvcnQg
-YW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3VyZmFjZQppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS5tYXRlcmlhbDMuU3dpdGNoCmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLm1hdGVyaWFsMy5Td2l0Y2hEZWZhdWx0cwppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS5tYXRlcmlhbDMuVGV4dAppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS5ydW50aW1lLkNvbXBvc2FibGUKaW1wb3J0IGFuZHJvaWR4LmNv
-bXBvc2UucnVudGltZS5yZW1lbWJlckNvcm91dGluZVNjb3BlCmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51
-aS5kcmF3LmNsaXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhp
-Y3MuQ29sb3IKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkucGxhdGZvcm0u
-TG9jYWxDb250ZXh0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNlbWFu
-dGljcy5Sb2xlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnRleHQuZm9u
-dC5Gb250V2VpZ2h0CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQu
-ZHAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkudW5pdC5zcAppbXBvcnQg
-a290bGlueC5jb3JvdXRpbmVzLmxhdW5jaAppbXBvcnQga290bGluLm1hdGgu
-bWF4CmltcG9ydCBrb3RsaW4ubWF0aC5yb3VuZFRvSW50CmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLmZvdW5kYXRpb24uc2VsZWN0aW9uLnRvZ2dsZWFibGUK
-aW1wb3J0IGFpLmFudGlnZW0udWkuY29tcG9uZW50cy5tZXJnZWRJbnRvUm93
-CgovKioKICogU2V0dGluZ3Mg4oaSIFRoZW1lczogd2hhdCBzaG93cyBiZWhp
-bmQgdGhlIGNoYXQgYW5kIHRoZSBzaWRlYmFyLiBUaGUgdGhlbWUncyBvd24g
-d2FsbHBhcGVyICh0aGVtZXMgdGhhdCBoYXZlIG9uZSksCiAqIG5vbmUsIG9y
-IHRoZSB1c2VyJ3MgcGljdHVyZTogdGhlbiBhIHByZXZpZXcsIENoYW5nZSBw
-aWN0dXJlLCBob3cgbXVjaCBpdCBmYWRlcyAobmV2ZXIgYmVsb3cgd2hhdCBr
-ZWVwcyB0aGUgdGV4dAogKiByZWFkYWJsZSwgc2VlIFtDaGF0V2FsbHBhcGVy
-Lm1pbkZhZGVdKSBhbmQgU29mdGVuIChhIGxpZ2h0IGJsdXIpLgogKi8KQENv
-bXBvc2FibGUKcHJpdmF0ZSBmdW4gQ2hhdFdhbGxwYXBlckNhcmQoY2FyZEJn
-OiBDb2xvcikgewogICAgdmFsIGNvbnRleHQgPSBMb2NhbENvbnRleHQuY3Vy
-cmVudAogICAgdmFsIHNjb3BlID0gcmVtZW1iZXJDb3JvdXRpbmVTY29wZSgp
-CiAgICB2YWwgbW9kZSA9IENoYXRXYWxscGFwZXIubW9kZQogICAgdmFsIHBp
-Y2sgPSByZW1lbWJlckZpbGVQaWNrZXJMYXVuY2hlcihBY3Rpdml0eVJlc3Vs
-dENvbnRyYWN0cy5QaWNrVmlzdWFsTWVkaWEoKSkgeyB1cmkgLT4KICAgICAg
-ICBpZiAodXJpICE9IG51bGwpIHNjb3BlLmxhdW5jaCB7CiAgICAgICAgICAg
-IGlmICghQ2hhdFdhbGxwYXBlci5zZXRQaWN0dXJlKGNvbnRleHQsIHVyaSkp
-IHsKICAgICAgICAgICAgICAgIGFuZHJvaWQud2lkZ2V0LlRvYXN0Lm1ha2VU
-ZXh0KGNvbnRleHQsIEwuc2V0dGluZ3MuY2hhdFdhbGxwYXBlci5jb3VsZE5v
-dE9wZW4sIGFuZHJvaWQud2lkZ2V0LlRvYXN0LkxFTkdUSF9TSE9SVCkuc2hv
-dygpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICBmdW4gY2hv
-b3NlUGljdHVyZSgpID0gcGljay5sYXVuY2goUGlja1Zpc3VhbE1lZGlhUmVx
-dWVzdChBY3Rpdml0eVJlc3VsdENvbnRyYWN0cy5QaWNrVmlzdWFsTWVkaWEu
-SW1hZ2VPbmx5KSkKCiAgICBTdXJmYWNlKAogICAgICAgIHNoYXBlID0gUm91
-bmRlZENvcm5lclNoYXBlKDEyLmRwKSwKICAgICAgICBjb2xvciA9IGNhcmRC
-ZywKICAgICAgICBib3JkZXIgPSBCb3JkZXJTdHJva2UoMS5kcCwgTWF0ZXJp
-YWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2UuY29weShhbHBoYSA9IDAu
-MDhmKSksCiAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5maWxsTWF4V2lk
-dGgoKQogICAgKSB7CiAgICAgICAgQ29sdW1uKE1vZGlmaWVyLnBhZGRpbmco
-MTQuZHApKSB7CiAgICAgICAgICAgIFRleHQoTC5zZXR0aW5ncy5jaGF0V2Fs
-bHBhcGVyLnRpdGxlLCBmb250U2l6ZSA9IDE0LnNwLCBmb250V2VpZ2h0ID0g
-Rm9udFdlaWdodC5Cb2xkLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JT
-Y2hlbWUub25TdXJmYWNlKQogICAgICAgICAgICBUZXh0KEwuc2V0dGluZ3Mu
-Y2hhdFdhbGxwYXBlci5oaW50LCBmb250U2l6ZSA9IDExLjUuc3AsIGNvbG9y
-ID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2UuY29weShh
-bHBoYSA9IDAuNmYpKQogICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVp
-Z2h0KDEwLmRwKSkKCiAgICAgICAgICAgIC8vIFRoZW1lJ3MgwrcgTm9uZSDC
-tyBNeSBwaWN0dXJlCiAgICAgICAgICAgIFJvdyhNb2RpZmllci5maWxsTWF4
-V2lkdGgoKS5zZWxlY3RhYmxlR3JvdXAoKSwgaG9yaXpvbnRhbEFycmFuZ2Vt
-ZW50ID0gQXJyYW5nZW1lbnQuc3BhY2VkQnkoNi5kcCkpIHsKICAgICAgICAg
-ICAgICAgIEBDb21wb3NhYmxlCiAgICAgICAgICAgICAgICBmdW4gQ2hvaWNl
-KGxhYmVsOiBTdHJpbmcsIHNlbGVjdGVkOiBCb29sZWFuLCBvbkNsaWNrOiAo
-KSAtPiBVbml0KSB7CiAgICAgICAgICAgICAgICAgICAgVGV4dCgKICAgICAg
-ICAgICAgICAgICAgICAgICAgdGV4dCA9IGxhYmVsLAogICAgICAgICAgICAg
-ICAgICAgICAgICBmb250U2l6ZSA9IDEyLjUuc3AsCiAgICAgICAgICAgICAg
-ICAgICAgICAgIGZvbnRXZWlnaHQgPSBpZiAoc2VsZWN0ZWQpIEZvbnRXZWln
-aHQuU2VtaUJvbGQgZWxzZSBGb250V2VpZ2h0Lk5vcm1hbCwKICAgICAgICAg
-ICAgICAgICAgICAgICAgY29sb3IgPSBpZiAoc2VsZWN0ZWQpIENsYXVkZVRl
-cnJhY290dGEgZWxzZSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3Vy
-ZmFjZS5jb3B5KGFscGhhID0gMC43NWYpLAogICAgICAgICAgICAgICAgICAg
-ICAgICBtb2RpZmllciA9IE1vZGlmaWVyCiAgICAgICAgICAgICAgICAgICAg
-ICAgICAgICAuY2xpcChSb3VuZGVkQ29ybmVyU2hhcGUoMTQuZHApKQogICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgLmJhY2tncm91bmQoaWYgKHNlbGVj
-dGVkKSBDbGF1ZGVUZXJyYWNvdHRhLmNvcHkoYWxwaGEgPSAwLjE0ZikgZWxz
-ZSBDb2xvci5UcmFuc3BhcmVudCkKICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgIC5ib3JkZXIoMS5kcCwgaWYgKHNlbGVjdGVkKSBDbGF1ZGVUZXJyYWNv
-dHRhLmNvcHkoYWxwaGEgPSAwLjQ1ZikgZWxzZSBNYXRlcmlhbFRoZW1lLmNv
-bG9yU2NoZW1lLm9uU3VyZmFjZS5jb3B5KGFscGhhID0gMC4xMmYpLCBSb3Vu
-ZGVkQ29ybmVyU2hhcGUoMTQuZHApKQogICAgICAgICAgICAgICAgICAgICAg
-ICAgICAgLnNlbGVjdGFibGUoc2VsZWN0ZWQgPSBzZWxlY3RlZCwgcm9sZSA9
-IFJvbGUuUmFkaW9CdXR0b24sIG9uQ2xpY2sgPSBvbkNsaWNrKQogICAgICAg
-ICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDEy
-LmRwLCB2ZXJ0aWNhbCA9IDYuZHApCiAgICAgICAgICAgICAgICAgICAgKQog
-ICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgQ2hvaWNlKEwuc2V0
-dGluZ3MuY2hhdFdhbGxwYXBlci50aGVtZSwgbW9kZSA9PSBDaGF0V2FsbHBh
-cGVyLk1vZGUuVEhFTUUpIHsgQ2hhdFdhbGxwYXBlci5zZWxlY3QoQ2hhdFdh
-bGxwYXBlci5Nb2RlLlRIRU1FKSB9CiAgICAgICAgICAgICAgICBDaG9pY2Uo
-TC5zZXR0aW5ncy5jaGF0V2FsbHBhcGVyLm5vbmUsIG1vZGUgPT0gQ2hhdFdh
-bGxwYXBlci5Nb2RlLk5PTkUpIHsgQ2hhdFdhbGxwYXBlci5zZWxlY3QoQ2hh
-dFdhbGxwYXBlci5Nb2RlLk5PTkUpIH0KICAgICAgICAgICAgICAgIENob2lj
-ZShMLnNldHRpbmdzLmNoYXRXYWxscGFwZXIucGljdHVyZSwgbW9kZSA9PSBD
-aGF0V2FsbHBhcGVyLk1vZGUuUElDVFVSRSkgewogICAgICAgICAgICAgICAg
-ICAgIC8vIG5vIHBpY3R1cmUgeWV0OiBwaWNrIG9uZSBmaXJzdCAodGhlIG1v
-ZGUgc3dpdGNoZXMgb25jZSBpdCBpcyBzYXZlZCkKICAgICAgICAgICAgICAg
-ICAgICBpZiAoQ2hhdFdhbGxwYXBlci5waWN0dXJlUmVhZHkpIENoYXRXYWxs
-cGFwZXIuc2VsZWN0KENoYXRXYWxscGFwZXIuTW9kZS5QSUNUVVJFKSBlbHNl
-IGNob29zZVBpY3R1cmUoKQogICAgICAgICAgICAgICAgfQogICAgICAgICAg
-ICB9CgogICAgICAgICAgICBpZiAobW9kZSA9PSBDaGF0V2FsbHBhcGVyLk1v
-ZGUuVEhFTUUgJiYgIXRoZW1lSGFzV2FsbHBhcGVyKFRoZW1lTWFuYWdlci5j
-dXJyZW50KSkgewogICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhl
-aWdodCg4LmRwKSkKICAgICAgICAgICAgICAgIFRleHQoTC5zZXR0aW5ncy5j
-aGF0V2FsbHBhcGVyLnRoZW1lSGFzTm9uZSwgZm9udFNpemUgPSAxMS41LnNw
-LCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNl
-LmNvcHkoYWxwaGEgPSAwLjZmKSkKICAgICAgICAgICAgfQoKICAgICAgICAg
-ICAgaWYgKG1vZGUgPT0gQ2hhdFdhbGxwYXBlci5Nb2RlLlBJQ1RVUkUpIHsK
-ICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci5oZWlnaHQoMTIuZHAp
-KQogICAgICAgICAgICAgICAgUm93KHZlcnRpY2FsQWxpZ25tZW50ID0gQWxp
-Z25tZW50LkNlbnRlclZlcnRpY2FsbHkpIHsKICAgICAgICAgICAgICAgICAg
-ICAvLyB0aGUgbG9vayBhcyB0aGUgY2hhdCBzaG93cyBpdDogdGhlIHBpY3R1
-cmUgdW5kZXIgaXRzIGZhZGUsIHdpdGggdHdvIGxpbmVzIG9mICJ0ZXh0IiBv
-biBpdAogICAgICAgICAgICAgICAgICAgIEJveCgKICAgICAgICAgICAgICAg
-ICAgICAgICAgTW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICAgICAgICAg
-IC5zaXplKHdpZHRoID0gNjQuZHAsIGhlaWdodCA9IDEwNC5kcCkKICAgICAg
-ICAgICAgICAgICAgICAgICAgICAgIC5jbGlwKFJvdW5kZWRDb3JuZXJTaGFw
-ZSgxMC5kcCkpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAuYm9yZGVy
-KDEuZHAsIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUub25TdXJmYWNlLmNv
-cHkoYWxwaGEgPSAwLjEyZiksIFJvdW5kZWRDb3JuZXJTaGFwZSgxMC5kcCkp
-CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAudGhlbWVXYWxscGFwZXJQ
-cmV2aWV3KCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5jbGlja2Fi
-bGUob25DbGlja0xhYmVsID0gTC5zZXR0aW5ncy5jaGF0V2FsbHBhcGVyLmNo
-YW5nZVBpY3R1cmUpIHsgY2hvb3NlUGljdHVyZSgpIH0KICAgICAgICAgICAg
-ICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICAgICAgQ29sdW1uKE1v
-ZGlmaWVyLmFsaWduKEFsaWdubWVudC5DZW50ZXIpLnBhZGRpbmcoOC5kcCks
-IHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5zcGFjZWRCeSg1
-LmRwKSkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgcmVwZWF0KDMp
-IHsgaSAtPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEJveCgK
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgTW9kaWZpZXIK
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIC5oZWln
-aHQoNC5kcCkKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgIC53aWR0aChpZiAoaSA9PSAyKSAyNi5kcCBlbHNlIDQ0LmRwKQogICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgLmNsaXAoUm91
-bmRlZENvcm5lclNoYXBlKDIuZHApKQogICAgICAgICAgICAgICAgICAgICAg
-ICAgICAgICAgICAgICAgICAgLmJhY2tncm91bmQoTWF0ZXJpYWxUaGVtZS5j
-b2xvclNjaGVtZS5vbkJhY2tncm91bmQuY29weShhbHBoYSA9IDAuODVmKSkK
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAg
-ICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIH0K
-ICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgU3Bh
-Y2VyKE1vZGlmaWVyLndpZHRoKDE0LmRwKSkKICAgICAgICAgICAgICAgICAg
-ICBPdXRsaW5lZEJ1dHRvbihvbkNsaWNrID0geyBjaG9vc2VQaWN0dXJlKCkg
-fSwgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hhcGUoMTAuZHApKSB7CiAgICAg
-ICAgICAgICAgICAgICAgICAgIFRleHQoTC5zZXR0aW5ncy5jaGF0V2FsbHBh
-cGVyLmNoYW5nZVBpY3R1cmUsIGZvbnRTaXplID0gMTMuc3ApCiAgICAgICAg
-ICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAg
-ICAgIC8vIGZhZGU6IHRoZSB1c2VyJ3MgY2hvaWNlLCByYWlzZWQgdG8gd2hh
-dCB0aGUgdGhlbWUncyB0ZXh0IG5lZWRzIG9uIHRoaXMgcGljdHVyZQogICAg
-ICAgICAgICAgICAgdmFsIGJnID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVt
-ZS5iYWNrZ3JvdW5kCiAgICAgICAgICAgICAgICB2YWwgdGV4dCA9IE1hdGVy
-aWFsVGhlbWUuY29sb3JTY2hlbWUub25CYWNrZ3JvdW5kCiAgICAgICAgICAg
-ICAgICB2YWwgbGVhc3QgPSBDaGF0V2FsbHBhcGVyLm1pbkZhZGUoYmcsIHRl
-eHQpCiAgICAgICAgICAgICAgICB2YWwgc2hvd24gPSBtYXgoQ2hhdFdhbGxw
-YXBlci5mYWRlLCBsZWFzdCkKICAgICAgICAgICAgICAgIFNwYWNlcihNb2Rp
-Zmllci5oZWlnaHQoMTAuZHApKQogICAgICAgICAgICAgICAgVGV4dCgKICAg
-ICAgICAgICAgICAgICAgICBMLnNldHRpbmdzLmNoYXRXYWxscGFwZXIuZmFk
-ZVZhbHVlKChzaG93biAqIDEwMCkucm91bmRUb0ludCgpKSwKICAgICAgICAg
-ICAgICAgICAgICBmb250U2l6ZSA9IDEzLnNwLCBmb250V2VpZ2h0ID0gRm9u
-dFdlaWdodC5TZW1pQm9sZCwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9y
-U2NoZW1lLm9uU3VyZmFjZQogICAgICAgICAgICAgICAgKQogICAgICAgICAg
-ICAgICAgU2xpZGVyKAogICAgICAgICAgICAgICAgICAgIHZhbHVlID0gQ2hh
-dFdhbGxwYXBlci5mYWRlLAogICAgICAgICAgICAgICAgICAgIG9uVmFsdWVD
-aGFuZ2UgPSB7IENoYXRXYWxscGFwZXIuY2hhbmdlRmFkZShpdCkgfSwKICAg
-ICAgICAgICAgICAgICAgICB2YWx1ZVJhbmdlID0gMGYuLjAuOTVmLAogICAg
-ICAgICAgICAgICAgICAgIGNvbG9ycyA9IFNsaWRlckRlZmF1bHRzLmNvbG9y
-cyh0aHVtYkNvbG9yID0gQ2xhdWRlVGVycmFjb3R0YSwgYWN0aXZlVHJhY2tD
-b2xvciA9IENsYXVkZVRlcnJhY290dGEpCiAgICAgICAgICAgICAgICApCiAg
-ICAgICAgICAgICAgICBpZiAobGVhc3QgPiBDaGF0V2FsbHBhcGVyLmZhZGUp
-IHsKICAgICAgICAgICAgICAgICAgICBUZXh0KAogICAgICAgICAgICAgICAg
-ICAgICAgICBMLnNldHRpbmdzLmNoYXRXYWxscGFwZXIuYXRMZWFzdFZhbHVl
-SGVyZSgobGVhc3QgKiAxMDApLnJvdW5kVG9JbnQoKSksCiAgICAgICAgICAg
-ICAgICAgICAgICAgIGZvbnRTaXplID0gMTEuNS5zcCwgY29sb3IgPSBNYXRl
-cmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZS5jb3B5KGFscGhhID0g
-MC42ZikKICAgICAgICAgICAgICAgICAgICApCiAgICAgICAgICAgICAgICB9
-CgogICAgICAgICAgICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodCg2LmRw
-KSkKICAgICAgICAgICAgICAgIFJvdygKICAgICAgICAgICAgICAgICAgICBN
-b2RpZmllcgogICAgICAgICAgICAgICAgICAgICAgICAuZmlsbE1heFdpZHRo
-KCkKICAgICAgICAgICAgICAgICAgICAgICAgLmNsaXAoUm91bmRlZENvcm5l
-clNoYXBlKDguZHApKQogICAgICAgICAgICAgICAgICAgICAgICAvLyBvbmUg
-VGFsa0JhY2sgaXRlbSB3aXRoIGl0cyBvbi9vZmYgc3RhdGUgKHNhbWUgdGFw
-IGFuZCByaXBwbGUgYXMgYmVmb3JlKQogICAgICAgICAgICAgICAgICAgICAg
-ICAudG9nZ2xlYWJsZSh2YWx1ZSA9IENoYXRXYWxscGFwZXIuc29mdGVuLCBy
-b2xlID0gUm9sZS5Td2l0Y2gpIHsgQ2hhdFdhbGxwYXBlci5jaGFuZ2VTb2Z0
-ZW4oaXQpIH0KICAgICAgICAgICAgICAgICAgICAgICAgLnBhZGRpbmcodmVy
-dGljYWwgPSA0LmRwKSwKICAgICAgICAgICAgICAgICAgICB2ZXJ0aWNhbEFs
-aWdubWVudCA9IEFsaWdubWVudC5DZW50ZXJWZXJ0aWNhbGx5CiAgICAgICAg
-ICAgICAgICApIHsKICAgICAgICAgICAgICAgICAgICBDb2x1bW4oTW9kaWZp
-ZXIud2VpZ2h0KDFmKS5wYWRkaW5nKGVuZCA9IDEyLmRwKSkgewogICAgICAg
-ICAgICAgICAgICAgICAgICBUZXh0KEwuc2V0dGluZ3MuY2hhdFdhbGxwYXBl
-ci5zb2Z0ZW4sIGZvbnRTaXplID0gMTMuc3AsIGZvbnRXZWlnaHQgPSBGb250
-V2VpZ2h0LlNlbWlCb2xkLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JT
-Y2hlbWUub25TdXJmYWNlKQogICAgICAgICAgICAgICAgICAgICAgICBUZXh0
-KEwuc2V0dGluZ3MuY2hhdFdhbGxwYXBlci5zb2Z0ZW5IaW50LCBmb250U2l6
-ZSA9IDExLjUuc3AsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVt
-ZS5vblN1cmZhY2UuY29weShhbHBoYSA9IDAuNmYpKQogICAgICAgICAgICAg
-ICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBTd2l0Y2goCiAgICAgICAg
-ICAgICAgICAgICAgICAgIGNoZWNrZWQgPSBDaGF0V2FsbHBhcGVyLnNvZnRl
-biwKICAgICAgICAgICAgICAgICAgICAgICAgb25DaGVja2VkQ2hhbmdlID0g
-eyBDaGF0V2FsbHBhcGVyLmNoYW5nZVNvZnRlbihpdCkgfSwKICAgICAgICAg
-ICAgICAgICAgICAgICAgY29sb3JzID0gU3dpdGNoRGVmYXVsdHMuY29sb3Jz
-KGNoZWNrZWRUaHVtYkNvbG9yID0gQ29sb3IuV2hpdGUsIGNoZWNrZWRUcmFj
-a0NvbG9yID0gQ2xhdWRlVGVycmFjb3R0YSksCiAgICAgICAgICAgICAgICAg
-ICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIubWVyZ2VkSW50b1JvdygpCiAg
-ICAgICAgICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQogICAgICAg
-ICAgICB9CiAgICAgICAgfQogICAgfQp9Cg==
+package ai.antigem.ui.settings
+
+import ai.antigem.i18n.L
+import ai.antigem.theme.ChatWallpaper
+import ai.antigem.theme.ClaudeTerracotta
+import ai.antigem.theme.ThemeManager
+import ai.antigem.theme.themeHasWallpaper
+import ai.antigem.theme.themeWallpaperPreview
+import ai.antigem.ui.components.rememberFilePickerLauncher
+import androidx.activity.result.PickVisualMediaRequest
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderDefaults
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Switch
+import androidx.compose.material3.SwitchDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import kotlinx.coroutines.launch
+import kotlin.math.max
+import kotlin.math.roundToInt
+import androidx.compose.foundation.selection.toggleable
+import ai.antigem.ui.components.mergedIntoRow
+
+/**
+ * Settings → Themes: what shows behind the chat and the sidebar. The theme's own wallpaper (themes that have one),
+ * none, or the user's picture: then a preview, Change picture, how much it fades (never below what keeps the text
+ * readable, see [ChatWallpaper.minFade]) and Soften (a light blur).
+ */
+@Composable
+private fun ChatWallpaperCard(cardBg: Color) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val mode = ChatWallpaper.mode
+    val pick = rememberFilePickerLauncher(ActivityResultContracts.PickVisualMedia()) { uri ->
+        if (uri != null) scope.launch {
+            if (!ChatWallpaper.setPicture(context, uri)) {
+                android.widget.Toast.makeText(context, L.settings.chatWallpaper.couldNotOpen, android.widget.Toast.LENGTH_SHORT).show()
+            }
+        }
+    }
+    fun choosePicture() = pick.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
+
+    Surface(
+        shape = RoundedCornerShape(12.dp),
+        color = cardBg,
+        border = BorderStroke(1.dp, MaterialTheme.colorScheme.onSurface.copy(alpha = 0.08f)),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Column(Modifier.padding(14.dp)) {
+            Text(L.settings.chatWallpaper.title, fontSize = 14.sp, fontWeight = FontWeight.Bold, color = MaterialTheme.colorScheme.onSurface)
+            Text(L.settings.chatWallpaper.hint, fontSize = 11.5.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f))
+            Spacer(Modifier.height(10.dp))
+
+            // Theme's · None · My picture
+            Row(Modifier.fillMaxWidth().selectableGroup(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                @Composable
+                fun Choice(label: String, selected: Boolean, onClick: () -> Unit) {
+                    Text(
+                        text = label,
+                        fontSize = 12.5.sp,
+                        fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Normal,
+                        color = if (selected) ClaudeTerracotta else MaterialTheme.colorScheme.onSurface.copy(alpha = 0.75f),
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(14.dp))
+                            .background(if (selected) ClaudeTerracotta.copy(alpha = 0.14f) else Color.Transparent)
+                            .border(1.dp, if (selected) ClaudeTerracotta.copy(alpha = 0.45f) else MaterialTheme.colorScheme.onSurface.copy(alpha = 0.12f), RoundedCornerShape(14.dp))
+                            .selectable(selected = selected, role = Role.RadioButton, onClick = onClick)
+                            .padding(horizontal = 12.dp, vertical = 6.dp)
+                    )
+                }
+                Choice(L.settings.chatWallpaper.theme, mode == ChatWallpaper.Mode.THEME) { ChatWallpaper.select(ChatWallpaper.Mode.THEME) }
+                Choice(L.settings.chatWallpaper.none, mode == ChatWallpaper.Mode.NONE) { ChatWallpaper.select(ChatWallpaper.Mode.NONE) }
+                Choice(L.settings.chatWallpaper.picture, mode == ChatWallpaper.Mode.PICTURE) {
+                    // no picture yet: pick one first (the mode switches once it is saved)
+                    if (ChatWallpaper.pictureReady) ChatWallpaper.select(ChatWallpaper.Mode.PICTURE) else choosePicture()
+                }
+            }
+
+            if (mode == ChatWallpaper.Mode.THEME && !themeHasWallpaper(ThemeManager.current)) {
+                Spacer(Modifier.height(8.dp))
+                Text(L.settings.chatWallpaper.themeHasNone, fontSize = 11.5.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f))
+            }
+
+            if (mode == ChatWallpaper.Mode.PICTURE) {
+                Spacer(Modifier.height(12.dp))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    // the look as the chat shows it: the picture under its fade, with two lines of "text" on it
+                    Box(
+                        Modifier
+                            .size(width = 64.dp, height = 104.dp)
+                            .clip(RoundedCornerShape(10.dp))
+                            .border(1.dp, MaterialTheme.colorScheme.onSurface.copy(alpha = 0.12f), RoundedCornerShape(10.dp))
+                            .themeWallpaperPreview()
+                            .clickable(onClickLabel = L.settings.chatWallpaper.changePicture) { choosePicture() }
+                    ) {
+                        Column(Modifier.align(Alignment.Center).padding(8.dp), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+                            repeat(3) { i ->
+                                Box(
+                                    Modifier
+                                        .height(4.dp)
+                                        .width(if (i == 2) 26.dp else 44.dp)
+                                        .clip(RoundedCornerShape(2.dp))
+                                        .background(MaterialTheme.colorScheme.onBackground.copy(alpha = 0.85f))
+                                )
+                            }
+                        }
+                    }
+                    Spacer(Modifier.width(14.dp))
+                    OutlinedButton(onClick = { choosePicture() }, shape = RoundedCornerShape(10.dp)) {
+                        Text(L.settings.chatWallpaper.changePicture, fontSize = 13.sp)
+                    }
+                }
+
+                // fade: the user's choice, raised to what the theme's text needs on this picture
+                val bg = MaterialTheme.colorScheme.background
+                val text = MaterialTheme.colorScheme.onBackground
+                val least = ChatWallpaper.minFade(bg, text)
+                val shown = max(ChatWallpaper.fade, least)
+                Spacer(Modifier.height(10.dp))
+                Text(
+                    L.settings.chatWallpaper.fadeValue((shown * 100).roundToInt()),
+                    fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.onSurface
+                )
+                Slider(
+                    value = ChatWallpaper.fade,
+                    onValueChange = { ChatWallpaper.changeFade(it) },
+                    valueRange = 0f..0.95f,
+                    colors = SliderDefaults.colors(thumbColor = ClaudeTerracotta, activeTrackColor = ClaudeTerracotta)
+                )
+                if (least > ChatWallpaper.fade) {
+                    Text(
+                        L.settings.chatWallpaper.atLeastValueHere((least * 100).roundToInt()),
+                        fontSize = 11.5.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f)
+                    )
+                }
+
+                Spacer(Modifier.height(6.dp))
+                Row(
+                    Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(8.dp))
+                        // one TalkBack item with its on/off state (same tap and ripple as before)
+                        .toggleable(value = ChatWallpaper.soften, role = Role.Switch) { ChatWallpaper.changeSoften(it) }
+                        .padding(vertical = 4.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Column(Modifier.weight(1f).padding(end = 12.dp)) {
+                        Text(L.settings.chatWallpaper.soften, fontSize = 13.sp, fontWeight = FontWeight.SemiBold, color = MaterialTheme.colorScheme.onSurface)
+                        Text(L.settings.chatWallpaper.softenHint, fontSize = 11.5.sp, color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f))
+                    }
+                    Switch(
+                        checked = ChatWallpaper.soften,
+                        onCheckedChange = { ChatWallpaper.changeSoften(it) },
+                        colors = SwitchDefaults.colors(checkedThumbColor = Color.White, checkedTrackColor = ClaudeTerracotta),
+                        modifier = Modifier.mergedIntoRow()
+                    )
+                }
+            }
+        }
+    }
+}
