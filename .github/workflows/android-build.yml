@@ -88,3 +88,5 @@ jobs:
           path: app/build/outputs/apk/debug/*.apk
           if-no-files-found: error
           retention-days: 7
+
+# Rebuild after adding the missing editor staging helper.
