@@ -1,113 +1,100 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYW5kcm9p
-ZHguYWN0aXZpdHkuY29tcG9zZS5CYWNrSGFuZGxlcgppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5mb3VuZGF0aW9uLkJvcmRlclN0cm9rZQppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zZWxlY3Rpb24uc2VsZWN0YWJs
-ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnNlbGVjdGlv
-bi5zZWxlY3RhYmxlR3JvdXAKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91
-bmRhdGlvbi5sYXlvdXQuKgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5mb3Vu
-ZGF0aW9uLnJlbWVtYmVyU2Nyb2xsU3RhdGUKaW1wb3J0IGFuZHJvaWR4LmNv
-bXBvc2UuZm91bmRhdGlvbi52ZXJ0aWNhbFNjcm9sbAppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5mb3VuZGF0aW9uLnNoYXBlLlJvdW5kZWRDb3JuZXJTaGFw
-ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5JY29u
-cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5vdXRs
-aW5lZC5CcmlnaHRuZXNzQXV0bwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5t
-YXRlcmlhbC5pY29ucy5vdXRsaW5lZC5DbG9zZQppbXBvcnQgYW5kcm9pZHgu
-Y29tcG9zZS5tYXRlcmlhbC5pY29ucy5vdXRsaW5lZC5EYXJrTW9kZQppbXBv
-cnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlhbC5pY29ucy5vdXRsaW5lZC5M
-aWdodE1vZGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0ZXJpYWwuaWNv
-bnMub3V0bGluZWQuUGFsZXR0ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5t
-YXRlcmlhbDMuSWNvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlh
-bDMuSWNvbkJ1dHRvbgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlh
-bDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRl
-cmlhbDMuU3VyZmFjZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5tYXRlcmlh
-bDMuVGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLioKaW1w
-b3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuQWxpZ25tZW50CmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRyb2lkeC5jb21w
-b3NlLnVpLmRyYXcuY2xpcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5n
-cmFwaGljcy52ZWN0b3IuSW1hZ2VWZWN0b3IKaW1wb3J0IGFuZHJvaWR4LmNv
-bXBvc2UudWkudGV4dC5mb250LkZvbnRXZWlnaHQKaW1wb3J0IGFuZHJvaWR4
-LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51
-aS51bml0LnNwCmltcG9ydCBhaS5hbnRpZ2VtLmkxOG4uTAppbXBvcnQgYWku
-YW50aWdlbS51aS5jb21wb25lbnRzLkxvY2FsVGFsa0JhY2tPbgppbXBvcnQg
-YWkuYW50aWdlbS51aS5jb21wb25lbnRzLmExMXlNaW5Ub3VjaFRhcmdldAoK
-LyoqIEtlZXAgdGhlIGRyYXdlciB1c2FibGUgYmVoaW5kIHRoZSBsaXZlIGFw
-cGVhcmFuY2UgY29udHJvbHMuICovCkBDb21wb3NhYmxlCmZ1biBUaGVtZVF1
-aWNrUGFuZWwodGhlbWVNb2RlOiBTdHJpbmcsIG9uU2V0VGhlbWVNb2RlOiAo
-U3RyaW5nKSAtPiBVbml0LCBvbkNsb3NlOiAoKSAtPiBVbml0LCBtb2RpZmll
-cjogTW9kaWZpZXIgPSBNb2RpZmllcikgewogICAgQmFja0hhbmRsZXIob25C
-YWNrID0gb25DbG9zZSkKICAgIHZhbCBvblN1cmZhY2UgPSBNYXRlcmlhbFRo
-ZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZQoKICAgIFN1cmZhY2UoCiAgICAg
-ICAgbW9kaWZpZXIgPSBtb2RpZmllcgogICAgICAgICAgICAuZmlsbE1heFdp
-ZHRoKCkKICAgICAgICAgICAgLm5hdmlnYXRpb25CYXJzUGFkZGluZygpCiAg
-ICAgICAgICAgIC5wYWRkaW5nKGhvcml6b250YWwgPSAxMC5kcCwgdmVydGlj
-YWwgPSAxMC5kcCksCiAgICAgICAgc2hhcGUgPSBSb3VuZGVkQ29ybmVyU2hh
-cGUoMjIuZHApLAogICAgICAgIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xv
-clNjaGVtZS5zdXJmYWNlQ29udGFpbmVySGlnaCwKICAgICAgICBib3JkZXIg
-PSBCb3JkZXJTdHJva2UoMS5kcCwgb25TdXJmYWNlLmNvcHkoYWxwaGEgPSAw
-LjEwZikpLAogICAgICAgIHNoYWRvd0VsZXZhdGlvbiA9IDE4LmRwCiAgICAp
-IHsKICAgICAgICBDb2x1bW4oTW9kaWZpZXIuaGVpZ2h0SW4obWF4ID0gMzYw
-LmRwKS52ZXJ0aWNhbFNjcm9sbChyZW1lbWJlclNjcm9sbFN0YXRlKCkpLnBh
-ZGRpbmcodmVydGljYWwgPSAxMC5kcCkpIHsKICAgICAgICAgICAgUm93KE1v
-ZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnBhZGRpbmcoc3RhcnQgPSAxNC5kcCwg
-ZW5kID0gNC5kcCksIHZlcnRpY2FsQWxpZ25tZW50ID0gQWxpZ25tZW50LkNl
-bnRlclZlcnRpY2FsbHkpIHsKICAgICAgICAgICAgICAgIEljb24oSWNvbnMu
-T3V0bGluZWQuUGFsZXR0ZSwgbnVsbCwgdGludCA9IE1hdGVyaWFsVGhlbWUu
-Y29sb3JTY2hlbWUucHJpbWFyeSwgbW9kaWZpZXIgPSBNb2RpZmllci5zaXpl
-KDE4LmRwKSkKICAgICAgICAgICAgICAgIFNwYWNlcihNb2RpZmllci53aWR0
-aCg3LmRwKSkKICAgICAgICAgICAgICAgIFRleHQoTC5jb21tb24udGhlbWVz
-LCBNb2RpZmllci53ZWlnaHQoMWYpLCBmb250U2l6ZSA9IDE1LnNwLCBmb250
-V2VpZ2h0ID0gRm9udFdlaWdodC5Cb2xkLCBjb2xvciA9IG9uU3VyZmFjZSkK
-ICAgICAgICAgICAgICAgIEljb25CdXR0b24ob25DbGljayA9IG9uQ2xvc2Us
-IG1vZGlmaWVyID0gTW9kaWZpZXIuYTExeU1pblRvdWNoVGFyZ2V0KExvY2Fs
-VGFsa0JhY2tPbi5jdXJyZW50KS5zaXplKDM2LmRwKSkgewogICAgICAgICAg
-ICAgICAgICAgIEljb24oSWNvbnMuT3V0bGluZWQuQ2xvc2UsIEwuY29tbW9u
-LmNsb3NlLCB0aW50ID0gb25TdXJmYWNlLmNvcHkoYWxwaGEgPSAwLjdmKSwg
-bW9kaWZpZXIgPSBNb2RpZmllci5zaXplKDE4LmRwKSkKICAgICAgICAgICAg
-ICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBCb3goTW9kaWZpZXIu
-ZmlsbE1heFdpZHRoKCkucGFkZGluZyhob3Jpem9udGFsID0gMTIuZHApLCBj
-b250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRlcikgewogICAgICAg
-ICAgICAgICAgTW9kZVRvZ2dsZSh0aGVtZU1vZGUsIG9uU2V0VGhlbWVNb2Rl
-KQogICAgICAgICAgICB9CiAgICAgICAgICAgIFRoZW1lR2FsbGVyeShNYXRl
-cmlhbFRoZW1lLmNvbG9yU2NoZW1lLnN1cmZhY2VDb250YWluZXJIaWdoKQog
-ICAgICAgIH0KICAgIH0KfQoKLyoqIExpZ2h0IC8gRGFyayAvIEF1dG8gYXMg
-dGhyZWUgc21hbGwgcGlsbHMgKHRoZSBzYW1lIHNldHRpbmcgYXMgU2V0dGlu
-Z3Mg4oaSIEFwcGVhcmFuY2UpLiAqLwpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1
-biBNb2RlVG9nZ2xlKHRoZW1lTW9kZTogU3RyaW5nLCBvblNldFRoZW1lTW9k
-ZTogKFN0cmluZykgLT4gVW5pdCkgewogICAgdmFsIG9wdGlvbnMgPSBsaXN0
-T2YoCiAgICAgICAgVHJpcGxlKCJMSUdIVCIsIEwuc2V0dGluZ3MudGhlbWVR
-dWljay5saWdodCwgSWNvbnMuT3V0bGluZWQuTGlnaHRNb2RlKSwKICAgICAg
-ICBUcmlwbGUoIkRBUksiLCBMLnNldHRpbmdzLnRoZW1lUXVpY2suZGFyaywg
-SWNvbnMuT3V0bGluZWQuRGFya01vZGUpLAogICAgICAgIFRyaXBsZSgiU1lT
-VEVNIiwgTC5jb21tb24uYXV0bywgSWNvbnMuT3V0bGluZWQuQnJpZ2h0bmVz
-c0F1dG8pCiAgICApCiAgICBSb3coCiAgICAgICAgTW9kaWZpZXIuZmlsbE1h
-eFdpZHRoKCkuc2VsZWN0YWJsZUdyb3VwKCkuY2xpcChSb3VuZGVkQ29ybmVy
-U2hhcGUoNTApKS5iYWNrZ3JvdW5kKE1hdGVyaWFsVGhlbWUuY29sb3JTY2hl
-bWUub25TdXJmYWNlLmNvcHkoYWxwaGEgPSAwLjA2ZikpLnBhZGRpbmcoMi5k
-cCksCiAgICAgICAgdmVydGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2Vu
-dGVyVmVydGljYWxseQogICAgKSB7CiAgICAgICAgb3B0aW9ucy5mb3JFYWNo
-IHsgKG1vZGUsIGxhYmVsLCBpY29uKSAtPiBNb2RlUGlsbChsYWJlbCwgaWNv
-biwgdGhlbWVNb2RlID09IG1vZGUpIHsgb25TZXRUaGVtZU1vZGUobW9kZSkg
-fSB9CiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIFJvd1Njb3Bl
-Lk1vZGVQaWxsKGxhYmVsOiBTdHJpbmcsIGljb246IEltYWdlVmVjdG9yLCBz
-ZWxlY3RlZDogQm9vbGVhbiwgb25DbGljazogKCkgLT4gVW5pdCkgewogICAg
-dmFsIGZnID0gaWYgKHNlbGVjdGVkKSBNYXRlcmlhbFRoZW1lLmNvbG9yU2No
-ZW1lLm9uUHJpbWFyeSBlbHNlIE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUu
-b25TdXJmYWNlLmNvcHkoYWxwaGEgPSAwLjdmKQogICAgUm93KAogICAgICAg
-IE1vZGlmaWVyLndlaWdodCgxZikuaGVpZ2h0SW4obWluID0gNDQuZHApCiAg
-ICAgICAgICAgIC5jbGlwKFJvdW5kZWRDb3JuZXJTaGFwZSg1MCkpCiAgICAg
-ICAgICAgIC5iYWNrZ3JvdW5kKGlmIChzZWxlY3RlZCkgTWF0ZXJpYWxUaGVt
-ZS5jb2xvclNjaGVtZS5wcmltYXJ5IGVsc2UgYW5kcm9pZHguY29tcG9zZS51
-aS5ncmFwaGljcy5Db2xvci5UcmFuc3BhcmVudCkKICAgICAgICAgICAgLnNl
-bGVjdGFibGUoc2VsZWN0ZWQgPSBzZWxlY3RlZCwgcm9sZSA9IGFuZHJvaWR4
-LmNvbXBvc2UudWkuc2VtYW50aWNzLlJvbGUuUmFkaW9CdXR0b24sIG9uQ2xp
-Y2sgPSBvbkNsaWNrKQogICAgICAgICAgICAucGFkZGluZyhob3Jpem9udGFs
-ID0gNC5kcCwgdmVydGljYWwgPSA1LmRwKSwKICAgICAgICBob3Jpem9udGFs
-QXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5DZW50ZXIsCiAgICAgICAgdmVy
-dGljYWxBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVyVmVydGljYWxseQog
-ICAgKSB7CiAgICAgICAgSWNvbihpY29uLCBudWxsLCB0aW50ID0gZmcsIG1v
-ZGlmaWVyID0gTW9kaWZpZXIuc2l6ZSgxMy5kcCkpCiAgICAgICAgU3BhY2Vy
-KE1vZGlmaWVyLndpZHRoKDMuZHApKQogICAgICAgIFRleHQobGFiZWwsIGZv
-bnRTaXplID0gMTEuc3AsIGZvbnRXZWlnaHQgPSBpZiAoc2VsZWN0ZWQpIEZv
-bnRXZWlnaHQuU2VtaUJvbGQgZWxzZSBGb250V2VpZ2h0Lk1lZGl1bSwgY29s
-b3IgPSBmZykKICAgIH0KfQo=
+package ai.antigem.ui.settings
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.background
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.BrightnessAuto
+import androidx.compose.material.icons.outlined.Close
+import androidx.compose.material.icons.outlined.DarkMode
+import androidx.compose.material.icons.outlined.LightMode
+import androidx.compose.material.icons.outlined.Palette
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Surface
+import androidx.compose.material3.Text
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import ai.antigem.i18n.L
+import ai.antigem.ui.components.LocalTalkBackOn
+import ai.antigem.ui.components.a11yMinTouchTarget
+
+/** Keep the drawer usable behind the live appearance controls. */
+@Composable
+fun ThemeQuickPanel(themeMode: String, onSetThemeMode: (String) -> Unit, onClose: () -> Unit, modifier: Modifier = Modifier) {
+    BackHandler(onBack = onClose)
+    val onSurface = MaterialTheme.colorScheme.onSurface
+
+    Surface(
+        modifier = modifier
+            .fillMaxWidth()
+            .navigationBarsPadding()
+            .padding(horizontal = 10.dp, vertical = 10.dp),
+        shape = RoundedCornerShape(22.dp),
+        color = MaterialTheme.colorScheme.surfaceContainerHigh,
+        border = BorderStroke(1.dp, onSurface.copy(alpha = 0.10f)),
+        shadowElevation = 18.dp
+    ) {
+        Column(Modifier.heightIn(max = 360.dp).verticalScroll(rememberScrollState()).padding(vertical = 10.dp)) {
+            Row(Modifier.fillMaxWidth().padding(start = 14.dp, end = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+                Icon(Icons.Outlined.Palette, null, tint = MaterialTheme.colorScheme.primary, modifier = Modifier.size(18.dp))
+                Spacer(Modifier.width(7.dp))
+                Text(L.common.themes, Modifier.weight(1f), fontSize = 15.sp, fontWeight = FontWeight.Bold, color = onSurface)
+                IconButton(onClick = onClose, modifier = Modifier.a11yMinTouchTarget(LocalTalkBackOn.current).size(36.dp)) {
+                    Icon(Icons.Outlined.Close, L.common.close, tint = onSurface.copy(alpha = 0.7f), modifier = Modifier.size(18.dp))
+                }
+            }
+            Box(Modifier.fillMaxWidth().padding(horizontal = 12.dp), contentAlignment = Alignment.Center) {
+                ModeToggle(themeMode, onSetThemeMode)
+            }
+            ThemeGallery(MaterialTheme.colorScheme.surfaceContainerHigh)
+        }
+    }
+}
+
+/** Light / Dark / Auto as three small pills (the same setting as Settings → Appearance). */
+@Composable
+private fun ModeToggle(themeMode: String, onSetThemeMode: (String) -> Unit) {
+    val options = listOf(
+        Triple("LIGHT", L.settings.themeQuick.light, Icons.Outlined.LightMode),
+        Triple("DARK", L.settings.themeQuick.dark, Icons.Outlined.DarkMode),
+        Triple("SYSTEM", L.common.auto, Icons.Outlined.BrightnessAuto)
+    )
+    Row(
+        Modifier.fillMaxWidth().selectableGroup().clip(RoundedCornerShape(50)).background(MaterialTheme.colorScheme.onSurface.copy(alpha = 0.06f)).padding(2.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        options.forEach { (mode, label, icon) -> ModePill(label, icon, themeMode == mode) { onSetThemeMode(mode) } }
+    }
+}
+
+@Composable
+private fun RowScope.ModePill(label: String, icon: ImageVector, selected: Boolean, onClick: () -> Unit) {
+    val fg = if (selected) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface.copy(alpha = 0.7f)
+    Row(
+        Modifier.weight(1f).heightIn(min = 44.dp)
+            .clip(RoundedCornerShape(50))
+            .background(if (selected) MaterialTheme.colorScheme.primary else androidx.compose.ui.graphics.Color.Transparent)
+            .selectable(selected = selected, role = androidx.compose.ui.semantics.Role.RadioButton, onClick = onClick)
+            .padding(horizontal = 4.dp, vertical = 5.dp),
+        horizontalArrangement = Arrangement.Center,
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Icon(icon, null, tint = fg, modifier = Modifier.size(13.dp))
+        Spacer(Modifier.width(3.dp))
+        Text(label, fontSize = 11.sp, fontWeight = if (selected) FontWeight.SemiBold else FontWeight.Medium, color = fg)
+    }
+}
