@@ -51,7 +51,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: termux/termux-app
-          ref: master
+          ref: 43317b78c920a48254f8846f5e14b5f873faa271
           path: termux-terminal-emulator
           fetch-depth: 1
 
@@ -59,7 +59,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: termux/TermuxAm
-          ref: master
+          ref: fdc83ef1f3c70b04a19c04e5acd159609a7e5a1d
           path: termux-am
           fetch-depth: 1
 
