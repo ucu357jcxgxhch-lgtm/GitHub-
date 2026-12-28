@@ -44,6 +44,22 @@ jobs:
           # Keep this branch's terminal Android Gradle config; upstream overlay otherwise replaces its annotation dependency.
           # Upstream handlers.go already defines stageEditorFile; avoid compiling the branch-only duplicate.
           rm -f agy_ide_bridge/pkg/handlers/editor_stage.go
+          # Upstream finishInstallation must accept an already-absent optional setup marker.
+          python3 - <<'PY'
+          from pathlib import Path
+          source = Path("app/src/main/java/ai/antigem/data/local/LocalEnvironmentManager.kt")
+          content = source.read_text()
+          old = '        check(TermuxPackages.pending(appContext).delete()) { L.local.environmentManager.installationError }'
+          new = """        // The pending marker is optional: older installs may have no marker file at all.
+                  // Only fail if a marker exists but cannot be removed; absence means setup is already clear.
+                  val pendingSetup = TermuxPackages.pending(appContext)
+                  if (pendingSetup.exists()) {
+                      check(pendingSetup.delete()) { L.local.environmentManager.installationError }
+                  }"""
+          if content.count(old) != 1:
+              raise SystemExit("Expected setup-marker check exactly once; source changed")
+          source.write_text(content.replace(old, new))
+          PY
 
       # Imported branch has .gitmodules metadata but no gitlink entries.
       # Fetch the two upstream source trees explicitly instead of git submodule update.
