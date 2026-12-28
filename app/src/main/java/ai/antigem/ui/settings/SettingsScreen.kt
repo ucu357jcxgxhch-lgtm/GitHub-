@@ -1,155 +1,135 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYWkuYW50
-aWdlbS5pMThuLkwKaW1wb3J0IGFpLmFudGlnZW0udWkuc2V0dGluZ3MuY29t
-cG9uZW50cy4qCmltcG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLm5hdmln
-YXRpb24uU2V0dGluZ3NMZWF2ZURpYWxvZwppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS5tYXRlcmlhbDMuTWF0ZXJpYWxUaGVtZQppbXBvcnQgYWkuYW50aWdl
-bS51aS5zZXR0aW5ncy5uYXZpZ2F0aW9uLlNldHRpbmdzQXZhaWxhYmlsaXR5
-CmltcG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLm5hdmlnYXRpb24uU2V0
-dGluZ3NMYXVuY2gKaW1wb3J0IGFpLmFudGlnZW0udWkuc2V0dGluZ3MubmF2
-aWdhdGlvbi5TZXR0aW5nc05hdmlnYXRpb24KaW1wb3J0IGFpLmFudGlnZW0u
-dWkuc2V0dGluZ3MubmF2aWdhdGlvbi5TZXR0aW5nc1JvdXRlCmltcG9ydCBh
-aS5hbnRpZ2VtLnVpLnNldHRpbmdzLnNlYXJjaC4qCmltcG9ydCBhbmRyb2lk
-LndpZGdldC5Ub2FzdAppbXBvcnQgYWkuYW50aWdlbS51aS5uYXZpZ2F0aW9u
-LkJhY2tCcmFuY2gKaW1wb3J0IGFuZHJvaWQub3MuQnVuZGxlCmltcG9ydCBh
-bmRyb2lkeC5hY3Rpdml0eS5jb21wb3NlLlByZWRpY3RpdmVCYWNrSGFuZGxl
-cgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLnNhdmVhYmxlLlNh
-dmVyCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuc2F2ZWFibGUu
-cmVtZW1iZXJTYXZlYWJsZVN0YXRlSG9sZGVyCmltcG9ydCBhbmRyb2lkeC5j
-b21wb3NlLmZvdW5kYXRpb24ubGF5b3V0LioKaW1wb3J0IGFuZHJvaWR4LmNv
-bXBvc2UubWF0ZXJpYWwzLlN1cmZhY2UKaW1wb3J0IGFuZHJvaWR4LmNvbXBv
-c2UucnVudGltZS4qCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUu
-c2F2ZWFibGUucmVtZW1iZXJTYXZlYWJsZQppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5m
-b2N1cy5Gb2N1c1JlcXVlc3RlcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51
-aS5wbGF0Zm9ybS5Mb2NhbENvbnRleHQKCi8qKiBPbmUgdmlzaXQuIFRoZSBj
-YWxsZXIgYmluZHMgZmVhdHVyZSBkYXRhLCBhY3Rpb25zIGFuZCBhbnkgd2lu
-ZG93LXNwZWNpZmljIGhhbmRvZmZzLiAqLwpAT3B0SW4oRXhwZXJpbWVudGFs
-TGF5b3V0QXBpOjpjbGFzcykKQENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIFNl
-dHRpbmdzU2NyZWVuKAogICAgbGF1bmNoOiBTZXR0aW5nc0xhdW5jaD8sCiAg
-ICBhdmFpbGFiaWxpdHk6IFNldHRpbmdzQXZhaWxhYmlsaXR5LAogICAgbWNw
-TmFtZXM6IEBDb21wb3NhYmxlICgpIC0+IExpc3Q8U3RyaW5nPiwKICAgIHdp
-bmRvd1Zpc2libGU6IEJvb2xlYW4sCiAgICBvbkRpc21pc3M6ICgpIC0+IFVu
-aXQsCiAgICBzZXJ2ZXJEcmFmdHM6IE11dGFibGVNYXA8TG9uZywgYWkuYW50
-aWdlbS51aS5zZXR0aW5ncy5jb25uZWN0aW9ucy5TZXJ2ZXJEcmFmdD4/ID0g
-bnVsbCwKICAgIHRlcm1pbmFsRHJhZnRzOiBNdXRhYmxlTWFwPExvbmcsIGFp
-LmFudGlnZW0udWkuc2V0dGluZ3MudGVybWluYWwuVGVybWluYWxEcmFmdD4/
-ID0gbnVsbCwKICAgIHRlYW1SdWxlczogTXV0YWJsZU1hcDxMb25nLCBhaS5h
-bnRpZ2VtLnVpLnRlYW1zLlRlYW1SdWxlRHJhZnQ+PyA9IG51bGwsCiAgICBj
-b250ZW50OiBAQ29tcG9zYWJsZSAoYWkuYW50aWdlbS51aS5zZXR0aW5ncy5u
-YXZpZ2F0aW9uLlNldHRpbmdzVmlzaXQsIFNldHRpbmdzTmF2aWdhdGlvbikg
-LT4gVW5pdCwKKSB7CiAgICB2YWwgY29udGV4dCA9IExvY2FsQ29udGV4dC5j
-dXJyZW50CiAgICB2YWwgcHJlc2VudGVkID0gd2luZG93VmlzaWJsZSAmJiBM
-b2NhbFNldHRpbmdzUHJlc2VudGVkLmN1cnJlbnQgJiYgbGF1bmNoICE9IG51
-bGwKICAgIHZhbCByZWFkeSA9IExvY2FsU2V0dGluZ3NSZWFkeS5jdXJyZW50
-ICYmIHByZXNlbnRlZAogICAgdmFsIGFjY2VzcyBieSByZW1lbWJlclVwZGF0
-ZWRTdGF0ZShhdmFpbGFiaWxpdHkpCiAgICB2YWwgZGlzbWlzcyBieSByZW1l
-bWJlclVwZGF0ZWRTdGF0ZShvbkRpc21pc3MpCiAgICB2YWwgc2VhcmNoVmlz
-aWJsZSA9IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZihmYWxz
-ZSkgfQogICAgLy8gQSBkaXJlY3QgYmFja3VwIGxpbmsgY2FuIHNob3cgdGhl
-IGxvY2FsIHNldHVwIHJlcXVpcmVtZW50IHdpdGhvdXQgbW91bnRpbmcgYW55
-IHJ1bm5lci4KICAgIGZ1biBjYW5WaXNpdChzZWN0aW9uOiBTZXR0aW5nc1Nl
-Y3Rpb24pID0gc2VjdGlvbiA9PSBTZXR0aW5nc1NlY3Rpb24uQkFDS1VQUyB8
-fCBhY2Nlc3MuYWxsb3dzKHNlY3Rpb24pCiAgICB2YWwgd2FpdGluZ0Zvcklu
-c3RhbGxTdGF0ZSA9IGxhdW5jaD8ucm91dGU/LnNlY3Rpb24gPT0gU2V0dGlu
-Z3NTZWN0aW9uLkJBQ0tVUFMgJiYKICAgICAgICAhYXZhaWxhYmlsaXR5LnJl
-bW90ZSAmJiBhdmFpbGFiaWxpdHkubG9jYWxJbnN0YWxsZWQgPT0gbnVsbAog
-ICAgZnVuIGNyZWF0ZU5hdmlnYXRpb24oKSA9IFNldHRpbmdzTmF2aWdhdGlv
-bigKICAgICAgICAgICAgaW5pdGlhbCA9IGxhdW5jaD8ucm91dGU/LnRha2VJ
-ZiB7IHdhaXRpbmdGb3JJbnN0YWxsU3RhdGUgfHwgY2FuVmlzaXQoaXQuc2Vj
-dGlvbikgfSA/OiBTZXR0aW5nc1JvdXRlLkhvbWUsCiAgICAgICAgICAgIHNl
-YXJjaFZpc2libGUgPSBzZWFyY2hWaXNpYmxlLAogICAgICAgICAgICBhbGxv
-d2VkID0gOjpjYW5WaXNpdCwKICAgICAgICAgICAgdW5hdmFpbGFibGUgPSB7
-IFRvYXN0Lm1ha2VUZXh0KGNvbnRleHQsIEwuc2V0dGluZ3MuZGlhbG9nLnBh
-Z2VVbmF2YWlsYWJsZSwgVG9hc3QuTEVOR1RIX1NIT1JUKS5zaG93KCkgfSwK
-ICAgICAgICAgICAgZGlzbWlzcyA9IHsgZGlzbWlzcygpIH0KICAgICAgICAp
-CiAgICB2YWwgbmF2ID0gcmVtZW1iZXJTYXZlYWJsZShzYXZlciA9IFNhdmVy
-PFNldHRpbmdzTmF2aWdhdGlvbiwgQnVuZGxlPigKICAgICAgICBzYXZlID0g
-eyBpdC5zYXZlKCkgfSwKICAgICAgICByZXN0b3JlID0geyBzYXZlZCAtPiBj
-cmVhdGVOYXZpZ2F0aW9uKCkuYXBwbHkgeyByZXN0b3JlKHNhdmVkLCBsYXVu
-Y2gpIH0gfQogICAgKSkgeyBjcmVhdGVOYXZpZ2F0aW9uKCkgfQogICAgaWYg
-KHNlcnZlckRyYWZ0cyAhPSBudWxsKSBuYXYuZHJhZnRzID0gc2VydmVyRHJh
-ZnRzCiAgICBpZiAodGVhbVJ1bGVzICE9IG51bGwpIG5hdi50ZWFtUnVsZXMg
-PSB0ZWFtUnVsZXMKICAgIGlmICh0ZXJtaW5hbERyYWZ0cyAhPSBudWxsKSBu
-YXYudGVybWluYWxzID0gdGVybWluYWxEcmFmdHMKICAgIHZhbCBwYWdlU3Rh
-dGVzID0gcmVtZW1iZXJTYXZlYWJsZVN0YXRlSG9sZGVyKCkKICAgIC8vIEEg
-Y3Jvc3MtbGluayBtYXkgcG9wIHNldmVyYWwgdmlzaXRzLCBpbmNsdWRpbmcg
-cGFnZXMgYWxyZWFkeSBvdXQgb2YgY29tcG9zaXRpb24uCiAgICB2YWwgcmV0
-YWluZWRJZHMgPSByZW1lbWJlciB7IG11dGFibGVTZXRPZjxMb25nPigpIH0K
-ICAgIFNpZGVFZmZlY3QgewogICAgICAgIHJldGFpbmVkSWRzLnJlbW92ZUFs
-bCB7IGlkIC0+CiAgICAgICAgICAgIGlmIChuYXYuY29udGFpbnMoaWQpKSBm
-YWxzZSBlbHNlIHsKICAgICAgICAgICAgICAgIHBhZ2VTdGF0ZXMucmVtb3Zl
-U3RhdGUoaWQpCiAgICAgICAgICAgICAgICB0cnVlCiAgICAgICAgICAgIH0K
-ICAgICAgICB9CiAgICAgICAgcmV0YWluZWRJZHMuYWRkKG5hdi52aXNpdC5p
-ZCkKICAgIH0KICAgIExhdW5jaGVkRWZmZWN0KGxhdW5jaCwgcHJlc2VudGVk
-LCB3YWl0aW5nRm9ySW5zdGFsbFN0YXRlLCBuYXYuY29uZmlybWluZ0xlYXZl
-LCBuYXYuc2F2aW5nKSB7CiAgICAgICAgaWYgKHByZXNlbnRlZCAmJiBsYXVu
-Y2ggIT0gbnVsbCAmJiAhd2FpdGluZ0Zvckluc3RhbGxTdGF0ZSAmJiAhbmF2
-LmNvbmZpcm1pbmdMZWF2ZSkgbmF2LnJlY2VpdmUobGF1bmNoKQogICAgfQog
-ICAgdmFsIGN1cnJlbnQgPSBuYXYuY3VycmVudAogICAgaWYgKHByZXNlbnRl
-ZCAmJiAhY2FuVmlzaXQoY3VycmVudC5zZWN0aW9uKSkgTGF1bmNoZWRFZmZl
-Y3QoY3VycmVudCkgeyBuYXYuaW52YWxpZGF0ZSgpIH0KICAgIGlmIChwcmVz
-ZW50ZWQgJiYgbmF2LmNvbmZpcm1pbmdMZWF2ZSkgU2V0dGluZ3NMZWF2ZURp
-YWxvZyhuYXYpCiAgICB2YWwgd2luZG93ID0gYWkuYW50aWdlbS51aS5uYXZp
-Z2F0aW9uLkxvY2FsV2luZG93TmF2aWdhdGlvbi5jdXJyZW50CiAgICB2YWwg
-d2luZG93VmlzaXQgPSB3aW5kb3cudmlzaXRJZAogICAgdmFsIGFjdGl2ZVZp
-c2l0ID0gbmF2LnZpc2l0CiAgICB2YWwgc2VhcmNoaW5nID0gbmF2LnNlYXJj
-aE9wZW4KICAgIHZhbCBzdGlsbFByZXNlbnRlZCBieSByZW1lbWJlclVwZGF0
-ZWRTdGF0ZShwcmVzZW50ZWQpCiAgICBQcmVkaWN0aXZlQmFja0hhbmRsZXIo
-ZW5hYmxlZCA9IHByZXNlbnRlZCkgeyBldmVudHMgLT4KICAgICAgICB3aW5k
-b3cucHJldmlldy50cmFjayhldmVudHMsIHdpbmRvdy5oaXN0b3J5LCB3aW5k
-b3dWaXNpdCwgbmF2LmF0Um9vdCAmJiAhc2VhcmNoaW5nICYmICFuYXYudW5z
-YXZlZCkKICAgICAgICBpZiAoc3RpbGxQcmVzZW50ZWQgJiYgd2luZG93Vmlz
-aXQgPT0gd2luZG93LnZpc2l0SWQgJiYgYWN0aXZlVmlzaXQuaWQgPT0gbmF2
-LnZpc2l0LmlkICYmIHNlYXJjaGluZyA9PSBuYXYuc2VhcmNoT3BlbikgbmF2
-LmJhY2soKQogICAgfQoKICAgIHZhbCBzZWFyY2ggPSByZW1lbWJlclNldHRp
-bmdzU2VhcmNoU3RhdGUoKQogICAgdmFyIHNldHRsZWRJZCBieSByZW1lbWJl
-ciB7IG11dGFibGVMb25nU3RhdGVPZihhY3RpdmVWaXNpdC5pZCkgfQogICAg
-dmFsIHNldHRsZWQgPSByZWFkeSAmJiBzZXR0bGVkSWQgPT0gYWN0aXZlVmlz
-aXQuaWQKICAgIHZhciByZXRyeSBieSByZW1lbWJlciB7IG11dGFibGVJbnRT
-dGF0ZU9mKDApIH0KICAgIHZhbCBsb2FkID0gcmVtZW1iZXJTZXR0aW5nc0lu
-ZGV4KGF2YWlsYWJpbGl0eSwgc2V0dGxlZCAmJiBzZWFyY2hpbmcsIG1jcE5h
-bWVzLCByZXRyeSkKICAgIHZhbCBzZWFyY2hGb2N1cyA9IHJlbWVtYmVyKGFj
-dGl2ZVZpc2l0LmlkKSB7IEZvY3VzUmVxdWVzdGVyKCkgfQogICAgU2VhcmNo
-UmV0dXJuRm9jdXMobmF2LCBwcmVzZW50ZWQsIHNldHRsZWQsIHNlYXJjaEZv
-Y3VzKQogICAgdmFsIHN1cmZhY2UgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2No
-ZW1lLnN1cmZhY2UKICAgIFN1cmZhY2UoTW9kaWZpZXIuZmlsbE1heFNpemUo
-KSwgY29sb3IgPSBzdXJmYWNlKSB7CiAgICAgICAgU2V0dGluZ3NQYWdlcyhh
-Y3RpdmVWaXNpdCkgeyBwYWdlLCBzdGF0aW9uYXJ5IC0+CiAgICAgICAgICAg
-IHZhbCBmb3JlZ3JvdW5kID0gYWN0aXZlVmlzaXQuaWQgPT0gcGFnZS5pZAog
-ICAgICAgICAgICB2YWwgYWN0aXZlID0gcHJlc2VudGVkICYmIGZvcmVncm91
-bmQgJiYgIXNlYXJjaGluZyAmJiAhbmF2LmNvbmZpcm1pbmdMZWF2ZQogICAg
-ICAgICAgICBpZiAoZm9yZWdyb3VuZCkgU2lkZUVmZmVjdCB7IHNldHRsZWRJ
-ZCA9IGlmIChzdGF0aW9uYXJ5KSBwYWdlLmlkIGVsc2UgLTFMIH0KICAgICAg
-ICAgICAgZnVuIG93bnNQYWdlKCkgPSBhY3RpdmUgJiYgbmF2LnZpc2l0Lmlk
-ID09IHBhZ2UuaWQgJiYgIW5hdi5zZWFyY2hPcGVuCiAgICAgICAgICAgIEJh
-Y2tCcmFuY2goYWN0aXZlKSB7CiAgICAgICAgICAgICAgICBwYWdlU3RhdGVz
-LlNhdmVhYmxlU3RhdGVQcm92aWRlcihwYWdlLmlkKSB7CiAgICAgICAgICAg
-ICAgICAgICAgQ29tcG9zaXRpb25Mb2NhbFByb3ZpZGVyKExvY2FsU2V0dGlu
-Z3NTZWFyY2hOYXYgcHJvdmlkZXMgaWYgKGFjdGl2ZSkgbmF2LnNlYXJjaCBl
-bHNlIG51bGwpIHsKICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ3NT
-Y2FmZm9sZCgKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHRpdGxlID0g
-cGFnZS5yb3V0ZS50aXRsZSwKICAgICAgICAgICAgICAgICAgICAgICAgICAg
-IHNlYXJjaEZvY3VzID0gaWYgKGZvcmVncm91bmQpIHNlYXJjaEZvY3VzIGVs
-c2UgcmVtZW1iZXIgeyBGb2N1c1JlcXVlc3RlcigpIH0sCiAgICAgICAgICAg
-ICAgICAgICAgICAgICAgICBhY3RpdmUgPSBhY3RpdmUsIHNldHRsZWQgPSBz
-dGF0aW9uYXJ5LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgYmFjayA9
-IHsgaWYgKG93bnNQYWdlKCkpIG5hdi5iYWNrKCkgfSwKICAgICAgICAgICAg
-ICAgICAgICAgICAgICAgIGNsb3NlID0geyBpZiAob3duc1BhZ2UoKSkgbmF2
-LmRvbmUoKSB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAgc2VhcmNo
-ID0gewogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIGlmIChvd25z
-UGFnZSgpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
-IHNlYXJjaC5yZXNldCgpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgICAgIG5hdi5vcGVuU2VhcmNoKCkKICAgICAgICAgICAgICAgICAgICAg
-ICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAg
-ICAgICAgICAgICAgICAgICAgICAgICkgewogICAgICAgICAgICAgICAgICAg
-ICAgICAgICAgaWYgKGNhblZpc2l0KHBhZ2Uucm91dGUuc2VjdGlvbikpIGNv
-bnRlbnQocGFnZSwgbmF2KQogICAgICAgICAgICAgICAgICAgICAgICAgICAg
-ZWxzZSBpZiAod2FpdGluZ0Zvckluc3RhbGxTdGF0ZSkgTGVnYWN5U2V0dGlu
-Z3NCb2R5IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICBhbmRy
-b2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0KEwuY29tbW9uLmxvYWRpbmcp
-CiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAg
-ICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAg
-ICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgKHNl
-YXJjaGluZyAmJiBwcmVzZW50ZWQpIHsKICAgICAgICAgICAgU2V0dGluZ3NT
-ZWFyY2hPdmVybGF5KG5hdiwgc2VhcmNoLCBsb2FkLCBzZXR0bGVkKSB7IHJl
-dHJ5KysgfQogICAgICAgIH0KICAgIH0KfQo=
+package ai.antigem.ui.settings
+
+import ai.antigem.i18n.L
+import ai.antigem.ui.settings.components.*
+import ai.antigem.ui.settings.navigation.SettingsLeaveDialog
+import androidx.compose.material3.MaterialTheme
+import ai.antigem.ui.settings.navigation.SettingsAvailability
+import ai.antigem.ui.settings.navigation.SettingsLaunch
+import ai.antigem.ui.settings.navigation.SettingsNavigation
+import ai.antigem.ui.settings.navigation.SettingsRoute
+import ai.antigem.ui.settings.search.*
+import android.widget.Toast
+import ai.antigem.ui.navigation.BackBranch
+import android.os.Bundle
+import androidx.activity.compose.PredictiveBackHandler
+import androidx.compose.runtime.saveable.Saver
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.Surface
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.focus.FocusRequester
+import androidx.compose.ui.platform.LocalContext
+
+/** One visit. The caller binds feature data, actions and any window-specific handoffs. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun SettingsScreen(
+    launch: SettingsLaunch?,
+    availability: SettingsAvailability,
+    mcpNames: @Composable () -> List<String>,
+    windowVisible: Boolean,
+    onDismiss: () -> Unit,
+    serverDrafts: MutableMap<Long, ai.antigem.ui.settings.connections.ServerDraft>? = null,
+    terminalDrafts: MutableMap<Long, ai.antigem.ui.settings.terminal.TerminalDraft>? = null,
+    teamRules: MutableMap<Long, ai.antigem.ui.teams.TeamRuleDraft>? = null,
+    content: @Composable (ai.antigem.ui.settings.navigation.SettingsVisit, SettingsNavigation) -> Unit,
+) {
+    val context = LocalContext.current
+    val presented = windowVisible && LocalSettingsPresented.current && launch != null
+    val ready = LocalSettingsReady.current && presented
+    val access by rememberUpdatedState(availability)
+    val dismiss by rememberUpdatedState(onDismiss)
+    val searchVisible = rememberSaveable { mutableStateOf(false) }
+    // A direct backup link can show the local setup requirement without mounting any runner.
+    fun canVisit(section: SettingsSection) = section == SettingsSection.BACKUPS || access.allows(section)
+    val waitingForInstallState = launch?.route?.section == SettingsSection.BACKUPS &&
+        !availability.remote && availability.localInstalled == null
+    fun createNavigation() = SettingsNavigation(
+            initial = launch?.route?.takeIf { waitingForInstallState || canVisit(it.section) } ?: SettingsRoute.Home,
+            searchVisible = searchVisible,
+            allowed = ::canVisit,
+            unavailable = { Toast.makeText(context, L.settings.dialog.pageUnavailable, Toast.LENGTH_SHORT).show() },
+            dismiss = { dismiss() }
+        )
+    val nav = rememberSaveable(saver = Saver<SettingsNavigation, Bundle>(
+        save = { it.save() },
+        restore = { saved -> createNavigation().apply { restore(saved, launch) } }
+    )) { createNavigation() }
+    if (serverDrafts != null) nav.drafts = serverDrafts
+    if (teamRules != null) nav.teamRules = teamRules
+    if (terminalDrafts != null) nav.terminals = terminalDrafts
+    val pageStates = rememberSaveableStateHolder()
+    // A cross-link may pop several visits, including pages already out of composition.
+    val retainedIds = remember { mutableSetOf<Long>() }
+    SideEffect {
+        retainedIds.removeAll { id ->
+            if (nav.contains(id)) false else {
+                pageStates.removeState(id)
+                true
+            }
+        }
+        retainedIds.add(nav.visit.id)
+    }
+    LaunchedEffect(launch, presented, waitingForInstallState, nav.confirmingLeave, nav.saving) {
+        if (presented && launch != null && !waitingForInstallState && !nav.confirmingLeave) nav.receive(launch)
+    }
+    val current = nav.current
+    if (presented && !canVisit(current.section)) LaunchedEffect(current) { nav.invalidate() }
+    if (presented && nav.confirmingLeave) SettingsLeaveDialog(nav)
+    val window = ai.antigem.ui.navigation.LocalWindowNavigation.current
+    val windowVisit = window.visitId
+    val activeVisit = nav.visit
+    val searching = nav.searchOpen
+    val stillPresented by rememberUpdatedState(presented)
+    PredictiveBackHandler(enabled = presented) { events ->
+        window.preview.track(events, window.history, windowVisit, nav.atRoot && !searching && !nav.unsaved)
+        if (stillPresented && windowVisit == window.visitId && activeVisit.id == nav.visit.id && searching == nav.searchOpen) nav.back()
+    }
+
+    val search = rememberSettingsSearchState()
+    var settledId by remember { mutableLongStateOf(activeVisit.id) }
+    val settled = ready && settledId == activeVisit.id
+    var retry by remember { mutableIntStateOf(0) }
+    val load = rememberSettingsIndex(availability, settled && searching, mcpNames, retry)
+    val searchFocus = remember(activeVisit.id) { FocusRequester() }
+    SearchReturnFocus(nav, presented, settled, searchFocus)
+    val surface = MaterialTheme.colorScheme.surface
+    Surface(Modifier.fillMaxSize(), color = surface) {
+        SettingsPages(activeVisit) { page, stationary ->
+            val foreground = activeVisit.id == page.id
+            val active = presented && foreground && !searching && !nav.confirmingLeave
+            if (foreground) SideEffect { settledId = if (stationary) page.id else -1L }
+            fun ownsPage() = active && nav.visit.id == page.id && !nav.searchOpen
+            BackBranch(active) {
+                pageStates.SaveableStateProvider(page.id) {
+                    CompositionLocalProvider(LocalSettingsSearchNav provides if (active) nav.search else null) {
+                        SettingsScaffold(
+                            title = page.route.title,
+                            searchFocus = if (foreground) searchFocus else remember { FocusRequester() },
+                            active = active, settled = stationary,
+                            back = { if (ownsPage()) nav.back() },
+                            close = { if (ownsPage()) nav.done() },
+                            search = {
+                                if (ownsPage()) {
+                                    search.reset()
+                                    nav.openSearch()
+                                }
+                            }
+                        ) {
+                            if (canVisit(page.route.section)) content(page, nav)
+                            else if (waitingForInstallState) LegacySettingsBody {
+                                androidx.compose.material3.Text(L.common.loading)
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        if (searching && presented) {
+            SettingsSearchOverlay(nav, search, load, settled) { retry++ }
+        }
+    }
+}
