@@ -1,47 +1,50 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmFnZW50cwoKaW1wb3J0
-IGFpLmFudGlnZW0uaTE4bi5MCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZv
-dW5kYXRpb24ubGF5b3V0LioKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0
-ZXJpYWwzLioKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS4qCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLk1vZGlmaWVyCmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLnVpLnVuaXQuZHAKCi8qKiBUaGUgYWRhcHRlciByZXRh
-aW5zIGl0cyBkcmFmdCB3aGlsZSBzd2l0Y2hpbmcgYmV0d2VlbiB0aGVzZSB2
-aWV3cy4gKi8KaW50ZXJuYWwgZW51bSBjbGFzcyBQcm92aWRlclBhcnQgeyBD
-T05ORUNUSU9OLCBNT0RFTFMsIEFEVkFOQ0VEIH0KCkBPcHRJbihFeHBlcmlt
-ZW50YWxMYXlvdXRBcGk6OmNsYXNzKQpAQ29tcG9zYWJsZQppbnRlcm5hbCBm
-dW4gUHJvdmlkZXJQYXJ0cyhwYXJ0OiBQcm92aWRlclBhcnQsIGNob29zZTog
-KFByb3ZpZGVyUGFydCkgLT4gVW5pdCkgewogICAgRmxvd1JvdyhNb2RpZmll
-ci5maWxsTWF4V2lkdGgoKS5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCks
-CiAgICAgICAgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQu
-c3BhY2VkQnkoOC5kcCkpIHsKICAgICAgICBQcm92aWRlclBhcnQuZW50cmll
-cy5mb3JFYWNoIHsgb3B0aW9uIC0+CiAgICAgICAgICAgIHZhbCBuYW1lID0g
-d2hlbiAob3B0aW9uKSB7CiAgICAgICAgICAgICAgICBQcm92aWRlclBhcnQu
-Q09OTkVDVElPTiAtPiBMLmNvZGV4LnByb3ZpZGVycy5jb25uZWN0aW9uCiAg
-ICAgICAgICAgICAgICBQcm92aWRlclBhcnQuTU9ERUxTIC0+IEwuY29tbW9u
-Lm1vZGVscwogICAgICAgICAgICAgICAgUHJvdmlkZXJQYXJ0LkFEVkFOQ0VE
-IC0+IEwuY2xhdWRlLnNldHRpbmdzLmFkdmFuY2VkCiAgICAgICAgICAgIH0K
-ICAgICAgICAgICAgRmlsdGVyQ2hpcChzZWxlY3RlZCA9IG9wdGlvbiA9PSBw
-YXJ0LCBvbkNsaWNrID0geyBjaG9vc2Uob3B0aW9uKSB9LCBsYWJlbCA9IHsg
-VGV4dChuYW1lKSB9KQogICAgICAgIH0KICAgIH0KfQoKLyoqIE5hdGl2ZSBk
-aWFsb2cgQmFjayBhbmQgdGhlIGNsb3NlIGFjdGlvbiB1c2UgdGhlIHNhbWUg
-ZGVjaXNpb24uIE5vIGNyZWRlbnRpYWwgaXMgc2F2ZWFibGUuICovCkBDb21w
-b3NhYmxlCmludGVybmFsIGZ1biByZW1lbWJlckVkaXRvckNsb3NlKGRpcnR5
-OiBCb29sZWFuLCBzYXZpbmc6IEJvb2xlYW4sIGRpc21pc3M6ICgpIC0+IFVu
-aXQsIG1lc3NhZ2U6IFN0cmluZyA9IEwuc2V0dGluZ3MuYWdlbnRzLmRpc2Nh
-cmQpOiAoKSAtPiBVbml0IHsKICAgIHZhciBjb25maXJtIGJ5IHJlbWVtYmVy
-IHsgbXV0YWJsZVN0YXRlT2YoZmFsc2UpIH0KICAgIEFnZW50RWRpdEd1YXJk
-KGRpcnR5KSB7IGNvbmZpcm0gPSBmYWxzZTsgZGlzbWlzcygpIH0KICAgIGlm
-IChjb25maXJtKSB7CiAgICAgICAgQWxlcnREaWFsb2coCiAgICAgICAgICAg
-IG9uRGlzbWlzc1JlcXVlc3QgPSB7IGNvbmZpcm0gPSBmYWxzZSB9LAogICAg
-ICAgICAgICB0aXRsZSA9IHsgVGV4dChMLnNldHRpbmdzLmFnZW50cy51bnNh
-dmVkKSB9LAogICAgICAgICAgICB0ZXh0ID0geyBUZXh0KG1lc3NhZ2UpIH0s
-CiAgICAgICAgICAgIGNvbmZpcm1CdXR0b24gPSB7CiAgICAgICAgICAgICAg
-ICBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7IGNvbmZpcm0gPSBmYWxzZSB9KSB7
-IFRleHQoTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3Mua2VlcEVkaXRpbmcp
-IH0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgZGlzbWlzc0J1dHRvbiA9
-IHsKICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9IHsgY29u
-ZmlybSA9IGZhbHNlOyBkaXNtaXNzKCkgfSkgewogICAgICAgICAgICAgICAg
-ICAgIFRleHQoTC5zZXR0aW5ncy5zZXJ2ZXJzU2V0dGluZ3MuZGlzY2FyZENo
-YW5nZXMsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5lcnJv
-cikKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICkK
-ICAgIH0KICAgIHJldHVybiB7IGlmICghc2F2aW5nKSB7IGlmIChkaXJ0eSkg
-Y29uZmlybSA9IHRydWUgZWxzZSBkaXNtaXNzKCkgfSB9Cn0K
+package ai.antigem.ui.settings.agents
+
+import ai.antigem.i18n.L
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+
+/** The adapter retains its draft while switching between these views. */
+internal enum class ProviderPart { CONNECTION, MODELS, ADVANCED }
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+internal fun ProviderParts(part: ProviderPart, choose: (ProviderPart) -> Unit) {
+    FlowRow(Modifier.fillMaxWidth().padding(horizontal = 16.dp),
+        horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        ProviderPart.entries.forEach { option ->
+            val name = when (option) {
+                ProviderPart.CONNECTION -> L.codex.providers.connection
+                ProviderPart.MODELS -> L.common.models
+                ProviderPart.ADVANCED -> L.claude.settings.advanced
+            }
+            FilterChip(selected = option == part, onClick = { choose(option) }, label = { Text(name) })
+        }
+    }
+}
+
+/** Native dialog Back and the close action use the same decision. No credential is saveable. */
+@Composable
+internal fun rememberEditorClose(dirty: Boolean, saving: Boolean, dismiss: () -> Unit, message: String = L.settings.agents.discard): () -> Unit {
+    var confirm by remember { mutableStateOf(false) }
+    AgentEditGuard(dirty) { confirm = false; dismiss() }
+    if (confirm) {
+        AlertDialog(
+            onDismissRequest = { confirm = false },
+            title = { Text(L.settings.agents.unsaved) },
+            text = { Text(message) },
+            confirmButton = {
+                TextButton(onClick = { confirm = false }) { Text(L.settings.serversSettings.keepEditing) }
+            },
+            dismissButton = {
+                TextButton(onClick = { confirm = false; dismiss() }) {
+                    Text(L.settings.serversSettings.discardChanges, color = MaterialTheme.colorScheme.error)
+                }
+            }
+        )
+    }
+    return { if (!saving) { if (dirty) confirm = true else dismiss() } }
+}
