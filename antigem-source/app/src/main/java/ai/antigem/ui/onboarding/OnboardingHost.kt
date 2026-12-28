@@ -193,11 +193,11 @@ fun OnboardingHost(
                             )
 
                             SetupStep.PERMISSIONS -> PermissionsStep {
-                                // as when the old permissions screen closed: the background service may run now
+                                // Start background services after permissions, then continue through Linux/server setup.
+                                // Do not mark Linux as skipped here: the bundled bridge still needs its runtime environment.
                                 ai.antigem.data.service.AntiGemService.start(context, fromForeground = true)
                                 ai.antigem.data.local.LocalServerManager.autoStartOnAppLaunch(context)
-                                setLinux(FirstSetup.Linux.SKIPPED)
-                                go(SetupStep.AGENTS)
+                                go(SetupStep.LINUX)
                             }
 
                             SetupStep.LINUX -> LinuxSetupStep(
@@ -300,10 +300,8 @@ private fun resumeStep(context: android.content.Context): SetupStep {
         SetupStep.LOOK -> SetupStep.LOOK
         SetupStep.DONE -> SetupStep.DONE
         SetupStep.PERMISSIONS -> SetupStep.PERMISSIONS
-        SetupStep.LINUX, SetupStep.SERVER -> {
-            FirstSetup.setLinux(FirstSetup.Linux.SKIPPED)
-            SetupStep.AGENTS
-        }
+        SetupStep.LINUX -> SetupStep.LINUX
+        SetupStep.SERVER -> SetupStep.SERVER
         SetupStep.SAFETY -> SetupStep.DONE
     }
 }
