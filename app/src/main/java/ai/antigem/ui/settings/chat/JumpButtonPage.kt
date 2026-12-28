@@ -1,298 +1,250 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmNoYXQKCmltcG9ydCBh
-aS5hbnRpZ2VtLmkxOG4uTAppbXBvcnQgYWkuYW50aWdlbS51aS5zZXR0aW5n
-cy5TZXR0aW5nc1NlY3Rpb24KaW1wb3J0IGFpLmFudGlnZW0udWkuc2V0dGlu
-Z3Muc2VhcmNoLnNlYXJjaGFibGVTZXR0aW5nCmltcG9ydCBhaS5hbnRpZ2Vt
-LnVpLmNvbXBvbmVudHMuY2hhdFN5bWJvbFZlY3RvcgppbXBvcnQgYWkuYW50
-aWdlbS51aS5jaGF0Lmp1bXBQbGFjZW1lbnQKaW1wb3J0IGFuZHJvaWR4LmNv
-bXBvc2UuZm91bmRhdGlvbi4qCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZv
-dW5kYXRpb24ubGF5b3V0LioKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UubWF0
-ZXJpYWwzLioKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS4qCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS51aS51bml0LmRwCmltcG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAu
-aWNvbi5NaXVpeEljb25zCmltcG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdz
-LmNvbXBvbmVudHMuKgppbXBvcnQgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5z
-ZWFyY2guU2VhcmNoYWJsZVNldHRpbmcKaW1wb3J0IGFpLmFudGlnZW0uZGF0
-YS5wcmVmZXJlbmNlcy4qCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnNl
-bWFudGljcy4qCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3Jt
-LkxvY2FsTGF5b3V0RGlyZWN0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3Nl
-LnVpLnVuaXQuTGF5b3V0RGlyZWN0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21w
-b3NlLmFuaW1hdGlvbi5jb3JlLmFuaW1hdGVGbG9hdEFzU3RhdGUKaW1wb3J0
-IGFuZHJvaWR4LmNvbXBvc2UuYW5pbWF0aW9uLmNvcmUudHdlZW4KaW1wb3J0
-IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5DaXJjbGVTaGFw
-ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmFscGhhCmltcG9y
-dCB0b3AueXVrb25nYS5taXVpeC5rbXAuaWNvbi5zeW1ib2wuQXJyb3dEb3du
-CmltcG9ydCBrb3RsaW4ubWF0aC5yb3VuZFRvSW50Cgpwcml2YXRlIGZ1biBm
-b3JtYXRKdW1wRGVsYXkoZGVsYXlNczogTG9uZyk6IFN0cmluZyA9IHdoZW4g
-ewogICAgZGVsYXlNcyA8PSAwTCAtPiBMLmNvbW1vbi5uZXZlcgogICAgZGVs
-YXlNcyAlIDEwMDBMID09IDBMIC0+IEwuc2V0dGluZ3MuY2hyb290U2V0dGlu
-Z3NTY3JlZW5zLmFnZVNlY29uZHMoZGVsYXlNcyAvIDEwMDBMKQogICAgZWxz
-ZSAtPiBMLnNldHRpbmdzLmNocm9vdFNldHRpbmdzU2NyZWVucy5hZ2VTZWNv
-bmRzKGRlbGF5TXMgLyAxMDAwLjApCn0KCkBDb21wb3NhYmxlCmludGVybmFs
-IGZ1biBKdW1wQnV0dG9uUGFnZShvbkRpc21pc3M6ICgpIC0+IFVuaXQpIHsK
-ICAgIHZhbCBjb25maWcgYnkgYWkuYW50aWdlbS5kYXRhLnByZWZlcmVuY2Vz
-Lkp1bXBCdXR0b25TZXR0aW5nLmNvbmZpZy5jb2xsZWN0QXNTdGF0ZSgpCiAg
-ICBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLnNlYXJjaC5zZWFyY2hEZXBlbmRl
-bmN5KAogICAgICAgIGNvbmZpZy5wb3NpdGlvbiA9PSBhaS5hbnRpZ2VtLmRh
-dGEucHJlZmVyZW5jZXMuSnVtcEJ1dHRvblBvc2l0aW9uLkNFTlRFUiwKICAg
-ICAgICAic2V0dGluZ3MuZGlhbG9nLmp1bXBCdXR0b25Qb3NpdGlvbiIsIEwu
-c2V0dGluZ3MuZGlhbG9nLmp1bXBCdXR0b25Qb3NpdGlvbgogICAgKSB7IGl0
-ID09ICJzZXR0aW5ncy5wZXJzb25hbC5lZGdlIiB9CiAgICB2YXIgcHJldmll
-d0lkbGUgYnkgcmVtZW1iZXIoY29uZmlnLmlkbGVEZWxheU1zKSB7IG11dGFi
-bGVTdGF0ZU9mKGZhbHNlKSB9CiAgICB2YWwgaWRsZUZhZGVBY3RpdmUgPSBj
-b25maWcuaWRsZU9wYWNpdHkgPCAxZiAmJiBjb25maWcuaWRsZURlbGF5TXMg
-PiAwTAogICAgdmFsIGVmZmVjdGl2ZVByZXZpZXdJZGxlID0gcHJldmlld0lk
-bGUgJiYgaWRsZUZhZGVBY3RpdmUKICAgIHZhbCBwcmV2aWV3QWxwaGEgYnkg
-YW5pbWF0ZUZsb2F0QXNTdGF0ZSgKICAgICAgICB0YXJnZXRWYWx1ZSA9IGlm
-IChlZmZlY3RpdmVQcmV2aWV3SWRsZSkgY29uZmlnLmlkbGVPcGFjaXR5IGVs
-c2UgMWYsCiAgICAgICAgYW5pbWF0aW9uU3BlYyA9IHR3ZWVuKGlmIChlZmZl
-Y3RpdmVQcmV2aWV3SWRsZSkgMjIwIGVsc2UgOTApLAogICAgICAgIGxhYmVs
-ID0gIkp1bXAgcHJldmlldyBhbHBoYSIKICAgICkKICAgIHZhbCBkZWZhdWx0
-Q29uZmlnID0gcmVtZW1iZXIgeyBhaS5hbnRpZ2VtLmRhdGEucHJlZmVyZW5j
-ZXMuSnVtcEJ1dHRvbkNvbmZpZygpIH0KCiAgICB2YXIgdHJpYWwgYnkgcmVt
-ZW1iZXIoY29uZmlnKSB7IG11dGFibGVTdGF0ZU9mKGZhbHNlKSB9CiAgICB2
-YWwgcmVhZHkgPSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLkxvY2FsU2V0dGlu
-Z3NSZWFkeS5jdXJyZW50CiAgICBMYXVuY2hlZEVmZmVjdCh0cmlhbCwgcmVh
-ZHkpIHsKICAgICAgICBpZiAodHJpYWwgJiYgcmVhZHkpIHsKICAgICAgICAg
-ICAgcHJldmlld0lkbGUgPSBmYWxzZQogICAgICAgICAgICBrb3RsaW54LmNv
-cm91dGluZXMuZGVsYXkoY29uZmlnLmlkbGVEZWxheU1zKQogICAgICAgICAg
-ICBwcmV2aWV3SWRsZSA9IHRydWUKICAgICAgICAgICAga290bGlueC5jb3Jv
-dXRpbmVzLmRlbGF5KDEwMDApCiAgICAgICAgICAgIHByZXZpZXdJZGxlID0g
-ZmFsc2UKICAgICAgICAgICAgdHJpYWwgPSBmYWxzZQogICAgICAgIH0KICAg
-IH0KICAgIGFpLmFudGlnZW0udWkuc2V0dGluZ3Muc2VhcmNoLnNlYXJjaERl
-cGVuZGVuY3koIWlkbGVGYWRlQWN0aXZlLCAic2V0dGluZ3MuZGlhbG9nLmp1
-bXBCdXR0b25GYWRlQWZ0ZXIiLAogICAgICAgIEwuc2V0dGluZ3MuZGlhbG9n
-Lmp1bXBCdXR0b25GYWRlQWZ0ZXIpIHsgaXQgPT0gInNldHRpbmdzLmFscGhh
-LnRyeUZhZGUiIH0KICAgIHZhbCBwcmV2aWV3OiBAQ29tcG9zYWJsZSAoKSAt
-PiBVbml0ID0gewogICAgICAgIFNldHRpbmdzQ2FyZFJvdyB7CiAgICAgICAg
-ICAgIFNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5DSEFUX0pV
-TVAsIEwuc2V0dGluZ3MuZGlhbG9nLmxpdmVQcmV2aWV3KSB7CiAgICAgICAg
-ICAgICAgICBDb2x1bW4oTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkpIHsKICAg
-ICAgICAgICAgICAgICAgICBTZXR0aW5nc0dyb3VwTGFiZWwoTC5zZXR0aW5n
-cy5kaWFsb2cubGl2ZVByZXZpZXcpCiAgICAgICAgICAgICAgICAgICAgQm94
-KE1vZGlmaWVyLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDE2LmRwKSkgeyBKdW1w
-RGlhZ3JhbShwcmV2aWV3QWxwaGEpIH0KICAgICAgICAgICAgICAgICAgICBp
-ZiAoaWRsZUZhZGVBY3RpdmUpIFRhcmdldEdyaWQoZWZmZWN0aXZlUHJldmll
-d0lkbGUsCiAgICAgICAgICAgICAgICAgICAgICAgIGxpc3RPZihmYWxzZSB0
-byBMLmNvbW1vbi5hY3RpdmUsIHRydWUgdG8gTC5zZXR0aW5ncy5kaWFsb2cu
-anVtcEJ1dHRvbklkbGUpKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHRy
-aWFsID0gZmFsc2UKICAgICAgICAgICAgICAgICAgICAgICAgcHJldmlld0lk
-bGUgPSBpdAogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAg
-IH0KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiAoaWRsZUZhZGVBY3Rp
-dmUpIFNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5DSEFUX0pV
-TVAsIEwuc2V0dGluZ3MuYWxwaGEudHJ5RmFkZSkgewogICAgICAgICAgICAg
-ICAgVGV4dEJ1dHRvbih7IHRyaWFsID0gdHJ1ZSB9LCBlbmFibGVkID0gIXRy
-aWFsLCBtb2RpZmllciA9IE1vZGlmaWVyLnBhZGRpbmcoaG9yaXpvbnRhbCA9
-IDguZHApKSB7IFRleHQoTC5zZXR0aW5ncy5hbHBoYS50cnlGYWRlKSB9CiAg
-ICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICB2YWwgY29udHJvbHM6
-IEBDb21wb3NhYmxlICgpIC0+IFVuaXQgPSB7CiAgICAgICAgU2V0dGluZ3ND
-YXJkUm93IHsKICAgICAgICAgICAgU2VhcmNoYWJsZVNldHRpbmcoU2V0dGlu
-Z3NTZWN0aW9uLkNIQVRfSlVNUCwgTC5zZXR0aW5ncy5kaWFsb2cuanVtcEJ1
-dHRvblBvc2l0aW9uKSB7CiAgICAgICAgICAgICAgICBDb2x1bW4gewogICAg
-ICAgICAgICAgICAgICAgIFNldHRpbmdzR3JvdXBMYWJlbChMLnNldHRpbmdz
-LmRpYWxvZy5qdW1wQnV0dG9uUG9zaXRpb24pCiAgICAgICAgICAgICAgICAg
-ICAgdmFsIGNob2ljZXMgPSBsaXN0T2YoSnVtcEJ1dHRvblBvc2l0aW9uLkxF
-RlQgdG8gTC5zZXR0aW5ncy5kaWFsb2cuanVtcEJ1dHRvbkxlZnQsCiAgICAg
-ICAgICAgICAgICAgICAgICAgIEp1bXBCdXR0b25Qb3NpdGlvbi5DRU5URVIg
-dG8gTC5zZXR0aW5ncy5kaWFsb2cuanVtcEJ1dHRvbkNlbnRlciwKICAgICAg
-ICAgICAgICAgICAgICAgICAgSnVtcEJ1dHRvblBvc2l0aW9uLlJJR0hUIHRv
-IEwuc2V0dGluZ3MuZGlhbG9nLmp1bXBCdXR0b25SaWdodCkKICAgICAgICAg
-ICAgICAgICAgICBUYXJnZXRHcmlkKGNvbmZpZy5wb3NpdGlvbiwgaWYgKExv
-Y2FsTGF5b3V0RGlyZWN0aW9uLmN1cnJlbnQgPT0gTGF5b3V0RGlyZWN0aW9u
-LlJ0bCkgY2hvaWNlcy5yZXZlcnNlZCgpIGVsc2UgY2hvaWNlcykgewogICAg
-ICAgICAgICAgICAgICAgICAgICBKdW1wQnV0dG9uU2V0dGluZy51cGRhdGUo
-Y29uZmlnLmNvcHkocG9zaXRpb24gPSBpdCkpCiAgICAgICAgICAgICAgICAg
-ICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAg
-ICAgIFNldHRpbmdzUnVsZSgpCiAgICAgICAgICAgIENvbHVtbihNb2RpZmll
-ci5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCwgdmVydGljYWwgPSA4LmRw
-KSkgewogICAgICAgICAgICAgICAgaWYgKGNvbmZpZy5wb3NpdGlvbiAhPSBh
-aS5hbnRpZ2VtLmRhdGEucHJlZmVyZW5jZXMuSnVtcEJ1dHRvblBvc2l0aW9u
-LkNFTlRFUikgewogICAgICAgICAgICAgICAgICAgIHZhbCBzaWRlTGFiZWwg
-PSBpZiAoY29uZmlnLnBvc2l0aW9uID09IGFpLmFudGlnZW0uZGF0YS5wcmVm
-ZXJlbmNlcy5KdW1wQnV0dG9uUG9zaXRpb24uTEVGVCkgewogICAgICAgICAg
-ICAgICAgICAgICAgICBMLnNldHRpbmdzLmRpYWxvZy5qdW1wQnV0dG9uRnJv
-bUxlZnRFZGdlCiAgICAgICAgICAgICAgICAgICAgfSBlbHNlIHsKICAgICAg
-ICAgICAgICAgICAgICAgICAgTC5zZXR0aW5ncy5kaWFsb2cuanVtcEJ1dHRv
-bkZyb21SaWdodEVkZ2UKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAg
-ICAgICAgICAgICAgSnVtcFNsaWRlckNvbnRyb2woCiAgICAgICAgICAgICAg
-ICAgICAgICAgIG1vZGlmaWVyID0gTW9kaWZpZXIuc2VhcmNoYWJsZVNldHRp
-bmcoU2V0dGluZ3NTZWN0aW9uLkNIQVRfSlVNUCwgTC5zZXR0aW5ncy5wZXJz
-b25hbC5lZGdlLCBrZXl3b3JkcyA9ICJsZWZ0IHJpZ2h0IiksCiAgICAgICAg
-ICAgICAgICAgICAgICAgIGxhYmVsID0gTC5zZXR0aW5ncy5wZXJzb25hbC5l
-ZGdlICsgIiDCtyAiICsgc2lkZUxhYmVsLAogICAgICAgICAgICAgICAgICAg
-ICAgICB2YWx1ZVRleHQgPSBMLnNldHRpbmdzLnNoZWxsLmRpc3RhbmNlKGNv
-bmZpZy5zaWRlT2Zmc2V0RHApLAogICAgICAgICAgICAgICAgICAgICAgICB2
-YWx1ZSA9IGNvbmZpZy5zaWRlT2Zmc2V0RHAudG9GbG9hdCgpLAogICAgICAg
-ICAgICAgICAgICAgICAgICB2YWx1ZVJhbmdlID0gMGYuLjQ4ZiwKICAgICAg
-ICAgICAgICAgICAgICAgICAgc3RlcHMgPSAyMywKICAgICAgICAgICAgICAg
-ICAgICAgICAgb25WYWx1ZUNoYW5nZSA9IHsgdiAtPgogICAgICAgICAgICAg
-ICAgICAgICAgICAgICAgdmFsIHNuYXBwZWQgPSAoKHYgLyAyZikucm91bmRU
-b0ludCgpICogMikuY29lcmNlSW4oMCwgNDgpCiAgICAgICAgICAgICAgICAg
-ICAgICAgICAgICBhaS5hbnRpZ2VtLmRhdGEucHJlZmVyZW5jZXMuSnVtcEJ1
-dHRvblNldHRpbmcudXBkYXRlKGNvbmZpZy5jb3B5KHNpZGVPZmZzZXREcCA9
-IHNuYXBwZWQpKQogICAgICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAg
-ICAgICAgICAgICAgKQogICAgICAgICAgICAgICAgfQoKICAgICAgICAgICAg
-ICAgIGlmIChjb25maWcucG9zaXRpb24gIT0gSnVtcEJ1dHRvblBvc2l0aW9u
-LkNFTlRFUikgU2V0dGluZ3NSdWxlKDAuZHApCiAgICAgICAgICAgICAgICAv
-LyBIZWlnaHQgYWJvdmUgaW5wdXQgKDAuLjQ4IGRwLCAyIGRwIHN0ZXBzKQog
-ICAgICAgICAgICAgICAgSnVtcFNsaWRlckNvbnRyb2woCiAgICAgICAgICAg
-ICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmllci5zZWFyY2hhYmxlU2V0dGlu
-ZyhTZXR0aW5nc1NlY3Rpb24uQ0hBVF9KVU1QLCBMLnNldHRpbmdzLmRpYWxv
-Zy5qdW1wQnV0dG9uQm90dG9tR2FwKSwKICAgICAgICAgICAgICAgICAgICBs
-YWJlbCA9IEwuc2V0dGluZ3MuZGlhbG9nLmp1bXBCdXR0b25Cb3R0b21HYXAs
-CiAgICAgICAgICAgICAgICAgICAgdmFsdWVUZXh0ID0gTC5zZXR0aW5ncy5z
-aGVsbC5kaXN0YW5jZShjb25maWcuYm90dG9tT2Zmc2V0RHApLAogICAgICAg
-ICAgICAgICAgICAgIHZhbHVlID0gY29uZmlnLmJvdHRvbU9mZnNldERwLnRv
-RmxvYXQoKSwKICAgICAgICAgICAgICAgICAgICB2YWx1ZVJhbmdlID0gMGYu
-LjQ4ZiwKICAgICAgICAgICAgICAgICAgICBzdGVwcyA9IDIzLAogICAgICAg
-ICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IHYgLT4KICAgICAgICAg
-ICAgICAgICAgICAgICAgdmFsIHNuYXBwZWQgPSAoKHYgLyAyZikucm91bmRU
-b0ludCgpICogMikuY29lcmNlSW4oMCwgNDgpCiAgICAgICAgICAgICAgICAg
-ICAgICAgIGFpLmFudGlnZW0uZGF0YS5wcmVmZXJlbmNlcy5KdW1wQnV0dG9u
-U2V0dGluZy51cGRhdGUoY29uZmlnLmNvcHkoYm90dG9tT2Zmc2V0RHAgPSBz
-bmFwcGVkKSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAg
-ICApCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgU2V0dGluZ3ND
-YXJkUm93IHsKICAgICAgICAgICAgU2V0dGluZ3NHcm91cExhYmVsKEwuc2V0
-dGluZ3MuYWxwaGEudmlzaWJpbGl0eSkKICAgICAgICAgICAgQ29sdW1uKE1v
-ZGlmaWVyLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDE2LmRwLCB2ZXJ0aWNhbCA9
-IDguZHApKSB7CiAgICAgICAgICAgICAgICBKdW1wU2xpZGVyQ29udHJvbCgK
-ICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnNlYXJj
-aGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5DSEFUX0pVTVAsIEwuc2V0
-dGluZ3MuZGlhbG9nLmp1bXBCdXR0b25CYWNrZ3JvdW5kT3BhY2l0eSksCiAg
-ICAgICAgICAgICAgICAgICAgbGFiZWwgPSBMLnNldHRpbmdzLmRpYWxvZy5q
-dW1wQnV0dG9uQmFja2dyb3VuZE9wYWNpdHksCiAgICAgICAgICAgICAgICAg
-ICAgdmFsdWVUZXh0ID0gTC5zZXR0aW5ncy5zaGVsbC5wZXJjZW50KChjb25m
-aWcuZGVmYXVsdE9wYWNpdHkgKiAxMDApLnJvdW5kVG9JbnQoKSksCiAgICAg
-ICAgICAgICAgICAgICAgdmFsdWUgPSBjb25maWcuZGVmYXVsdE9wYWNpdHks
-CiAgICAgICAgICAgICAgICAgICAgdmFsdWVSYW5nZSA9IDAuNWYuLjFmLAog
-ICAgICAgICAgICAgICAgICAgIHN0ZXBzID0gOSwKICAgICAgICAgICAgICAg
-ICAgICBvblZhbHVlQ2hhbmdlID0geyB2IC0+CiAgICAgICAgICAgICAgICAg
-ICAgICAgIHByZXZpZXdJZGxlID0gZmFsc2UKICAgICAgICAgICAgICAgICAg
-ICAgICAgdmFsIHNuYXBwZWQgPSAoKHYgKiAyMGYpLnJvdW5kVG9JbnQoKSAv
-IDIwZikuY29lcmNlSW4oMC41ZiwgMWYpCiAgICAgICAgICAgICAgICAgICAg
-ICAgIGFpLmFudGlnZW0uZGF0YS5wcmVmZXJlbmNlcy5KdW1wQnV0dG9uU2V0
-dGluZy51cGRhdGUoY29uZmlnLmNvcHkoZGVmYXVsdE9wYWNpdHkgPSBzbmFw
-cGVkKSkKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAp
-CgogICAgICAgICAgICAgICAgU2V0dGluZ3NSdWxlKDAuZHApCiAgICAgICAg
-ICAgICAgICAvLyBJZGxlIG9wYWNpdHkgKDI1JS4uMTAwJSwgNSUgc3RlcHMp
-CiAgICAgICAgICAgICAgICBKdW1wU2xpZGVyQ29udHJvbCgKICAgICAgICAg
-ICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVyLnNlYXJjaGFibGVTZXR0
-aW5nKFNldHRpbmdzU2VjdGlvbi5DSEFUX0pVTVAsIEwuc2V0dGluZ3MuZGlh
-bG9nLmp1bXBCdXR0b25JZGxlT3BhY2l0eSksCiAgICAgICAgICAgICAgICAg
-ICAgbGFiZWwgPSBMLnNldHRpbmdzLmRpYWxvZy5qdW1wQnV0dG9uSWRsZU9w
-YWNpdHksCiAgICAgICAgICAgICAgICAgICAgdmFsdWVUZXh0ID0gTC5zZXR0
-aW5ncy5zaGVsbC5wZXJjZW50KChjb25maWcuaWRsZU9wYWNpdHkgKiAxMDAp
-LnJvdW5kVG9JbnQoKSksCiAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBj
-b25maWcuaWRsZU9wYWNpdHksCiAgICAgICAgICAgICAgICAgICAgdmFsdWVS
-YW5nZSA9IDAuMjVmLi4xZiwKICAgICAgICAgICAgICAgICAgICBzdGVwcyA9
-IDE0LAogICAgICAgICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IHYg
-LT4KICAgICAgICAgICAgICAgICAgICAgICAgdmFsIHNuYXBwZWQgPSAoKHYg
-KiAyMGYpLnJvdW5kVG9JbnQoKSAvIDIwZikuY29lcmNlSW4oMC4yNWYsIDFm
-KQogICAgICAgICAgICAgICAgICAgICAgICBwcmV2aWV3SWRsZSA9IHNuYXBw
-ZWQgPCAxZiAmJiBjb25maWcuaWRsZURlbGF5TXMgPiAwTAogICAgICAgICAg
-ICAgICAgICAgICAgICBhaS5hbnRpZ2VtLmRhdGEucHJlZmVyZW5jZXMuSnVt
-cEJ1dHRvblNldHRpbmcudXBkYXRlKGNvbmZpZy5jb3B5KGlkbGVPcGFjaXR5
-ID0gc25hcHBlZCkpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAg
-ICAgICAgKQoKICAgICAgICAgICAgICAgIFNldHRpbmdzUnVsZSgwLmRwKQog
-ICAgICAgICAgICAgICAgLy8gRmFkZSBhZnRlciBkZWxheSAoMCA9IE5ldmVy
-LCAwLjVzLi4xMHMgaW4gMC41cyBzdGVwcykKICAgICAgICAgICAgICAgIGlm
-IChjb25maWcuaWRsZU9wYWNpdHkgPj0gMWYpIFRleHQoTC5zZXR0aW5ncy5h
-bHBoYS5mYWRlUmVhc29uLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dy
-YXBoeS5ib2R5U21hbGwpCiAgICAgICAgICAgICAgICB2YWwgZGVsYXlIYWxm
-U2Vjb25kcyA9IChjb25maWcuaWRsZURlbGF5TXMgLyA1MDBMKS50b0ludCgp
-LmNvZXJjZUluKDAsIDIwKQogICAgICAgICAgICAgICAgSnVtcFNsaWRlckNv
-bnRyb2woCiAgICAgICAgICAgICAgICAgICAgbW9kaWZpZXIgPSBNb2RpZmll
-ci5zZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uQ0hBVF9KVU1Q
-LCBMLnNldHRpbmdzLmRpYWxvZy5qdW1wQnV0dG9uRmFkZUFmdGVyKSwKICAg
-ICAgICAgICAgICAgICAgICBsYWJlbCA9IEwuc2V0dGluZ3MuZGlhbG9nLmp1
-bXBCdXR0b25GYWRlQWZ0ZXIsCiAgICAgICAgICAgICAgICAgICAgdmFsdWVU
-ZXh0ID0gZm9ybWF0SnVtcERlbGF5KGNvbmZpZy5pZGxlRGVsYXlNcyksCiAg
-ICAgICAgICAgICAgICAgICAgdmFsdWUgPSBkZWxheUhhbGZTZWNvbmRzLnRv
-RmxvYXQoKSwKICAgICAgICAgICAgICAgICAgICB2YWx1ZVJhbmdlID0gMGYu
-LjIwZiwKICAgICAgICAgICAgICAgICAgICBzdGVwcyA9IDE5LAogICAgICAg
-ICAgICAgICAgICAgIG9uVmFsdWVDaGFuZ2UgPSB7IHYgLT4KICAgICAgICAg
-ICAgICAgICAgICAgICAgdmFsIHVuaXRzID0gdi5yb3VuZFRvSW50KCkuY29l
-cmNlSW4oMCwgMjApCiAgICAgICAgICAgICAgICAgICAgICAgIHZhbCBtcyA9
-IHVuaXRzICogNTAwTAogICAgICAgICAgICAgICAgICAgICAgICBpZiAobXMg
-PT0gMEwpIHByZXZpZXdJZGxlID0gZmFsc2UKICAgICAgICAgICAgICAgICAg
-ICAgICAgYWkuYW50aWdlbS5kYXRhLnByZWZlcmVuY2VzLkp1bXBCdXR0b25T
-ZXR0aW5nLnVwZGF0ZShjb25maWcuY29weShpZGxlRGVsYXlNcyA9IG1zKSkK
-ICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICApCiAgICAg
-ICAgICAgIH0KICAgICAgICB9CiAgICAgICAgU2V0dGluZ3NDYXJkUm93IHsK
-ICAgICAgICAgICAgUm93KE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnBhZGRp
-bmcoaG9yaXpvbnRhbCA9IDguZHApLCBob3Jpem9udGFsQXJyYW5nZW1lbnQg
-PSBBcnJhbmdlbWVudC5TcGFjZUJldHdlZW4pIHsKICAgICAgICAgICAgICAg
-IFRleHRCdXR0b24oeyBwcmV2aWV3SWRsZSA9IGZhbHNlOyBKdW1wQnV0dG9u
-U2V0dGluZy5yZXNldCgpIH0sCiAgICAgICAgICAgICAgICAgICAgbW9kaWZp
-ZXIgPSBNb2RpZmllci5zZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rp
-b24uQ0hBVF9KVU1QLCBMLnNldHRpbmdzLmRpYWxvZy5yZXNldCksCiAgICAg
-ICAgICAgICAgICAgICAgZW5hYmxlZCA9IGNvbmZpZyAhPSBkZWZhdWx0Q29u
-ZmlnKSB7IFRleHQoTC5zZXR0aW5ncy5kaWFsb2cucmVzZXQpIH0KICAgICAg
-ICAgICAgICAgIFRleHRCdXR0b24ob25EaXNtaXNzLCBNb2RpZmllci5zZWFy
-Y2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uQ0hBVF9KVU1QLCBMLmNv
-bW1vbi5kb25lKSkgeyBUZXh0KEwuY29tbW9uLmRvbmUpIH0KICAgICAgICAg
-ICAgfQogICAgICAgIH0KICAgIH0KICAgIHZhbCBzY3JvbGwgPSByZW1lbWJl
-clNjcm9sbFN0YXRlKCkKICAgIC8vIFBpbiBvbmx5IHdoZW4gdGhlcmUgaXMg
-cm9vbSBmb3IgYm90aCB0aGUgZXhhbXBsZSBhbmQgdGhlIGZvY3VzZWQgY29u
-dHJvbC4KICAgIEJveFdpdGhDb25zdHJhaW50cyhNb2RpZmllci5maWxsTWF4
-U2l6ZSgpKSB7CiAgICAgICAgdmFsIHNjYWxlID0gYW5kcm9pZHguY29tcG9z
-ZS51aS5wbGF0Zm9ybS5Mb2NhbERlbnNpdHkuY3VycmVudC5mb250U2NhbGUK
-ICAgICAgICBpZiAobWF4SGVpZ2h0ID49IDY1MC5kcCAmJiBtYXhXaWR0aCA+
-PSAzMjAuZHAgJiYgc2NhbGUgPD0gMS4zZikgewogICAgICAgICAgICBDb2x1
-bW4oTW9kaWZpZXIuZmlsbE1heFNpemUoKS5wYWRkaW5nKHNldHRpbmdzUGFk
-ZGluZyhzY3JvbGwsIHRydWUpKSkgewogICAgICAgICAgICAgICAgcHJldmll
-dygpCiAgICAgICAgICAgICAgICBTcGFjZXIoTW9kaWZpZXIuaGVpZ2h0KFNl
-dHRpbmdzR2FwKSkKICAgICAgICAgICAgICAgIENvbHVtbihNb2RpZmllci5m
-aWxsTWF4V2lkdGgoKS53ZWlnaHQoMWYpLnZlcnRpY2FsU2Nyb2xsKHNjcm9s
-bCksCiAgICAgICAgICAgICAgICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9
-IEFycmFuZ2VtZW50LnNwYWNlZEJ5KFNldHRpbmdzR2FwKSkgeyBjb250cm9s
-cygpIH0KICAgICAgICAgICAgfQogICAgICAgIH0gZWxzZSB7CiAgICAgICAg
-ICAgIENvbHVtbihNb2RpZmllci5maWxsTWF4U2l6ZSgpLnNldHRpbmdzU2Ny
-b2xsKHNjcm9sbCkucGFkZGluZyhob3Jpem9udGFsID0gMTYuZHAsIHZlcnRp
-Y2FsID0gMTIuZHApLAogICAgICAgICAgICAgICAgdmVydGljYWxBcnJhbmdl
-bWVudCA9IEFycmFuZ2VtZW50LnNwYWNlZEJ5KFNldHRpbmdzR2FwKSkgewog
-ICAgICAgICAgICAgICAgcHJldmlldygpCiAgICAgICAgICAgICAgICBjb250
-cm9scygpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCkBDb21w
-b3NhYmxlCmludGVybmFsIGZ1biBKdW1wRGlhZ3JhbShvcGFjaXR5OiBGbG9h
-dCwgaGFuZGxlOiBTdHJpbmc/ID0gbnVsbCwgZWRnZTogQm9vbGVhbiA9IGZh
-bHNlKSB7CiAgICB2YWwgY29uZmlnIGJ5IEp1bXBCdXR0b25TZXR0aW5nLmNv
-bmZpZy5jb2xsZWN0QXNTdGF0ZSgpCiAgICB2YWwgYyA9IE1hdGVyaWFsVGhl
-bWUuY29sb3JTY2hlbWUKICAgIHZhbCBsYWJlbCA9IHdoZW4gKGNvbmZpZy5w
-b3NpdGlvbikgewogICAgICAgIEp1bXBCdXR0b25Qb3NpdGlvbi5MRUZUIC0+
-IEwuc2V0dGluZ3MuZGlhbG9nLmp1bXBCdXR0b25MZWZ0CiAgICAgICAgSnVt
-cEJ1dHRvblBvc2l0aW9uLlJJR0hUIC0+IEwuc2V0dGluZ3MuZGlhbG9nLmp1
-bXBCdXR0b25SaWdodAogICAgICAgIEp1bXBCdXR0b25Qb3NpdGlvbi5DRU5U
-RVIgLT4gTC5zZXR0aW5ncy5kaWFsb2cuanVtcEJ1dHRvbkNlbnRlcgogICAg
-fQogICAgdmFsIGRlc2NyaXB0aW9uID0gTC5jaGF0LnNjcmVlbi5qdW1wVG9C
-b3R0b20gKyAiIMK3ICIgKyBsYWJlbCArICIgwrcgIiArIEwuc2V0dGluZ3Mu
-c2hlbGwuZGlzdGFuY2UoY29uZmlnLmJvdHRvbU9mZnNldERwKQogICAgQ29s
-dW1uKE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLmNsZWFyQW5kU2V0U2VtYW50
-aWNzIHsgY29udGVudERlc2NyaXB0aW9uID0gZGVzY3JpcHRpb24gfSkgewog
-ICAgICAgIEJveChNb2RpZmllci5maWxsTWF4V2lkdGgoKS5oZWlnaHQoOTQu
-ZHApKSB7CiAgICAgICAgICAgIENvbHVtbihNb2RpZmllci5wYWRkaW5nKDEw
-LmRwKSwgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNl
-ZEJ5KDkuZHApKSB7CiAgICAgICAgICAgICAgICBsaXN0T2YoLjY1ZiwgLjg3
-ZiwgLjQyZiwgLjc0ZikuZm9yRWFjaCB7CiAgICAgICAgICAgICAgICAgICAg
-U3BhY2VyKE1vZGlmaWVyLmZpbGxNYXhXaWR0aChpdCkuaGVpZ2h0KDYuZHAp
-LmJhY2tncm91bmQoYy5vblN1cmZhY2UuY29weSguMTRmKSwgQ2lyY2xlU2hh
-cGUpKQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAg
-ICAgIEJveChNb2RpZmllci5hbGlnbihBbGlnbm1lbnQuQm90dG9tU3RhcnQp
-Lmp1bXBQbGFjZW1lbnQoY29uZmlnKQogICAgICAgICAgICAgICAgLnBhZGRp
-bmcoYm90dG9tID0gY29uZmlnLmJvdHRvbU9mZnNldERwLmRwKS5zaXplKDQw
-LmRwKS5hbHBoYShvcGFjaXR5KQogICAgICAgICAgICAgICAgLmJhY2tncm91
-bmQoYy5zdXJmYWNlLmNvcHkoY29uZmlnLmRlZmF1bHRPcGFjaXR5KSwgQ2ly
-Y2xlU2hhcGUpLCBjb250ZW50QWxpZ25tZW50ID0gQWxpZ25tZW50LkNlbnRl
-cikgewogICAgICAgICAgICAgICAgSWNvbihjaGF0U3ltYm9sVmVjdG9yKE1p
-dWl4SWNvbnMuU3ltYm9sLkFycm93RG93biksIG51bGwsIE1vZGlmaWVyLnNp
-emUoMTguZHApKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIChoYW5k
-bGUgIT0gbnVsbCkgU2F2ZWRIYW5kbGUoaGFuZGxlLCBlZGdlKQogICAgICAg
-IH0KICAgICAgICBTcGFjZXIoTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkuaGVp
-Z2h0KDE2LmRwKS5iYWNrZ3JvdW5kKGMuc3VyZmFjZSwgQ2lyY2xlU2hhcGUp
-KQogICAgfQp9CgpAQ29tcG9zYWJsZQpwcml2YXRlIGZ1biBKdW1wU2xpZGVy
-Q29udHJvbChtb2RpZmllcjogTW9kaWZpZXIsIGxhYmVsOiBTdHJpbmcsIHZh
-bHVlVGV4dDogU3RyaW5nLCB2YWx1ZTogRmxvYXQsCiAgICB2YWx1ZVJhbmdl
-OiBDbG9zZWRGbG9hdGluZ1BvaW50UmFuZ2U8RmxvYXQ+LCBzdGVwczogSW50
-LCBvblZhbHVlQ2hhbmdlOiAoRmxvYXQpIC0+IFVuaXQpIHsKICAgIEJveCht
-b2RpZmllcikgeyBTZXR0aW5nc1NsaWRlcihsYWJlbCwgdmFsdWUsIHZhbHVl
-UmFuZ2UsIHN0ZXBzLCB7IHZhbHVlVGV4dCB9LCBvblZhbHVlQ2hhbmdlKSB9
-Cn0K
+package ai.antigem.ui.settings.chat
+
+import ai.antigem.i18n.L
+import ai.antigem.ui.settings.SettingsSection
+import ai.antigem.ui.settings.search.searchableSetting
+import ai.antigem.ui.components.chatSymbolVector
+import ai.antigem.ui.chat.jumpPlacement
+import androidx.compose.foundation.*
+import androidx.compose.foundation.layout.*
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+import top.yukonga.miuix.kmp.icon.MiuixIcons
+import ai.antigem.ui.settings.components.*
+import ai.antigem.ui.settings.search.SearchableSetting
+import ai.antigem.data.preferences.*
+import androidx.compose.ui.semantics.*
+import androidx.compose.ui.platform.LocalLayoutDirection
+import androidx.compose.ui.unit.LayoutDirection
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.alpha
+import top.yukonga.miuix.kmp.icon.symbol.ArrowDown
+import kotlin.math.roundToInt
+
+private fun formatJumpDelay(delayMs: Long): String = when {
+    delayMs <= 0L -> L.common.never
+    delayMs % 1000L == 0L -> L.settings.chrootSettingsScreens.ageSeconds(delayMs / 1000L)
+    else -> L.settings.chrootSettingsScreens.ageSeconds(delayMs / 1000.0)
+}
+
+@Composable
+internal fun JumpButtonPage(onDismiss: () -> Unit) {
+    val config by ai.antigem.data.preferences.JumpButtonSetting.config.collectAsState()
+    ai.antigem.ui.settings.search.searchDependency(
+        config.position == ai.antigem.data.preferences.JumpButtonPosition.CENTER,
+        "settings.dialog.jumpButtonPosition", L.settings.dialog.jumpButtonPosition
+    ) { it == "settings.personal.edge" }
+    var previewIdle by remember(config.idleDelayMs) { mutableStateOf(false) }
+    val idleFadeActive = config.idleOpacity < 1f && config.idleDelayMs > 0L
+    val effectivePreviewIdle = previewIdle && idleFadeActive
+    val previewAlpha by animateFloatAsState(
+        targetValue = if (effectivePreviewIdle) config.idleOpacity else 1f,
+        animationSpec = tween(if (effectivePreviewIdle) 220 else 90),
+        label = "Jump preview alpha"
+    )
+    val defaultConfig = remember { ai.antigem.data.preferences.JumpButtonConfig() }
+
+    var trial by remember(config) { mutableStateOf(false) }
+    val ready = ai.antigem.ui.settings.LocalSettingsReady.current
+    LaunchedEffect(trial, ready) {
+        if (trial && ready) {
+            previewIdle = false
+            kotlinx.coroutines.delay(config.idleDelayMs)
+            previewIdle = true
+            kotlinx.coroutines.delay(1000)
+            previewIdle = false
+            trial = false
+        }
+    }
+    ai.antigem.ui.settings.search.searchDependency(!idleFadeActive, "settings.dialog.jumpButtonFadeAfter",
+        L.settings.dialog.jumpButtonFadeAfter) { it == "settings.alpha.tryFade" }
+    val preview: @Composable () -> Unit = {
+        SettingsCardRow {
+            SearchableSetting(SettingsSection.CHAT_JUMP, L.settings.dialog.livePreview) {
+                Column(Modifier.fillMaxWidth()) {
+                    SettingsGroupLabel(L.settings.dialog.livePreview)
+                    Box(Modifier.padding(horizontal = 16.dp)) { JumpDiagram(previewAlpha) }
+                    if (idleFadeActive) TargetGrid(effectivePreviewIdle,
+                        listOf(false to L.common.active, true to L.settings.dialog.jumpButtonIdle)) {
+                        trial = false
+                        previewIdle = it
+                    }
+                }
+            }
+            if (idleFadeActive) SearchableSetting(SettingsSection.CHAT_JUMP, L.settings.alpha.tryFade) {
+                TextButton({ trial = true }, enabled = !trial, modifier = Modifier.padding(horizontal = 8.dp)) { Text(L.settings.alpha.tryFade) }
+            }
+        }
+    }
+    val controls: @Composable () -> Unit = {
+        SettingsCardRow {
+            SearchableSetting(SettingsSection.CHAT_JUMP, L.settings.dialog.jumpButtonPosition) {
+                Column {
+                    SettingsGroupLabel(L.settings.dialog.jumpButtonPosition)
+                    val choices = listOf(JumpButtonPosition.LEFT to L.settings.dialog.jumpButtonLeft,
+                        JumpButtonPosition.CENTER to L.settings.dialog.jumpButtonCenter,
+                        JumpButtonPosition.RIGHT to L.settings.dialog.jumpButtonRight)
+                    TargetGrid(config.position, if (LocalLayoutDirection.current == LayoutDirection.Rtl) choices.reversed() else choices) {
+                        JumpButtonSetting.update(config.copy(position = it))
+                    }
+                }
+            }
+            SettingsRule()
+            Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                if (config.position != ai.antigem.data.preferences.JumpButtonPosition.CENTER) {
+                    val sideLabel = if (config.position == ai.antigem.data.preferences.JumpButtonPosition.LEFT) {
+                        L.settings.dialog.jumpButtonFromLeftEdge
+                    } else {
+                        L.settings.dialog.jumpButtonFromRightEdge
+                    }
+                    JumpSliderControl(
+                        modifier = Modifier.searchableSetting(SettingsSection.CHAT_JUMP, L.settings.personal.edge, keywords = "left right"),
+                        label = L.settings.personal.edge + " · " + sideLabel,
+                        valueText = L.settings.shell.distance(config.sideOffsetDp),
+                        value = config.sideOffsetDp.toFloat(),
+                        valueRange = 0f..48f,
+                        steps = 23,
+                        onValueChange = { v ->
+                            val snapped = ((v / 2f).roundToInt() * 2).coerceIn(0, 48)
+                            ai.antigem.data.preferences.JumpButtonSetting.update(config.copy(sideOffsetDp = snapped))
+                        }
+                    )
+                }
+
+                if (config.position != JumpButtonPosition.CENTER) SettingsRule(0.dp)
+                // Height above input (0..48 dp, 2 dp steps)
+                JumpSliderControl(
+                    modifier = Modifier.searchableSetting(SettingsSection.CHAT_JUMP, L.settings.dialog.jumpButtonBottomGap),
+                    label = L.settings.dialog.jumpButtonBottomGap,
+                    valueText = L.settings.shell.distance(config.bottomOffsetDp),
+                    value = config.bottomOffsetDp.toFloat(),
+                    valueRange = 0f..48f,
+                    steps = 23,
+                    onValueChange = { v ->
+                        val snapped = ((v / 2f).roundToInt() * 2).coerceIn(0, 48)
+                        ai.antigem.data.preferences.JumpButtonSetting.update(config.copy(bottomOffsetDp = snapped))
+                    }
+                )
+            }
+        }
+        SettingsCardRow {
+            SettingsGroupLabel(L.settings.alpha.visibility)
+            Column(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+                JumpSliderControl(
+                    modifier = Modifier.searchableSetting(SettingsSection.CHAT_JUMP, L.settings.dialog.jumpButtonBackgroundOpacity),
+                    label = L.settings.dialog.jumpButtonBackgroundOpacity,
+                    valueText = L.settings.shell.percent((config.defaultOpacity * 100).roundToInt()),
+                    value = config.defaultOpacity,
+                    valueRange = 0.5f..1f,
+                    steps = 9,
+                    onValueChange = { v ->
+                        previewIdle = false
+                        val snapped = ((v * 20f).roundToInt() / 20f).coerceIn(0.5f, 1f)
+                        ai.antigem.data.preferences.JumpButtonSetting.update(config.copy(defaultOpacity = snapped))
+                    }
+                )
+
+                SettingsRule(0.dp)
+                // Idle opacity (25%..100%, 5% steps)
+                JumpSliderControl(
+                    modifier = Modifier.searchableSetting(SettingsSection.CHAT_JUMP, L.settings.dialog.jumpButtonIdleOpacity),
+                    label = L.settings.dialog.jumpButtonIdleOpacity,
+                    valueText = L.settings.shell.percent((config.idleOpacity * 100).roundToInt()),
+                    value = config.idleOpacity,
+                    valueRange = 0.25f..1f,
+                    steps = 14,
+                    onValueChange = { v ->
+                        val snapped = ((v * 20f).roundToInt() / 20f).coerceIn(0.25f, 1f)
+                        previewIdle = snapped < 1f && config.idleDelayMs > 0L
+                        ai.antigem.data.preferences.JumpButtonSetting.update(config.copy(idleOpacity = snapped))
+                    }
+                )
+
+                SettingsRule(0.dp)
+                // Fade after delay (0 = Never, 0.5s..10s in 0.5s steps)
+                if (config.idleOpacity >= 1f) Text(L.settings.alpha.fadeReason, style = MaterialTheme.typography.bodySmall)
+                val delayHalfSeconds = (config.idleDelayMs / 500L).toInt().coerceIn(0, 20)
+                JumpSliderControl(
+                    modifier = Modifier.searchableSetting(SettingsSection.CHAT_JUMP, L.settings.dialog.jumpButtonFadeAfter),
+                    label = L.settings.dialog.jumpButtonFadeAfter,
+                    valueText = formatJumpDelay(config.idleDelayMs),
+                    value = delayHalfSeconds.toFloat(),
+                    valueRange = 0f..20f,
+                    steps = 19,
+                    onValueChange = { v ->
+                        val units = v.roundToInt().coerceIn(0, 20)
+                        val ms = units * 500L
+                        if (ms == 0L) previewIdle = false
+                        ai.antigem.data.preferences.JumpButtonSetting.update(config.copy(idleDelayMs = ms))
+                    }
+                )
+            }
+        }
+        SettingsCardRow {
+            Row(Modifier.fillMaxWidth().padding(horizontal = 8.dp), horizontalArrangement = Arrangement.SpaceBetween) {
+                TextButton({ previewIdle = false; JumpButtonSetting.reset() },
+                    modifier = Modifier.searchableSetting(SettingsSection.CHAT_JUMP, L.settings.dialog.reset),
+                    enabled = config != defaultConfig) { Text(L.settings.dialog.reset) }
+                TextButton(onDismiss, Modifier.searchableSetting(SettingsSection.CHAT_JUMP, L.common.done)) { Text(L.common.done) }
+            }
+        }
+    }
+    val scroll = rememberScrollState()
+    // Pin only when there is room for both the example and the focused control.
+    BoxWithConstraints(Modifier.fillMaxSize()) {
+        val scale = androidx.compose.ui.platform.LocalDensity.current.fontScale
+        if (maxHeight >= 650.dp && maxWidth >= 320.dp && scale <= 1.3f) {
+            Column(Modifier.fillMaxSize().padding(settingsPadding(scroll, true))) {
+                preview()
+                Spacer(Modifier.height(SettingsGap))
+                Column(Modifier.fillMaxWidth().weight(1f).verticalScroll(scroll),
+                    verticalArrangement = Arrangement.spacedBy(SettingsGap)) { controls() }
+            }
+        } else {
+            Column(Modifier.fillMaxSize().settingsScroll(scroll).padding(horizontal = 16.dp, vertical = 12.dp),
+                verticalArrangement = Arrangement.spacedBy(SettingsGap)) {
+                preview()
+                controls()
+            }
+        }
+    }
+}
+
+@Composable
+internal fun JumpDiagram(opacity: Float, handle: String? = null, edge: Boolean = false) {
+    val config by JumpButtonSetting.config.collectAsState()
+    val c = MaterialTheme.colorScheme
+    val label = when (config.position) {
+        JumpButtonPosition.LEFT -> L.settings.dialog.jumpButtonLeft
+        JumpButtonPosition.RIGHT -> L.settings.dialog.jumpButtonRight
+        JumpButtonPosition.CENTER -> L.settings.dialog.jumpButtonCenter
+    }
+    val description = L.chat.screen.jumpToBottom + " · " + label + " · " + L.settings.shell.distance(config.bottomOffsetDp)
+    Column(Modifier.fillMaxWidth().clearAndSetSemantics { contentDescription = description }) {
+        Box(Modifier.fillMaxWidth().height(94.dp)) {
+            Column(Modifier.padding(10.dp), verticalArrangement = Arrangement.spacedBy(9.dp)) {
+                listOf(.65f, .87f, .42f, .74f).forEach {
+                    Spacer(Modifier.fillMaxWidth(it).height(6.dp).background(c.onSurface.copy(.14f), CircleShape))
+                }
+            }
+            Box(Modifier.align(Alignment.BottomStart).jumpPlacement(config)
+                .padding(bottom = config.bottomOffsetDp.dp).size(40.dp).alpha(opacity)
+                .background(c.surface.copy(config.defaultOpacity), CircleShape), contentAlignment = Alignment.Center) {
+                Icon(chatSymbolVector(MiuixIcons.Symbol.ArrowDown), null, Modifier.size(18.dp))
+            }
+            if (handle != null) SavedHandle(handle, edge)
+        }
+        Spacer(Modifier.fillMaxWidth().height(16.dp).background(c.surface, CircleShape))
+    }
+}
+
+@Composable
+private fun JumpSliderControl(modifier: Modifier, label: String, valueText: String, value: Float,
+    valueRange: ClosedFloatingPointRange<Float>, steps: Int, onValueChange: (Float) -> Unit) {
+    Box(modifier) { SettingsSlider(label, value, valueRange, steps, { valueText }, onValueChange) }
+}
