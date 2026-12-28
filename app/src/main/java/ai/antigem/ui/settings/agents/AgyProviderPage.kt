@@ -1,188 +1,159 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmFnZW50cwoKaW1wb3J0
-IGFpLmFudGlnZW0uZGF0YS5hZ2VudC5hZ3kuQWd5Q2hhdEJhY2tlbmQKaW1w
-b3J0IGFpLmFudGlnZW0uZGF0YS5hZ2VudC5hZ3kuQWd5UHJvdmlkZXIKaW1w
-b3J0IGFpLmFudGlnZW0uaTE4bi5MCmltcG9ydCBhaS5hbnRpZ2VtLnVpLnNl
-dHRpbmdzLlNldHRpbmdzU2VjdGlvbgppbXBvcnQgYWkuYW50aWdlbS51aS5z
-ZXR0aW5ncy5jb21wb25lbnRzLioKaW1wb3J0IGFpLmFudGlnZW0udWkuc2V0
-dGluZ3MuaG9tZVZhbHVlCmltcG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdz
-LnNlYXJjaC5TZWFyY2hhYmxlU2V0dGluZwppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS5mb3VuZGF0aW9uLmxheW91dC4qCmltcG9ydCBhbmRyb2lkeC5jb21w
-b3NlLmZvdW5kYXRpb24uc2VsZWN0aW9uLnNlbGVjdGFibGVHcm91cAppbXBv
-cnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnRleHQuS2V5Ym9hcmRP
-cHRpb25zCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy4qCmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuKgppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9z
-ZS51aS5wbGF0Zm9ybS5Mb2NhbFVyaUhhbmRsZXIKaW1wb3J0IGFuZHJvaWR4
-LmNvbXBvc2UudWkudGV4dC5pbnB1dC5LZXlib2FyZFR5cGUKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UudWkudGV4dC5pbnB1dC5QYXNzd29yZFZpc3VhbFRy
-YW5zZm9ybWF0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQu
-ZHAKCnByaXZhdGUgZW51bSBjbGFzcyBQcm92aWRlckFjdGlvbiB7IEVOQUJM
-RSwgQUNDT1VOVCwgUkVQTEFDRSwgREVMRVRFLCBSRVRSWSB9CgpAQ29tcG9z
-YWJsZQppbnRlcm5hbCBmdW4gQWd5UHJvdmlkZXJQYWdlKGJhY2tlbmQ6IEFn
-eUNoYXRCYWNrZW5kKSB7CiAgICB2YWwgc3RhdGUgPSBBZ3lQcm92aWRlci5z
-dGF0ZS5ob21lVmFsdWUoKQogICAgdmFsIHVyaSA9IExvY2FsVXJpSGFuZGxl
-ci5jdXJyZW50CiAgICB2YWwgc3VwcG9ydGVkID0gQWd5UHJvdmlkZXIuc3Vw
-cG9ydGVkKCkKICAgIHZhciBpbnB1dCBieSByZW1lbWJlciB7IG11dGFibGVT
-dGF0ZU9mKCIiKSB9CiAgICB2YXIgY29uZmlybSBieSByZW1lbWJlciB7IG11
-dGFibGVTdGF0ZU9mPFByb3ZpZGVyQWN0aW9uPz4obnVsbCkgfQogICAgdmFs
-IGVkaXRhYmxlID0gc3VwcG9ydGVkICYmICFzdGF0ZS5idXN5CiAgICBBZ2Vu
-dEVkaXRHdWFyZChpbnB1dC5pc05vdEVtcHR5KCkpIHsgaW5wdXQgPSAiIjsg
-Y29uZmlybSA9IG51bGwgfQogICAgZnVuIHNhdmUoKSB7CiAgICAgICAgQWd5
-UHJvdmlkZXIuc2F2ZShpbnB1dCkKICAgICAgICBpbnB1dCA9ICIiCiAgICB9
-CgogICAgQWdlbnRDb2x1bW4gewogICAgICAgIGlmICghc3VwcG9ydGVkKSB7
-CiAgICAgICAgICAgIEFnZW50Q2FyZCB7IFRleHQoTC5hZ3lQcm92aWRlci5s
-b2NhbCkgfQogICAgICAgICAgICByZXR1cm5AQWdlbnRDb2x1bW4KICAgICAg
-ICB9CiAgICAgICAgU2V0dGluZ3NDYXJkUm93IHsKICAgICAgICAgICAgQ29s
-dW1uKE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgpLnNlbGVjdGFibGVHcm91cCgp
-KSB7CiAgICAgICAgICAgICAgICBTZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5n
-c1NlY3Rpb24uQUdZX1BST1ZJREVSLCBMLmFneVByb3ZpZGVyLmFjY291bnQp
-IHsKICAgICAgICAgICAgICAgICAgICBDaGVja2VkU2V0dGluZyhMLmFneVBy
-b3ZpZGVyLmFjY291bnQsICFzdGF0ZS5lbmFibGVkLCBlbmFibGVkID0gZWRp
-dGFibGUpIHsKICAgICAgICAgICAgICAgICAgICAgICAgaWYgKHN0YXRlLmVu
-YWJsZWQpIGNvbmZpcm0gPSBQcm92aWRlckFjdGlvbi5BQ0NPVU5UCiAgICAg
-ICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAg
-ICAgICAgU2V0dGluZ3NSdWxlKCkKICAgICAgICAgICAgICAgIFNlYXJjaGFi
-bGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5BR1lfUFJPVklERVIsIEwuYWd5
-UHJvdmlkZXIuZ2VtaW5pLCBrZXl3b3JkcyA9ICJnb29nbGUgYWkgc3R1ZGlv
-IGJ5b2siKSB7CiAgICAgICAgICAgICAgICAgICAgQ2hlY2tlZFNldHRpbmco
-TC5hZ3lQcm92aWRlci5nZW1pbmksIHN0YXRlLmVuYWJsZWQsIGVuYWJsZWQg
-PSBlZGl0YWJsZSAmJiBzdGF0ZS5zYXZlZCkgewogICAgICAgICAgICAgICAg
-ICAgICAgICBpZiAoIXN0YXRlLmVuYWJsZWQpIGNvbmZpcm0gPSBQcm92aWRl
-ckFjdGlvbi5FTkFCTEUKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAg
-ICAgICAgICB9CiAgICAgICAgICAgICAgICBDb2x1bW4oTW9kaWZpZXIucGFk
-ZGluZyhob3Jpem9udGFsID0gMTYuZHApLnBhZGRpbmcoYm90dG9tID0gMTYu
-ZHApLCB2ZXJ0aWNhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQuc3BhY2Vk
-QnkoOC5kcCkpIHsKICAgICAgICAgICAgICAgICAgICBUZXh0KEwuYWd5UHJv
-dmlkZXIuYmlsbGluZywgc3R5bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFw
-aHkuYm9keVNtYWxsLCBjb2xvciA9IE1hdGVyaWFsVGhlbWUuY29sb3JTY2hl
-bWUub25TdXJmYWNlVmFyaWFudCkKICAgICAgICAgICAgICAgICAgICBpZiAo
-c3RhdGUuYnVzeSkgTGluZWFyUHJvZ3Jlc3NJbmRpY2F0b3IoTW9kaWZpZXIu
-ZmlsbE1heFdpZHRoKCkpCiAgICAgICAgICAgICAgICAgICAgc3RhdGUucHJv
-YmxlbT8ubGV0IHsKICAgICAgICAgICAgICAgICAgICAgICAgVGV4dCh3aGVu
-IChpdCkgewogICAgICAgICAgICAgICAgICAgICAgICAgICAgQWd5UHJvdmlk
-ZXIuUHJvYmxlbS5TVE9SQUdFIC0+IEwuYWd5UHJvdmlkZXIuc3RvcmFnZQog
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgQWd5UHJvdmlkZXIuUHJvYmxl
-bS5SRVNUQVJUIC0+IEwuYWd5UHJvdmlkZXIuZmFpbGVkCiAgICAgICAgICAg
-ICAgICAgICAgICAgICAgICBBZ3lQcm92aWRlci5Qcm9ibGVtLlJVTk5JTkcg
-LT4gTC5hZ3lQcm92aWRlci5ydW5uaW5nCiAgICAgICAgICAgICAgICAgICAg
-ICAgIH0sIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5lcnJv
-cikKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAg
-aWYgKHN0YXRlLnBlbmRpbmcgJiYgIXN0YXRlLmJ1c3kpIHsKICAgICAgICAg
-ICAgICAgICAgICAgICAgU2VhcmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0
-aW9uLkFHWV9QUk9WSURFUiwgTC5hZ3lQcm92aWRlci5yZXN0YXJ0KSB7CiAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICBUZXh0QnV0dG9uKG9uQ2xpY2sg
-PSB7IGNvbmZpcm0gPSBQcm92aWRlckFjdGlvbi5SRVRSWSB9KSB7IFRleHQo
-TC5hZ3lQcm92aWRlci5yZXN0YXJ0KSB9CiAgICAgICAgICAgICAgICAgICAg
-ICAgIH0KICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9
-CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgQWdlbnRDYXJkIHsK
-ICAgICAgICAgICAgaWYgKHN0YXRlLnNhdmVkKSBTZWFyY2hhYmxlU2V0dGlu
-ZyhTZXR0aW5nc1NlY3Rpb24uQUdZX1BST1ZJREVSLCBMLmFneVByb3ZpZGVy
-LnNhdmVkKSB7CiAgICAgICAgICAgICAgICBUZXh0KEwuYWd5UHJvdmlkZXIu
-c2F2ZWQsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LnRpdGxl
-TWVkaXVtKQogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmICghc3RhdGUu
-ZW5hYmxlZCkgVGV4dChMLmFneVByb3ZpZGVyLmluYWN0aXZlLCBzdHlsZSA9
-IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwpCiAgICAgICAg
-ICAgIFNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5BR1lfUFJP
-VklERVIsIEwuY29tbW9uLmFwaUtleSwga2V5d29yZHMgPSAiZ29vZ2xlIGFp
-IHN0dWRpbyBnZW1pbmkiKSB7CiAgICAgICAgICAgICAgICBPdXRsaW5lZFRl
-eHRGaWVsZCgKICAgICAgICAgICAgICAgICAgICB2YWx1ZSA9IGlucHV0LCBv
-blZhbHVlQ2hhbmdlID0geyBpbnB1dCA9IGl0IH0sIGVuYWJsZWQgPSBlZGl0
-YWJsZSwKICAgICAgICAgICAgICAgICAgICBtb2RpZmllciA9IE1vZGlmaWVy
-LmZpbGxNYXhXaWR0aCgpLCBzaW5nbGVMaW5lID0gdHJ1ZSwKICAgICAgICAg
-ICAgICAgICAgICBsYWJlbCA9IHsgVGV4dChMLmNvbW1vbi5hcGlLZXkpIH0s
-CiAgICAgICAgICAgICAgICAgICAgcGxhY2Vob2xkZXIgPSB7IGlmIChzdGF0
-ZS5zYXZlZCkgVGV4dCgi4oCi4oCi4oCi4oCi4oCi4oCi4oCi4oCiIikgfSwK
-ICAgICAgICAgICAgICAgICAgICB2aXN1YWxUcmFuc2Zvcm1hdGlvbiA9IFBh
-c3N3b3JkVmlzdWFsVHJhbnNmb3JtYXRpb24oKSwKICAgICAgICAgICAgICAg
-ICAgICBrZXlib2FyZE9wdGlvbnMgPSBLZXlib2FyZE9wdGlvbnMoa2V5Ym9h
-cmRUeXBlID0gS2V5Ym9hcmRUeXBlLlBhc3N3b3JkLCBhdXRvQ29ycmVjdEVu
-YWJsZWQgPSBmYWxzZSkKICAgICAgICAgICAgICAgICkKICAgICAgICAgICAg
-fQogICAgICAgICAgICB2YWwgdmFsaWQgPSBpbnB1dC50cmltKCkubGV0IHsg
-aXQuaXNOb3RFbXB0eSgpICYmIGl0Lmxlbmd0aCA8PSA1MTIgJiYgaXQuYWxs
-IHsgYyAtPiBjLmNvZGUgaW4gMzMuLjEyNiB9IH0KICAgICAgICAgICAgaWYg
-KHN0YXRlLnNhdmVkKSB7CiAgICAgICAgICAgICAgICBTZWFyY2hhYmxlU2V0
-dGluZyhTZXR0aW5nc1NlY3Rpb24uQUdZX1BST1ZJREVSLCBMLmFneVByb3Zp
-ZGVyLnJlcGxhY2UpIHsKICAgICAgICAgICAgICAgICAgICBCdXR0b24oZW5h
-YmxlZCA9IGVkaXRhYmxlICYmIHZhbGlkLCBvbkNsaWNrID0geyBjb25maXJt
-ID0gUHJvdmlkZXJBY3Rpb24uUkVQTEFDRSB9KSB7IFRleHQoTC5hZ3lQcm92
-aWRlci5yZXBsYWNlKSB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAg
-ICAgICBTZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uQUdZX1BS
-T1ZJREVSLCBMLmFneVByb3ZpZGVyLnJlbW92ZSkgewogICAgICAgICAgICAg
-ICAgICAgIFRleHRCdXR0b24oZW5hYmxlZCA9IGVkaXRhYmxlLCBvbkNsaWNr
-ID0geyBjb25maXJtID0gUHJvdmlkZXJBY3Rpb24uREVMRVRFIH0pIHsKICAg
-ICAgICAgICAgICAgICAgICAgICAgVGV4dChMLmFneVByb3ZpZGVyLnJlbW92
-ZSwgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLmVycm9yKQog
-ICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAg
-ICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIFNlYXJjaGFibGVTZXR0
-aW5nKFNldHRpbmdzU2VjdGlvbi5BR1lfUFJPVklERVIsIEwuYWd5UHJvdmlk
-ZXIuc2F2ZSkgewogICAgICAgICAgICAgICAgICAgIEJ1dHRvbihlbmFibGVk
-ID0gZWRpdGFibGUgJiYgdmFsaWQsIG9uQ2xpY2sgPSB7IHNhdmUoKSB9KSB7
-IFRleHQoTC5hZ3lQcm92aWRlci5zYXZlKSB9CiAgICAgICAgICAgICAgICB9
-CiAgICAgICAgICAgIH0KICAgICAgICAgICAgU2VhcmNoYWJsZVNldHRpbmco
-U2V0dGluZ3NTZWN0aW9uLkFHWV9QUk9WSURFUiwgTC5hZ3lQcm92aWRlci5j
-cmVhdGUpIHsKICAgICAgICAgICAgICAgIFRleHRCdXR0b24ob25DbGljayA9
-IHsgdXJpLm9wZW5VcmkoImh0dHBzOi8vYWlzdHVkaW8uZ29vZ2xlLmNvbS9h
-cGlrZXkiKSB9KSB7IFRleHQoTC5hZ3lQcm92aWRlci5jcmVhdGUpIH0KICAg
-ICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiAoc3RhdGUuZW5hYmxl
-ZCAmJiAhc3RhdGUucGVuZGluZykgewogICAgICAgICAgICB2YWwgbW9kZWxz
-ID0gYmFja2VuZC5hdmFpbGFibGVNb2RlbHMuaG9tZVZhbHVlKCkKICAgICAg
-ICAgICAgdmFsIGZldGNoaW5nID0gYmFja2VuZC5pc1JlZnJlc2hpbmdNb2Rl
-bHMuaG9tZVZhbHVlKCkKICAgICAgICAgICAgQWdlbnRDYXJkIHsKICAgICAg
-ICAgICAgICAgIFNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5B
-R1lfUFJPVklERVIsIEwuYWd5UHJvdmlkZXIubW9kZWxzKSB7CiAgICAgICAg
-ICAgICAgICAgICAgVGV4dChMLmFneVByb3ZpZGVyLm1vZGVscywgc3R5bGUg
-PSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkudGl0bGVNZWRpdW0pCiAgICAg
-ICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBpZiAoZmV0Y2hpbmcpIExp
-bmVhclByb2dyZXNzSW5kaWNhdG9yKE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgp
-KQogICAgICAgICAgICAgICAgZWxzZSBpZiAobW9kZWxzLmlzRW1wdHkoKSkg
-VGV4dChMLmFneVByb3ZpZGVyLmVtcHR5KQogICAgICAgICAgICAgICAgbW9k
-ZWxzLm1hcCB7IGl0LmRpc3BsYXlOYW1lIH0uZGlzdGluY3QoKS5mb3JFYWNo
-IHsgVGV4dChpdCkgfQogICAgICAgICAgICAgICAgU2VhcmNoYWJsZVNldHRp
-bmcoU2V0dGluZ3NTZWN0aW9uLkFHWV9QUk9WSURFUiwgTC5hZ3lQcm92aWRl
-ci5yZWZyZXNoKSB7CiAgICAgICAgICAgICAgICAgICAgVGV4dEJ1dHRvbihl
-bmFibGVkID0gIWZldGNoaW5nICYmIGVkaXRhYmxlLCBvbkNsaWNrID0geyBi
-YWNrZW5kLnJlZnJlc2hRdW90YXMoZm9yY2UgPSB0cnVlKSB9KSB7CiAgICAg
-ICAgICAgICAgICAgICAgICAgIFRleHQoTC5hZ3lQcm92aWRlci5yZWZyZXNo
-KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAg
-ICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIGNvbmZpcm0/LmxldCB7
-IGFjdGlvbiAtPgogICAgICAgIHZhbCBkZWxldGluZyA9IGFjdGlvbiA9PSBQ
-cm92aWRlckFjdGlvbi5ERUxFVEUKICAgICAgICB2YWwgcmVwbGFjZSA9IGFj
-dGlvbiA9PSBQcm92aWRlckFjdGlvbi5SRVBMQUNFCiAgICAgICAgdmFsIHJl
-c3RhcnQgPSBzdGF0ZS5lbmFibGVkIHx8ICghZGVsZXRpbmcgJiYgIXJlcGxh
-Y2UpCiAgICAgICAgdmFsIHRpdGxlID0gd2hlbiAoYWN0aW9uKSB7CiAgICAg
-ICAgICAgIFByb3ZpZGVyQWN0aW9uLkVOQUJMRSAtPiBMLmFneVByb3ZpZGVy
-LmdlbWluaQogICAgICAgICAgICBQcm92aWRlckFjdGlvbi5BQ0NPVU5UIC0+
-IEwuYWd5UHJvdmlkZXIuYWNjb3VudAogICAgICAgICAgICBQcm92aWRlckFj
-dGlvbi5ERUxFVEUgLT4gTC5hZ3lQcm92aWRlci5yZW1vdmUKICAgICAgICAg
-ICAgUHJvdmlkZXJBY3Rpb24uUkVQTEFDRSAtPiBMLmFneVByb3ZpZGVyLnJl
-cGxhY2UKICAgICAgICAgICAgUHJvdmlkZXJBY3Rpb24uUkVUUlkgLT4gTC5h
-Z3lQcm92aWRlci5yZXN0YXJ0CiAgICAgICAgfQogICAgICAgIEFsZXJ0RGlh
-bG9nKG9uRGlzbWlzc1JlcXVlc3QgPSB7IGNvbmZpcm0gPSBudWxsIH0sIHRp
-dGxlID0geyBUZXh0KHRpdGxlKSB9LAogICAgICAgICAgICB0ZXh0ID0gewog
-ICAgICAgICAgICAgICAgQ29sdW1uKHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBB
-cnJhbmdlbWVudC5zcGFjZWRCeSg4LmRwKSkgewogICAgICAgICAgICAgICAg
-ICAgIGlmIChkZWxldGluZykgVGV4dChMLmFneVByb3ZpZGVyLmRlbGV0ZVdh
-cm5pbmcpCiAgICAgICAgICAgICAgICAgICAgaWYgKHJlcGxhY2UpIFRleHQo
-TC5hZ3lQcm92aWRlci5yZXBsYWNlV2FybmluZykKICAgICAgICAgICAgICAg
-ICAgICBpZiAoZGVsZXRpbmcgJiYgc3RhdGUuZW5hYmxlZCkgVGV4dChMLmFn
-eVByb3ZpZGVyLmRlbGV0ZUFjdGl2ZSkKICAgICAgICAgICAgICAgICAgICBp
-ZiAoYWN0aW9uID09IFByb3ZpZGVyQWN0aW9uLkVOQUJMRSkgVGV4dChMLmFn
-eVByb3ZpZGVyLmJpbGxpbmcpCiAgICAgICAgICAgICAgICAgICAgaWYgKHJl
-c3RhcnQpIFRleHQoTC5hZ3lQcm92aWRlci5yZXN0YXJ0V2FybmluZykKICAg
-ICAgICAgICAgICAgIH0KICAgICAgICAgICAgfSwKICAgICAgICAgICAgY29u
-ZmlybUJ1dHRvbiA9IHsKICAgICAgICAgICAgICAgIEJ1dHRvbihlbmFibGVk
-ID0gZWRpdGFibGUsIG9uQ2xpY2sgPSB7CiAgICAgICAgICAgICAgICAgICAg
-Y29uZmlybSA9IG51bGwKICAgICAgICAgICAgICAgICAgICB3aGVuIChhY3Rp
-b24pIHsKICAgICAgICAgICAgICAgICAgICAgICAgUHJvdmlkZXJBY3Rpb24u
-RU5BQkxFIC0+IEFneVByb3ZpZGVyLnNlbGVjdCh0cnVlKQogICAgICAgICAg
-ICAgICAgICAgICAgICBQcm92aWRlckFjdGlvbi5BQ0NPVU5UIC0+IEFneVBy
-b3ZpZGVyLnNlbGVjdChmYWxzZSkKICAgICAgICAgICAgICAgICAgICAgICAg
-UHJvdmlkZXJBY3Rpb24uUkVQTEFDRSAtPiBzYXZlKCkKICAgICAgICAgICAg
-ICAgICAgICAgICAgUHJvdmlkZXJBY3Rpb24uREVMRVRFIC0+IHsgaW5wdXQg
-PSAiIjsgQWd5UHJvdmlkZXIuZGVsZXRlKCkgfQogICAgICAgICAgICAgICAg
-ICAgICAgICBQcm92aWRlckFjdGlvbi5SRVRSWSAtPiBBZ3lQcm92aWRlci5y
-ZXRyeSgpCiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAg
-fSkgeyBUZXh0KGlmIChyZXN0YXJ0KSBMLmFneVByb3ZpZGVyLnJlc3RhcnQg
-ZWxzZSB0aXRsZSkgfQogICAgICAgICAgICB9LCBkaXNtaXNzQnV0dG9uID0g
-eyBUZXh0QnV0dG9uKG9uQ2xpY2sgPSB7IGNvbmZpcm0gPSBudWxsIH0pIHsg
-VGV4dChMLmNvbW1vbi5jYW5jZWwpIH0gfSkKICAgIH0KfQo=
+package ai.antigem.ui.settings.agents
+
+import ai.antigem.data.agent.agy.AgyChatBackend
+import ai.antigem.data.agent.agy.AgyProvider
+import ai.antigem.i18n.L
+import ai.antigem.ui.settings.SettingsSection
+import ai.antigem.ui.settings.components.*
+import ai.antigem.ui.settings.homeValue
+import ai.antigem.ui.settings.search.SearchableSetting
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalUriHandler
+import androidx.compose.ui.text.input.KeyboardType
+import androidx.compose.ui.text.input.PasswordVisualTransformation
+import androidx.compose.ui.unit.dp
+
+private enum class ProviderAction { ENABLE, ACCOUNT, REPLACE, DELETE, RETRY }
+
+@Composable
+internal fun AgyProviderPage(backend: AgyChatBackend) {
+    val state = AgyProvider.state.homeValue()
+    val uri = LocalUriHandler.current
+    val supported = AgyProvider.supported()
+    var input by remember { mutableStateOf("") }
+    var confirm by remember { mutableStateOf<ProviderAction?>(null) }
+    val editable = supported && !state.busy
+    AgentEditGuard(input.isNotEmpty()) { input = ""; confirm = null }
+    fun save() {
+        AgyProvider.save(input)
+        input = ""
+    }
+
+    AgentColumn {
+        if (!supported) {
+            AgentCard { Text(L.agyProvider.local) }
+            return@AgentColumn
+        }
+        SettingsCardRow {
+            Column(Modifier.fillMaxWidth().selectableGroup()) {
+                SearchableSetting(SettingsSection.AGY_PROVIDER, L.agyProvider.account) {
+                    CheckedSetting(L.agyProvider.account, !state.enabled, enabled = editable) {
+                        if (state.enabled) confirm = ProviderAction.ACCOUNT
+                    }
+                }
+                SettingsRule()
+                SearchableSetting(SettingsSection.AGY_PROVIDER, L.agyProvider.gemini, keywords = "google ai studio byok") {
+                    CheckedSetting(L.agyProvider.gemini, state.enabled, enabled = editable && state.saved) {
+                        if (!state.enabled) confirm = ProviderAction.ENABLE
+                    }
+                }
+                Column(Modifier.padding(horizontal = 16.dp).padding(bottom = 16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text(L.agyProvider.billing, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    if (state.busy) LinearProgressIndicator(Modifier.fillMaxWidth())
+                    state.problem?.let {
+                        Text(when (it) {
+                            AgyProvider.Problem.STORAGE -> L.agyProvider.storage
+                            AgyProvider.Problem.RESTART -> L.agyProvider.failed
+                            AgyProvider.Problem.RUNNING -> L.agyProvider.running
+                        }, color = MaterialTheme.colorScheme.error)
+                    }
+                    if (state.pending && !state.busy) {
+                        SearchableSetting(SettingsSection.AGY_PROVIDER, L.agyProvider.restart) {
+                            TextButton(onClick = { confirm = ProviderAction.RETRY }) { Text(L.agyProvider.restart) }
+                        }
+                    }
+                }
+            }
+        }
+        AgentCard {
+            if (state.saved) SearchableSetting(SettingsSection.AGY_PROVIDER, L.agyProvider.saved) {
+                Text(L.agyProvider.saved, style = MaterialTheme.typography.titleMedium)
+            }
+            if (!state.enabled) Text(L.agyProvider.inactive, style = MaterialTheme.typography.bodySmall)
+            SearchableSetting(SettingsSection.AGY_PROVIDER, L.common.apiKey, keywords = "google ai studio gemini") {
+                OutlinedTextField(
+                    value = input, onValueChange = { input = it }, enabled = editable,
+                    modifier = Modifier.fillMaxWidth(), singleLine = true,
+                    label = { Text(L.common.apiKey) },
+                    placeholder = { if (state.saved) Text("••••••••") },
+                    visualTransformation = PasswordVisualTransformation(),
+                    keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Password, autoCorrectEnabled = false)
+                )
+            }
+            val valid = input.trim().let { it.isNotEmpty() && it.length <= 512 && it.all { c -> c.code in 33..126 } }
+            if (state.saved) {
+                SearchableSetting(SettingsSection.AGY_PROVIDER, L.agyProvider.replace) {
+                    Button(enabled = editable && valid, onClick = { confirm = ProviderAction.REPLACE }) { Text(L.agyProvider.replace) }
+                }
+                SearchableSetting(SettingsSection.AGY_PROVIDER, L.agyProvider.remove) {
+                    TextButton(enabled = editable, onClick = { confirm = ProviderAction.DELETE }) {
+                        Text(L.agyProvider.remove, color = MaterialTheme.colorScheme.error)
+                    }
+                }
+            } else {
+                SearchableSetting(SettingsSection.AGY_PROVIDER, L.agyProvider.save) {
+                    Button(enabled = editable && valid, onClick = { save() }) { Text(L.agyProvider.save) }
+                }
+            }
+            SearchableSetting(SettingsSection.AGY_PROVIDER, L.agyProvider.create) {
+                TextButton(onClick = { uri.openUri("https://aistudio.google.com/apikey") }) { Text(L.agyProvider.create) }
+            }
+        }
+        if (state.enabled && !state.pending) {
+            val models = backend.availableModels.homeValue()
+            val fetching = backend.isRefreshingModels.homeValue()
+            AgentCard {
+                SearchableSetting(SettingsSection.AGY_PROVIDER, L.agyProvider.models) {
+                    Text(L.agyProvider.models, style = MaterialTheme.typography.titleMedium)
+                }
+                if (fetching) LinearProgressIndicator(Modifier.fillMaxWidth())
+                else if (models.isEmpty()) Text(L.agyProvider.empty)
+                models.map { it.displayName }.distinct().forEach { Text(it) }
+                SearchableSetting(SettingsSection.AGY_PROVIDER, L.agyProvider.refresh) {
+                    TextButton(enabled = !fetching && editable, onClick = { backend.refreshQuotas(force = true) }) {
+                        Text(L.agyProvider.refresh)
+                    }
+                }
+            }
+        }
+    }
+    confirm?.let { action ->
+        val deleting = action == ProviderAction.DELETE
+        val replace = action == ProviderAction.REPLACE
+        val restart = state.enabled || (!deleting && !replace)
+        val title = when (action) {
+            ProviderAction.ENABLE -> L.agyProvider.gemini
+            ProviderAction.ACCOUNT -> L.agyProvider.account
+            ProviderAction.DELETE -> L.agyProvider.remove
+            ProviderAction.REPLACE -> L.agyProvider.replace
+            ProviderAction.RETRY -> L.agyProvider.restart
+        }
+        AlertDialog(onDismissRequest = { confirm = null }, title = { Text(title) },
+            text = {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    if (deleting) Text(L.agyProvider.deleteWarning)
+                    if (replace) Text(L.agyProvider.replaceWarning)
+                    if (deleting && state.enabled) Text(L.agyProvider.deleteActive)
+                    if (action == ProviderAction.ENABLE) Text(L.agyProvider.billing)
+                    if (restart) Text(L.agyProvider.restartWarning)
+                }
+            },
+            confirmButton = {
+                Button(enabled = editable, onClick = {
+                    confirm = null
+                    when (action) {
+                        ProviderAction.ENABLE -> AgyProvider.select(true)
+                        ProviderAction.ACCOUNT -> AgyProvider.select(false)
+                        ProviderAction.REPLACE -> save()
+                        ProviderAction.DELETE -> { input = ""; AgyProvider.delete() }
+                        ProviderAction.RETRY -> AgyProvider.retry()
+                    }
+                }) { Text(if (restart) L.agyProvider.restart else title) }
+            }, dismissButton = { TextButton(onClick = { confirm = null }) { Text(L.common.cancel) } })
+    }
+}
