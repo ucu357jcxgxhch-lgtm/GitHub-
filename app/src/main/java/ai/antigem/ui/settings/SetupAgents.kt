@@ -1,38 +1,38 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzCgppbXBvcnQgYWkuYW50
-aWdlbS51aS5jb21wb25lbnRzLkFnZW50TG9nbwppbXBvcnQgYWkuYW50aWdl
-bS5kb21haW4ubW9kZWwuQWdlbnRLaW5kCmltcG9ydCBhaS5hbnRpZ2VtLnVp
-LnNldHRpbmdzLlNldHRpbmdzU2VjdGlvbi4qCmltcG9ydCBhaS5hbnRpZ2Vt
-LnVpLnNldHRpbmdzLm5hdmlnYXRpb24uU2V0dGluZ3NBdmFpbGFiaWxpdHkK
-aW1wb3J0IGFpLmFudGlnZW0udWkuc2V0dGluZ3MubmF2aWdhdGlvbi5TZXR0
-aW5nc1JvdXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29t
-cG9zYWJsZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1lLmNvbXBv
-c2l0aW9uTG9jYWxPZgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5ydW50aW1l
-Lm11dGFibGVTdGF0ZU9mCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRp
-bWUuc2F2ZWFibGUucmVtZW1iZXJTYXZlYWJsZQoKLyoqIE9ubHkgYW4gZXhw
-bGljaXQgY2hvaWNlIG9uIHRoZSBSRUEgcGFnZSBjYW4gcmVxdWVzdCB0aGUg
-cHJlc2V0IGluIGEgbmV3IE1DUCB2aXNpdC4gKi8KaW50ZXJuYWwgdmFsIExv
-Y2FsUmVhUHJlc2V0ID0gY29tcG9zaXRpb25Mb2NhbE9mIHsgZmFsc2UgfQoK
-QENvbXBvc2FibGUKaW50ZXJuYWwgZnVuIHJlbWVtYmVyUmVhRWRpdG9yKCkg
-PSBMb2NhbFJlYVByZXNldC5jdXJyZW50LmxldCB7IHJlcXVlc3RlZCAtPgog
-ICAgcmVtZW1iZXJTYXZlYWJsZSB7IG11dGFibGVTdGF0ZU9mKHJlcXVlc3Rl
-ZCkgfQp9CgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gU2V0dXBBZ2VudHMo
-YWNjZXNzOiBTZXR0aW5nc0F2YWlsYWJpbGl0eSwgb3BlbjogKFNldHRpbmdz
-Um91dGUpIC0+IFVuaXQpIHsKICAgIHZhbCByb3dzID0gbGlzdE9mKAogICAg
-ICAgIFRyaXBsZShBTlRJR1JBVklUWSwgQWdlbnRLaW5kLkFHWSwgTUNQKSwK
-ICAgICAgICBUcmlwbGUoQ0xBVURFLCBBZ2VudEtpbmQuQ0xBVURFLCBDTEFV
-REVfUEFHRSksCiAgICAgICAgVHJpcGxlKE9QRU5DT0RFLCBBZ2VudEtpbmQu
-T1BFTkNPREUsIE9QRU5DT0RFX1BBR0UpLAogICAgICAgIFRyaXBsZShDT0RF
-WCwgQWdlbnRLaW5kLkNPREVYLCBDT0RFWF9QQUdFKSwKICAgICAgICBUcmlw
-bGUoRFNILCBBZ2VudEtpbmQuRFNILCBEU0hfUEFHRSkKICAgICkubWFwTm90
-TnVsbCB7IChzZWN0aW9uLCBhZ2VudCwgdGFyZ2V0KSAtPgogICAgICAgIGlm
-ICghYWNjZXNzLmFsbG93cyh0YXJnZXQpKSByZXR1cm5AbWFwTm90TnVsbCBu
-dWxsCiAgICAgICAgdmFsIHJvdXRlID0gU2V0dGluZ3NSb3V0ZS5mcm9tU2Vh
-cmNoKHRhcmdldCwgIk1DUCIpID86IHJldHVybkBtYXBOb3ROdWxsIG51bGwK
-ICAgICAgICBTZXR0aW5nc1Jvd0l0ZW0oeyBBZ2VudExvZ28oYWdlbnQsIGl0
-KSB9LCBzZWN0aW9uLnRpdGxlLCBpZCA9IHNlY3Rpb24ubmFtZSkgeyBvcGVu
-KHJvdXRlKSB9CiAgICB9CiAgICBpZiAocm93cy5pc05vdEVtcHR5KCkpIFNl
-dHRpbmdzUm93R3JvdXAocm93cykKICAgIGVsc2UgYWkuYW50aWdlbS51aS5z
-ZXR0aW5ncy5jb21wb25lbnRzLlNldHRpbmdzQ2FyZFJvdyB7CiAgICAgICAg
-YWkuYW50aWdlbS51aS5zZXR0aW5ncy5jb21wb25lbnRzLlNldHRpbmdzR3Jv
-dXBMYWJlbChhaS5hbnRpZ2VtLmkxOG4uTC5zZXR0aW5ncy5zZXR1cC5ub0Fn
-ZW50cykKICAgIH0KfQo=
+package ai.antigem.ui.settings
+
+import ai.antigem.ui.components.AgentLogo
+import ai.antigem.domain.model.AgentKind
+import ai.antigem.ui.settings.SettingsSection.*
+import ai.antigem.ui.settings.navigation.SettingsAvailability
+import ai.antigem.ui.settings.navigation.SettingsRoute
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.compositionLocalOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.saveable.rememberSaveable
+
+/** Only an explicit choice on the REA page can request the preset in a new MCP visit. */
+internal val LocalReaPreset = compositionLocalOf { false }
+
+@Composable
+internal fun rememberReaEditor() = LocalReaPreset.current.let { requested ->
+    rememberSaveable { mutableStateOf(requested) }
+}
+
+@Composable
+internal fun SetupAgents(access: SettingsAvailability, open: (SettingsRoute) -> Unit) {
+    val rows = listOf(
+        Triple(ANTIGRAVITY, AgentKind.AGY, MCP),
+        Triple(CLAUDE, AgentKind.CLAUDE, CLAUDE_PAGE),
+        Triple(OPENCODE, AgentKind.OPENCODE, OPENCODE_PAGE),
+        Triple(CODEX, AgentKind.CODEX, CODEX_PAGE),
+        Triple(DSH, AgentKind.DSH, DSH_PAGE)
+    ).mapNotNull { (section, agent, target) ->
+        if (!access.allows(target)) return@mapNotNull null
+        val route = SettingsRoute.fromSearch(target, "MCP") ?: return@mapNotNull null
+        SettingsRowItem({ AgentLogo(agent, it) }, section.title, id = section.name) { open(route) }
+    }
+    if (rows.isNotEmpty()) SettingsRowGroup(rows)
+    else ai.antigem.ui.settings.components.SettingsCardRow {
+        ai.antigem.ui.settings.components.SettingsGroupLabel(ai.antigem.i18n.L.settings.setup.noAgents)
+    }
+}
