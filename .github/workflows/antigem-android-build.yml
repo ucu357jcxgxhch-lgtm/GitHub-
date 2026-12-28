@@ -41,6 +41,8 @@ jobs:
         run: |
           rsync -a --exclude='.git/' --exclude='.github/' --exclude='upstream-source/' upstream-source/ ./
           rm -rf upstream-source
+          # Upstream handlers.go already defines stageEditorFile; avoid compiling the branch-only duplicate.
+          rm -f agy_ide_bridge/pkg/handlers/editor_stage.go
 
       # Imported branch has .gitmodules metadata but no gitlink entries.
       # Fetch the two upstream source trees explicitly instead of git submodule update.
