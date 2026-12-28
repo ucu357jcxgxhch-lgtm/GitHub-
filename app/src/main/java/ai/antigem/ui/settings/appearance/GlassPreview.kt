@@ -1,119 +1,118 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmFwcGVhcmFuY2UKCmlt
-cG9ydCBhaS5hbnRpZ2VtLmkxOG4uTAppbXBvcnQgYWkuYW50aWdlbS50aGVt
-ZS5Mb2NhbFVpU3VyZmFjZUNvbmZpZwppbXBvcnQgYWkuYW50aWdlbS51aS5j
-b21wb25lbnRzLnVpR2xhc3NQYW5lbAppbXBvcnQgYWkuYW50aWdlbS51aS5z
-ZXR0aW5ncy5Mb2NhbFNldHRpbmdzUHJlc2VudGVkCmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLmZvdW5kYXRpb24uYmFja2dyb3VuZAppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5mb3VuZGF0aW9uLmxheW91dC4qCmltcG9ydCBhbmRyb2lk
-eC5jb21wb3NlLmZvdW5kYXRpb24uc2hhcGUuUm91bmRlZENvcm5lclNoYXBl
-CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5NYXRlcmlhbFRo
-ZW1lCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy5UZXh0Cmlt
-cG9ydCBhbmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuQ29tcG9zYWJsZQppbXBv
-cnQgYW5kcm9pZHguY29tcG9zZS51aS5BbGlnbm1lbnQKaW1wb3J0IGFuZHJv
-aWR4LmNvbXBvc2UudWkuTW9kaWZpZXIKaW1wb3J0IGFuZHJvaWR4LmNvbXBv
-c2UudWkuZHJhdy5jbGlwCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLmRy
-YXcuZHJhd0JlaGluZAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5nZW9t
-ZXRyeS5PZmZzZXQKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ2VvbWV0
-cnkuU2l6ZQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5C
-cnVzaAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5Db2xv
-cgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5HcmFwaGlj
-c0xheWVyU2NvcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UudWkuZ3JhcGhp
-Y3MuUGF0aAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5ncmFwaGljcy5k
-cmF3c2NvcGUuRHJhd1Njb3BlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVp
-LmdyYXBoaWNzLmRyYXdzY29wZS5TdHJva2UKaW1wb3J0IGFuZHJvaWR4LmNv
-bXBvc2UudWkubGF5b3V0LkxheW91dENvb3JkaW5hdGVzCmltcG9ydCBhbmRy
-b2lkeC5jb21wb3NlLnVpLnNlbWFudGljcy5jbGVhckFuZFNldFNlbWFudGlj
-cwppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5zZW1hbnRpY3MuY29udGVu
-dERlc2NyaXB0aW9uCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnVuaXQu
-RGVuc2l0eQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmlt
-cG9ydCB0b3AueXVrb25nYS5taXVpeC5rbXAuYmx1ci5CYWNrZHJvcAppbXBv
-cnQgdG9wLnl1a29uZ2EubWl1aXgua21wLmJsdXIuQmFja2Ryb3BFZmZlY3RT
-Y29wZQoKLyoqIEEgc3ludGhldGljIHNvdXJjZSBjYW4gcGFpbnQgZGlyZWN0
-bHkgaW50byB0aGUgZmlyc3QgYmx1ciBwYXNzLiBObyBzY2VuZSBjYXB0dXJl
-LAogKiB3aW5kb3cgY29vcmRpbmF0ZXMsIHBvc3QtbGF5b3V0IHN0YXRlIGNo
-YW5nZSBvciBuYXZpZ2F0aW9uLXNldHRsZWQgZGVsYXkuICovCnByaXZhdGUg
-b2JqZWN0IFN1bnNldCA6IEJhY2tkcm9wIHsKICAgIG92ZXJyaWRlIHZhbCBp
-c0Nvb3JkaW5hdGVzRGVwZW5kZW50ID0gZmFsc2UKCiAgICBvdmVycmlkZSBm
-dW4gRHJhd1Njb3BlLmRyYXdCYWNrZHJvcCgKICAgICAgICBkZW5zaXR5OiBE
-ZW5zaXR5LAogICAgICAgIGNvb3JkaW5hdGVzOiBMYXlvdXRDb29yZGluYXRl
-cz8sCiAgICAgICAgbGF5ZXJCbG9jazogKEdyYXBoaWNzTGF5ZXJTY29wZS4o
-KSAtPiBVbml0KT8sCiAgICAgICAgZG93bnNjYWxlRmFjdG9yOiBGbG9hdAog
-ICAgKSB7CiAgICAgICAgdmFsIGJvdW5kcyA9IChkZW5zaXR5IGFzPyBCYWNr
-ZHJvcEVmZmVjdFNjb3BlKT8uc2l6ZSA/OiBzaXplCiAgICAgICAgc3Vuc2V0
-KGJvdW5kcy53aWR0aCAvIGRvd25zY2FsZUZhY3RvciwgYm91bmRzLmhlaWdo
-dCAvIGRvd25zY2FsZUZhY3RvcikKICAgIH0KfQoKLy8gTGV0IHRoZSBza3ks
-IHN1biByaW5ncyBhbmQgcmlkZ2VzIGNyb3NzIHRoZSBsZW5zIHJpbS4gVGhl
-IHNhbWUgZXh0cmEgc3BhY2UKLy8gc3VwcGxpZXMgcmVhbCBkZXRhaWwgZm9y
-IHRoZSBibHVyIGtlcm5lbCBhbmQgdGhlIHJlZnJhY3RlZCBwaXhlbHMgYXQg
-dGhlIGVkZ2UuCnByaXZhdGUgZnVuIERyYXdTY29wZS5zdW5zZXQodzogRmxv
-YXQsIGg6IEZsb2F0KSB7CiAgICB2YWwgZXh0ZW50ID0gbWF4T2YodywgaCkK
-ICAgIHZhbCBza3kgPSBCcnVzaC52ZXJ0aWNhbEdyYWRpZW50KAogICAgICAg
-IGxpc3RPZihDb2xvcigweEZGMzQzMTg1KSwgQ29sb3IoMHhGRkFENjVCRSks
-IENvbG9yKDB4RkZGRjhENzkpLCBDb2xvcigweEZGRkZDRTgyKSksCiAgICAg
-ICAgc3RhcnRZID0gLS4yMmYgKiBoLCBlbmRZID0gLjc1ZiAqIGgKICAgICkK
-ICAgIGRyYXdSZWN0KHNreSwgT2Zmc2V0KC1leHRlbnQsIC1leHRlbnQpLCBT
-aXplKDMgKiBleHRlbnQsIDMgKiBleHRlbnQpKQogICAgdmFsIHN1biA9IE9m
-ZnNldCh3ICogLjY4ZiwgaCAqIC4zOGYpCiAgICB2YWwgZ29sZCA9IENvbG9y
-KDB4RkZGRkU2QTIpCiAgICBkcmF3Q2lyY2xlKGdvbGQsIGggKiAuMjFmLCBz
-dW4pCiAgICBmb3IgKHJpbmcgaW4gMS4uMykgewogICAgICAgIGRyYXdDaXJj
-bGUoZ29sZC5jb3B5KGFscGhhID0gLjY0ZiksIGggKiAoLjIxZiArIHJpbmcg
-KiAuMDc1ZiksIHN1biwgc3R5bGUgPSBTdHJva2UoaCAqIC4wMTJmKSkKICAg
-IH0KICAgIGZ1biByaWRnZShjb2xvcjogQ29sb3IsIHN0YXJ0OiBGbG9hdCwg
-cGVhazogRmxvYXQsIHk6IEZsb2F0LCBlbmQ6IEZsb2F0KSB7CiAgICAgICAg
-ZHJhd1BhdGgoUGF0aCgpLmFwcGx5IHsKICAgICAgICAgICAgbW92ZVRvKC1l
-eHRlbnQsIGggKiBzdGFydCkKICAgICAgICAgICAgbGluZVRvKDBmLCBoICog
-c3RhcnQpCiAgICAgICAgICAgIGxpbmVUbyh3ICogcGVhaywgaCAqIHkpCiAg
-ICAgICAgICAgIGxpbmVUbyh3LCBoICogZW5kKQogICAgICAgICAgICBsaW5l
-VG8odyArIGV4dGVudCwgaCAqIGVuZCkKICAgICAgICAgICAgbGluZVRvKHcg
-KyBleHRlbnQsIGggKyBleHRlbnQpCiAgICAgICAgICAgIGxpbmVUbygtZXh0
-ZW50LCBoICsgZXh0ZW50KQogICAgICAgICAgICBjbG9zZSgpCiAgICAgICAg
-fSwgY29sb3IpCiAgICB9CiAgICByaWRnZShDb2xvcigweEZGRTQ1QTc0KSwg
-LjU3ZiwgLjI2ZiwgLjI4ZiwgLjkxZikKICAgIHJpZGdlKENvbG9yKDB4RkY3
-MDQ1QTYpLCAuNTZmLCAuNDJmLCAuODJmLCAuMzhmKQogICAgcmlkZ2UoQ29s
-b3IoMHhGRjI1M0E4NyksIC43MmYsIC4yOGYsIC41OGYsIDEuMTJmKQogICAg
-cmlkZ2UoQ29sb3IoMHhGRjA4OURBRSksIDEuMTRmLCAuNzZmLCAuNzJmLCAu
-NjRmKQogICAgcmlkZ2UoQ29sb3IoMHhGRjEyMzA1RCksIC44OWYsIC40OGYs
-IDEuMDRmLCAuODFmKQp9CgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gR2xh
-c3NQcmV2aWV3KGxldmVsOiBTdHJpbmcpIHsKICAgIHZhbCBjb25maWcgPSBM
-b2NhbFVpU3VyZmFjZUNvbmZpZy5jdXJyZW50CiAgICB2YWwgc3R5bGUgPSB3
-aGVuIHsKICAgICAgICAhY29uZmlnLmxpdmUgLT4gTC5zZXR0aW5ncy5hbHBo
-YS5zb2xpZAogICAgICAgIGNvbmZpZy5saXF1aWQgIT0gbnVsbCAtPiBMLnNl
-dHRpbmdzLmdsYXNzLmxpcXVpZAogICAgICAgIGVsc2UgLT4gTC5zZXR0aW5n
-cy5nbGFzcy5zdGFuZGFyZAogICAgfQogICAgdmFsIGRlc2NyaXB0aW9uID0g
-aWYgKGNvbmZpZy5saXZlKSBMLnNldHRpbmdzLmdsYXNzLmNvbXBhcmlzb24o
-c3R5bGUsIGxldmVsKSBlbHNlIEwuc2V0dGluZ3MuZ2xhc3Muc29saWRDb21w
-YXJpc29uCiAgICB2YWwgcHJlc2VudGVkID0gTG9jYWxTZXR0aW5nc1ByZXNl
-bnRlZC5jdXJyZW50CiAgICBSb3coTW9kaWZpZXIuZmlsbE1heFdpZHRoKCku
-cGFkZGluZyhob3Jpem9udGFsID0gMTYuZHApLmNsZWFyQW5kU2V0U2VtYW50
-aWNzIHsKICAgICAgICBjb250ZW50RGVzY3JpcHRpb24gPSBkZXNjcmlwdGlv
-bgogICAgfSwgaG9yaXpvbnRhbEFycmFuZ2VtZW50ID0gQXJyYW5nZW1lbnQu
-c3BhY2VkQnkoMTAuZHApKSB7CiAgICAgICAgZm9yIChzYW1wbGUgaW4gbGlz
-dE9mKGZhbHNlLCB0cnVlKSkgewogICAgICAgICAgICBDb2x1bW4oTW9kaWZp
-ZXIud2VpZ2h0KDFmKSwgaG9yaXpvbnRhbEFsaWdubWVudCA9IEFsaWdubWVu
-dC5DZW50ZXJIb3Jpem9udGFsbHkpIHsKICAgICAgICAgICAgICAgIEJveChN
-b2RpZmllci5maWxsTWF4V2lkdGgoKS5oZWlnaHQoMTEyLmRwKS5jbGlwKFJv
-dW5kZWRDb3JuZXJTaGFwZSgxNC5kcCkpLnBhZGRpbmcoMTQuZHApKSB7CiAg
-ICAgICAgICAgICAgICAgICAgdmFsIHNoYXBlID0gUm91bmRlZENvcm5lclNo
-YXBlKDI0LmRwKQogICAgICAgICAgICAgICAgICAgIHZhbCBwYW5lbCA9IHdo
-ZW4gewogICAgICAgICAgICAgICAgICAgICAgICAhc2FtcGxlIC0+IE1vZGlm
-aWVyCiAgICAgICAgICAgICAgICAgICAgICAgICFjb25maWcubGl2ZSAtPiBN
-b2RpZmllci5iYWNrZ3JvdW5kKE1hdGVyaWFsVGhlbWUuY29sb3JTY2hlbWUu
-c3VyZmFjZUNvbnRhaW5lckhpZ2gsIHNoYXBlKQogICAgICAgICAgICAgICAg
-ICAgICAgICBwcmVzZW50ZWQgLT4gTW9kaWZpZXIudWlHbGFzc1BhbmVsKFN1
-bnNldCwgc2hhcGUpCiAgICAgICAgICAgICAgICAgICAgICAgIGVsc2UgLT4g
-TW9kaWZpZXIKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAg
-ICAgICAgQm94KE1vZGlmaWVyLmZpbGxNYXhTaXplKCkuZHJhd0JlaGluZCB7
-IHN1bnNldChzaXplLndpZHRoLCBzaXplLmhlaWdodCkgfS50aGVuKHBhbmVs
-KSwKICAgICAgICAgICAgICAgICAgICAgICAgY29udGVudEFsaWdubWVudCA9
-IEFsaWdubWVudC5DZW50ZXIpIHsKICAgICAgICAgICAgICAgICAgICAgICAg
-aWYgKHNhbXBsZSkgVGV4dChMLnNldHRpbmdzLmdsYXNzLnNwZWNpbWVuLCBz
-dHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS50aXRsZUxhcmdlLAog
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgY29sb3IgPSBNYXRlcmlhbFRo
-ZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFjZSwgbWF4TGluZXMgPSAxKQogICAg
-ICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAg
-ICAgICAgIFRleHQoaWYgKHNhbXBsZSkgc3R5bGUgZWxzZSBMLnNldHRpbmdz
-LmdsYXNzLm9yaWdpbmFsLAogICAgICAgICAgICAgICAgICAgIE1vZGlmaWVy
-LnBhZGRpbmcodmVydGljYWwgPSA4LmRwKSwgc3R5bGUgPSBNYXRlcmlhbFRo
-ZW1lLnR5cG9ncmFwaHkubGFiZWxNZWRpdW0sCiAgICAgICAgICAgICAgICAg
-ICAgY29sb3IgPSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLm9uU3VyZmFj
-ZVZhcmlhbnQpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+package ai.antigem.ui.settings.appearance
+
+import ai.antigem.i18n.L
+import ai.antigem.theme.LocalUiSurfaceConfig
+import ai.antigem.ui.components.uiGlassPanel
+import ai.antigem.ui.settings.LocalSettingsPresented
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.graphics.Brush
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.GraphicsLayerScope
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.layout.LayoutCoordinates
+import androidx.compose.ui.semantics.clearAndSetSemantics
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.unit.Density
+import androidx.compose.ui.unit.dp
+import top.yukonga.miuix.kmp.blur.Backdrop
+import top.yukonga.miuix.kmp.blur.BackdropEffectScope
+
+/** A synthetic source can paint directly into the first blur pass. No scene capture,
+ * window coordinates, post-layout state change or navigation-settled delay. */
+private object Sunset : Backdrop {
+    override val isCoordinatesDependent = false
+
+    override fun DrawScope.drawBackdrop(
+        density: Density,
+        coordinates: LayoutCoordinates?,
+        layerBlock: (GraphicsLayerScope.() -> Unit)?,
+        downscaleFactor: Float
+    ) {
+        val bounds = (density as? BackdropEffectScope)?.size ?: size
+        sunset(bounds.width / downscaleFactor, bounds.height / downscaleFactor)
+    }
+}
+
+// Let the sky, sun rings and ridges cross the lens rim. The same extra space
+// supplies real detail for the blur kernel and the refracted pixels at the edge.
+private fun DrawScope.sunset(w: Float, h: Float) {
+    val extent = maxOf(w, h)
+    val sky = Brush.verticalGradient(
+        listOf(Color(0xFF343185), Color(0xFFAD65BE), Color(0xFFFF8D79), Color(0xFFFFCE82)),
+        startY = -.22f * h, endY = .75f * h
+    )
+    drawRect(sky, Offset(-extent, -extent), Size(3 * extent, 3 * extent))
+    val sun = Offset(w * .68f, h * .38f)
+    val gold = Color(0xFFFFE6A2)
+    drawCircle(gold, h * .21f, sun)
+    for (ring in 1..3) {
+        drawCircle(gold.copy(alpha = .64f), h * (.21f + ring * .075f), sun, style = Stroke(h * .012f))
+    }
+    fun ridge(color: Color, start: Float, peak: Float, y: Float, end: Float) {
+        drawPath(Path().apply {
+            moveTo(-extent, h * start)
+            lineTo(0f, h * start)
+            lineTo(w * peak, h * y)
+            lineTo(w, h * end)
+            lineTo(w + extent, h * end)
+            lineTo(w + extent, h + extent)
+            lineTo(-extent, h + extent)
+            close()
+        }, color)
+    }
+    ridge(Color(0xFFE45A74), .57f, .26f, .28f, .91f)
+    ridge(Color(0xFF7045A6), .56f, .42f, .82f, .38f)
+    ridge(Color(0xFF253A87), .72f, .28f, .58f, 1.12f)
+    ridge(Color(0xFF089DAE), 1.14f, .76f, .72f, .64f)
+    ridge(Color(0xFF12305D), .89f, .48f, 1.04f, .81f)
+}
+
+@Composable
+internal fun GlassPreview(level: String) {
+    val config = LocalUiSurfaceConfig.current
+    val style = when {
+        !config.live -> L.settings.alpha.solid
+        config.liquid != null -> L.settings.glass.liquid
+        else -> L.settings.glass.standard
+    }
+    val description = if (config.live) L.settings.glass.comparison(style, level) else L.settings.glass.solidComparison
+    val presented = LocalSettingsPresented.current
+    Row(Modifier.fillMaxWidth().padding(horizontal = 16.dp).clearAndSetSemantics {
+        contentDescription = description
+    }, horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+        for (sample in listOf(false, true)) {
+            Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
+                Box(Modifier.fillMaxWidth().height(112.dp).clip(RoundedCornerShape(14.dp)).padding(14.dp)) {
+                    val shape = RoundedCornerShape(24.dp)
+                    val panel = when {
+                        !sample -> Modifier
+                        !config.live -> Modifier.background(MaterialTheme.colorScheme.surfaceContainerHigh, shape)
+                        presented -> Modifier.uiGlassPanel(Sunset, shape)
+                        else -> Modifier
+                    }
+                    Box(Modifier.fillMaxSize().drawBehind { sunset(size.width, size.height) }.then(panel),
+                        contentAlignment = Alignment.Center) {
+                        if (sample) Text(L.settings.glass.specimen, style = MaterialTheme.typography.titleLarge,
+                            color = MaterialTheme.colorScheme.onSurface, maxLines = 1)
+                    }
+                }
+                Text(if (sample) style else L.settings.glass.original,
+                    Modifier.padding(vertical = 8.dp), style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+        }
+    }
+}
