@@ -1,429 +1,315 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmFwcGVhcmFuY2UKCmlt
-cG9ydCBhaS5hbnRpZ2VtLmkxOG4uTAppbXBvcnQgYWkuYW50aWdlbS51aS5j
-b21wb25lbnRzLnBldC5QZXRQb3dlcgppbXBvcnQgYWkuYW50aWdlbS51aS5j
-b21wb25lbnRzLnBldC5QZXRTZXR0aW5ncwppbXBvcnQgYWkuYW50aWdlbS51
-aS5jb21wb25lbnRzLnBldC5wYWNrLlBhY2tQb3dlcgppbXBvcnQgYWkuYW50
-aWdlbS51aS5zZXR0aW5ncy4qCmltcG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRp
-bmdzLmNvbXBvbmVudHMuKgppbXBvcnQgYWkuYW50aWdlbS51aS5zZXR0aW5n
-cy5zZWFyY2guU2VhcmNoYWJsZVNldHRpbmcKaW1wb3J0IGFpLmFudGlnZW0u
-dWkuc2V0dGluZ3Muc2VhcmNoLnNlYXJjaERlcGVuZGVuY3kKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5sYXlvdXQuKgppbXBvcnQgYW5k
-cm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLmJhY2tncm91bmQKaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5zaGFwZS5Sb3VuZGVkQ29ybmVy
-U2hhcGUKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UuZm91bmRhdGlvbi5yZW1l
-bWJlclNjcm9sbFN0YXRlCmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLmZvdW5k
-YXRpb24uc2VsZWN0aW9uLnNlbGVjdGFibGVHcm91cAppbXBvcnQgYW5kcm9p
-ZHguY29tcG9zZS5tYXRlcmlhbDMuKgppbXBvcnQgYW5kcm9pZHguY29tcG9z
-ZS5ydW50aW1lLioKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2UucnVudGltZS5z
-YXZlYWJsZS5yZW1lbWJlclNhdmVhYmxlCmltcG9ydCBhbmRyb2lkeC5jb21w
-b3NlLnVpLkFsaWdubWVudAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5N
-b2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS5kcmF3LmFscGhh
-CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLnVpLnBsYXRmb3JtLkxvY2FsQ29u
-dGV4dAppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS51bml0LmRwCmltcG9y
-dCBhbmRyb2lkeC5saWZlY3ljbGUuTGlmZWN5Y2xlCmltcG9ydCBhbmRyb2lk
-eC5saWZlY3ljbGUuTGlmZWN5Y2xlRXZlbnRPYnNlcnZlcgppbXBvcnQgYW5k
-cm9pZHgubGlmZWN5Y2xlLmNvbXBvc2UuTG9jYWxMaWZlY3ljbGVPd25lcgpp
-bXBvcnQga290bGluLm1hdGgucm91bmRUb0ludAoKQENvbXBvc2FibGUKaW50
-ZXJuYWwgZnVuIFBldEJlaGF2aW9yKHM6IFBldFNldHRpbmdzLCB1cGRhdGU6
-IFBldFVwZGF0ZSkgewogICAgdmFyIHJlc2V0IGJ5IHJlbWVtYmVyU2F2ZWFi
-bGUgeyBtdXRhYmxlU3RhdGVPZihmYWxzZSkgfQogICAgc2VhcmNoRGVwZW5k
-ZW5jeSghcy5zcGVlY2gsICJwZXRzLnNldHRpbmdzLnNwZWVjaCIsIEwucGV0
-cy5zZXR0aW5ncy5zcGVlY2gpIHsgaXQgPT0gInBldHMuc2V0dGluZ3MuYnVi
-YmxlVGltZSIgfQogICAgdmFsIHRhcmdldCA9IGFpLmFudGlnZW0udWkuc2V0
-dGluZ3Muc2VhcmNoLkxvY2FsU2V0dGluZ3NTZWFyY2hOYXYuY3VycmVudD8u
-dGFyZ2V0Py5yb3cKICAgIHZhciB0YWIgYnkgcmVtZW1iZXJTYXZlYWJsZSB7
-IG11dGFibGVJbnRTdGF0ZU9mKHdoZW4gKHRhcmdldD8uc3Vic3RyaW5nQWZ0
-ZXJMYXN0KCcuJykpIHsKICAgICAgICAiYWN0aXZpdHkiLCAid2FuZGVyIiwg
-InNsZWVwQWZ0ZXIiLCAiYWdlbnRSZWFjdCIgLT4gMQogICAgICAgICJzcGVl
-Y2giLCAiYnViYmxlVGltZSIsICJlZmZlY3RzIiwgImhhcHRpY3MiIC0+IDIK
-ICAgICAgICBlbHNlIC0+IDAKICAgIH0pIH0KICAgIHZhciBzaXplIGJ5IHJl
-bWVtYmVyKHMuc2l6ZSkgeyBtdXRhYmxlRmxvYXRTdGF0ZU9mKHMuc2l6ZSkg
-fQogICAgdmFyIG9wYWNpdHkgYnkgcmVtZW1iZXIocy5vcGFjaXR5KSB7IG11
-dGFibGVGbG9hdFN0YXRlT2Yocy5vcGFjaXR5KSB9CiAgICBTZXR0aW5nc0Zv
-cm0gewogICAgICAgIHBhcnQoImFyZWEiLCAic2VsZWN0b3IiKSB7CiAgICAg
-ICAgICAgIFNldHRpbmdzQ2FyZFJvdyB7CiAgICAgICAgICAgICAgICBUYXJn
-ZXRHcmlkKHRhYiwgbGlzdE9mKDAgdG8gTC5wZXRzLnNldHRpbmdzLnNpemVM
-b29rLCAxIHRvIEwucGV0cy5zZXR0aW5ncy5hY3Rpdml0eUdyb3VwLCAyIHRv
-IEwucGV0cy5zZXR0aW5ncy5mZWVkYmFjaykpIHsgdGFiID0gaXQgfQogICAg
-ICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHBhcnQoInN0YWdlIiwgInBy
-ZXZpZXciKSB7CiAgICAgICAgICAgIFNldHRpbmdzUHJldmlldyB7CiAgICAg
-ICAgICAgICAgICBCb3goTW9kaWZpZXIuZmlsbE1heFdpZHRoKCkuaGVpZ2h0
-KDE0OC5kcCksIGNvbnRlbnRBbGlnbm1lbnQgPSBBbGlnbm1lbnQuQ2VudGVy
-KSB7CiAgICAgICAgICAgICAgICAgICAgU2V0dGluZ3NQZXRTYW1wbGUocy5r
-aW5kLCBzLmxvb2soKSwgTW9kaWZpZXIuYWxwaGEob3BhY2l0eSksIHpvb20g
-PSBzaXplLAogICAgICAgICAgICAgICAgICAgICAgICBwYWNrSWQgPSBzLnBh
-Y2tJZC50YWtlSWYgeyBzLnVzZXNQYWNrIH0sIHBhY2tMb29rID0gcy5wYWNr
-TG9vaygpLCB3b3JrQW5pbSA9IHMud29ya0FuaW0sCiAgICAgICAgICAgICAg
-ICAgICAgICAgIGludGVyYWN0aXZlID0gZmFsc2UsIGhhcHRpY3MgPSBmYWxz
-ZSwgc2V0dGluZ3MgPSBzLCBsaXZlID0gdGFiICE9IDEgfHwgcy5hY3Rpdml0
-eSAhPSAwLAogICAgICAgICAgICAgICAgICAgICAgICBhdHRlbXB0ID0gd2hl
-biAodGFiKSB7IDEgLT4gaWYgKHMuYWdlbnRSZWFjdCkgMSBlbHNlIDI7IDIg
-LT4gaWYgKHMuc3BlZWNoKSAzIGVsc2UgNDsgZWxzZSAtPiAwIH0pIHsgY29u
-dHJvbGxlciAtPgogICAgICAgICAgICAgICAgICAgICAgICBpZiAodGFiID09
-IDIgJiYgcy5zcGVlY2gpIGNvbnRyb2xsZXIuc2F5TmFtZSgpCiAgICAgICAg
-ICAgICAgICAgICAgICAgIGlmICh0YWIgPT0gMSAmJiBzLmFnZW50UmVhY3Qp
-IGNvbnRyb2xsZXIudG9nZ2xlVGhpbmtpbmcoKQogICAgICAgICAgICAgICAg
-ICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIGlmICh0
-YWIgPT0gMSkgVGV4dChsaXN0T2YoTC5jb21tb24ub2ZmLCBMLnBldHMuc2V0
-dGluZ3MuYWN0aXZpdHlSYXJlLAogICAgICAgICAgICAgICAgICAgIEwucGV0
-cy5zZXR0aW5ncy5hY3Rpdml0eU5vcm1hbCwgTC5wZXRzLnNldHRpbmdzLmFj
-dGl2aXR5T2Z0ZW4pW3MuYWN0aXZpdHldICsgIiDCtyAiICsgc2Vjb25kc0xh
-YmVsKHMuc2xlZXBBZnRlclMpKQogICAgICAgICAgICB9CiAgICAgICAgfQog
-ICAgICAgIGlmICh0YWIgPT0gMCkgcGFydCgidmlzaWJpbGl0eSIsICJzbGlk
-ZXJzIiwgInBldHMuc2V0dGluZ3Muc2l6ZSIsICJwZXRzLnNldHRpbmdzLm9w
-YWNpdHkiLCAicGV0cy5zZXR0aW5ncy5oaWRlS2V5Ym9hcmQiKSB7CiAgICAg
-ICAgICAgIFNldHRpbmdzQ2FyZFJvdyB7CiAgICAgICAgICAgICAgICBDb2x1
-bW4oTW9kaWZpZXIucGFkZGluZyhob3Jpem9udGFsID0gMTYuZHAsIHZlcnRp
-Y2FsID0gMTIuZHApKSB7CiAgICAgICAgICAgICAgICAgICAgU2VhcmNoYWJs
-ZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLlBFVF9CRUhBVklPUiwgTC5wZXRz
-LnNldHRpbmdzLnNpemUsIGtleXdvcmRzID0gInBldCBiaWdnZXIgc21hbGxl
-ciBzY2FsZSIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ3NT
-bGlkZXIoTC5wZXRzLnNldHRpbmdzLnNpemUsIHNpemUsIFBldFNldHRpbmdz
-LlNJWkVTLCA5LCB7IEwucGV0cy5zZXR0aW5ncy5tdWx0aXBsaWVyKCIlLjFm
-Ii5mb3JtYXQoaXQpKSB9LAogICAgICAgICAgICAgICAgICAgICAgICAgICAg
-eyBzaXplID0gKGl0ICogMTApLnJvdW5kVG9JbnQoKSAvIDEwZiB9LCBvbkZp
-bmlzaGVkID0geyB1cGRhdGUgeyBpdC5jb3B5KHNpemUgPSBzaXplKSB9IH0p
-CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgIFNl
-dHRpbmdzUnVsZSgwLmRwKQogICAgICAgICAgICAgICAgICAgIFNlYXJjaGFi
-bGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5QRVRfQkVIQVZJT1IsIEwucGV0
-cy5zZXR0aW5ncy5vcGFjaXR5LCBrZXl3b3JkcyA9ICJwZXQgdHJhbnNwYXJl
-bnQgZmFkZSIpIHsKICAgICAgICAgICAgICAgICAgICAgICAgU2V0dGluZ3NT
-bGlkZXIoTC5wZXRzLnNldHRpbmdzLm9wYWNpdHksIG9wYWNpdHksIFBldFNl
-dHRpbmdzLk9QQUNJVElFUywgMTIsIDo6cGVyY2VudCwKICAgICAgICAgICAg
-ICAgICAgICAgICAgICAgIHsgb3BhY2l0eSA9IGl0IH0sIG9uRmluaXNoZWQg
-PSB7IHVwZGF0ZSB7IGl0LmNvcHkob3BhY2l0eSA9IG9wYWNpdHkpIH0gfSkK
-ICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAg
-ICAgICAgICAgICBTZXR0aW5nc1J1bGUoKQogICAgICAgICAgICAgICAgU2Vh
-cmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLlBFVF9CRUhBVklPUiwg
-TC5wZXRzLnNldHRpbmdzLmhpZGVLZXlib2FyZCwgaGludCA9IEwucGV0cy5z
-ZXR0aW5ncy5oaWRlS2V5Ym9hcmRTdWIsCiAgICAgICAgICAgICAgICAgICAg
-a2V5d29yZHMgPSAicGV0IGtleWJvYXJkIGlucHV0IikgewogICAgICAgICAg
-ICAgICAgICAgIFNldHRpbmdzU3dpdGNoKEwucGV0cy5zZXR0aW5ncy5oaWRl
-S2V5Ym9hcmQsIHMuaGlkZVdpdGhLZXlib2FyZCwKICAgICAgICAgICAgICAg
-ICAgICAgICAgeyB2IC0+IHVwZGF0ZSB7IGl0LmNvcHkoaGlkZVdpdGhLZXli
-b2FyZCA9IHYpIH0gfSwgaGludCA9IEwucGV0cy5zZXR0aW5ncy5oaWRlS2V5
-Ym9hcmRTdWIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAg
-ICAgICB9CiAgICAgICAgaWYgKHRhYiA9PSAxKSBwYXJ0KCJhY3Rpdml0eSIs
-ICJjaG9pY2VzIiwgInBldHMuc2V0dGluZ3MuYWN0aXZpdHkiLCAicGV0cy5z
-ZXR0aW5ncy53YW5kZXIiLCAicGV0cy5zZXR0aW5ncy5zbGVlcEFmdGVyIiwg
-InBldHMuc2V0dGluZ3MuYWdlbnRSZWFjdCIpIHsKICAgICAgICAgICAgU2V0
-dGluZ3NDYXJkUm93IHsKICAgICAgICAgICAgICAgIFNlYXJjaGFibGVTZXR0
-aW5nKFNldHRpbmdzU2VjdGlvbi5QRVRfQkVIQVZJT1IsIEwucGV0cy5zZXR0
-aW5ncy5hY3Rpdml0eSwga2V5d29yZHMgPSAicGV0IGFjdGl2aXR5IGlkbGUg
-YW5pbWF0aW9ucyIpIHsKICAgICAgICAgICAgICAgICAgICB2YWwgbGFiZWxz
-ID0gbGlzdE9mKEwuY29tbW9uLm9mZiwgTC5wZXRzLnNldHRpbmdzLmFjdGl2
-aXR5UmFyZSwgTC5wZXRzLnNldHRpbmdzLmFjdGl2aXR5Tm9ybWFsLCBMLnBl
-dHMuc2V0dGluZ3MuYWN0aXZpdHlPZnRlbikKICAgICAgICAgICAgICAgICAg
-ICBTZXR0aW5nc0Nob2ljZShMLnBldHMuc2V0dGluZ3MuYWN0aXZpdHksIHMu
-YWN0aXZpdHksIGxhYmVscy5tYXBJbmRleGVkIHsgaSwgbGFiZWwgLT4gaSB0
-byBsYWJlbCB9KSB7IHYgLT4KICAgICAgICAgICAgICAgICAgICAgICAgdXBk
-YXRlIHsgaXQuY29weShhY3Rpdml0eSA9IHYpIH0KICAgICAgICAgICAgICAg
-ICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBTZXR0
-aW5nc1J1bGUoKQogICAgICAgICAgICAgICAgU2VhcmNoYWJsZVNldHRpbmco
-U2V0dGluZ3NTZWN0aW9uLlBFVF9CRUhBVklPUiwgTC5wZXRzLnNldHRpbmdz
-LndhbmRlciwgaGludCA9IEwucGV0cy5zZXR0aW5ncy53YW5kZXJTdWIsIGtl
-eXdvcmRzID0gInBldCB3YWxrIG1vdmUgcm9hbSIpIHsKICAgICAgICAgICAg
-ICAgICAgICBTZXR0aW5nc1N3aXRjaChMLnBldHMuc2V0dGluZ3Mud2FuZGVy
-LCBzLndhbmRlciwgeyB2IC0+IHVwZGF0ZSB7IGl0LmNvcHkod2FuZGVyID0g
-dikgfSB9LCBoaW50ID0gTC5wZXRzLnNldHRpbmdzLndhbmRlclN1YikKICAg
-ICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIFNldHRpbmdzUnVsZSgp
-CiAgICAgICAgICAgICAgICBTZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1Nl
-Y3Rpb24uUEVUX0JFSEFWSU9SLCBMLnBldHMuc2V0dGluZ3Muc2xlZXBBZnRl
-ciwga2V5d29yZHMgPSAicGV0IGlkbGUgbmFwIHRpbWVvdXQiKSB7CiAgICAg
-ICAgICAgICAgICAgICAgU2V0dGluZ3NDaG9pY2UoTC5wZXRzLnNldHRpbmdz
-LnNsZWVwQWZ0ZXIsIHMuc2xlZXBBZnRlclMsIFBldFNldHRpbmdzLlNMRUVQ
-X0FGVEVSLm1hcCB7IGl0IHRvIHNlY29uZHNMYWJlbChpdCkgfSkgeyB2IC0+
-CiAgICAgICAgICAgICAgICAgICAgICAgIHVwZGF0ZSB7IGl0LmNvcHkoc2xl
-ZXBBZnRlclMgPSB2KSB9CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAg
-ICAgICAgICAgfQogICAgICAgICAgICAgICAgU2V0dGluZ3NSdWxlKCkKICAg
-ICAgICAgICAgICAgIFNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlv
-bi5QRVRfQkVIQVZJT1IsIEwucGV0cy5zZXR0aW5ncy5hZ2VudFJlYWN0LCBo
-aW50ID0gTC5wZXRzLnNldHRpbmdzLmFnZW50UmVhY3RTdWIsIGtleXdvcmRz
-ID0gInBldCB3b3JraW5nIGNlbGVicmF0ZSIpIHsKICAgICAgICAgICAgICAg
-ICAgICBTZXR0aW5nc1N3aXRjaChMLnBldHMuc2V0dGluZ3MuYWdlbnRSZWFj
-dCwgcy5hZ2VudFJlYWN0LCB7IHYgLT4gdXBkYXRlIHsgaXQuY29weShhZ2Vu
-dFJlYWN0ID0gdikgfSB9LCBoaW50ID0gTC5wZXRzLnNldHRpbmdzLmFnZW50
-UmVhY3RTdWIpCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAg
-ICAgICB9CiAgICAgICAgaWYgKHRhYiA9PSAyKSBwYXJ0KCJmZWVkYmFjayIs
-ICJzd2l0Y2hlcyIsICJwZXRzLnNldHRpbmdzLnNwZWVjaCIsICJwZXRzLnNl
-dHRpbmdzLmJ1YmJsZVRpbWUiLCAicGV0cy5zZXR0aW5ncy5lZmZlY3RzIiwg
-InBldHMuc2V0dGluZ3MuaGFwdGljcyIpIHsKICAgICAgICAgICAgU2V0dGlu
-Z3NDYXJkUm93IHsKICAgICAgICAgICAgICAgIFNlYXJjaGFibGVTZXR0aW5n
-KFNldHRpbmdzU2VjdGlvbi5QRVRfQkVIQVZJT1IsIEwucGV0cy5zZXR0aW5n
-cy5zcGVlY2gsIGtleXdvcmRzID0gInBldCB0YWxrIHRleHQgbGluZXMiKSB7
-CiAgICAgICAgICAgICAgICAgICAgU2V0dGluZ3NTd2l0Y2goTC5wZXRzLnNl
-dHRpbmdzLnNwZWVjaCwgcy5zcGVlY2gsIHsgdiAtPiB1cGRhdGUgeyBpdC5j
-b3B5KHNwZWVjaCA9IHYpIH0gfSkKICAgICAgICAgICAgICAgIH0KICAgICAg
-ICAgICAgICAgIGlmIChzLnNwZWVjaCkgU2VhcmNoYWJsZVNldHRpbmcoU2V0
-dGluZ3NTZWN0aW9uLlBFVF9CRUhBVklPUiwgTC5wZXRzLnNldHRpbmdzLmJ1
-YmJsZVRpbWUsIGtleXdvcmRzID0gInBldCBzcGVlY2ggZHVyYXRpb24gc2Vj
-b25kcyIpIHsKICAgICAgICAgICAgICAgICAgICBCb3goTW9kaWZpZXIucGFk
-ZGluZyhob3Jpem9udGFsID0gMTYuZHApKSB7CiAgICAgICAgICAgICAgICAg
-ICAgICAgIFNsaWRlclJvdyhMLnBldHMuc2V0dGluZ3MuYnViYmxlVGltZSwg
-cy5idWJibGVUaW1lLCAuNWYuLjIuNWYsIDcsCiAgICAgICAgICAgICAgICAg
-ICAgICAgICAgICB7IEwucGV0cy5zZXR0aW5ncy5tdWx0aXBsaWVyKCIlLjJm
-Ii5mb3JtYXQoaXQpKSB9KSB7IHYgLT4gdXBkYXRlIHsgaXQuY29weShidWJi
-bGVUaW1lID0gKHYgKiA0KS5yb3VuZFRvSW50KCkgLyA0ZikgfSB9CiAgICAg
-ICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAg
-ICAgICAgU2V0dGluZ3NSdWxlKCkKICAgICAgICAgICAgICAgIFNlYXJjaGFi
-bGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5QRVRfQkVIQVZJT1IsIEwucGV0
-cy5zZXR0aW5ncy5lZmZlY3RzLCBoaW50ID0gTC5wZXRzLnNldHRpbmdzLmVm
-ZmVjdHNTdWIsIGtleXdvcmRzID0gInBldCBwYXJ0aWNsZXMgaGVhcnRzIHNw
-YXJrbGVzIikgewogICAgICAgICAgICAgICAgICAgIFNldHRpbmdzU3dpdGNo
-KEwucGV0cy5zZXR0aW5ncy5lZmZlY3RzLCBzLmVmZmVjdHMsIHsgdiAtPiB1
-cGRhdGUgeyBpdC5jb3B5KGVmZmVjdHMgPSB2KSB9IH0sIGhpbnQgPSBMLnBl
-dHMuc2V0dGluZ3MuZWZmZWN0c1N1YikKICAgICAgICAgICAgICAgIH0KICAg
-ICAgICAgICAgICAgIFNldHRpbmdzUnVsZSgpCiAgICAgICAgICAgICAgICBT
-ZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uUEVUX0JFSEFWSU9S
-LCBMLnBldHMuc2V0dGluZ3MuaGFwdGljcywga2V5d29yZHMgPSAicGV0IGJ1
-enogaGFwdGljIikgewogICAgICAgICAgICAgICAgICAgIFNldHRpbmdzU3dp
-dGNoKEwucGV0cy5zZXR0aW5ncy5oYXB0aWNzLCBzLmhhcHRpY3MsIHsgdiAt
-PiB1cGRhdGUgeyBpdC5jb3B5KGhhcHRpY3MgPSB2KSB9IH0pCiAgICAgICAg
-ICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcGFy
-dCgicmVzZXQiLCAiYWN0aW9uIiwgInBldHMuc2V0dGluZ3MucmVzdG9yZURl
-ZmF1bHRzIikgewogICAgICAgICAgICBTZWFyY2hhYmxlU2V0dGluZyhTZXR0
-aW5nc1NlY3Rpb24uUEVUX0JFSEFWSU9SLCBMLnBldHMuc2V0dGluZ3MucmVz
-dG9yZURlZmF1bHRzLCBrZXl3b3JkcyA9ICJyZXNldCBwZXQgc2V0dGluZ3Mi
-KSB7CiAgICAgICAgICAgICAgICBTZXR0aW5nc0NhcmRSb3cgeyBUZXh0QnV0
-dG9uKHsgcmVzZXQgPSB0cnVlIH0sIE1vZGlmaWVyLmZpbGxNYXhXaWR0aCgp
-KSB7IFRleHQoTC5wZXRzLnNldHRpbmdzLnJlc3RvcmVEZWZhdWx0cykgfSB9
-CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICBpZiAocmVzZXQg
-JiYgTG9jYWxTZXR0aW5nc1ByZXNlbnRlZC5jdXJyZW50KSBBbGVydERpYWxv
-ZygKICAgICAgICBvbkRpc21pc3NSZXF1ZXN0ID0geyByZXNldCA9IGZhbHNl
-IH0sIHRpdGxlID0geyBUZXh0KEwucGV0cy5zZXR0aW5ncy5yZXN0b3JlRGVm
-YXVsdHMpIH0sCiAgICAgICAgdGV4dCA9IHsgVGV4dChMLnBldHMuc2V0dGlu
-Z3MucmVzZXRTY29wZSkgfSwKICAgICAgICBjb25maXJtQnV0dG9uID0geyBC
-dXR0b24ob25DbGljayA9IHsKICAgICAgICAgICAgdXBkYXRlIHsgUGV0U2V0
-dGluZ3Moa2luZCA9IGl0LmtpbmQsIGxvb2tzID0gaXQubG9va3MsIHBhY2tJ
-ZCA9IGl0LnBhY2tJZCwgcGFja0xvb2tzID0gaXQucGFja0xvb2tzKSB9CiAg
-ICAgICAgICAgIHJlc2V0ID0gZmFsc2UKICAgICAgICB9KSB7IFRleHQoTC5z
-ZXR0aW5ncy5kaWFsb2cucmVzZXQpIH0gfSwKICAgICAgICBkaXNtaXNzQnV0
-dG9uID0geyBUZXh0QnV0dG9uKHsgcmVzZXQgPSBmYWxzZSB9KSB7IFRleHQo
-TC5jb21tb24uY2FuY2VsKSB9IH0KICAgICkKfQoKQENvbXBvc2FibGUKaW50
-ZXJuYWwgZnVuIFBldE91dHNpZGUoczogUGV0U2V0dGluZ3MsIGVuYWJsZWQ6
-IEJvb2xlYW4sIHVwZGF0ZTogUGV0VXBkYXRlKSB7CiAgICB2YWwgY29udGV4
-dCA9IExvY2FsQ29udGV4dC5jdXJyZW50CiAgICB2YXIgYWxsb3dlZCBieSBy
-ZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKGFuZHJvaWQucHJvdmlkZXIuU2V0
-dGluZ3MuY2FuRHJhd092ZXJsYXlzKGNvbnRleHQpKSB9CiAgICB2YXIgZmFp
-bGVkIGJ5IHJlbWVtYmVyU2F2ZWFibGUgeyBtdXRhYmxlU3RhdGVPZihmYWxz
-ZSkgfQogICAgdmFsIG93bmVyID0gTG9jYWxMaWZlY3ljbGVPd25lci5jdXJy
-ZW50CiAgICBEaXNwb3NhYmxlRWZmZWN0KG93bmVyKSB7CiAgICAgICAgdmFs
-IG9ic2VydmVyID0gTGlmZWN5Y2xlRXZlbnRPYnNlcnZlciB7IF8sIGV2ZW50
-IC0+CiAgICAgICAgICAgIGlmIChldmVudCA9PSBMaWZlY3ljbGUuRXZlbnQu
-T05fUkVTVU1FKSBhbGxvd2VkID0gYW5kcm9pZC5wcm92aWRlci5TZXR0aW5n
-cy5jYW5EcmF3T3ZlcmxheXMoY29udGV4dCkKICAgICAgICB9CiAgICAgICAg
-b3duZXIubGlmZWN5Y2xlLmFkZE9ic2VydmVyKG9ic2VydmVyKQogICAgICAg
-IG9uRGlzcG9zZSB7IG93bmVyLmxpZmVjeWNsZS5yZW1vdmVPYnNlcnZlcihv
-YnNlcnZlcikgfQogICAgfQogICAgc2VhcmNoRGVwZW5kZW5jeSghcy5vdXRz
-aWRlLCAicGV0cy5zZXR0aW5ncy5zaG93T3V0c2lkZSIsIEwucGV0cy5zZXR0
-aW5ncy5zaG93T3V0c2lkZSkgewogICAgICAgIGl0ID09ICJwZXRzLnNldHRp
-bmdzLnNob3dPdXRzaWRlV2hlbiIgfHwgaXQgPT0gInBldHMuc2V0dGluZ3Mu
-b3V0c2lkZURvdWJsZVRhcCIKICAgIH0KICAgIHNlYXJjaERlcGVuZGVuY3ko
-IXMub3V0c2lkZSB8fCBhbGxvd2VkLCAicGV0cy5zZXR0aW5ncy5zaG93T3V0
-c2lkZSIsIEwucGV0cy5zZXR0aW5ncy5zaG93T3V0c2lkZSkgeyBpdCA9PSAi
-Y29tbW9uLmFsbG93IiB9CiAgICBDb2x1bW4oTW9kaWZpZXIuZmlsbE1heFNp
-emUoKS5zZXR0aW5nc1Njcm9sbChyZW1lbWJlclNjcm9sbFN0YXRlKCkpLnBh
-ZGRpbmcoaG9yaXpvbnRhbCA9IDE2LmRwLCB2ZXJ0aWNhbCA9IDEyLmRwKSkg
-ewogICAgICAgIFNldHRpbmdzUHJldmlldyB7CiAgICAgICAgICAgIEJveChN
-b2RpZmllci5maWxsTWF4V2lkdGgoKS5oZWlnaHQoOTYuZHApLmJhY2tncm91
-bmQoTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5zdXJmYWNlLCBSb3VuZGVk
-Q29ybmVyU2hhcGUoMTIuZHApKSkgewogICAgICAgICAgICAgICAgQ29sdW1u
-KE1vZGlmaWVyLnBhZGRpbmcoMTIuZHApKSB7CiAgICAgICAgICAgICAgICAg
-ICAgVGV4dChMLnNldHRpbmdzLmFscGhhLm91dHNpZGUsIHN0eWxlID0gTWF0
-ZXJpYWxUaGVtZS50eXBvZ3JhcGh5LmxhYmVsTWVkaXVtKQogICAgICAgICAg
-ICAgICAgICAgIHJlcGVhdCgyKSB7IFNwYWNlcihNb2RpZmllci5wYWRkaW5n
-KHRvcCA9IDguZHApLmZpbGxNYXhXaWR0aCguNThmKS5oZWlnaHQoNi5kcCkK
-ICAgICAgICAgICAgICAgICAgICAgICAgLmJhY2tncm91bmQoTWF0ZXJpYWxU
-aGVtZS5jb2xvclNjaGVtZS5vdXRsaW5lVmFyaWFudCwgUm91bmRlZENvcm5l
-clNoYXBlKDQuZHApKSkgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAg
-ICAgICAgaWYgKHMub3V0c2lkZSAmJiBlbmFibGVkICYmIGFsbG93ZWQpIFNl
-dHRpbmdzUGV0U2FtcGxlKHMua2luZCwgcy5sb29rKCksIE1vZGlmaWVyLmFs
-aWduKEFsaWdubWVudC5Cb3R0b21FbmQpLAogICAgICAgICAgICAgICAgICAg
-IHpvb20gPSAuODVmLCBwYWNrSWQgPSBzLnBhY2tJZC50YWtlSWYgeyBzLnVz
-ZXNQYWNrIH0sIHBhY2tMb29rID0gcy5wYWNrTG9vaygpLAogICAgICAgICAg
-ICAgICAgICAgIHdvcmtBbmltID0gcy53b3JrQW5pbSwgaW50ZXJhY3RpdmUg
-PSBmYWxzZSwgaGFwdGljcyA9IGZhbHNlLCBsaXZlID0gZmFsc2UpCiAgICAg
-ICAgICAgIH0KICAgICAgICAgICAgVGV4dCh3aGVuIHsKICAgICAgICAgICAg
-ICAgICFlbmFibGVkIC0+IEwucGV0cy5zZXR0aW5ncy5kaXNhYmxlZAogICAg
-ICAgICAgICAgICAgIXMub3V0c2lkZSAtPiBMLnBldHMuc2V0dGluZ3Mub3Zl
-cmxheU9mZgogICAgICAgICAgICAgICAgIWFsbG93ZWQgLT4gTC5wZXRzLnNl
-dHRpbmdzLm5lZWRzT3ZlcmxheQogICAgICAgICAgICAgICAgcy5vdXRzaWRl
-V2hlbiA9PSBQZXRTZXR0aW5ncy5PVVRTSURFX1dPUktJTkcgLT4gTC5wZXRz
-LnNldHRpbmdzLndoaWxlQWdlbnRXb3Jrc1N1YgogICAgICAgICAgICAgICAg
-ZWxzZSAtPiBMLnBldHMuc2V0dGluZ3MuYWx3YXlzT3V0c2lkZVN1YgogICAg
-ICAgICAgICB9LCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5i
-b2R5TWVkaXVtKQogICAgICAgIH0KICAgICAgICBTcGFjZXIoTW9kaWZpZXIu
-aGVpZ2h0KFNldHRpbmdzR2FwKSkKICAgICAgICBTZXR0aW5nc0NhcmRSb3cg
-ewogICAgICAgICAgICBTZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rp
-b24uUEVUX09VVFNJREUsIEwucGV0cy5zZXR0aW5ncy5zaG93T3V0c2lkZSwg
-aGludCA9IEwucGV0cy5zZXR0aW5ncy5zaG93T3V0c2lkZVN1Yiwga2V5d29y
-ZHMgPSAicGV0IG92ZXJsYXkgaG9tZSBzY3JlZW4iKSB7CiAgICAgICAgICAg
-ICAgICBTZXR0aW5nc1N3aXRjaChMLnBldHMuc2V0dGluZ3Muc2hvd091dHNp
-ZGUsIHMub3V0c2lkZSwgeyB2IC0+IHVwZGF0ZSB7IGl0LmNvcHkob3V0c2lk
-ZSA9IHYpIH0gfSwKICAgICAgICAgICAgICAgICAgICBoaW50ID0gTC5wZXRz
-LnNldHRpbmdzLnNob3dPdXRzaWRlU3ViKQogICAgICAgICAgICB9CiAgICAg
-ICAgICAgIGlmIChzLm91dHNpZGUgJiYgIWFsbG93ZWQpIHsKICAgICAgICAg
-ICAgICAgIFRleHQoTC5wZXRzLnNldHRpbmdzLm92ZXJsYXlIaW50LCBNb2Rp
-Zmllci5wYWRkaW5nKGhvcml6b250YWwgPSAxNi5kcCkpCiAgICAgICAgICAg
-ICAgICBTZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uUEVUX09V
-VFNJREUsIEwuY29tbW9uLmFsbG93LCBrZXl3b3JkcyA9ICJwZXQgb3Zlcmxh
-eSBwZXJtaXNzaW9uIikgewogICAgICAgICAgICAgICAgICAgIFRleHRCdXR0
-b24ob25DbGljayA9IHsKICAgICAgICAgICAgICAgICAgICAgICAgZmFpbGVk
-ID0gcnVuQ2F0Y2hpbmcgewogICAgICAgICAgICAgICAgICAgICAgICAgICAg
-Y29udGV4dC5zdGFydEFjdGl2aXR5KGFuZHJvaWQuY29udGVudC5JbnRlbnQo
-YW5kcm9pZC5wcm92aWRlci5TZXR0aW5ncy5BQ1RJT05fTUFOQUdFX09WRVJM
-QVlfUEVSTUlTU0lPTiwKICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
-ICBhbmRyb2lkLm5ldC5VcmkucGFyc2UoInBhY2thZ2U6JHtjb250ZXh0LnBh
-Y2thZ2VOYW1lfSIpKS5hZGRGbGFncyhhbmRyb2lkLmNvbnRlbnQuSW50ZW50
-LkZMQUdfQUNUSVZJVFlfTkVXX1RBU0spKQogICAgICAgICAgICAgICAgICAg
-ICAgICB9LmlzRmFpbHVyZQogICAgICAgICAgICAgICAgICAgIH0sIG1vZGlm
-aWVyID0gTW9kaWZpZXIucGFkZGluZyhob3Jpem9udGFsID0gOC5kcCkpIHsg
-VGV4dChMLmNvbW1vbi5hbGxvdykgfQogICAgICAgICAgICAgICAgfQogICAg
-ICAgICAgICAgICAgaWYgKGZhaWxlZCkgVGV4dChMLnBldHMuc2V0dGluZ3Mu
-b3ZlcmxheUVycm9yLCBNb2RpZmllci5wYWRkaW5nKDE2LmRwKSwgY29sb3Ig
-PSBNYXRlcmlhbFRoZW1lLmNvbG9yU2NoZW1lLmVycm9yKQogICAgICAgICAg
-ICB9CiAgICAgICAgfQogICAgICAgIGlmIChzLm91dHNpZGUpIHsKICAgICAg
-ICAgICAgU3BhY2VyKE1vZGlmaWVyLmhlaWdodChTZXR0aW5nc0dhcCkpCiAg
-ICAgICAgICAgIFNldHRpbmdzQ2FyZFJvdyB7CiAgICAgICAgICAgICAgICBT
-ZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uUEVUX09VVFNJREUs
-IEwucGV0cy5zZXR0aW5ncy5zaG93T3V0c2lkZVdoZW4sIGtleXdvcmRzID0g
-InBldCBvdmVybGF5IGFnZW50IikgewogICAgICAgICAgICAgICAgICAgIFNl
-dHRpbmdzQ2hvaWNlKEwucGV0cy5zZXR0aW5ncy5zaG93T3V0c2lkZVdoZW4s
-IHMub3V0c2lkZVdoZW4sCiAgICAgICAgICAgICAgICAgICAgICAgIGxpc3RP
-ZihQZXRTZXR0aW5ncy5PVVRTSURFX0FMV0FZUyB0byBMLmNvbW1vbi5hbHdh
-eXMsIFBldFNldHRpbmdzLk9VVFNJREVfV09SS0lORyB0byBMLnBldHMuc2V0
-dGluZ3Mud2hpbGVBZ2VudFdvcmtzKSkgeyB2IC0+CiAgICAgICAgICAgICAg
-ICAgICAgICAgIHVwZGF0ZSB7IGl0LmNvcHkob3V0c2lkZVdoZW4gPSB2KSB9
-CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAg
-ICAgICAgICAgICAgU2V0dGluZ3NSdWxlKCkKICAgICAgICAgICAgICAgIFNl
-YXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5QRVRfT1VUU0lERSwg
-TC5wZXRzLnNldHRpbmdzLm91dHNpZGVEb3VibGVUYXAsIGtleXdvcmRzID0g
-InBldCBvdXRzaWRlIGFjdGlvbiBnZXN0dXJlIikgewogICAgICAgICAgICAg
-ICAgICAgIFNldHRpbmdzQ2hvaWNlKEwucGV0cy5zZXR0aW5ncy5vdXRzaWRl
-RG91YmxlVGFwLCBzLm91dHNpZGVEb3VibGVUYXAsCiAgICAgICAgICAgICAg
-ICAgICAgICAgIGxpc3RPZihQZXRTZXR0aW5ncy5UQVBfTk9USElORyB0byBM
-LnBldHMuc2V0dGluZ3MudGFwTm90aGluZywgUGV0U2V0dGluZ3MuVEFQX0ZM
-T0FUIHRvIEwucGV0cy5zZXR0aW5ncy50YXBGbG9hdCwKICAgICAgICAgICAg
-ICAgICAgICAgICAgICAgIFBldFNldHRpbmdzLlRBUF9BUFAgdG8gTC5wZXRz
-LnNldHRpbmdzLnRhcEFwcCkpIHsgdiAtPiB1cGRhdGUgeyBpdC5jb3B5KG91
-dHNpZGVEb3VibGVUYXAgPSB2KSB9IH0KICAgICAgICAgICAgICAgIH0KICAg
-ICAgICAgICAgICAgIFRleHQoaWYgKHMub3V0c2lkZURvdWJsZVRhcCA9PSBQ
-ZXRTZXR0aW5ncy5UQVBfTk9USElORykgTC5wZXRzLnNldHRpbmdzLnRhcE5v
-dGhpbmdTdWIgZWxzZSBMLnBldHMuc2V0dGluZ3MudGFwQ2hhdFN1YiwKICAg
-ICAgICAgICAgICAgICAgICBNb2RpZmllci5wYWRkaW5nKDE2LmRwKSwgc3R5
-bGUgPSBNYXRlcmlhbFRoZW1lLnR5cG9ncmFwaHkuYm9keVNtYWxsKQogICAg
-ICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQppbnRl
-cm5hbCBmdW4gUGV0UG93ZXJQYWdlKHM6IFBldFNldHRpbmdzLCB1cGRhdGU6
-IFBldFVwZGF0ZSkgewogICAgQ29sdW1uKE1vZGlmaWVyLmZpbGxNYXhTaXpl
-KCkuc2V0dGluZ3NTY3JvbGwocmVtZW1iZXJTY3JvbGxTdGF0ZSgpKS5wYWRk
-aW5nKGhvcml6b250YWwgPSAxNi5kcCwgdmVydGljYWwgPSAxMi5kcCksCiAg
-ICAgICAgdmVydGljYWxBcnJhbmdlbWVudCA9IEFycmFuZ2VtZW50LnNwYWNl
-ZEJ5KFNldHRpbmdzR2FwKSkgewogICAgICAgIFNldHRpbmdzUHJldmlldyB7
-CiAgICAgICAgICAgIHZhbCBtb3ZlID0gaWYgKHMubW92ZUZwcyA9PSAwKSBM
-LnBldHMuc2V0dGluZ3Muc2NyZWVuUmF0ZSBlbHNlIEwucGV0cy5zZXR0aW5n
-cy5mcHMocy5tb3ZlRnBzKQogICAgICAgICAgICBUZXh0KEwuc2V0dGluZ3Mu
-YWxwaGEucG93ZXJJZGxlICsgIiDCtyAiICsgTC5wZXRzLnNldHRpbmdzLmZw
-cyhzLmlkbGVGcHMpICsKICAgICAgICAgICAgICAgICIg4oaSICIgKyBMLnNl
-dHRpbmdzLmFscGhhLnBvd2VyTW92ZSArICIgwrcgIiArIG1vdmUgKwogICAg
-ICAgICAgICAgICAgIiDihpIgIiArIEwuc2V0dGluZ3MuYWxwaGEucG93ZXJT
-dG9wICsgIiDCtyAiICsgc2Vjb25kc0xhYmVsKHMucmVzdEFmdGVyUykpCiAg
-ICAgICAgfQogICAgICAgIFNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2Vj
-dGlvbi5QRVRfUE9XRVIsIEwucGV0cy5zZXR0aW5ncy5wb3dlciwgaGludCA9
-IEwucGV0cy5zZXR0aW5ncy5wb3dlclN1Yiwga2V5d29yZHMgPSAiZnBzIGZy
-YW1lIHJhdGUgY3B1IHNhdmVyIikgewogICAgICAgICAgICBTZXR0aW5nc0Nh
-cmRSb3cgewogICAgICAgICAgICAgICAgU2V0dGluZ3NHcm91cExhYmVsKEwu
-cGV0cy5zZXR0aW5ncy5wb3dlcikKICAgICAgICAgICAgICAgIENvbHVtbihN
-b2RpZmllci5zZWxlY3RhYmxlR3JvdXAoKSkgewogICAgICAgICAgICAgICAg
-ICAgIFBldFBvd2VyLmVudHJpZXMuZm9yRWFjaCB7IHAgLT4KICAgICAgICAg
-ICAgICAgICAgICAgICAgdmFsIChuYW1lLCBoaW50KSA9IHdoZW4gKHApIHsK
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgIFBldFBvd2VyLlNBVkVSIC0+
-IEwucGV0cy5zZXR0aW5ncy5zYXZlciB0byBMLnBldHMuc2V0dGluZ3Muc2F2
-ZXJTdWIKICAgICAgICAgICAgICAgICAgICAgICAgICAgIFBldFBvd2VyLkJB
-TEFOQ0VEIC0+IEwucGV0cy5zZXR0aW5ncy5iYWxhbmNlZCB0byBMLnBldHMu
-c2V0dGluZ3MuYmFsYW5jZWRTdWIKICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgIFBldFBvd2VyLkxJVkVMWSAtPiBMLnBldHMuc2V0dGluZ3MubGl2ZWx5
-IHRvIEwucGV0cy5zZXR0aW5ncy5saXZlbHlTdWIKICAgICAgICAgICAgICAg
-ICAgICAgICAgICAgIFBldFBvd2VyLkFMV0FZUyAtPiBMLnBldHMuc2V0dGlu
-Z3MuYWx3YXlzIHRvIEwucGV0cy5zZXR0aW5ncy5hbHdheXNTdWIKICAgICAg
-ICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgICAgICAgICBp
-ZiAocC5vcmRpbmFsID4gMCkgU2V0dGluZ3NSdWxlKCkKICAgICAgICAgICAg
-ICAgICAgICAgICAgQ2hlY2tlZFNldHRpbmcobmFtZSwgcy5wb3dlciA9PSBw
-KSB7IHVwZGF0ZSB7IGl0LndpdGhQb3dlcihwKSB9IH0KICAgICAgICAgICAg
-ICAgICAgICAgICAgaWYgKHMucG93ZXIgPT0gcCkgVGV4dChoaW50LCBNb2Rp
-Zmllci5wYWRkaW5nKHN0YXJ0ID0gMTYuZHAsIGVuZCA9IDE2LmRwLCBib3R0
-b20gPSAxMi5kcCksCiAgICAgICAgICAgICAgICAgICAgICAgICAgICBzdHls
-ZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5U21hbGwsIGNvbG9y
-ID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VWYXJpYW50
-KQogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAg
-ICAgICAgICAgICAgIGlmIChzLnBvd2VyID09IG51bGwpIFRleHQoTC5wZXRz
-LnNldHRpbmdzLmN1c3RvbVN1YiwgTW9kaWZpZXIucGFkZGluZygxNi5kcCkp
-CiAgICAgICAgICAgICAgICBpZiAocy5yZXN0QWZ0ZXJTID09IDApIFRleHQo
-TC5wZXRzLnNldHRpbmdzLmFsd2F5c1dhcm5pbmcocy5pZGxlRnBzKSwgTW9k
-aWZpZXIucGFkZGluZygxNi5kcCksCiAgICAgICAgICAgICAgICAgICAgY29s
-b3IgPSBhaS5hbnRpZ2VtLnRoZW1lLkFwcENvbG9ycy53YXJuaW5nKQogICAg
-ICAgICAgICB9CiAgICAgICAgfQogICAgICAgIFNldHRpbmdzQ2FyZFJvdyB7
-CiAgICAgICAgICAgIFNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlv
-bi5QRVRfUE9XRVIsIEwucGV0cy5zZXR0aW5ncy5nb1N0aWxsLCBrZXl3b3Jk
-cyA9ICJwZXQgc3RvcCBtb3ZpbmciKSB7CiAgICAgICAgICAgICAgICBTZXR0
-aW5nc0Nob2ljZShMLnBldHMuc2V0dGluZ3MuZ29TdGlsbCwgcy5yZXN0QWZ0
-ZXJTLCBQZXRTZXR0aW5ncy5SRVNUX0FGVEVSLm1hcCB7IGl0IHRvIHNlY29u
-ZHNMYWJlbChpdCkgfSkgeyB2IC0+CiAgICAgICAgICAgICAgICAgICAgdXBk
-YXRlIHsgaXQuY29weShyZXN0QWZ0ZXJTID0gdikgfQogICAgICAgICAgICAg
-ICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIFNldHRpbmdzUnVsZSgp
-CiAgICAgICAgICAgIFNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlv
-bi5QRVRfUE9XRVIsIEwucGV0cy5zZXR0aW5ncy5pZGxlRnBzLCBrZXl3b3Jk
-cyA9ICJwZXQgaWRsZSBmcHMiKSB7CiAgICAgICAgICAgICAgICBTZXR0aW5n
-c0Nob2ljZShMLnBldHMuc2V0dGluZ3MuaWRsZUZwcywgcy5pZGxlRnBzLCBQ
-ZXRTZXR0aW5ncy5JRExFX0ZQUy5tYXAgeyBpdCB0byBMLnBldHMuc2V0dGlu
-Z3MuZnBzKGl0KSB9KSB7IHYgLT4KICAgICAgICAgICAgICAgICAgICB1cGRh
-dGUgeyBpdC5jb3B5KGlkbGVGcHMgPSB2KSB9CiAgICAgICAgICAgICAgICB9
-CiAgICAgICAgICAgIH0KICAgICAgICAgICAgU2V0dGluZ3NSdWxlKCkKICAg
-ICAgICAgICAgU2VhcmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLlBF
-VF9QT1dFUiwgTC5wZXRzLnNldHRpbmdzLm1vdmVGcHMsIGtleXdvcmRzID0g
-InBldCBtb3Rpb24gZnBzIikgewogICAgICAgICAgICAgICAgU2V0dGluZ3ND
-aG9pY2UoTC5wZXRzLnNldHRpbmdzLm1vdmVGcHMsIHMubW92ZUZwcywgUGV0
-U2V0dGluZ3MuTU9WRV9GUFMubWFwIHsKICAgICAgICAgICAgICAgICAgICBp
-dCB0byBpZiAoaXQgPT0gMCkgTC5wZXRzLnNldHRpbmdzLnNjcmVlblJhdGUg
-ZWxzZSBMLnBldHMuc2V0dGluZ3MuZnBzKGl0KQogICAgICAgICAgICAgICAg
-fSkgeyB2IC0+IHVwZGF0ZSB7IGl0LmNvcHkobW92ZUZwcyA9IHYpIH0gfQog
-ICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIFNldHRpbmdzQ2FyZFJv
-dyB7CiAgICAgICAgICAgIFNlYXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2Vj
-dGlvbi5QRVRfUE9XRVIsIEwucGV0cy5wYWNrcy53b3JrQW5pbSwga2V5d29y
-ZHMgPSAicGV0IHdvcmtpbmcgY2FsbSBzdGlsbCIpIHsKICAgICAgICAgICAg
-ICAgIFdvcmtBbmltYXRpb24ocywgdXBkYXRlKQogICAgICAgICAgICB9CiAg
-ICAgICAgfQogICAgfQp9CgpAQ29tcG9zYWJsZQppbnRlcm5hbCBmdW4gV29y
-a0FuaW1hdGlvbihzOiBQZXRTZXR0aW5ncywgdXBkYXRlOiBQZXRVcGRhdGUp
-IHsKICAgIHZhciByZWFzb24gYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVP
-ZihQYWNrUG93ZXIucmVhc29uKCkpIH0KICAgIHZhbCBvd25lciA9IExvY2Fs
-TGlmZWN5Y2xlT3duZXIuY3VycmVudAogICAgRGlzcG9zYWJsZUVmZmVjdChv
-d25lcikgewogICAgICAgIHZhbCByZWZyZXNoID0geyBQYWNrUG93ZXIuc3Rp
-bGwoKTsgcmVhc29uID0gUGFja1Bvd2VyLnJlYXNvbigpIH0KICAgICAgICB2
-YWwgb2JzZXJ2ZXIgPSBMaWZlY3ljbGVFdmVudE9ic2VydmVyIHsgXywgZXZl
-bnQgLT4gaWYgKGV2ZW50ID09IExpZmVjeWNsZS5FdmVudC5PTl9SRVNVTUUp
-IHJlZnJlc2goKSB9CiAgICAgICAgb3duZXIubGlmZWN5Y2xlLmFkZE9ic2Vy
-dmVyKG9ic2VydmVyKQogICAgICAgIFBhY2tQb3dlci5saXN0ZW4ocmVmcmVz
-aCkKICAgICAgICBvbkRpc3Bvc2UgeyBQYWNrUG93ZXIudW5saXN0ZW4ocmVm
-cmVzaCk7IG93bmVyLmxpZmVjeWNsZS5yZW1vdmVPYnNlcnZlcihvYnNlcnZl
-cikgfQogICAgfQogICAgQ29sdW1uIHsKICAgICAgICBTZXR0aW5nc0Nob2lj
-ZShMLnBldHMucGFja3Mud29ya0FuaW0sIHMud29ya0FuaW0sIGxpc3RPZigw
-IHRvIEwucGV0cy5wYWNrcy53b3JrRnVsbCwgMSB0byBMLnBldHMucGFja3Mu
-d29ya0NhbG0sCiAgICAgICAgICAgIDIgdG8gTC5wZXRzLnBhY2tzLndvcmtT
-dGlsbCkpIHsgdiAtPiB1cGRhdGUgeyBpdC5jb3B5KHdvcmtBbmltID0gdikg
-fSB9CiAgICAgICAgVGV4dCh3aGVuIChzLndvcmtBbmltKSB7CiAgICAgICAg
-ICAgIDAgLT4gTC5wZXRzLnBhY2tzLndvcmtGdWxsU3ViCiAgICAgICAgICAg
-IDIgLT4gTC5wZXRzLnBhY2tzLndvcmtTdGlsbFN1YgogICAgICAgICAgICBl
-bHNlIC0+IEwucGV0cy5wYWNrcy53b3JrQ2FsbVN1YgogICAgICAgIH0sIE1v
-ZGlmaWVyLnBhZGRpbmcoaG9yaXpvbnRhbCA9IDE2LmRwLCB2ZXJ0aWNhbCA9
-IDguZHApLCBzdHlsZSA9IE1hdGVyaWFsVGhlbWUudHlwb2dyYXBoeS5ib2R5
-U21hbGwpCiAgICAgICAgcmVhc29uPy5sZXQgewogICAgICAgICAgICBUZXh0
-KEwucGV0cy5wYWNrcy5zdGlsbE5vdyh3aGVuIChpdCkgewogICAgICAgICAg
-ICAgICAgInNhdmVyIiAtPiBMLnBldHMucGFja3MucmVhc29uU2F2ZXIKICAg
-ICAgICAgICAgICAgICJhbmltYXRpb25zIiAtPiBMLnBldHMucGFja3MucmVh
-c29uQW5pbWF0aW9ucwogICAgICAgICAgICAgICAgZWxzZSAtPiBMLnBldHMu
-cGFja3MucmVhc29uSG90CiAgICAgICAgICAgIH0pLCBNb2RpZmllci5wYWRk
-aW5nKDE2LmRwKSwgY29sb3IgPSBhaS5hbnRpZ2VtLnRoZW1lLkFwcENvbG9y
-cy53YXJuaW5nKQogICAgICAgIH0KICAgIH0KfQoKcHJpdmF0ZSBmdW4gc2Vj
-b25kc0xhYmVsKHM6IEludCk6IFN0cmluZyA9IHdoZW4gewogICAgcyA8PSAw
-IC0+IEwuY29tbW9uLm5ldmVyCiAgICBzIDwgNjAgLT4gTC5wZXRzLnNldHRp
-bmdzLnNlY29uZHNTaG9ydChzKQogICAgZWxzZSAtPiBMLnBldHMuc2V0dGlu
-Z3MubWludXRlc1Nob3J0KHMgLyA2MCkKfQo=
+package ai.antigem.ui.settings.appearance
+
+import ai.antigem.i18n.L
+import ai.antigem.ui.components.pet.PetPower
+import ai.antigem.ui.components.pet.PetSettings
+import ai.antigem.ui.components.pet.pack.PackPower
+import ai.antigem.ui.settings.*
+import ai.antigem.ui.settings.components.*
+import ai.antigem.ui.settings.search.SearchableSetting
+import ai.antigem.ui.settings.search.searchDependency
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.background
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
+import androidx.lifecycle.compose.LocalLifecycleOwner
+import kotlin.math.roundToInt
+
+@Composable
+internal fun PetBehavior(s: PetSettings, update: PetUpdate) {
+    var reset by rememberSaveable { mutableStateOf(false) }
+    searchDependency(!s.speech, "pets.settings.speech", L.pets.settings.speech) { it == "pets.settings.bubbleTime" }
+    val target = ai.antigem.ui.settings.search.LocalSettingsSearchNav.current?.target?.row
+    var tab by rememberSaveable { mutableIntStateOf(when (target?.substringAfterLast('.')) {
+        "activity", "wander", "sleepAfter", "agentReact" -> 1
+        "speech", "bubbleTime", "effects", "haptics" -> 2
+        else -> 0
+    }) }
+    var size by remember(s.size) { mutableFloatStateOf(s.size) }
+    var opacity by remember(s.opacity) { mutableFloatStateOf(s.opacity) }
+    SettingsForm {
+        part("area", "selector") {
+            SettingsCardRow {
+                TargetGrid(tab, listOf(0 to L.pets.settings.sizeLook, 1 to L.pets.settings.activityGroup, 2 to L.pets.settings.feedback)) { tab = it }
+            }
+        }
+        part("stage", "preview") {
+            SettingsPreview {
+                Box(Modifier.fillMaxWidth().height(148.dp), contentAlignment = Alignment.Center) {
+                    SettingsPetSample(s.kind, s.look(), Modifier.alpha(opacity), zoom = size,
+                        packId = s.packId.takeIf { s.usesPack }, packLook = s.packLook(), workAnim = s.workAnim,
+                        interactive = false, haptics = false, settings = s, live = tab != 1 || s.activity != 0,
+                        attempt = when (tab) { 1 -> if (s.agentReact) 1 else 2; 2 -> if (s.speech) 3 else 4; else -> 0 }) { controller ->
+                        if (tab == 2 && s.speech) controller.sayName()
+                        if (tab == 1 && s.agentReact) controller.toggleThinking()
+                    }
+                }
+                if (tab == 1) Text(listOf(L.common.off, L.pets.settings.activityRare,
+                    L.pets.settings.activityNormal, L.pets.settings.activityOften)[s.activity] + " · " + secondsLabel(s.sleepAfterS))
+            }
+        }
+        if (tab == 0) part("visibility", "sliders", "pets.settings.size", "pets.settings.opacity", "pets.settings.hideKeyboard") {
+            SettingsCardRow {
+                Column(Modifier.padding(horizontal = 16.dp, vertical = 12.dp)) {
+                    SearchableSetting(SettingsSection.PET_BEHAVIOR, L.pets.settings.size, keywords = "pet bigger smaller scale") {
+                        SettingsSlider(L.pets.settings.size, size, PetSettings.SIZES, 9, { L.pets.settings.multiplier("%.1f".format(it)) },
+                            { size = (it * 10).roundToInt() / 10f }, onFinished = { update { it.copy(size = size) } })
+                    }
+                    SettingsRule(0.dp)
+                    SearchableSetting(SettingsSection.PET_BEHAVIOR, L.pets.settings.opacity, keywords = "pet transparent fade") {
+                        SettingsSlider(L.pets.settings.opacity, opacity, PetSettings.OPACITIES, 12, ::percent,
+                            { opacity = it }, onFinished = { update { it.copy(opacity = opacity) } })
+                    }
+                }
+                SettingsRule()
+                SearchableSetting(SettingsSection.PET_BEHAVIOR, L.pets.settings.hideKeyboard, hint = L.pets.settings.hideKeyboardSub,
+                    keywords = "pet keyboard input") {
+                    SettingsSwitch(L.pets.settings.hideKeyboard, s.hideWithKeyboard,
+                        { v -> update { it.copy(hideWithKeyboard = v) } }, hint = L.pets.settings.hideKeyboardSub)
+                }
+            }
+        }
+        if (tab == 1) part("activity", "choices", "pets.settings.activity", "pets.settings.wander", "pets.settings.sleepAfter", "pets.settings.agentReact") {
+            SettingsCardRow {
+                SearchableSetting(SettingsSection.PET_BEHAVIOR, L.pets.settings.activity, keywords = "pet activity idle animations") {
+                    val labels = listOf(L.common.off, L.pets.settings.activityRare, L.pets.settings.activityNormal, L.pets.settings.activityOften)
+                    SettingsChoice(L.pets.settings.activity, s.activity, labels.mapIndexed { i, label -> i to label }) { v ->
+                        update { it.copy(activity = v) }
+                    }
+                }
+                SettingsRule()
+                SearchableSetting(SettingsSection.PET_BEHAVIOR, L.pets.settings.wander, hint = L.pets.settings.wanderSub, keywords = "pet walk move roam") {
+                    SettingsSwitch(L.pets.settings.wander, s.wander, { v -> update { it.copy(wander = v) } }, hint = L.pets.settings.wanderSub)
+                }
+                SettingsRule()
+                SearchableSetting(SettingsSection.PET_BEHAVIOR, L.pets.settings.sleepAfter, keywords = "pet idle nap timeout") {
+                    SettingsChoice(L.pets.settings.sleepAfter, s.sleepAfterS, PetSettings.SLEEP_AFTER.map { it to secondsLabel(it) }) { v ->
+                        update { it.copy(sleepAfterS = v) }
+                    }
+                }
+                SettingsRule()
+                SearchableSetting(SettingsSection.PET_BEHAVIOR, L.pets.settings.agentReact, hint = L.pets.settings.agentReactSub, keywords = "pet working celebrate") {
+                    SettingsSwitch(L.pets.settings.agentReact, s.agentReact, { v -> update { it.copy(agentReact = v) } }, hint = L.pets.settings.agentReactSub)
+                }
+            }
+        }
+        if (tab == 2) part("feedback", "switches", "pets.settings.speech", "pets.settings.bubbleTime", "pets.settings.effects", "pets.settings.haptics") {
+            SettingsCardRow {
+                SearchableSetting(SettingsSection.PET_BEHAVIOR, L.pets.settings.speech, keywords = "pet talk text lines") {
+                    SettingsSwitch(L.pets.settings.speech, s.speech, { v -> update { it.copy(speech = v) } })
+                }
+                if (s.speech) SearchableSetting(SettingsSection.PET_BEHAVIOR, L.pets.settings.bubbleTime, keywords = "pet speech duration seconds") {
+                    Box(Modifier.padding(horizontal = 16.dp)) {
+                        SliderRow(L.pets.settings.bubbleTime, s.bubbleTime, .5f..2.5f, 7,
+                            { L.pets.settings.multiplier("%.2f".format(it)) }) { v -> update { it.copy(bubbleTime = (v * 4).roundToInt() / 4f) } }
+                    }
+                }
+                SettingsRule()
+                SearchableSetting(SettingsSection.PET_BEHAVIOR, L.pets.settings.effects, hint = L.pets.settings.effectsSub, keywords = "pet particles hearts sparkles") {
+                    SettingsSwitch(L.pets.settings.effects, s.effects, { v -> update { it.copy(effects = v) } }, hint = L.pets.settings.effectsSub)
+                }
+                SettingsRule()
+                SearchableSetting(SettingsSection.PET_BEHAVIOR, L.pets.settings.haptics, keywords = "pet buzz haptic") {
+                    SettingsSwitch(L.pets.settings.haptics, s.haptics, { v -> update { it.copy(haptics = v) } })
+                }
+            }
+        }
+        part("reset", "action", "pets.settings.restoreDefaults") {
+            SearchableSetting(SettingsSection.PET_BEHAVIOR, L.pets.settings.restoreDefaults, keywords = "reset pet settings") {
+                SettingsCardRow { TextButton({ reset = true }, Modifier.fillMaxWidth()) { Text(L.pets.settings.restoreDefaults) } }
+            }
+        }
+    }
+    if (reset && LocalSettingsPresented.current) AlertDialog(
+        onDismissRequest = { reset = false }, title = { Text(L.pets.settings.restoreDefaults) },
+        text = { Text(L.pets.settings.resetScope) },
+        confirmButton = { Button(onClick = {
+            update { PetSettings(kind = it.kind, looks = it.looks, packId = it.packId, packLooks = it.packLooks) }
+            reset = false
+        }) { Text(L.settings.dialog.reset) } },
+        dismissButton = { TextButton({ reset = false }) { Text(L.common.cancel) } }
+    )
+}
+
+@Composable
+internal fun PetOutside(s: PetSettings, enabled: Boolean, update: PetUpdate) {
+    val context = LocalContext.current
+    var allowed by remember { mutableStateOf(android.provider.Settings.canDrawOverlays(context)) }
+    var failed by rememberSaveable { mutableStateOf(false) }
+    val owner = LocalLifecycleOwner.current
+    DisposableEffect(owner) {
+        val observer = LifecycleEventObserver { _, event ->
+            if (event == Lifecycle.Event.ON_RESUME) allowed = android.provider.Settings.canDrawOverlays(context)
+        }
+        owner.lifecycle.addObserver(observer)
+        onDispose { owner.lifecycle.removeObserver(observer) }
+    }
+    searchDependency(!s.outside, "pets.settings.showOutside", L.pets.settings.showOutside) {
+        it == "pets.settings.showOutsideWhen" || it == "pets.settings.outsideDoubleTap"
+    }
+    searchDependency(!s.outside || allowed, "pets.settings.showOutside", L.pets.settings.showOutside) { it == "common.allow" }
+    Column(Modifier.fillMaxSize().settingsScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 12.dp)) {
+        SettingsPreview {
+            Box(Modifier.fillMaxWidth().height(96.dp).background(MaterialTheme.colorScheme.surface, RoundedCornerShape(12.dp))) {
+                Column(Modifier.padding(12.dp)) {
+                    Text(L.settings.alpha.outside, style = MaterialTheme.typography.labelMedium)
+                    repeat(2) { Spacer(Modifier.padding(top = 8.dp).fillMaxWidth(.58f).height(6.dp)
+                        .background(MaterialTheme.colorScheme.outlineVariant, RoundedCornerShape(4.dp))) }
+                }
+                if (s.outside && enabled && allowed) SettingsPetSample(s.kind, s.look(), Modifier.align(Alignment.BottomEnd),
+                    zoom = .85f, packId = s.packId.takeIf { s.usesPack }, packLook = s.packLook(),
+                    workAnim = s.workAnim, interactive = false, haptics = false, live = false)
+            }
+            Text(when {
+                !enabled -> L.pets.settings.disabled
+                !s.outside -> L.pets.settings.overlayOff
+                !allowed -> L.pets.settings.needsOverlay
+                s.outsideWhen == PetSettings.OUTSIDE_WORKING -> L.pets.settings.whileAgentWorksSub
+                else -> L.pets.settings.alwaysOutsideSub
+            }, style = MaterialTheme.typography.bodyMedium)
+        }
+        Spacer(Modifier.height(SettingsGap))
+        SettingsCardRow {
+            SearchableSetting(SettingsSection.PET_OUTSIDE, L.pets.settings.showOutside, hint = L.pets.settings.showOutsideSub, keywords = "pet overlay home screen") {
+                SettingsSwitch(L.pets.settings.showOutside, s.outside, { v -> update { it.copy(outside = v) } },
+                    hint = L.pets.settings.showOutsideSub)
+            }
+            if (s.outside && !allowed) {
+                Text(L.pets.settings.overlayHint, Modifier.padding(horizontal = 16.dp))
+                SearchableSetting(SettingsSection.PET_OUTSIDE, L.common.allow, keywords = "pet overlay permission") {
+                    TextButton(onClick = {
+                        failed = runCatching {
+                            context.startActivity(android.content.Intent(android.provider.Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
+                                android.net.Uri.parse("package:${context.packageName}")).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK))
+                        }.isFailure
+                    }, modifier = Modifier.padding(horizontal = 8.dp)) { Text(L.common.allow) }
+                }
+                if (failed) Text(L.pets.settings.overlayError, Modifier.padding(16.dp), color = MaterialTheme.colorScheme.error)
+            }
+        }
+        if (s.outside) {
+            Spacer(Modifier.height(SettingsGap))
+            SettingsCardRow {
+                SearchableSetting(SettingsSection.PET_OUTSIDE, L.pets.settings.showOutsideWhen, keywords = "pet overlay agent") {
+                    SettingsChoice(L.pets.settings.showOutsideWhen, s.outsideWhen,
+                        listOf(PetSettings.OUTSIDE_ALWAYS to L.common.always, PetSettings.OUTSIDE_WORKING to L.pets.settings.whileAgentWorks)) { v ->
+                        update { it.copy(outsideWhen = v) }
+                    }
+                }
+                SettingsRule()
+                SearchableSetting(SettingsSection.PET_OUTSIDE, L.pets.settings.outsideDoubleTap, keywords = "pet outside action gesture") {
+                    SettingsChoice(L.pets.settings.outsideDoubleTap, s.outsideDoubleTap,
+                        listOf(PetSettings.TAP_NOTHING to L.pets.settings.tapNothing, PetSettings.TAP_FLOAT to L.pets.settings.tapFloat,
+                            PetSettings.TAP_APP to L.pets.settings.tapApp)) { v -> update { it.copy(outsideDoubleTap = v) } }
+                }
+                Text(if (s.outsideDoubleTap == PetSettings.TAP_NOTHING) L.pets.settings.tapNothingSub else L.pets.settings.tapChatSub,
+                    Modifier.padding(16.dp), style = MaterialTheme.typography.bodySmall)
+            }
+        }
+    }
+}
+
+@Composable
+internal fun PetPowerPage(s: PetSettings, update: PetUpdate) {
+    Column(Modifier.fillMaxSize().settingsScroll(rememberScrollState()).padding(horizontal = 16.dp, vertical = 12.dp),
+        verticalArrangement = Arrangement.spacedBy(SettingsGap)) {
+        SettingsPreview {
+            val move = if (s.moveFps == 0) L.pets.settings.screenRate else L.pets.settings.fps(s.moveFps)
+            Text(L.settings.alpha.powerIdle + " · " + L.pets.settings.fps(s.idleFps) +
+                " → " + L.settings.alpha.powerMove + " · " + move +
+                " → " + L.settings.alpha.powerStop + " · " + secondsLabel(s.restAfterS))
+        }
+        SearchableSetting(SettingsSection.PET_POWER, L.pets.settings.power, hint = L.pets.settings.powerSub, keywords = "fps frame rate cpu saver") {
+            SettingsCardRow {
+                SettingsGroupLabel(L.pets.settings.power)
+                Column(Modifier.selectableGroup()) {
+                    PetPower.entries.forEach { p ->
+                        val (name, hint) = when (p) {
+                            PetPower.SAVER -> L.pets.settings.saver to L.pets.settings.saverSub
+                            PetPower.BALANCED -> L.pets.settings.balanced to L.pets.settings.balancedSub
+                            PetPower.LIVELY -> L.pets.settings.lively to L.pets.settings.livelySub
+                            PetPower.ALWAYS -> L.pets.settings.always to L.pets.settings.alwaysSub
+                        }
+                        if (p.ordinal > 0) SettingsRule()
+                        CheckedSetting(name, s.power == p) { update { it.withPower(p) } }
+                        if (s.power == p) Text(hint, Modifier.padding(start = 16.dp, end = 16.dp, bottom = 12.dp),
+                            style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    }
+                }
+                if (s.power == null) Text(L.pets.settings.customSub, Modifier.padding(16.dp))
+                if (s.restAfterS == 0) Text(L.pets.settings.alwaysWarning(s.idleFps), Modifier.padding(16.dp),
+                    color = ai.antigem.theme.AppColors.warning)
+            }
+        }
+        SettingsCardRow {
+            SearchableSetting(SettingsSection.PET_POWER, L.pets.settings.goStill, keywords = "pet stop moving") {
+                SettingsChoice(L.pets.settings.goStill, s.restAfterS, PetSettings.REST_AFTER.map { it to secondsLabel(it) }) { v ->
+                    update { it.copy(restAfterS = v) }
+                }
+            }
+            SettingsRule()
+            SearchableSetting(SettingsSection.PET_POWER, L.pets.settings.idleFps, keywords = "pet idle fps") {
+                SettingsChoice(L.pets.settings.idleFps, s.idleFps, PetSettings.IDLE_FPS.map { it to L.pets.settings.fps(it) }) { v ->
+                    update { it.copy(idleFps = v) }
+                }
+            }
+            SettingsRule()
+            SearchableSetting(SettingsSection.PET_POWER, L.pets.settings.moveFps, keywords = "pet motion fps") {
+                SettingsChoice(L.pets.settings.moveFps, s.moveFps, PetSettings.MOVE_FPS.map {
+                    it to if (it == 0) L.pets.settings.screenRate else L.pets.settings.fps(it)
+                }) { v -> update { it.copy(moveFps = v) } }
+            }
+        }
+        SettingsCardRow {
+            SearchableSetting(SettingsSection.PET_POWER, L.pets.packs.workAnim, keywords = "pet working calm still") {
+                WorkAnimation(s, update)
+            }
+        }
+    }
+}
+
+@Composable
+internal fun WorkAnimation(s: PetSettings, update: PetUpdate) {
+    var reason by remember { mutableStateOf(PackPower.reason()) }
+    val owner = LocalLifecycleOwner.current
+    DisposableEffect(owner) {
+        val refresh = { PackPower.still(); reason = PackPower.reason() }
+        val observer = LifecycleEventObserver { _, event -> if (event == Lifecycle.Event.ON_RESUME) refresh() }
+        owner.lifecycle.addObserver(observer)
+        PackPower.listen(refresh)
+        onDispose { PackPower.unlisten(refresh); owner.lifecycle.removeObserver(observer) }
+    }
+    Column {
+        SettingsChoice(L.pets.packs.workAnim, s.workAnim, listOf(0 to L.pets.packs.workFull, 1 to L.pets.packs.workCalm,
+            2 to L.pets.packs.workStill)) { v -> update { it.copy(workAnim = v) } }
+        Text(when (s.workAnim) {
+            0 -> L.pets.packs.workFullSub
+            2 -> L.pets.packs.workStillSub
+            else -> L.pets.packs.workCalmSub
+        }, Modifier.padding(horizontal = 16.dp, vertical = 8.dp), style = MaterialTheme.typography.bodySmall)
+        reason?.let {
+            Text(L.pets.packs.stillNow(when (it) {
+                "saver" -> L.pets.packs.reasonSaver
+                "animations" -> L.pets.packs.reasonAnimations
+                else -> L.pets.packs.reasonHot
+            }), Modifier.padding(16.dp), color = ai.antigem.theme.AppColors.warning)
+        }
+    }
+}
+
+private fun secondsLabel(s: Int): String = when {
+    s <= 0 -> L.common.never
+    s < 60 -> L.pets.settings.secondsShort(s)
+    else -> L.pets.settings.minutesShort(s / 60)
+}
