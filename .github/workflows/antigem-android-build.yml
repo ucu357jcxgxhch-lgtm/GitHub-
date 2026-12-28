@@ -1,0 +1,65 @@
+name: AntiGem Android Debug APK
+
+on:
+  push:
+    branches: [antigem-import]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: antigem-import-android-build
+  cancel-in-progress: true
+
+jobs:
+  build:
+    name: Build arm64 Android APK
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - name: Checkout AntiGem source and submodules
+        uses: actions/checkout@v4
+        with:
+          ref: antigem-import
+          submodules: recursive
+          fetch-depth: 0
+
+      - name: Set up Java
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Install Android SDK and NDK
+        run: |
+          yes | sdkmanager --licenses
+          sdkmanager "platforms;android-37" "build-tools;37.0.0" "ndk;27.1.12297006"
+
+      - name: Set up Go for IDE bridge
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.26.12'
+          cache-dependency-path: agy_ide_bridge/go.sum
+
+      - name: Verify submodules
+        run: |
+          git submodule status --recursive
+          test -f termux-am/AndroidManifest.xml || test -d termux-am
+          test -d termux-terminal-emulator
+
+      - name: Build debug APK
+        run: |
+          chmod +x ./gradlew
+          ./gradlew --no-daemon --stacktrace :app:assembleDebug
+
+      - name: Upload APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: AntiGem-antigem-import-debug-arm64
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
+          retention-days: 14
