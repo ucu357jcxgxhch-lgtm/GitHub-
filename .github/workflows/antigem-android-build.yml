@@ -60,27 +60,6 @@ jobs:
               raise SystemExit("Expected setup-marker check exactly once; source changed")
           source.write_text(content.replace(old, new))
           PY
-          # Restore the shared 20-skill pack when the user opens any agent's Skills settings.
-          # Wait until the bridge answers; otherwise leave existing skills untouched and retry next visit.
-          python3 - <<'PY'
-          from pathlib import Path
-          source = Path("app/src/main/java/ai/antigem/ui/settings/extensions/AgentSkillsPanel.kt")
-          content = source.read_text()
-          old = '    if (LocalSettingsReady.current) LaunchedEffect(agent) { reload() }'
-          new = """    if (LocalSettingsReady.current) LaunchedEffect(agent) {
-                  reload()
-                  // A successful list call confirms the local/remote bridge is reachable.
-                  // Restore only missing shared skills; installer preserves user skills and disabled states.
-                  if (AgentSkillsClient.list(agent).isSuccess) {
-                      ai.antigem.data.skills.SharedAgentSkillsInstaller.installAll()
-                      reload()
-                  }
-              }"""
-          if content.count(old) != 1:
-              raise SystemExit("Expected AgentSkillsPanel reload hook exactly once; source changed")
-          source.write_text(content.replace(old, new))
-          PY
-
           # Imported branch has .gitmodules metadata but no gitlink entries.
       # Fetch the two upstream source trees explicitly instead of git submodule update.
       - name: Checkout Termux terminal sources
