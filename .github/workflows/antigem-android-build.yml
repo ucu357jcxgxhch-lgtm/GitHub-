@@ -39,11 +39,7 @@ jobs:
 
       - name: Overlay upstream source files
         run: |
-          rsync -a \\
-            --exclude='.git/' \\
-            --exclude='.github/' \\
-            --exclude='upstream-source/' \\
-            upstream-source/ ./
+          rsync -a --exclude='.git/' --exclude='.github/' --exclude='upstream-source/' upstream-source/ ./
           rm -rf upstream-source
 
       # Imported branch has .gitmodules metadata but no gitlink entries.
