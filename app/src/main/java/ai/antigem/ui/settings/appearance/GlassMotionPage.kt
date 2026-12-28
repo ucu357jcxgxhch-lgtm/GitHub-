@@ -1,236 +1,197 @@
-cGFja2FnZSBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmFwcGVhcmFuY2UKCmlt
-cG9ydCBhaS5hbnRpZ2VtLmkxOG4uTAppbXBvcnQgYWkuYW50aWdlbS50aGVt
-ZS5HbGFzc1N0cmVuZ3RoCmltcG9ydCBhaS5hbnRpZ2VtLnRoZW1lLkxpcXVp
-ZEdsYXNzCmltcG9ydCBhaS5hbnRpZ2VtLnRoZW1lLkxvY2FsVWlTdXJmYWNl
-Q29uZmlnCmltcG9ydCBhaS5hbnRpZ2VtLnRoZW1lLk1vZGVyblVpCmltcG9y
-dCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLkxvY2FsU2V0dGluZ3NQcmVzZW50
-ZWQKaW1wb3J0IGFpLmFudGlnZW0udWkuc2V0dGluZ3MuU2V0dGluZ3NTZWN0
-aW9uCmltcG9ydCBhaS5hbnRpZ2VtLnVpLnNldHRpbmdzLmNvbXBvbmVudHMu
-KgppbXBvcnQgYWkuYW50aWdlbS51aS5zZXR0aW5ncy5zZWFyY2guU2VhcmNo
-YWJsZVNldHRpbmcKaW1wb3J0IGFpLmFudGlnZW0udWkuc2V0dGluZ3Muc2Vh
-cmNoLnNlYXJjaERlcGVuZGVuY3kKaW1wb3J0IGFuZHJvaWR4LmNvbXBvc2Uu
-Zm91bmRhdGlvbi5sYXlvdXQuKgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS5m
-b3VuZGF0aW9uLnJlbWVtYmVyU2Nyb2xsU3RhdGUKaW1wb3J0IGFuZHJvaWR4
-LmNvbXBvc2UuZm91bmRhdGlvbi50ZXh0LktleWJvYXJkT3B0aW9ucwppbXBv
-cnQgYW5kcm9pZHguY29tcG9zZS5mb3VuZGF0aW9uLnZlcnRpY2FsU2Nyb2xs
-CmltcG9ydCBhbmRyb2lkeC5jb21wb3NlLm1hdGVyaWFsMy4qCmltcG9ydCBh
-bmRyb2lkeC5jb21wb3NlLnJ1bnRpbWUuKgppbXBvcnQgYW5kcm9pZHguY29t
-cG9zZS51aS5Nb2RpZmllcgppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51aS50
-ZXh0LmZvbnQuRm9udEZhbWlseQppbXBvcnQgYW5kcm9pZHguY29tcG9zZS51
-aS50ZXh0LmlucHV0LktleWJvYXJkQ2FwaXRhbGl6YXRpb24KaW1wb3J0IGFu
-ZHJvaWR4LmNvbXBvc2UudWkudW5pdC5kcAppbXBvcnQga290bGluLm1hdGgu
-cm91bmRUb0ludAoKcHJpdmF0ZSBlbnVtIGNsYXNzIEdsYXNzRGV0YWlsIHsg
-QkxVUiwgU0FUVVJBVElPTiwgUkVGUkFDVElPTiwgVElOVCB9CgpAQ29tcG9z
-YWJsZQppbnRlcm5hbCBmdW4gR2xhc3NNb3Rpb25QYWdlKCkgewogICAgdmFs
-IGNvbmZpZyA9IExvY2FsVWlTdXJmYWNlQ29uZmlnLmN1cnJlbnQKICAgIHZh
-bCBlbmFibGVkID0gY29uZmlnLmxpdmUKICAgIHZhbCBsaXF1aWQgPSBjb25m
-aWcubGlxdWlkCiAgICB2YXIgY29uZmlybSBieSByZW1lbWJlcihlbmFibGVk
-LCBMb2NhbFNldHRpbmdzUHJlc2VudGVkLmN1cnJlbnQpIHsgbXV0YWJsZVN0
-YXRlT2YoZmFsc2UpIH0KICAgIHZhciBibHVyUGVyY2VudCBieSByZW1lbWJl
-cihlbmFibGVkLCBjb25maWcuYmx1clBlcmNlbnQpIHsgbXV0YWJsZUludFN0
-YXRlT2YoY29uZmlnLmJsdXJQZXJjZW50KSB9CiAgICB2YXIgZHJhZnQgYnkg
-cmVtZW1iZXIobGlxdWlkKSB7IG11dGFibGVTdGF0ZU9mKGxpcXVpZCA/OiBM
-aXF1aWRHbGFzcygpKSB9CiAgICB2YXIgZGV0YWlsIGJ5IHJlbWVtYmVyKGxp
-cXVpZCAhPSBudWxsKSB7CiAgICAgICAgbXV0YWJsZVN0YXRlT2YoaWYgKGxp
-cXVpZCA9PSBudWxsKSBHbGFzc0RldGFpbC5CTFVSIGVsc2UgR2xhc3NEZXRh
-aWwuUkVGUkFDVElPTikKICAgIH0KICAgIHNlYXJjaERlcGVuZGVuY3koIWVu
-YWJsZWQsICJzZXR0aW5ncy5ldGEuZWZmZWN0cyIsIEwuc2V0dGluZ3MuZXRh
-LmVmZmVjdHMpIHsKICAgICAgICBpdCA9PSAic2V0dGluZ3MuYWxwaGEuc3Ry
-ZW5ndGgiIHx8IGl0LnN0YXJ0c1dpdGgoInNldHRpbmdzLmdsYXNzLiIpCiAg
-ICB9CiAgICBzZWFyY2hEZXBlbmRlbmN5KGVuYWJsZWQgJiYgbGlxdWlkID09
-IG51bGwsICJzZXR0aW5ncy5nbGFzcy5saXF1aWQiLCBMLnNldHRpbmdzLmds
-YXNzLmxpcXVpZCkgewogICAgICAgIGl0ID09ICJzZXR0aW5ncy5nbGFzcy5z
-YXR1cmF0aW9uIiB8fCBpdCA9PSAic2V0dGluZ3MuZ2xhc3MucmVmcmFjdGlv
-biIgfHwgaXQgPT0gInNldHRpbmdzLmdsYXNzLnRpbnQiCiAgICB9CiAgICBT
-ZXR0aW5nc0Zvcm0gewogICAgICAgIHBhcnQoIm1hdGVyaWFsIiwgInN3aXRj
-aCIsICJzZXR0aW5ncy5ldGEuZWZmZWN0cyIsICJzZXR0aW5ncy5nbGFzcy5s
-aXF1aWQiKSB7CiAgICAgICAgICAgIFNldHRpbmdzQ2FyZFJvdyB7CiAgICAg
-ICAgICAgICAgICBTZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24u
-R0xBU1NfTU9USU9OLCBMLnNldHRpbmdzLmV0YS5lZmZlY3RzLCBoaW50ID0g
-TC5zZXR0aW5ncy5ldGEuZWZmZWN0c0hpbnQsCiAgICAgICAgICAgICAgICAg
-ICAga2V5d29yZHMgPSAiZ2xhc3MgYmx1ciBsaXF1aWQgZnJvc3RlZCBzb2xp
-ZCIpIHsKICAgICAgICAgICAgICAgICAgICBTZXR0aW5nc1N3aXRjaChMLnNl
-dHRpbmdzLmV0YS5lZmZlY3RzLCBlbmFibGVkLCBNb2Rlcm5VaTo6dXNlRWZm
-ZWN0cywKICAgICAgICAgICAgICAgICAgICAgICAgZW5hYmxlZCA9IGNvbmZp
-Zy5lZmZlY3RzQXZhaWxhYmxlLAogICAgICAgICAgICAgICAgICAgICAgICBo
-aW50ID0gaWYgKGNvbmZpZy5lZmZlY3RzQXZhaWxhYmxlKSBudWxsIGVsc2Ug
-TC5zZXR0aW5ncy5ldGEudW5hdmFpbGFibGUpCiAgICAgICAgICAgICAgICB9
-CiAgICAgICAgICAgICAgICBpZiAoZW5hYmxlZCkgewogICAgICAgICAgICAg
-ICAgICAgIFNldHRpbmdzUnVsZSgpCiAgICAgICAgICAgICAgICAgICAgU2Vh
-cmNoYWJsZVNldHRpbmcoU2V0dGluZ3NTZWN0aW9uLkdMQVNTX01PVElPTiwg
-TC5zZXR0aW5ncy5nbGFzcy5saXF1aWQsCiAgICAgICAgICAgICAgICAgICAg
-ICAgIGhpbnQgPSBMLnNldHRpbmdzLmdsYXNzLmNvc3QsIGtleXdvcmRzID0g
-InB1cmUgbGlxdWlkIGdsYXNzIGxlbnMgcmVmcmFjdGlvbiIpIHsKICAgICAg
-ICAgICAgICAgICAgICAgICAgU2V0dGluZ3NTd2l0Y2goTC5zZXR0aW5ncy5n
-bGFzcy5saXF1aWQsIGxpcXVpZCAhPSBudWxsLCB7CiAgICAgICAgICAgICAg
-ICAgICAgICAgICAgICBpZiAoaXQpIGNvbmZpcm0gPSB0cnVlIGVsc2UgTW9k
-ZXJuVWkuZGlzYWJsZUxpcXVpZCgpCiAgICAgICAgICAgICAgICAgICAgICAg
-IH0sIGhpbnQgPSBMLnNldHRpbmdzLmdsYXNzLmNvc3QpCiAgICAgICAgICAg
-ICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAg
-ICAgICAgfQogICAgICAgIHBhcnQoInByZXZpZXciLCAic2FtcGxlIiwgInNl
-dHRpbmdzLmFscGhhLnByZXZpZXciKSB7CiAgICAgICAgICAgIFNldHRpbmdz
-Q2FyZFJvdyB7CiAgICAgICAgICAgICAgICBTZWFyY2hhYmxlU2V0dGluZyhT
-ZXR0aW5nc1NlY3Rpb24uR0xBU1NfTU9USU9OLCBMLnNldHRpbmdzLmFscGhh
-LnByZXZpZXcsIGtleXdvcmRzID0gImdsYXNzIGNvbXBhcmUiKSB7CiAgICAg
-ICAgICAgICAgICAgICAgQ29sdW1uIHsKICAgICAgICAgICAgICAgICAgICAg
-ICAgU2V0dGluZ3NHcm91cExhYmVsKEwuc2V0dGluZ3MuYWxwaGEucHJldmll
-dykKICAgICAgICAgICAgICAgICAgICAgICAgLy8gQSBkcmFnIHVwZGF0ZXMg
-b25seSB0aGlzIHNhbXBsZS4gQ29tbWl0IHRoZSByZWFsIHN1cmZhY2VzIG9u
-Y2Ugb24gcmVsZWFzZS4KICAgICAgICAgICAgICAgICAgICAgICAgQ29tcG9z
-aXRpb25Mb2NhbFByb3ZpZGVyKExvY2FsVWlTdXJmYWNlQ29uZmlnIHByb3Zp
-ZGVzIGNvbmZpZy5jb3B5KAogICAgICAgICAgICAgICAgICAgICAgICAgICAg
-Ymx1clBlcmNlbnQgPSBibHVyUGVyY2VudCwKICAgICAgICAgICAgICAgICAg
-ICAgICAgICAgIGxpcXVpZCA9IGlmIChsaXF1aWQgIT0gbnVsbCkgZHJhZnQg
-ZWxzZSBudWxsCiAgICAgICAgICAgICAgICAgICAgICAgICkpIHsKICAgICAg
-ICAgICAgICAgICAgICAgICAgICAgIEdsYXNzUHJldmlldyhMLnNldHRpbmdz
-LnNoZWxsLnBlcmNlbnQoYmx1clBlcmNlbnQpKQogICAgICAgICAgICAgICAg
-ICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChlbmFibGVk
-KSBUZXh0KAogICAgICAgICAgICAgICAgICAgICAgICAgICAgd2hlbiAoZGV0
-YWlsKSB7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgR2xhc3NE
-ZXRhaWwuQkxVUiAtPiBMLnNldHRpbmdzLmdsYXNzLmJsdXJTYW1wbGUKICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICBHbGFzc0RldGFpbC5TQVRV
-UkFUSU9OIC0+IEwuc2V0dGluZ3MuZ2xhc3Muc2F0dXJhdGlvblNhbXBsZQog
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIEdsYXNzRGV0YWlsLlJF
-RlJBQ1RJT04gLT4gTC5zZXR0aW5ncy5nbGFzcy5yZWZyYWN0aW9uU2FtcGxl
-CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgR2xhc3NEZXRhaWwu
-VElOVCAtPiBMLnNldHRpbmdzLmdsYXNzLnRpbnRTYW1wbGUKICAgICAgICAg
-ICAgICAgICAgICAgICAgICAgIH0sCiAgICAgICAgICAgICAgICAgICAgICAg
-ICAgICBNb2RpZmllci5wYWRkaW5nKHN0YXJ0ID0gMTYuZHAsIGVuZCA9IDE2
-LmRwLCBib3R0b20gPSAxMi5kcCksCiAgICAgICAgICAgICAgICAgICAgICAg
-ICAgICBtaW5MaW5lcyA9IDIsIHN0eWxlID0gTWF0ZXJpYWxUaGVtZS50eXBv
-Z3JhcGh5LmJvZHlTbWFsbCwKICAgICAgICAgICAgICAgICAgICAgICAgICAg
-IGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNjaGVtZS5vblN1cmZhY2VW
-YXJpYW50CiAgICAgICAgICAgICAgICAgICAgICAgICkKICAgICAgICAgICAg
-ICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAg
-ICAgICB9CiAgICAgICAgaWYgKGVuYWJsZWQpIHBhcnQoImFkanVzdG1lbnRz
-IiwgInNsaWRlcnMiLCAic2V0dGluZ3MuYWxwaGEuc3RyZW5ndGgiLCAic2V0
-dGluZ3MuZ2xhc3Muc2F0dXJhdGlvbiIsCiAgICAgICAgICAgICJzZXR0aW5n
-cy5nbGFzcy5yZWZyYWN0aW9uIiwgInNldHRpbmdzLmdsYXNzLnRpbnQiLCAi
-c2V0dGluZ3MuZ2xhc3MucmVzZXQiKSB7CiAgICAgICAgICAgIFNldHRpbmdz
-Q2FyZFJvdyB7CiAgICAgICAgICAgICAgICBTZWFyY2hhYmxlU2V0dGluZyhT
-ZXR0aW5nc1NlY3Rpb24uR0xBU1NfTU9USU9OLCBMLnNldHRpbmdzLmFscGhh
-LnN0cmVuZ3RoLCBrZXl3b3JkcyA9ICJnbGFzcyBibHVyIHJhZGl1cyBwZXJj
-ZW50IikgewogICAgICAgICAgICAgICAgICAgIEdsYXNzU2xpZGVyKEwuc2V0
-dGluZ3MuYWxwaGEuc3RyZW5ndGgsIGJsdXJQZXJjZW50LCBHbGFzc1N0cmVu
-Z3RoLlNUUk9ORy5wZXJjZW50LAogICAgICAgICAgICAgICAgICAgICAgICB7
-IEwuc2V0dGluZ3Muc2hlbGwucGVyY2VudChpdCkgfSwgewogICAgICAgICAg
-ICAgICAgICAgICAgICAgICAgZGV0YWlsID0gR2xhc3NEZXRhaWwuQkxVUgog
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgYmx1clBlcmNlbnQgPSBpdAog
-ICAgICAgICAgICAgICAgICAgICAgICB9LCB7IE1vZGVyblVpLnVzZUJsdXJQ
-ZXJjZW50KGJsdXJQZXJjZW50KSB9KQogICAgICAgICAgICAgICAgfQogICAg
-ICAgICAgICAgICAgaWYgKGxpcXVpZCAhPSBudWxsKSB7CiAgICAgICAgICAg
-ICAgICAgICAgdmFsIGNvbW1pdCA9IHsgTW9kZXJuVWkuYWRqdXN0TGlxdWlk
-KGRyYWZ0KSB9CiAgICAgICAgICAgICAgICAgICAgU2V0dGluZ3NSdWxlKCkK
-ICAgICAgICAgICAgICAgICAgICBTZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5n
-c1NlY3Rpb24uR0xBU1NfTU9USU9OLCBMLnNldHRpbmdzLmdsYXNzLnNhdHVy
-YXRpb24sIGtleXdvcmRzID0gImdsYXNzIGNvbG9yIGludGVuc2l0eSIpIHsK
-ICAgICAgICAgICAgICAgICAgICAgICAgR2xhc3NTbGlkZXIoTC5zZXR0aW5n
-cy5nbGFzcy5zYXR1cmF0aW9uLCBkcmFmdC5zYXR1cmF0aW9uLCBMaXF1aWRH
-bGFzcy5NQVhfU0FUVVJBVElPTiwKICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgIHsgTC5zZXR0aW5ncy5zaGVsbC5wZXJjZW50KGl0KSB9LCB7CiAgICAg
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgZGV0YWlsID0gR2xhc3NEZXRh
-aWwuU0FUVVJBVElPTgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAg
-IGRyYWZ0ID0gZHJhZnQuY29weShzYXR1cmF0aW9uID0gaXQpCiAgICAgICAg
-ICAgICAgICAgICAgICAgICAgICB9LCBjb21taXQpCiAgICAgICAgICAgICAg
-ICAgICAgfQogICAgICAgICAgICAgICAgICAgIFNldHRpbmdzUnVsZSgpCiAg
-ICAgICAgICAgICAgICAgICAgU2VhcmNoYWJsZVNldHRpbmcoU2V0dGluZ3NT
-ZWN0aW9uLkdMQVNTX01PVElPTiwgTC5zZXR0aW5ncy5nbGFzcy5yZWZyYWN0
-aW9uLCBrZXl3b3JkcyA9ICJnbGFzcyBiZW5kIGxlbnMgZGlzdG9ydGlvbiIp
-IHsKICAgICAgICAgICAgICAgICAgICAgICAgR2xhc3NTbGlkZXIoTC5zZXR0
-aW5ncy5nbGFzcy5yZWZyYWN0aW9uLCBkcmFmdC5yZWZyYWN0aW9uRHAsIExp
-cXVpZEdsYXNzLk1BWF9SRUZSQUNUSU9OLAogICAgICAgICAgICAgICAgICAg
-ICAgICAgICAgeyBMLnNldHRpbmdzLmdsYXNzLmRpc3RhbmNlKGl0KSB9LCB7
-CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgZGV0YWlsID0gR2xh
-c3NEZXRhaWwuUkVGUkFDVElPTgogICAgICAgICAgICAgICAgICAgICAgICAg
-ICAgICAgIGRyYWZ0ID0gZHJhZnQuY29weShyZWZyYWN0aW9uRHAgPSBpdCkK
-ICAgICAgICAgICAgICAgICAgICAgICAgICAgIH0sIGNvbW1pdCkKICAgICAg
-ICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgU2V0dGluZ3NS
-dWxlKCkKICAgICAgICAgICAgICAgICAgICBTZWFyY2hhYmxlU2V0dGluZyhT
-ZXR0aW5nc1NlY3Rpb24uR0xBU1NfTU9USU9OLCBMLnNldHRpbmdzLmdsYXNz
-LnRpbnQsIGtleXdvcmRzID0gImdsYXNzIHN1cmZhY2Ugb3BhY2l0eSIpIHsK
-ICAgICAgICAgICAgICAgICAgICAgICAgR2xhc3NTbGlkZXIoTC5zZXR0aW5n
-cy5nbGFzcy50aW50LCBkcmFmdC50aW50LCBMaXF1aWRHbGFzcy5NQVhfVElO
-VCwKICAgICAgICAgICAgICAgICAgICAgICAgICAgIHsgTC5zZXR0aW5ncy5z
-aGVsbC5wZXJjZW50KGl0KSB9LCB7CiAgICAgICAgICAgICAgICAgICAgICAg
-ICAgICAgICAgZGV0YWlsID0gR2xhc3NEZXRhaWwuVElOVAogICAgICAgICAg
-ICAgICAgICAgICAgICAgICAgICAgIGRyYWZ0ID0gZHJhZnQuY29weSh0aW50
-ID0gaXQpCiAgICAgICAgICAgICAgICAgICAgICAgICAgICB9LCBjb21taXQp
-CiAgICAgICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgfQogICAg
-ICAgICAgICAgICAgU2V0dGluZ3NSdWxlKCkKICAgICAgICAgICAgICAgIFNl
-YXJjaGFibGVTZXR0aW5nKFNldHRpbmdzU2VjdGlvbi5HTEFTU19NT1RJT04s
-IEwuc2V0dGluZ3MuZ2xhc3MucmVzZXQsIGtleXdvcmRzID0gImJsdXIgbGlx
-dWlkIGdsYXNzIGRlZmF1bHRzIikgewogICAgICAgICAgICAgICAgICAgIFRl
-eHRCdXR0b24oewogICAgICAgICAgICAgICAgICAgICAgICBNb2Rlcm5VaS51
-c2VCbHVyUGVyY2VudChHbGFzc1N0cmVuZ3RoLlNUQU5EQVJELnBlcmNlbnQp
-CiAgICAgICAgICAgICAgICAgICAgICAgIGlmIChsaXF1aWQgIT0gbnVsbCkg
-TW9kZXJuVWkuYWRqdXN0TGlxdWlkKExpcXVpZEdsYXNzKCkpCiAgICAgICAg
-ICAgICAgICAgICAgfSwgTW9kaWZpZXIuZmlsbE1heFdpZHRoKCksCiAgICAg
-ICAgICAgICAgICAgICAgICAgIGVuYWJsZWQgPSBibHVyUGVyY2VudCAhPSBH
-bGFzc1N0cmVuZ3RoLlNUQU5EQVJELnBlcmNlbnQgfHwgZHJhZnQgIT0gTGlx
-dWlkR2xhc3MoKSkgewogICAgICAgICAgICAgICAgICAgICAgICBUZXh0KEwu
-c2V0dGluZ3MuZ2xhc3MucmVzZXQpCiAgICAgICAgICAgICAgICAgICAgfQog
-ICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAg
-ICAgIHBhcnQoIm1vdGlvbiIsICJzd2l0Y2giLCAic2V0dGluZ3MuYWxwaGEu
-bW90aW9uIiwgInNldHRpbmdzLmFscGhhLnRyeU1lbnUiKSB7CiAgICAgICAg
-ICAgIFNldHRpbmdzQ2FyZFJvdyB7CiAgICAgICAgICAgICAgICBTZWFyY2hh
-YmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rpb24uR0xBU1NfTU9USU9OLCBMLnNl
-dHRpbmdzLmFscGhhLm1vdGlvbiwga2V5d29yZHMgPSAiZHJvcGRvd24gcG9w
-dXAgdHJhbnNpdGlvbnMiKSB7CiAgICAgICAgICAgICAgICAgICAgU2V0dGlu
-Z3NTd2l0Y2goTC5zZXR0aW5ncy5hbHBoYS5tb3Rpb24sIGNvbmZpZy5tb3Rp
-b25TdXBwb3J0ZWQgJiYgY29uZmlnLm1lbnVNb3Rpb24sIE1vZGVyblVpOjph
-bmltYXRlTWVudXMsCiAgICAgICAgICAgICAgICAgICAgICAgIGVuYWJsZWQg
-PSBjb25maWcubW90aW9uU3VwcG9ydGVkLCBoaW50ID0gaWYgKGNvbmZpZy5t
-b3Rpb25TdXBwb3J0ZWQpIG51bGwgZWxzZSBMLnNldHRpbmdzLmFscGhhLm1v
-dGlvblVuYXZhaWxhYmxlKQogICAgICAgICAgICAgICAgfQogICAgICAgICAg
-ICAgICAgU2V0dGluZ3NSdWxlKCkKICAgICAgICAgICAgICAgIHZhciB0cmlh
-bCBieSByZW1lbWJlciB7IG11dGFibGVTdGF0ZU9mKCJTWVNURU0iKSB9CiAg
-ICAgICAgICAgICAgICBTZWFyY2hhYmxlU2V0dGluZyhTZXR0aW5nc1NlY3Rp
-b24uR0xBU1NfTU9USU9OLCBMLnNldHRpbmdzLmFscGhhLnRyeU1lbnUpIHsK
-ICAgICAgICAgICAgICAgICAgICBTZXR0aW5nc0Nob2ljZShMLnNldHRpbmdz
-LmFscGhhLnRyeU1lbnUsIHRyaWFsLCBsaXN0T2YoIlNZU1RFTSIgdG8gTC5z
-ZXR0aW5ncy5ldGEuc3lzdGVtLAogICAgICAgICAgICAgICAgICAgICAgICAi
-TElHSFQiIHRvIEwuc2V0dGluZ3MudGhlbWVRdWljay5saWdodCwgIkRBUksi
-IHRvIEwuc2V0dGluZ3MudGhlbWVRdWljay5kYXJrKSkgeyB0cmlhbCA9IGl0
-IH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0K
-ICAgIH0KICAgIGlmIChjb25maXJtICYmIGVuYWJsZWQgJiYgbGlxdWlkID09
-IG51bGwgJiYgTG9jYWxTZXR0aW5nc1ByZXNlbnRlZC5jdXJyZW50KSB7CiAg
-ICAgICAgTGlxdWlkQ29uZmlybWF0aW9uIHsgY29uZmlybSA9IGZhbHNlIH0K
-ICAgIH0KfQoKQENvbXBvc2FibGUKcHJpdmF0ZSBmdW4gR2xhc3NTbGlkZXIo
-CiAgICB0aXRsZTogU3RyaW5nLCB2YWx1ZTogSW50LCBtYXhpbXVtOiBJbnQs
-IGZvcm1hdDogKEludCkgLT4gU3RyaW5nLAogICAgY2hhbmdlOiAoSW50KSAt
-PiBVbml0LCBmaW5pc2g6ICgpIC0+IFVuaXQKKSB7CiAgICBCb3goTW9kaWZp
-ZXIucGFkZGluZyhob3Jpem9udGFsID0gMTYuZHAsIHZlcnRpY2FsID0gOC5k
-cCkpIHsKICAgICAgICBTZXR0aW5nc1NsaWRlcih0aXRsZSwgdmFsdWUudG9G
-bG9hdCgpLCAwZi4ubWF4aW11bS50b0Zsb2F0KCksIG1heGltdW0gLSAxLAog
-ICAgICAgICAgICB7IGZvcm1hdChpdC5yb3VuZFRvSW50KCkpIH0sIHsgY2hh
-bmdlKGl0LnJvdW5kVG9JbnQoKSkgfSwgb25GaW5pc2hlZCA9IGZpbmlzaCwK
-ICAgICAgICAgICAgYWRqdXN0bWVudCA9IDFmLCBudW1lcmljQnV0dG9ucyA9
-IHRydWUpCiAgICB9Cn0KCkBDb21wb3NhYmxlCnByaXZhdGUgZnVuIExpcXVp
-ZENvbmZpcm1hdGlvbihkaXNtaXNzOiAoKSAtPiBVbml0KSB7CiAgICB2YXIg
-ZW50cnkgYnkgcmVtZW1iZXIgeyBtdXRhYmxlU3RhdGVPZigiIikgfQogICAg
-QWxlcnREaWFsb2coCiAgICAgICAgb25EaXNtaXNzUmVxdWVzdCA9IGRpc21p
-c3MsCiAgICAgICAgdGl0bGUgPSB7IFRleHQoTC5zZXR0aW5ncy5nbGFzcy53
-YXJuaW5nVGl0bGUpIH0sCiAgICAgICAgdGV4dCA9IHsKICAgICAgICAgICAg
-Q29sdW1uKE1vZGlmaWVyLnZlcnRpY2FsU2Nyb2xsKHJlbWVtYmVyU2Nyb2xs
-U3RhdGUoKSksIHZlcnRpY2FsQXJyYW5nZW1lbnQgPSBBcnJhbmdlbWVudC5z
-cGFjZWRCeSgxMi5kcCkpIHsKICAgICAgICAgICAgICAgIFRleHQoTC5zZXR0
-aW5ncy5nbGFzcy53YXJuaW5nKQogICAgICAgICAgICAgICAgVGV4dChNb2Rl
-cm5VaS5MSVFVSURfQ09ORklSTUFUSU9OLCBmb250RmFtaWx5ID0gRm9udEZh
-bWlseS5Nb25vc3BhY2UsIGNvbG9yID0gTWF0ZXJpYWxUaGVtZS5jb2xvclNj
-aGVtZS5wcmltYXJ5KQogICAgICAgICAgICAgICAgT3V0bGluZWRUZXh0Rmll
-bGQoCiAgICAgICAgICAgICAgICAgICAgdmFsdWUgPSBlbnRyeSwgb25WYWx1
-ZUNoYW5nZSA9IHsgZW50cnkgPSBpdCB9LCBtb2RpZmllciA9IE1vZGlmaWVy
-LmZpbGxNYXhXaWR0aCgpLAogICAgICAgICAgICAgICAgICAgIHNpbmdsZUxp
-bmUgPSB0cnVlLCBsYWJlbCA9IHsgVGV4dChMLnNldHRpbmdzLmdsYXNzLnBo
-cmFzZSkgfSwKICAgICAgICAgICAgICAgICAgICBrZXlib2FyZE9wdGlvbnMg
-PSBLZXlib2FyZE9wdGlvbnMoY2FwaXRhbGl6YXRpb24gPSBLZXlib2FyZENh
-cGl0YWxpemF0aW9uLk5vbmUsIGF1dG9Db3JyZWN0RW5hYmxlZCA9IGZhbHNl
-KQogICAgICAgICAgICAgICAgKQogICAgICAgICAgICB9CiAgICAgICAgfSwK
-ICAgICAgICBjb25maXJtQnV0dG9uID0gewogICAgICAgICAgICBCdXR0b24o
-b25DbGljayA9IHsKICAgICAgICAgICAgICAgIE1vZGVyblVpLmVuYWJsZUxp
-cXVpZChlbnRyeSkKICAgICAgICAgICAgICAgIGRpc21pc3MoKQogICAgICAg
-ICAgICB9LCBlbmFibGVkID0gZW50cnkgPT0gTW9kZXJuVWkuTElRVUlEX0NP
-TkZJUk1BVElPTikgeyBUZXh0KEwuc2V0dGluZ3MuZ2xhc3MuZW5hYmxlKSB9
-CiAgICAgICAgfSwKICAgICAgICBkaXNtaXNzQnV0dG9uID0geyBUZXh0QnV0
-dG9uKG9uQ2xpY2sgPSBkaXNtaXNzKSB7IFRleHQoTC5jb21tb24uY2FuY2Vs
-KSB9IH0KICAgICkKfQo=
+package ai.antigem.ui.settings.appearance
+
+import ai.antigem.i18n.L
+import ai.antigem.theme.GlassStrength
+import ai.antigem.theme.LiquidGlass
+import ai.antigem.theme.LocalUiSurfaceConfig
+import ai.antigem.theme.ModernUi
+import ai.antigem.ui.settings.LocalSettingsPresented
+import ai.antigem.ui.settings.SettingsSection
+import ai.antigem.ui.settings.components.*
+import ai.antigem.ui.settings.search.SearchableSetting
+import ai.antigem.ui.settings.search.searchDependency
+import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.*
+import androidx.compose.runtime.*
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.input.KeyboardCapitalization
+import androidx.compose.ui.unit.dp
+import kotlin.math.roundToInt
+
+private enum class GlassDetail { BLUR, SATURATION, REFRACTION, TINT }
+
+@Composable
+internal fun GlassMotionPage() {
+    val config = LocalUiSurfaceConfig.current
+    val enabled = config.live
+    val liquid = config.liquid
+    var confirm by remember(enabled, LocalSettingsPresented.current) { mutableStateOf(false) }
+    var blurPercent by remember(enabled, config.blurPercent) { mutableIntStateOf(config.blurPercent) }
+    var draft by remember(liquid) { mutableStateOf(liquid ?: LiquidGlass()) }
+    var detail by remember(liquid != null) {
+        mutableStateOf(if (liquid == null) GlassDetail.BLUR else GlassDetail.REFRACTION)
+    }
+    searchDependency(!enabled, "settings.eta.effects", L.settings.eta.effects) {
+        it == "settings.alpha.strength" || it.startsWith("settings.glass.")
+    }
+    searchDependency(enabled && liquid == null, "settings.glass.liquid", L.settings.glass.liquid) {
+        it == "settings.glass.saturation" || it == "settings.glass.refraction" || it == "settings.glass.tint"
+    }
+    SettingsForm {
+        part("material", "switch", "settings.eta.effects", "settings.glass.liquid") {
+            SettingsCardRow {
+                SearchableSetting(SettingsSection.GLASS_MOTION, L.settings.eta.effects, hint = L.settings.eta.effectsHint,
+                    keywords = "glass blur liquid frosted solid") {
+                    SettingsSwitch(L.settings.eta.effects, enabled, ModernUi::useEffects,
+                        enabled = config.effectsAvailable,
+                        hint = if (config.effectsAvailable) null else L.settings.eta.unavailable)
+                }
+                if (enabled) {
+                    SettingsRule()
+                    SearchableSetting(SettingsSection.GLASS_MOTION, L.settings.glass.liquid,
+                        hint = L.settings.glass.cost, keywords = "pure liquid glass lens refraction") {
+                        SettingsSwitch(L.settings.glass.liquid, liquid != null, {
+                            if (it) confirm = true else ModernUi.disableLiquid()
+                        }, hint = L.settings.glass.cost)
+                    }
+                }
+            }
+        }
+        part("preview", "sample", "settings.alpha.preview") {
+            SettingsCardRow {
+                SearchableSetting(SettingsSection.GLASS_MOTION, L.settings.alpha.preview, keywords = "glass compare") {
+                    Column {
+                        SettingsGroupLabel(L.settings.alpha.preview)
+                        // A drag updates only this sample. Commit the real surfaces once on release.
+                        CompositionLocalProvider(LocalUiSurfaceConfig provides config.copy(
+                            blurPercent = blurPercent,
+                            liquid = if (liquid != null) draft else null
+                        )) {
+                            GlassPreview(L.settings.shell.percent(blurPercent))
+                        }
+                        if (enabled) Text(
+                            when (detail) {
+                                GlassDetail.BLUR -> L.settings.glass.blurSample
+                                GlassDetail.SATURATION -> L.settings.glass.saturationSample
+                                GlassDetail.REFRACTION -> L.settings.glass.refractionSample
+                                GlassDetail.TINT -> L.settings.glass.tintSample
+                            },
+                            Modifier.padding(start = 16.dp, end = 16.dp, bottom = 12.dp),
+                            minLines = 2, style = MaterialTheme.typography.bodySmall,
+                            color = MaterialTheme.colorScheme.onSurfaceVariant
+                        )
+                    }
+                }
+            }
+        }
+        if (enabled) part("adjustments", "sliders", "settings.alpha.strength", "settings.glass.saturation",
+            "settings.glass.refraction", "settings.glass.tint", "settings.glass.reset") {
+            SettingsCardRow {
+                SearchableSetting(SettingsSection.GLASS_MOTION, L.settings.alpha.strength, keywords = "glass blur radius percent") {
+                    GlassSlider(L.settings.alpha.strength, blurPercent, GlassStrength.STRONG.percent,
+                        { L.settings.shell.percent(it) }, {
+                            detail = GlassDetail.BLUR
+                            blurPercent = it
+                        }, { ModernUi.useBlurPercent(blurPercent) })
+                }
+                if (liquid != null) {
+                    val commit = { ModernUi.adjustLiquid(draft) }
+                    SettingsRule()
+                    SearchableSetting(SettingsSection.GLASS_MOTION, L.settings.glass.saturation, keywords = "glass color intensity") {
+                        GlassSlider(L.settings.glass.saturation, draft.saturation, LiquidGlass.MAX_SATURATION,
+                            { L.settings.shell.percent(it) }, {
+                                detail = GlassDetail.SATURATION
+                                draft = draft.copy(saturation = it)
+                            }, commit)
+                    }
+                    SettingsRule()
+                    SearchableSetting(SettingsSection.GLASS_MOTION, L.settings.glass.refraction, keywords = "glass bend lens distortion") {
+                        GlassSlider(L.settings.glass.refraction, draft.refractionDp, LiquidGlass.MAX_REFRACTION,
+                            { L.settings.glass.distance(it) }, {
+                                detail = GlassDetail.REFRACTION
+                                draft = draft.copy(refractionDp = it)
+                            }, commit)
+                    }
+                    SettingsRule()
+                    SearchableSetting(SettingsSection.GLASS_MOTION, L.settings.glass.tint, keywords = "glass surface opacity") {
+                        GlassSlider(L.settings.glass.tint, draft.tint, LiquidGlass.MAX_TINT,
+                            { L.settings.shell.percent(it) }, {
+                                detail = GlassDetail.TINT
+                                draft = draft.copy(tint = it)
+                            }, commit)
+                    }
+                }
+                SettingsRule()
+                SearchableSetting(SettingsSection.GLASS_MOTION, L.settings.glass.reset, keywords = "blur liquid glass defaults") {
+                    TextButton({
+                        ModernUi.useBlurPercent(GlassStrength.STANDARD.percent)
+                        if (liquid != null) ModernUi.adjustLiquid(LiquidGlass())
+                    }, Modifier.fillMaxWidth(),
+                        enabled = blurPercent != GlassStrength.STANDARD.percent || draft != LiquidGlass()) {
+                        Text(L.settings.glass.reset)
+                    }
+                }
+            }
+        }
+        part("motion", "switch", "settings.alpha.motion", "settings.alpha.tryMenu") {
+            SettingsCardRow {
+                SearchableSetting(SettingsSection.GLASS_MOTION, L.settings.alpha.motion, keywords = "dropdown popup transitions") {
+                    SettingsSwitch(L.settings.alpha.motion, config.motionSupported && config.menuMotion, ModernUi::animateMenus,
+                        enabled = config.motionSupported, hint = if (config.motionSupported) null else L.settings.alpha.motionUnavailable)
+                }
+                SettingsRule()
+                var trial by remember { mutableStateOf("SYSTEM") }
+                SearchableSetting(SettingsSection.GLASS_MOTION, L.settings.alpha.tryMenu) {
+                    SettingsChoice(L.settings.alpha.tryMenu, trial, listOf("SYSTEM" to L.settings.eta.system,
+                        "LIGHT" to L.settings.themeQuick.light, "DARK" to L.settings.themeQuick.dark)) { trial = it }
+                }
+            }
+        }
+    }
+    if (confirm && enabled && liquid == null && LocalSettingsPresented.current) {
+        LiquidConfirmation { confirm = false }
+    }
+}
+
+@Composable
+private fun GlassSlider(
+    title: String, value: Int, maximum: Int, format: (Int) -> String,
+    change: (Int) -> Unit, finish: () -> Unit
+) {
+    Box(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
+        SettingsSlider(title, value.toFloat(), 0f..maximum.toFloat(), maximum - 1,
+            { format(it.roundToInt()) }, { change(it.roundToInt()) }, onFinished = finish,
+            adjustment = 1f, numericButtons = true)
+    }
+}
+
+@Composable
+private fun LiquidConfirmation(dismiss: () -> Unit) {
+    var entry by remember { mutableStateOf("") }
+    AlertDialog(
+        onDismissRequest = dismiss,
+        title = { Text(L.settings.glass.warningTitle) },
+        text = {
+            Column(Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(L.settings.glass.warning)
+                Text(ModernUi.LIQUID_CONFIRMATION, fontFamily = FontFamily.Monospace, color = MaterialTheme.colorScheme.primary)
+                OutlinedTextField(
+                    value = entry, onValueChange = { entry = it }, modifier = Modifier.fillMaxWidth(),
+                    singleLine = true, label = { Text(L.settings.glass.phrase) },
+                    keyboardOptions = KeyboardOptions(capitalization = KeyboardCapitalization.None, autoCorrectEnabled = false)
+                )
+            }
+        },
+        confirmButton = {
+            Button(onClick = {
+                ModernUi.enableLiquid(entry)
+                dismiss()
+            }, enabled = entry == ModernUi.LIQUID_CONFIRMATION) { Text(L.settings.glass.enable) }
+        },
+        dismissButton = { TextButton(onClick = dismiss) { Text(L.common.cancel) } }
+    )
+}
