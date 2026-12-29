@@ -7,6 +7,8 @@ on:
     paths:
       - ".github/workflows/build-antigem-debug.yml"
       - "antigem-source/.opencode/skills/comfyui-video/SKILL.md"
+      - "antigem-source/.opencode/skills/vision-tool/**"
+      - "antigem-source/docs/VISION_TOOL_OPENRING_INTEGRATION.md"
       - "antigem-source/AGENT_SKILLS/**"
       - "antigem-source/agy_ide_bridge/pkg/plugins/agentskills.go"
       - "antigem-source/app/src/main/java/ai/antigem/ui/opencode/OpenCodeSettingsScreen.kt"
