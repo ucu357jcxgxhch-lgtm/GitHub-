@@ -112,3 +112,5 @@ jobs:
 # Build runs only on antigem-import. First-run Linux/package bootstrap is skipped; manual Settings install remains available.
 
 # Rebuild after shared audio/video understanding skills update.
+
+# Rebuild request: preserve all existing agent/model/provider source without model changes.
